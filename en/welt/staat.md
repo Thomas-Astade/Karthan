@@ -57,7 +57,7 @@ Karthan has four distinct, parallel hierarchies governed by the same principle o
 
 The military and priesthood are funded through regulated taxes levied on the economic organisation. No equivalent funding arrangement for the entertainers is assumed here. Basis: established world-building decisions of 1 and 3 December 2026.
 
-Under the world-building decisions expressly approved on 2 December 2026, Karthan has around 4.5 million inhabitants in twelve provinces. With an area of approximately 180,000 km², its average population density is 25 inhabitants per km². The [military](militaer.md#groesse) has about 60,000 members (1.33% of the population), the [priesthood](religion.md#groesse) about 12,000 (0.27%), and the [entertainers’ organisation](schausteller.md#groesse) about 6,000 (0.13%). These are established approximate figures, not exact census results. The precise size of the economic organisation has not been separately established.
+Under the world-building decisions expressly approved on 2 December 2026, Karthan has around 4.5 million inhabitants in twelve provinces. With an area of approximately 180,000 km², its average population density is 25 inhabitants per km². The [military](militaer.md#groesse) has about 60,000 members (1.33% of the population), the [priesthood](religion.md#groesse) about 12,000 (0.27%), and the [entertainers’ organisation](schausteller.md#groesse) about 6,000 (0.13%). These are established approximate figures, not exact census results. The economic organisation is estimated at approximately 4,422,000 people (98.27%); special royal structures are not counted separately in this rough estimate. No exact count has been established.
 
 <a name="rat"></a>
 

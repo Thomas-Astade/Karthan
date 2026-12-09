@@ -74,7 +74,7 @@ Travellers go on foot, on horseback or in wagons; inns and commercial traffic ar
 
 ## Population and organisational structures
 
-Karthan has four parallel organisational structures: the economic organisation, priesthood, military and performers’ organisation. Established figures are approximately 60,000 members of the military (1.33%), 12,000 of the priesthood (0.27%) and 6,000 of the performers’ organisation (0.13%). These figures refer to members of the organisations, not exclusively active soldiers, priests or performing artists. No separate exact count of the economic organisation or full demographic breakdown has been established.
+Karthan has four parallel organisational structures: the economic organisation, priesthood, military and performers’ organisation. Established figures are approximately 60,000 members of the military (1.33%), 12,000 of the priesthood (0.27%) and 6,000 of the performers’ organisation (0.13%). These figures refer to members of the organisations, not exclusively active soldiers, priests or performing artists. The economic organisation is estimated at approximately 4,422,000 people (98.27%). Special royal structures are not counted separately in this rough estimate. No exact count or full demographic breakdown has been established.
 
 <a name="offen"></a>
 

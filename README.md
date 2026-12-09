@@ -10,6 +10,12 @@ Dieses öffentliche Repository ist die führende Wissensbasis für die Romanwelt
 
 This public repository is the primary knowledge base for the world documentation. In case of discrepancies, approved novel manuscripts take precedence. Unpublished manuscripts and internal working documents are excluded. The author website is to be generated from this knowledge base.
 
+## Veröffentlichungsregeln / Publication rules
+
+Romantexte und Auszüge aus der Romanhandlung werden nicht veröffentlicht. Zusammenfassungen sind zulässig. Freigegebene Ratsgespräche (auch bei wortgleicher Übernahme in die Romanhandlung) und das Zauberbuch sind ausdrücklich ausgenommen.
+
+Novel texts and excerpts from the narrative are not published. Summaries are permitted. Approved council conversations (including those reproduced verbatim in the novels) and the spellbook are explicit exceptions.
+
 ## Deutsch
 
 - [Weltübersicht](de/world.md)

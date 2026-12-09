@@ -74,7 +74,7 @@ Reisende bewegen sich zu Fuß, zu Pferd oder mit Wagen; es gibt Gasthäuser und 
 
 ## Bevölkerung und Organisationsstrukturen
 
-Die vier parallelen Organisationsstrukturen Karthans sind Wirtschaftsorganisation, Priesterschaft, Militär und Schausteller. Festgelegt sind rund 60.000 Angehörige des Militärs (1,33 %), rund 12.000 der Priesterschaft (0,27 %) und rund 6.000 der Schaustellerorganisation (0,13 %). Die Zahlen bezeichnen Angehörige der Organisationen, nicht ausschließlich aktive Soldaten, Priester oder auftretende Künstler. Eine gesonderte exakte Bestandszahl der Wirtschaftsorganisation und eine vollständige demografische Aufschlüsselung sind nicht festgelegt.
+Die vier parallelen Organisationsstrukturen Karthans sind Wirtschaftsorganisation, Priesterschaft, Militär und Schausteller. Festgelegt sind rund 60.000 Angehörige des Militärs (1,33 %), rund 12.000 der Priesterschaft (0,27 %) und rund 6.000 der Schaustellerorganisation (0,13 %). Die Zahlen bezeichnen Angehörige der Organisationen, nicht ausschließlich aktive Soldaten, Priester oder auftretende Künstler. Für die Wirtschaftsorganisation sind rund 4.422.000 Menschen (98,27 %) angesetzt. Königliche Sonderstrukturen werden in dieser groben Rechnung nicht separat ausgewiesen. Eine exakte Bestandszahl oder vollständige demografische Aufschlüsselung ist nicht festgelegt.
 
 <a name="offen"></a>
 
