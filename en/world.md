@@ -120,6 +120,14 @@ Occupational distribution, agriculture, irrigation, grain reserves, crafts and b
 
 [Read article](welt/produktion.md)
 
+
+## Foreign Trade and Relations between Avenor and Karthan
+
+Economic ties, precious metals, border crossings and different social orders.
+
+[Read the article](welt/aussenhandel.md)
+
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/world.html).
