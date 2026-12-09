@@ -12,16 +12,18 @@ ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 import build
 
-class PreviewTests(unittest.TestCase):
-    def test_production_is_blocked(self):
-        proc=subprocess.run([sys.executable,str(ROOT/'build.py'),'--require-production'],capture_output=True)
-        self.assertEqual(proc.returncode,2)
+class BuildTests(unittest.TestCase):
+    def test_version(self):
+        proc=subprocess.run([sys.executable,str(ROOT/'build.py'),'--version'],capture_output=True,text=True)
+        self.assertEqual(proc.returncode,0)
+        self.assertEqual(proc.stdout.strip(),build.VERSION)
 
     def test_site(self):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t); build.build(out)
             manifest=json.loads((out/'build-info.json').read_text())
-            self.assertFalse(manifest['publishable']);self.assertEqual(manifest['mode'],'preview')
+            self.assertEqual(manifest['schema_version'],2);self.assertEqual(manifest['generator'],'Karthan')
+            self.assertNotIn('publishable',manifest);self.assertNotIn('mode',manifest)
             self.assertEqual(manifest['pages'],len(list(out.rglob('*.html'))))
             events=json.loads((ROOT/'data/chronicle.json').read_text())
             self.assertEqual(manifest['events'],len(events))
@@ -47,8 +49,10 @@ class PreviewTests(unittest.TestCase):
                 self.assertEqual(doc.select_one('link[rel=canonical]')['href'],build.BASE+'de/' if dest=='index.html' else build.public_url(dest))
                 self.assertEqual(len(doc.select('link[rel=alternate][hreflang]')),3,dest)
                 self.assertTrue(doc.select_one('meta[name=description]')['content'].strip(),dest)
-                self.assertEqual(doc.select_one('meta[name=robots]')['content'],'noindex,nofollow',dest)
-            self.assertIn('Disallow: /',(out/'robots.txt').read_text())
+                self.assertEqual(doc.select_one('meta[name=robots]')['content'],'index, follow, max-image-preview:large',dest)
+            self.assertIn('Allow: /',(out/'robots.txt').read_text())
+            self.assertNotIn('Disallow: /',(out/'robots.txt').read_text())
+            self.assertIn('Sitemap: '+build.BASE+'sitemap.xml',(out/'robots.txt').read_text())
             self.assertGreater(manifest['anchors_checked'],0)
             for lang in ('de','en'):
                 if (ROOT/lang/'welt/aussenhandel.md').is_file():
@@ -70,7 +74,7 @@ class PreviewTests(unittest.TestCase):
                 cal=BeautifulSoup((out/lang/'kalender.html').read_text(),'html.parser')
                 for name in ('eventlist','year','days','thanksbtn','diff','add'):
                     self.assertIsNotNone(cal.find(id=name))
-                self.assertIsNotNone(cal.select_one('meta[name="robots"][content="noindex,nofollow"]'))
+                self.assertIsNotNone(cal.select_one('meta[name="robots"][content="index, follow, max-image-preview:large"]'))
                 for source in (ROOT/lang).rglob('*.md'):
                     self.assertTrue((out/source.relative_to(ROOT).with_suffix('.html')).is_file())
 
