@@ -21,7 +21,7 @@ Sources: the first book’s Liber Magicæ (24 entries, checked against the Engli
 
 ## Vigor: potential, expenditure and regeneration
 
-Untrained people initially have 0 to 5 Vigor. A person with no Vigor cannot learn magic even through years of practice. Those who possess it can increase their potential by regular practice. Available energy must be distinguished from maximum potential. Each successful spell consumes its specified amount. Under the current specification, failed spells consume no Vigor, including when insufficient energy is available. Nine hours of sleep restore the supply fully; shorter sleep may leave less available. Simdavelum removes physical fatigue but does not regenerate Vigor.
+Untrained people initially have an integer Vigor potential from 0 to 5. All six values are equally likely (one sixth each). A person with no Vigor cannot learn magic even through years of practice. Those who possess it can increase their potential by regular practice. Available energy must be distinguished from maximum potential. Once acquired, potential is normally not lost. Illness and severe head injuries are possible exceptions; no further conditions have been established (author's decision of 6 December 2026). Each successful spell consumes its specified amount. Under the current specification, failed spells consume no Vigor, including when insufficient energy is available. Nine hours of sleep restore the supply fully; shorter sleep may leave less available. Simdavelum removes physical fatigue but does not regenerate Vigor.
 
 Elian starts with four Vigor, has 40 at fourteen, 65 at eighteen, and later 70 and 85. In the second book, Vigorum initially measures 85. A later established decision of 5 December sets Elian’s potential at 90; the exact point of this increase is not dated here. Ravendir starts with three Vigor. Liora has no Vigor; her miracles follow different rules.
 
@@ -147,7 +147,7 @@ Show gesture sequence
 
 **8 Vigor** · a · la · ka · zam · si
 
-Doubles perception, thought and reaction speed for five minutes; ten minutes pass subjectively. Strength, dexterity and maximum movement speed are unchanged. Speech is harder to understand. No early termination or stacking.
+Doubles perception, thought and reaction speed for five minutes; ten minutes pass subjectively. Strength, dexterity and maximum movement speed are unchanged. Heard speech appears half as fast and is harder to understand. The caster's own speech may become hurried or unclear; deliberate adjustment is possible. No early termination or amplification through repeated casting. Whether recasting extends the duration has not been established.
 
 Show gesture sequence
 
@@ -542,7 +542,7 @@ Show gesture sequence
 
 **2 Vigor** · vi · go · ra · ti · rum
 
-By touching with the left hand, the caster immediately determines a person’s current Vigor potential, including their own. The right hand performs the gestures. The number appears in the mind; no prediction of future attainable potential.
+By touching with the left hand, the caster immediately determines a person’s current Vigor potential, including their own. The right hand performs the gestures. The number appears in the mind. The current available Vigor supply is not revealed, nor is future attainable potential predicted.
 
 Show gesture sequence
 
@@ -558,7 +558,7 @@ Show gesture sequence
 
 ## Magical training in book two
 
-Elian teaches Ravendir the candle spells, then Vigorum. Ravendir is to examine all eighty fighters, keep the results confidential and initially train six younger women. Only approved spells may be passed on; Vigorum is initially reserved for Ravendir. In chapter 39 the six women master Alakazamsi and demonstrate it in group juggling. Their joint Alakazamtor performance is not yet ready. Permission for a public magical performance remains pending. People without Vigor must not be held in lower esteem.
+Elian teaches Ravendir the candle spells, then Vigorum. Ravendir is to examine all eighty fighters, keep the results confidential and initially train six younger women. Only approved spells may be passed on; Vigorum is initially reserved for Ravendir. In chapter 39 all six women have at least 8 Vigor, master Alakazamsi and demonstrate it in group juggling. Their joint Alakazamtor performance is not yet ready. Permission for a public magical performance remains pending. People without Vigor must not be held in lower esteem.
 
 <a name="grenzen"></a>
 

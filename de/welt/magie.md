@@ -21,7 +21,7 @@ Grundlagen: Liber Magicæ des ersten Bandes (24 Einträge, abgeglichen anhand de
 
 ## Vigor: Potential, Verbrauch und Regeneration
 
-Ungeübte Menschen verfügen zunächst über 0 bis 5 Vigor. Wer kein Vigor besitzt, kann auch durch jahrelanges Üben keine Zauberei erlernen. Wer Vigor besitzt, kann sein Potential durch regelmäßige Übungen steigern. Verfügbare Kraft und maximales Potential sind zu unterscheiden. Jeder erfolgreiche Zauber kostet die festgelegte Menge. Misslungene Zauber kosten nach der aktuellen Spezifikation kein Vigor, auch bei unzureichendem Vorrat. Neun Stunden Schlaf stellen den Vorrat vollständig wieder her; kürzerer Schlaf kann zu einem geringeren Vorrat führen. Simdavelum kann körperliche Ermüdung beseitigen, aber keinen Vigor regenerieren.
+Ungeübte Menschen verfügen zunächst über ganzzahlige Ausgangspotentiale von 0 bis 5 Vigor. Die sechs Werte sind gleich wahrscheinlich (je ein Sechstel). Wer kein Vigor besitzt, kann auch durch jahrelanges Üben keine Zauberei erlernen. Wer Vigor besitzt, kann sein Potential durch regelmäßige Übungen steigern. Verfügbare Kraft und maximales Potential sind zu unterscheiden. Ein einmal erworbenes Potential geht normalerweise nicht wieder verloren. Krankheit und schwere Kopfverletzungen sind mögliche Ausnahmen; nähere Bedingungen sind nicht festgelegt (Autorenfestlegung vom 6. Dezember 2026). Jeder erfolgreiche Zauber kostet die festgelegte Menge. Misslungene Zauber kosten nach der aktuellen Spezifikation kein Vigor, auch bei unzureichendem Vorrat. Neun Stunden Schlaf stellen den Vorrat vollständig wieder her; kürzerer Schlaf kann zu einem geringeren Vorrat führen. Simdavelum kann körperliche Ermüdung beseitigen, aber keinen Vigor regenerieren.
 
 Elian beginnt mit vier Vigor; mit vierzehn Jahren sind es 40, mit achtzehn 65, später 70 und 85. In Band 2 misst Vigorum zunächst 85. Eine spätere verbindliche Festlegung vom 5. Dezember setzt Elians Potential auf 90; der genaue Zeitpunkt dieses Anstiegs wird hier nicht datiert. Ravendir beginnt mit drei Vigor. Liora besitzt kein Vigor; ihre Wunder folgen anderen Regeln.
 
@@ -147,7 +147,7 @@ Gestenfolge anzeigen
 
 **8 Vigor** · a · la · ka · zam · si
 
-Verdoppelt Wahrnehmungs-, Denk- und Reaktionsgeschwindigkeit für fünf Minuten; subjektiv vergehen zehn Minuten. Körperkraft, Geschicklichkeit und maximale Bewegungsgeschwindigkeit bleiben unverändert. Sprache ist erschwert. Kein vorzeitiger Abbruch, keine Verstärkung durch Wiederholung.
+Verdoppelt Wahrnehmungs-, Denk- und Reaktionsgeschwindigkeit für fünf Minuten; subjektiv vergehen zehn Minuten. Körperkraft, Geschicklichkeit und maximale Bewegungsgeschwindigkeit bleiben unverändert. Gehörte Sprache erscheint halb so schnell und ist schwerer verständlich. Die eigene Rede kann hastig oder undeutlich werden; bewusstes Anpassen ist möglich. Kein vorzeitiger Abbruch, keine Verstärkung durch Wiederholung. Ob eine erneute Anwendung die Dauer verlängert, ist nicht festgelegt.
 
 Gestenfolge anzeigen
 
@@ -542,7 +542,7 @@ Gestenfolge anzeigen
 
 **2 Vigor** · vi · go · ra · ti · rum
 
-Durch Berührung mit der linken Hand bestimmt der Zaubernde augenblicklich das gegenwärtige Vigor-Potential einer Person, auch das eigene. Die rechte Hand führt die Gesten aus. Die Zahl erscheint im Bewusstsein; keine Prognose eines später erreichbaren Potentials.
+Durch Berührung mit der linken Hand bestimmt der Zaubernde augenblicklich das gegenwärtige Vigor-Potential einer Person, auch das eigene. Die rechte Hand führt die Gesten aus. Die Zahl erscheint im Bewusstsein. Der aktuell verfügbare Vigor-Vorrat wird nicht angezeigt; auch eine Prognose eines später erreichbaren Potentials ist nicht möglich.
 
 Gestenfolge anzeigen
 
@@ -558,7 +558,7 @@ Gestenfolge anzeigen
 
 ## Magische Ausbildung in Band 2
 
-Elian unterrichtet Ravendir zunächst im Kerzenzauber und anschließend in Vigorum. Ravendir soll alle achtzig Kämpferinnen untersuchen, die Messwerte vertraulich behandeln und zunächst sechs jüngere Frauen ausbilden. Nur freigegebene Sprüche dürfen weitergegeben werden; Vigorum bleibt zunächst Ravendir vorbehalten. In Kapitel 39 beherrschen die sechs Frauen Alakazamsi und demonstrieren es bei der Gruppenjonglage. Die gemeinsame Vorführung von Alakazamtor ist noch nicht fertig. Die Erlaubnis einer öffentlichen Zaubervorführung steht noch aus. Personen ohne Vigor sollen nicht geringer geschätzt werden.
+Elian unterrichtet Ravendir zunächst im Kerzenzauber und anschließend in Vigorum. Ravendir soll alle achtzig Kämpferinnen untersuchen, die Messwerte vertraulich behandeln und zunächst sechs jüngere Frauen ausbilden. Nur freigegebene Sprüche dürfen weitergegeben werden; Vigorum bleibt zunächst Ravendir vorbehalten. In Kapitel 39 verfügen alle sechs Frauen über mindestens 8 Vigor, beherrschen Alakazamsi und demonstrieren es bei der Gruppenjonglage. Die gemeinsame Vorführung von Alakazamtor ist noch nicht fertig. Die Erlaubnis einer öffentlichen Zaubervorführung steht noch aus. Personen ohne Vigor sollen nicht geringer geschätzt werden.
 
 <a name="grenzen"></a>
 
