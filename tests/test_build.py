@@ -31,13 +31,21 @@ class PreviewTests(unittest.TestCase):
             expected={build.BASE+p.relative_to(out).as_posix() for p in out.rglob('*.html') if p.name not in ('legal.html','privacy.html')}
             self.assertEqual(urls,expected)
             self.assertIn('Disallow: /',(out/'robots.txt').read_text())
+            self.assertGreater(manifest['anchors_checked'],0)
             for lang in ('de','en'):
-                self.assertIn(build.BASE+lang+'/welt/aussenhandel.html',urls)
+                if (ROOT/lang/'welt/aussenhandel.md').is_file():
+                    self.assertIn(build.BASE+lang+'/welt/aussenhandel.html',urls)
                 for p in (out/lang).rglob('*.html'):
                     doc=BeautifulSoup(p.read_text(),'html.parser')
                     for a in doc.select('a[href]'):
-                        if a['href'].split('/')[-1]=='sample.html':
+                        if a['href'].split('/')[-1]=='sample.html' and 'language' not in a.get('class',[]) and not a.get('hreflang'):
                             self.assertIn('Über die Romane' if lang=='de' else 'About the novels',a.get_text())
+                for name,expected_count in [('world.html',len(list((ROOT/lang/'welt').glob('*.md')))),('quellen/index.html',len(list((ROOT/lang/'quellen').glob('kapitel-*.md'))))]:
+                    doc=BeautifulSoup((out/lang/name).read_text(),'html.parser')
+                    self.assertEqual(len(doc.select('.source-grid .source-card')),expected_count,name)
+                council=BeautifulSoup((out/lang/'rat/index.html').read_text(),'html.parser')
+                self.assertGreater(len(council.select('.source-grid .source-card')),0)
+                self.assertEqual([a.get_text(strip=True) for a in BeautifulSoup((out/lang/'sample.html').read_text(),'html.parser').select('header a.language')],['DE','EN'])
                 chars=BeautifulSoup((out/lang/'characters.html').read_text(),'html.parser')
                 self.assertGreater(len(chars.select('.character-card')),0)
                 self.assertIsNotNone(chars.select_one('#char-search'))

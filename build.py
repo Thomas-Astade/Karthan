@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.3.0-preview'
+VERSION = '0.4.0-preview'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -68,6 +68,11 @@ def shell(lang, dest, title):
         if u.path.endswith('/'): p += '/index.html'
         a['href'] = relative(p, dest)
         a.attrs.pop('aria-current', None)
+    active = f'{lang}/world.html' if '/welt/' in dest else f'{lang}/rat/index.html' if '/rat/' in dest else f'{lang}/quellen/index.html' if '/quellen/' in dest else dest
+    for a in s.select('header nav a[href]'):
+        if a['href'] == relative(active, dest):
+            if active==dest:a['aria-current']='page'
+            else:a['aria-current']='location'
     for a in s.select('header a.language'):
         other = a.get('hreflang'); a['href'] = relative(other + dest[2:], dest)
         if other == lang: a['aria-current'] = 'page'
@@ -85,7 +90,7 @@ def normalize_navigation(s):
     lang = s.html.get('lang', 'de')
     label = 'Über die Romane' if lang == 'de' else 'About the novels'
     for a in s.select('a[href]'):
-        if posixpath.basename(urlsplit(a['href']).path) == 'sample.html':
+        if 'language' not in a.get('class', []) and not a.get('hreflang') and posixpath.basename(urlsplit(a['href']).path) == 'sample.html':
             a.string = label + (' ↗' if '↗' in a.get_text() else '')
     for tag in s.select('summary'):
         if tag.get_text(strip=True) in ('Klappentext & Leseprobe', 'Blurb & sample chapter'):
@@ -111,6 +116,87 @@ def rewrite(s):
         if not a.get('id'):a['id']=a['name']
 
 
+def tag(s, name, cls=None):
+    return s.new_tag(name, attrs={'class':cls} if cls else {})
+
+
+def move(parent, nodes):
+    for node in nodes:
+        parent.append(node)
+
+
+def decorate_article(s, doc, dest):
+    section=tag(s,'section','reading sources'+(' council' if '/rat/' in dest else ''))
+    # The introductory label and source basis are typography, not separate data.
+    first=doc.find(True)
+    if first and first.name=='p' and first.get_text().strip() in (
+        'Die Welt','The World','Aurelia · Historische Quellen','Aurelia · Historical Sources',
+        'Aurelia · Historical sources','Aurelia · Rat von Karthan','Aurelia · Council of Karthan'):
+        first.name='span';first['class']='badge'
+    for p in doc.find_all('p',recursive=False):
+        t=p.get_text().strip()
+        if t.startswith(('Grundlage:', 'Basis:', 'Der Roman ist noch unveröffentlicht;', 'The novel is not yet published;')):
+            p['class']='isbn'
+        if '/rat/' in dest and (t.startswith(('Hinweis:', 'Note:', 'Fiktionale Weltentwicklung ·', 'Fictional worldbuilding ·', 'Fictional world development ·'))):
+            p.name='aside';p['class']='rat-note'
+        n=p.find_next_sibling()
+        if t in ('Inhalt','Contents','Inhaltsverzeichnis','Table of contents','Table of Contents') and n and n.name in ('ul','ol'):
+            toc=tag(s,'div','rat-toc');p.insert_before(toc);move(toc,[p,n]);
+    # Keep anchor names while restoring the original heading IDs.
+    for a in doc.select('a[name]'):
+        n=a.find_next_sibling()
+        if n and n.name in ('h1','h2','h3','h4','h5','h6') and not n.get('id') and not a.get_text(strip=True):
+            n['id']=a['name'];a.decompose()
+    append_html(section,doc);s.main.append(section)
+    if dest.endswith('/world.html'):
+        world_overview(s,section)
+    elif dest.endswith('/quellen/index.html'):
+        card_groups(s,section,'h2',lambda a: re.fullmatch(r'kapitel-\d+\.md',urlsplit(a.get('href','')).path) is not None, badge='Aurelia')
+    elif dest.endswith('/rat/index.html'):
+        card_groups(s,section,'h3',lambda a: re.fullmatch(r'\d{3}-[^/]+\.md',urlsplit(a.get('href','')).path) is not None)
+    return s
+
+
+def card_groups(s, section, heading, accepts, badge=None):
+    """Group consecutive linked entries into cards; never discard unrecognised content."""
+    nodes=list(section.find_all(recursive=False));grid=None;i=0
+    while i<len(nodes):
+        h=nodes[i]
+        if h.name!=heading:
+            grid=None;i+=1;continue
+        j=i+1
+        while j<len(nodes) and nodes[j].name not in ('h1','h2','h3','h4','h5','h6','hr'):
+            j+=1
+        body=nodes[i+1:j]
+        last=body[-1] if body else None
+        link=last.find('a',href=True) if last and last.name=='p' else None
+        if not link or last.get_text(strip=True)!=link.get_text(strip=True) or not accepts(link):
+            grid=None;i+=1;continue
+        if grid is None:
+            grid=tag(s,'div','source-grid');h.insert_before(grid)
+        card=tag(s,'article','source-card');grid.append(card)
+        if badge:
+            label=tag(s,'span','badge');label.string=badge;card.append(label)
+        move(card,[h,*body[:-1]]);link['class']='btn';card.append(link);last.decompose();i=j
+
+
+def world_overview(s,section):
+    headings=section.find_all('h2',recursive=False)
+    h1=section.find('h1',recursive=False)
+    if len(headings)<4 or h1 is None:raise ValueError('World overview structure changed')
+    band=tag(s,'section','band');wrap=tag(s,'div','wrap');band.append(wrap);section.insert_before(band)
+    if h1.get('id'):band['id']=h1['id'];del h1['id']
+    h1['class']='section-title';wrap.append(h1)
+    grid=tag(s,'div','world');wrap.append(grid)
+    for h in headings[:3]:
+        card=tag(s,'article');grid.append(card);body=[]
+        for n in h.find_next_siblings():
+            if n.name in ('h1','h2'):break
+            body.append(n)
+        move(card,[h,*body])
+    card_groups(s,section,'h2',lambda a: urlsplit(a.get('href','')).path.startswith('welt/'))
+
+
 def characters(lang, text):
     s=template(f'{lang}/characters.html'); raw=content(text)
     # Each record starts with its volume label followed by an H2.
@@ -132,12 +218,13 @@ def characters(lang, text):
 
 def calendar(lang,text):
     s=template(f'{lang}/kalender.html'); doc=render(content(text)); h=doc.find('h1');s.select_one('.intro').string=h.find_next('p').get_text()
-    headings=doc.find_all('h2'); ch=headings[0]; n=ch.next_sibling; anchor=s.select_one('#chronicle').h2
+    headings=doc.find_all('h2'); ch=next(h for h in headings if h.get_text() in ('Chronik beider Romane','Chronology of both novels')); anchor=s.select_one('#chronicle').h2
     for item in list(ch.next_siblings):
         if getattr(item,'name',None)=='h2':break
         if getattr(item,'name',None)=='p':anchor.insert_after(item);anchor=item
     last=s.main.find_all('section',recursive=False)[-1]
-    for item in [headings[1],*list(headings[1].next_siblings)]:last.append(item)
+    rules=next(h for h in headings if h.get_text() in ('Die Zeitrechnung','Reckoning of time'))
+    for item in [rules,*list(rules.next_siblings)]:last.append(item)
     return s
 
 
@@ -152,7 +239,7 @@ def build(out):
             else:
                 doc=render(content(text)); h=doc.find('h1')
                 if h is None:raise ValueError('Missing title: '+rel)
-                s=shell(lang,dest,h.get_text());section=s.new_tag('section',attrs={'class':'reading sources'});append_html(section,doc);s.main.append(section)
+                s=shell(lang,dest,h.get_text());decorate_article(s,doc,dest)
             pages[dest]=s
         for p in (ROOT/'templates'/lang/'static').glob('*.html'):pages[f'{lang}/{p.name}']=soup(p.read_text(encoding='utf-8'))
     pages['index.html']=template('index.html')
@@ -166,21 +253,26 @@ def build(out):
     events=json.loads((out/'data/chronicle.json').read_text(encoding='utf-8'))
     if len({e['id'] for e in events})!=len(events):raise ValueError('Duplicate chronicle ID')
     (out/'chronicle-data.js').write_text('const chronicle='+json.dumps(events,ensure_ascii=False)+';\n',encoding='utf-8')
-    # Verify all relative document and asset paths (anchors checked separately before release).
-    failures=[]; count=0
+    # Verify all relative document and asset paths and fragment targets.
+    failures=[]; count=0; anchors=0
+    targets={dest: {a.get('id') or a.get('name') for a in page.select('[id], a[name]')} for dest,page in pages.items()}
     for dest,s in pages.items():
         for a in s.select('[href],[src]'):
             u=urlsplit(a.get('href',a.get('src','')))
-            if u.scheme or u.netloc or not u.path:continue
-            target=posixpath.normpath(posixpath.join(posixpath.dirname(dest),unquote(u.path)))
+            if u.scheme or u.netloc:continue
+            if not u.path and not u.fragment:continue
+            target=posixpath.normpath(posixpath.join(posixpath.dirname(dest),unquote(u.path))) if u.path else dest
             if target=='.' or u.path.endswith('/'):target=posixpath.join(target,'index.html')
             count+=1
             if not (out/target).is_file():failures.append((dest,u.path))
+            elif u.fragment and target in targets:
+                anchors+=1
+                if unquote(u.fragment) not in targets[target]:failures.append((dest,target+'#'+u.fragment))
     if failures:raise ValueError('Broken local links: '+str(failures[:20]))
     sitemap(out, pages)
     (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n',encoding='utf-8')
-    (out/'build-info.json').write_text(json.dumps({'schema_version':1,'generator_version':VERSION,'mode':'preview','publishable':False,'pages':len(pages),'local_links_checked':count,'events':len(events)},indent=2)+'\n')
-    print(f'PREVIEW: {len(pages)} HTML pages, {count} local links, {len(events)} events. NOT publishable.')
+    (out/'build-info.json').write_text(json.dumps({'schema_version':1,'generator_version':VERSION,'mode':'preview','publishable':False,'pages':len(pages),'local_links_checked':count,'anchors_checked':anchors,'events':len(events)},indent=2)+'\n')
+    print(f'PREVIEW: {len(pages)} HTML pages, {count} local links, {anchors} fragment links, {len(events)} events. NOT publishable.')
 
 
 def main():

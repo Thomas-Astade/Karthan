@@ -17,3 +17,7 @@ The former sample URLs now contain bilingual book introductions; the generated n
 ## Deutsch
 
 Der reguläre Aufruf erzeugt nun eine Website-Vorschau statt der Dummy-Seite. Die Schnittstelle der Ubuntu-Automatisierung bleibt unverändert. **Produktiver Upload weiterhin gesperrt:** `--require-production` liefert Exitcode 2; das Manifest kennzeichnet die Vorschau als `mode: preview`, `publishable: false`. Die Live-Website bleibt unberührt. Für die spätere Freigabe müssen die Gestaltung, Interaktionen, rechtlichen Seiten und die technische Produktionsfreigabe abschließend geklärt sein.
+
+## Preview 0.4.0 – layout and validation
+
+The overview cards are generated directly from the Markdown headings, summaries and links. Council and encyclopaedia tables of contents retain their visual treatment and anchors. All relative links and HTML fragment targets are checked during generation. The original source Markdown is not duplicated as HTML templates. Existing preview safeguards remain active. GitHub CI, if enabled, only builds and tests; it never uploads to DomainFactory. Browser navigation is still to be verified on a real HTTP preview.
