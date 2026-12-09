@@ -1,0 +1,101 @@
+Die Welt
+
+# Geografie und Demografie der Romanwelt
+
+[← Zurück zur Weltübersicht](../world.md)
+
+Die beiden Romane spielen vor allem in Avenor und Karthan. Der folgende Überblick verbindet die bisher festgelegten geografischen Eckdaten mit den in der Handlung beschriebenen Orten und Reisen. Die genaue Lage eines Ortes wird nur angegeben, wenn sie bekannt ist.
+
+Grundlage: verbindliche Weltfestlegungen vom 2. Dezember 2026; Landesgeschichte (Arbeitsgrundlage des Rates); *Was ein Gott nicht kann* und *Aurelia – Die Kunst der Veränderung*, Band II bis Kapitel 39.
+
+**Inhalt**
+
+- [Avenor und Karthan](#laender)
+- [Karthan in Zahlen](#zahlen)
+- [Kareth und andere Siedlungen](#kareth)
+- [Provinzen und Landschaft](#provinzen)
+- [Grenzübergänge und Reiseberechtigungen](#grenze)
+- [Straßen, Wasserwege und Reisezeiten](#verkehr)
+- [Bevölkerung und Organisationsstrukturen](#organisation)
+- [Was noch nicht kartiert ist](#offen)
+
+<a name="laender"></a>
+
+## Avenor und Karthan
+
+Avenor liegt westlich von Karthan und besteht aus unabhängigen Fürstentümern. Es ist Elians und Lioras Heimat. In Avenor ziehen Schaustellergruppen mit ihren Wagen von Ort zu Ort. Der erste Roman beschreibt unter anderem Elians Heimatdorf, die Schule, die Lichtung mit Thomas’ Wagen und die Reise der Schausteller. Die Namen und die Zahl der Fürstentümer sowie die Fläche und Einwohnerzahl Avenors sind nicht festgelegt. Karthan ist dagegen ein einheitliches Königreich mit einer gemeinsamen Herrschafts- und Eigentumsordnung.
+
+<a name="zahlen"></a>
+
+## Karthan in Zahlen
+
+Landesfläche  
+Rund 180.000 km²
+
+Einwohner  
+Rund 4.500.000
+
+Durchschnittliche Bevölkerungsdichte  
+25 Einwohner je km² (rechnerisch)
+
+Provinzen  
+12
+
+Hauptstadt  
+Kareth, rund 60.000 Einwohner
+
+Diese Größenordnungen sind keine exakten Volkszählungsergebnisse. Kareth entspricht rechnerisch etwa 1,33 Prozent der Gesamtbevölkerung. Aus der durchschnittlichen Bevölkerungsdichte lässt sich nicht auf die Besiedlung einzelner Provinzen schließen.
+
+<a name="kareth"></a>
+
+## Kareth und andere Siedlungen
+
+Kareth ist Hauptstadt und Königssitz. Der Palast ist das Zentrum der königlichen Verwaltung und der Sitz des neu geschaffenen Rates. Der erste Roman beschreibt die Ankunft vor den Toren der Hauptstadt und den Aufenthalt am Hof; im zweiten Roman finden dort Audienzen, Beratungen und die Vorbereitung von Festlichkeiten statt. Daneben gibt es Städte, Dörfer und landwirtschaftliche Gemeinschaften. Der Besuch bei den Herrenlosen im Süden zeigt außerdem eine Gemeinschaft außerhalb der alltäglichen Eigentumshierarchie (Band II, Kapitel 16). Ihre Bewohner leben tatsächlich frei, ohne dadurch automatisch rechtlich frei zu sein. Ein vollständiges Ortsverzeichnis mit Einwohnerzahlen liegt nicht vor.
+
+<a name="provinzen"></a>
+
+## Provinzen und Landschaft
+
+Die zwölf Provinzen werden von Provinzherren verwaltet. Die Provinzgrenzen sind für die Zuständigkeit bei wirtschaftlichen Fragen wichtig. Der Streit um einen Bewässerungskanal zeigt, dass ein Fluss mehrere Provinzen wirtschaftlich miteinander verbindet und ein Vorhaben auf dem Gebiet einer Provinz Folgen für eine andere haben kann (Band II, Kapitel 6 und 8). Der Roman belegt landwirtschaftliche Nutzung, Wasserwege und Straßen; daraus folgt keine vollständige Beschreibung der Topografie oder der Klimazonen. Die Namen, Flächen und exakten Grenzen der zwölf Provinzen sind noch nicht festgelegt.
+
+<a name="grenze"></a>
+
+## Grenzübergänge und Reiseberechtigungen
+
+Die gemeinsame Grenze zwischen Avenor und Karthan besitzt bewachte Übergänge. Bei Elians Suche nach Liora ist ein Übergang für ausländische Gäste geschlossen; Leomar und Elian müssen auf einen weiter südlich gelegenen Übergang ausweichen. Eine nahe gelegene avenorische Stadt lebt vom Handel zwischen beiden Ländern. Leomar verwendet eine Karte. Gastbriefe legen unter anderem Aufenthaltsgebiet und Dauer fest; sie ermöglichen nicht grundsätzlich die freie Bereisung des gesamten Königreichs. Die spätere Anordnung zur Aufnahme ausländischer Frauen regelt einen besonderen Einreiseweg und ist nicht mit der allgemeinen Gastregelung gleichzusetzen (Band I, Grenzübertritt; Band II, Kapitel 38).
+
+<a name="verkehr"></a>
+
+## Straßen, Wasserwege und Reisezeiten
+
+Reisende bewegen sich zu Fuß, zu Pferd oder mit Wagen; es gibt Gasthäuser und Handelsverkehr auf den Straßen. Elians Reise in den Süden und die Rückreise mit dem königlichen Schiff zeigen die Bedeutung der Wasserwege (Band II, Kapitel 15–19). Sein eigener Besuch bei Merovan nahm insgesamt zwölf Tage in Anspruch, wie er später feststellt (Band II, Kapitel 33). Das ist eine Reise einschließlich des Besuchs, keine allgemeine Fahrzeit oder Entfernungsangabe. Königliche Boten gehören zum Militär; die zivile Post ist ein eigener Dienst. Magische Nachrichten durch Tauben ergänzen diese Möglichkeiten, beschleunigen den natürlichen Flug jedoch nicht.
+
+<a name="organisation"></a>
+
+## Bevölkerung und Organisationsstrukturen
+
+Die vier parallelen Organisationsstrukturen Karthans sind Wirtschaftsorganisation, Priesterschaft, Militär und Schausteller. Festgelegt sind rund 60.000 Angehörige des Militärs (1,33 %), rund 12.000 der Priesterschaft (0,27 %) und rund 6.000 der Schaustellerorganisation (0,13 %). Die Zahlen bezeichnen Angehörige der Organisationen, nicht ausschließlich aktive Soldaten, Priester oder auftretende Künstler. Eine gesonderte exakte Bestandszahl der Wirtschaftsorganisation und eine vollständige demografische Aufschlüsselung sind nicht festgelegt.
+
+<a name="offen"></a>
+
+## Was noch nicht kartiert ist
+
+Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die Namen und Grenzen aller Provinzen, die Lage weiterer Städte, Flussnamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Für Avenor fehlen zudem verlässliche Gesamtzahlen. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
+
+## Weiterführende Dokumentation
+
+- [Staats- und Herrschaftssystem Karthans](staat.md)
+- [Gesellschaftsordnung Karthans](gesellschaft.md)
+- [Wirtschaft und Geldwesen Karthans](wirtschaft.md)
+- [Das Militär Karthans](militaer.md)
+- [Schausteller und Kultur](schausteller.md)
+- [Zauberei und Vigor](magie.md)
+- [Chronik und Kalender](../kalender.md)
+- [Historische Quellen: Kapitel 15](../quellen/kapitel-15.md)
+- [Historische Quellen: Kapitel 16](../quellen/kapitel-16.md)
+
+Lexikon: [Recht und Rechtsprechung in Karthan](recht.md)
+
+---
+
+Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/welt/geografie.html).

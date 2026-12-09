@@ -1,0 +1,101 @@
+<a name="world"></a>
+
+# Eine Welt jenseits unserer eigenen
+
+## Avenor
+
+Elians Heimat und der Ausgangspunkt seiner Reise.
+
+## Karthan
+
+Ein fremdes Königreich, in dem Herrschaft, Glaube und Verantwortung untrennbar verbunden sind.
+
+## Magie und Vigor
+
+Zauberei folgt eigenen Regeln. Vigor ist die geistige Kraft, die sie ermöglicht.
+
+## Die Welt als Nachschlagewerk
+
+Die Romanwelt wird hier schrittweise dokumentiert. Die Artikel unterscheiden zwischen bekannten Verhältnissen, persönlichen Überzeugungen und noch offenen Fragen.
+
+## Gesellschaftsordnung Karthans
+
+Eigentum an Menschen, Verantwortung, persönliche Freiheit, Fürsorge und Elians Reformen in Karthan bis Kapitel 39.
+
+[Zum Artikel](welt/gesellschaft.md)
+
+## Staats- und Herrschaftssystem Karthans
+
+König, Thronar, Provinzherren, delegierte Verantwortung, Priesterschaft und königlicher Rat bis Kapitel 39.
+
+[Zum Artikel](welt/staat.md)
+
+## Wirtschaft und Geldwesen Karthans
+
+Versorgung, Handel, Karth und Auron, königliche Finanzen und wirtschaftliche Reformen bis Kapitel 39.
+
+[Zum Artikel](welt/wirtschaft.md)
+
+## Religion, Priesterschaft und Moral in Karthan
+
+Gottkönigtum, religiöse Überzeugungen, moralische Aufsicht und Sendars besondere Stellung im königlichen Rat.
+
+[Zum Artikel](welt/religion.md)
+
+## Das Militär Karthans
+
+Entstehung, Eigentumshierarchie, Finanzierung, Landesverteidigung, königliche Boten und die besondere Stellung der Garde.
+
+[Zum Artikel](welt/militaer.md)
+
+## Schausteller und Kultur in Karthan
+
+Die eigenständige Unterhaltungsorganisation, Lioras Erfahrungen, die Klingenschwestern und die geplante Veranstaltungsstätte.
+
+[Zum Artikel](welt/schausteller.md)
+
+## Bildung und Ausbildung in Avenor und Karthan
+
+Schulen, Lesefähigkeit, Bibliotheken, berufliche Ausbildung und individuelle Förderung in beiden Ländern.
+
+[Zum Artikel](welt/bildung.md)
+
+## Zauberei und Vigor – Liber Magicæ
+
+Die Regeln des Vigors und 26 Zauber mit Silben, Gesten, Kosten, Wirkungen und Voraussetzungen.
+
+[Zum Artikel](welt/magie.md)
+
+## Lioras Wunder
+
+Ursprung, Voraussetzungen, Grenzen und verantwortungsvoller Einsatz von Lioras Wundern in beiden Romanen.
+
+[Zum Artikel](welt/wunder.md)
+
+## Thomas, Aurelia und die Beschaffenheit der Romanwelt
+
+Schöpfung, Allmacht, Allwissenheit, Erkenntnis, Zeit und die Möglichkeiten des Zauberspiegels.
+
+[Zum Artikel](welt/wirklichkeit.md)
+
+## Geografie und Demografie der Romanwelt
+
+Avenor und Karthan, Kareth, zwölf Provinzen, Bevölkerungszahlen, Grenzübergänge und Verkehrswege.
+
+[Zum Artikel](welt/geografie.md)
+
+## Recht und Rechtsprechung in Karthan
+
+Eigentumsrecht, Strafgewalt, Fürsorge, Gastrecht, Begnadigung und Elians Rechtsreformen.
+
+[Zum Artikel](welt/recht.md)
+
+## Medizin und Gesundheitsversorgung
+
+Ärztliche Tätigkeit, Versorgung und Abrechnung in Karthan und Avenor, Herrenlose und Lioras Wunder.
+
+[Zum Artikel](welt/medizin.md)
+
+---
+
+Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/world.html).

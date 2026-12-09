@@ -1,23 +1,37 @@
-# Karthan – Dokumentation der Romanwelt
+# Karthan – Dokumentation der Romanwelt / World documentation
 
-Dieses öffentliche Repository ist als führende Wissensbasis zur Romanwelt von Thomas Astade eingerichtet. Die Übernahme der bestehenden Dokumentation ist noch nicht abgeschlossen. Die [Autorenwebsite](https://astade.de/romane/) bleibt bis zur Umstellung unverändert.
+Autor / Author: Thomas Astade
 
-## Dokumentation
+[Autorenwebsite / Author website](https://astade.de/romane/)
 
-Vorgesehen sind thematisch gegliederte Markdown-Dateien in deutscher und englischer Sprache. Die öffentliche Dokumentation umfasst freigegebene Inhalte beider Romanbände. Das freigegebene Romanmanuskript hat bei Widersprüchen Vorrang. Unveröffentlichte Manuskripte und interne Arbeitsunterlagen gehören nicht in dieses Repository.
+Erstübernahme aus dem Website-Archiv v146. / Initial migration from website archive v146.
 
-Die Autorenwebsite soll künftig aus dieser gemeinsamen Wissensbasis erzeugt werden.
+Dieses öffentliche Repository ist die führende Wissensbasis für die Romanweltdokumentation. Bei Widersprüchen hat das freigegebene Romanmanuskript Vorrang. Unveröffentlichte Manuskripte und interne Arbeitsunterlagen gehören nicht hierher. Die Autorenwebsite soll aus dieser Wissensbasis erzeugt werden.
+
+This public repository is the primary knowledge base for the world documentation. In case of discrepancies, approved novel manuscripts take precedence. Unpublished manuscripts and internal working documents are excluded. The author website is to be generated from this knowledge base.
+
+## Deutsch
+
+- [Weltübersicht](de/world.md)
+- [Personenverzeichnis](de/characters.md)
+- [Historische Quellen](de/quellen/index.md)
+- [Rat von Karthan](de/rat/index.md)
+- [Kalender](de/kalender.md)
+- [Chronik](de/chronik.md)
 
 ## English
 
-This public repository is intended to become the primary knowledge base for the fictional world of Karthan by Thomas Astade. Migration of the existing documentation is not yet complete. The [author website](https://astade.de/romane/) remains unchanged until migration.
-
-The documentation will consist of German and English Markdown files organized by topic, covering approved material from both novels. The approved novel manuscripts take precedence in case of discrepancies. Unpublished manuscripts and internal working documents are excluded. The author website is to be generated from this shared knowledge base.
+- [World overview](en/world.md)
+- [Character directory](en/characters.md)
+- [Historical sources](en/quellen/index.md)
+- [Council of Karthan](en/rat/index.md)
+- [Calendar](en/kalender.md)
+- [Chronicle](en/chronik.md)
 
 ## Technischer Zugriffstest / Technical access test
 
 - Prüfkennung / Test identifier: `KARTHAN-ZEDER-58317`
-- Teststand / Test version: `2`
+- Teststand / Test version: `3`
 - Prüfmerkmal / Test marker: ein kupferfarbener Kompass / a copper-colored compass
 
-Diese Angaben sind ausschließlich technische Testdaten und keine Bestandteile der Romanhandlung. / These values are solely technical test data and are not part of the novels.
+Reine technische Testdaten; kein Bestandteil der Handlung. / Technical test data only, not part of the novels.

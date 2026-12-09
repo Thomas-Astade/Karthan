@@ -1,0 +1,3147 @@
+[
+  {
+    "book": 0,
+    "ch": null,
+    "de": "Gründung Karthans; Beginn der Jahreszählung.",
+    "en": "Foundation of Karthan; beginning of the era.",
+    "date": [
+      1,
+      0,
+      1
+    ],
+    "status": "fixed",
+    "category": "history",
+    "order": 0,
+    "relative": "",
+    "relative_en": "",
+    "people": [],
+    "title": "",
+    "id": "44-57"
+  },
+  {
+    "book": 1,
+    "ch": null,
+    "de": "Lioras Geburt in Avenor.",
+    "en": "Birth of Liora in Avenor.",
+    "date": [
+      330,
+      1,
+      8
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 1,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Liora"
+    ],
+    "title": "",
+    "id": "24-58"
+  },
+  {
+    "book": 1,
+    "ch": null,
+    "de": "Elians Geburt in Avenor.",
+    "en": "Birth of Elian in Avenor.",
+    "date": [
+      330,
+      3,
+      24
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 2,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian"
+    ],
+    "title": "",
+    "id": "24-59"
+  },
+  {
+    "book": 1,
+    "ch": null,
+    "de": "Tod von Elians Mutter.",
+    "en": "Death of Elian’s mother.",
+    "date": [
+      332,
+      7,
+      16
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 3,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian"
+    ],
+    "title": "",
+    "id": "22-60"
+  },
+  {
+    "book": 1,
+    "ch": null,
+    "de": "Liora erlernt als Kind die Akrobatik.",
+    "en": "Liora learns acrobatics as a child.",
+    "date": [
+      335,
+      3,
+      1
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 4,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Liora"
+    ],
+    "title": "",
+    "id": "37-61"
+  },
+  {
+    "book": 1,
+    "ch": null,
+    "de": "Elian besucht die Dorfschule.",
+    "en": "Elian attends the village school.",
+    "date": [
+      336,
+      6,
+      1
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 5,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian"
+    ],
+    "title": "",
+    "id": "29-62"
+  },
+  {
+    "book": 1,
+    "ch": 1,
+    "de": "Tod von Elians Vater.",
+    "en": "Death of Elian’s father.",
+    "date": [
+      343,
+      1,
+      13
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 6,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian"
+    ],
+    "title": "",
+    "id": "v12-85"
+  },
+  {
+    "book": 1,
+    "ch": 1,
+    "de": "Beerdigung von Elians Vater.",
+    "en": "Funeral of Elian’s father.",
+    "date": [
+      343,
+      1,
+      16
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 7,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian"
+    ],
+    "title": "",
+    "id": "v12-86"
+  },
+  {
+    "ch": 1,
+    "title": "Kapitel 1 – Zwei Kieselsteine",
+    "relative": "",
+    "day": null,
+    "de": "Elian verlässt sein Heimatdorf; erste Begegnung mit Thomas und Kieselsteinexperiment.",
+    "en": "Elian leaves his home village; first meeting with Thomas and the pebble experiment.",
+    "date": [
+      343,
+      2,
+      7
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 8,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "73-0"
+  },
+  {
+    "ch": 2,
+    "title": "Kapitel 2 – Die erste Flamme",
+    "relative": "",
+    "day": null,
+    "de": "Ankunft bei den Schaustellern; Begegnung mit Liora; erster Kerzenzauber.",
+    "en": "Arrival among the performers; meeting Liora; first candle spell.",
+    "date": [
+      343,
+      2,
+      8
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 9,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Thomas"
+    ],
+    "id": "72-1"
+  },
+  {
+    "ch": 3,
+    "title": "Kapitel 3 – Die ersten Fragen",
+    "relative": "Folgende Tage und Wochen",
+    "day": null,
+    "de": "Leben bei den Schaustellern; Löschzauber und Alakazamsi.",
+    "en": "Life with the performers; extinguishing spell and Alakazamsi.",
+    "date": null,
+    "book": 1,
+    "status": "open",
+    "category": "magic",
+    "order": 10,
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "56-2"
+  },
+  {
+    "ch": 4,
+    "title": "Kapitel 4 – Die Grenzen der Hilfe",
+    "relative": "Weitere Regentage",
+    "day": null,
+    "de": "Hokuspokusum; Gespräch über Hilfe.",
+    "en": "Hokuspokusum; discussion about helping others.",
+    "date": null,
+    "book": 1,
+    "status": "open",
+    "category": "magic",
+    "order": 11,
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "34-3"
+  },
+  {
+    "ch": 5,
+    "title": "Kapitel 5 – Die Kunst der Täuschung",
+    "relative": "Weitere Tage",
+    "day": null,
+    "de": "Münzkunststücke und Geheimnisse.",
+    "en": "Coin tricks and secrets.",
+    "date": null,
+    "book": 1,
+    "status": "open",
+    "category": "magic",
+    "order": 12,
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "32-4"
+  },
+  {
+    "ch": 6,
+    "title": "Kapitel 6 – Die kleinen Freuden der Magie",
+    "relative": "Wochen und Monate",
+    "day": null,
+    "de": "Alltagszauber entstehen.",
+    "en": "Everyday spells are developed.",
+    "date": null,
+    "book": 1,
+    "status": "open",
+    "category": "magic",
+    "order": 13,
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "24-5"
+  },
+  {
+    "ch": 7,
+    "title": "Kapitel 7 – Zwei Jahre später",
+    "relative": "",
+    "day": null,
+    "de": "Elian beherrscht 16 Zaubersprüche.",
+    "en": "Elian masters 16 spells.",
+    "date": [
+      345,
+      2,
+      8
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 14,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora"
+    ],
+    "id": "50-6"
+  },
+  {
+    "ch": 8,
+    "title": "Kapitel 8 – Ein Versprechen",
+    "relative": "",
+    "day": null,
+    "de": "Brenans Unfall.",
+    "en": "Brenan’s accident.",
+    "date": [
+      345,
+      3,
+      2
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 15,
+    "relative_en": "",
+    "people": [
+      "Liora",
+      "Thomas",
+      "Brenan"
+    ],
+    "id": "65-7"
+  },
+  {
+    "book": 1,
+    "ch": 8,
+    "de": "Thomas verspricht Brenans Genesung.",
+    "en": "Thomas promises Brenan’s recovery.",
+    "date": [
+      345,
+      3,
+      4
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 16,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Thomas",
+      "Brenan",
+      "Liora"
+    ],
+    "title": "",
+    "id": "v12-87"
+  },
+  {
+    "ch": 9,
+    "title": "Kapitel 9 – Die Genesung",
+    "relative": "",
+    "day": null,
+    "de": "Brenans Zustand verbessert sich.",
+    "en": "Brenan’s condition improves.",
+    "date": [
+      345,
+      3,
+      5
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 17,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Thomas",
+      "Brenan"
+    ],
+    "id": "59-8"
+  },
+  {
+    "ch": 10,
+    "title": "Kapitel 10 – Die Verantwortung",
+    "relative": "Folgemorgen",
+    "day": null,
+    "de": "Konfrontation mit Thomas über Elians Kindheit.",
+    "en": "Confrontation with Thomas over Elian’s childhood.",
+    "date": null,
+    "book": 1,
+    "status": "open",
+    "category": "life",
+    "order": 18,
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "46-9"
+  },
+  {
+    "ch": 11,
+    "title": "Kapitel 11 – Der Abschied",
+    "relative": "",
+    "day": null,
+    "de": "Thomas verlässt die Schausteller.",
+    "en": "Thomas leaves the travelling performers.",
+    "date": [
+      345,
+      3,
+      18
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 19,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "50-10"
+  },
+  {
+    "ch": 12,
+    "title": "Kapitel 12 – Ein anderes Glück",
+    "relative": "",
+    "day": null,
+    "de": "Elian begegnet Malvin.",
+    "en": "Elian meets Malvin.",
+    "date": [
+      347,
+      3,
+      12
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 20,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Malvin",
+      "Arven"
+    ],
+    "id": "68-11"
+  },
+  {
+    "book": 1,
+    "ch": 12,
+    "de": "Elian kauft seinen grünen Wohnwagen.",
+    "en": "Elian buys his green caravan.",
+    "date": [
+      347,
+      6,
+      15
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 21,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian"
+    ],
+    "title": "",
+    "id": "v12-88"
+  },
+  {
+    "book": 1,
+    "ch": 12,
+    "de": "Erster Kuss zwischen Elian und Liora.",
+    "en": "Elian and Liora share their first kiss.",
+    "date": [
+      347,
+      7,
+      12
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 22,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora"
+    ],
+    "title": "",
+    "id": "v12-89"
+  },
+  {
+    "book": 1,
+    "ch": 12,
+    "de": "Tod Arvens.",
+    "en": "Death of Arven.",
+    "date": [
+      347,
+      8,
+      3
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 23,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Arven",
+      "Elian"
+    ],
+    "title": "",
+    "id": "v12-90"
+  },
+  {
+    "ch": 13,
+    "title": "Kapitel 13 – Der Überfall",
+    "relative": "",
+    "day": null,
+    "de": "Überfall auf die Schausteller; Oren stirbt.",
+    "en": "Attack on the travelling performers; Oren dies.",
+    "date": [
+      349,
+      1,
+      15
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 24,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Oren"
+    ],
+    "id": "60-12"
+  },
+  {
+    "book": 1,
+    "ch": 13,
+    "de": "Elian offenbart Liora seine Zauberfähigkeit.",
+    "en": "Elian reveals his magical ability to Liora.",
+    "date": [
+      349,
+      1,
+      16
+    ],
+    "status": "fixed",
+    "category": "magic",
+    "order": 25,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora"
+    ],
+    "title": "",
+    "id": "v12-91"
+  },
+  {
+    "ch": 14,
+    "title": "Kapitel 14 – Die Überwindung des Trotzes",
+    "relative": "",
+    "day": null,
+    "de": "Wiedersehen mit Thomas.",
+    "en": "Reunion with Thomas.",
+    "date": [
+      349,
+      2,
+      5
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 26,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "23-13"
+  },
+  {
+    "ch": 15,
+    "title": "Kapitel 15 – Eine neue Art der Magie",
+    "relative": "Folgende Tage",
+    "day": null,
+    "de": "Neue Zauber für Elians Ausbildung.",
+    "en": "New spells for Elian’s training.",
+    "date": null,
+    "book": 1,
+    "status": "open",
+    "category": "magic",
+    "order": 27,
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "34-14"
+  },
+  {
+    "ch": 16,
+    "title": "Kapitel 16 – Ein neuer Lehrmeister",
+    "relative": "",
+    "day": null,
+    "de": "Elian beginnt Fechtunterricht bei Leomar.",
+    "en": "Elian begins fencing lessons with Leomar.",
+    "date": [
+      349,
+      2,
+      25
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "story",
+    "order": 28,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Leomar"
+    ],
+    "id": "41-15"
+  },
+  {
+    "ch": 17,
+    "title": "Kapitel 17 – Aus den Augen eines anderen",
+    "relative": "",
+    "day": null,
+    "de": "Experientum; neue Lernmöglichkeiten.",
+    "en": "Experientum; new ways of learning.",
+    "date": [
+      349,
+      3,
+      23
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 29,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Thomas",
+      "Leomar"
+    ],
+    "id": "36-16"
+  },
+  {
+    "ch": 18,
+    "title": "Kapitel 18 – Die Grenzen des Lehrmeisters",
+    "relative": "",
+    "day": null,
+    "de": "Leomar erkennt Elians Magie; weitere Ausbildung.",
+    "en": "Leomar learns of Elian’s magic; further training.",
+    "date": [
+      349,
+      7,
+      24
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 30,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Leomar"
+    ],
+    "id": "48-17"
+  },
+  {
+    "ch": 19,
+    "title": "Kapitel 19 – Die Moral eines fremden Reiches",
+    "relative": "Vor der Entführung",
+    "day": null,
+    "de": "Gespräch mit Thomas über die Moral Karthans.",
+    "en": "Discussion with Thomas about Karthan’s morality.",
+    "date": null,
+    "book": 1,
+    "status": "open",
+    "category": "story",
+    "order": 31,
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "id": "44-18"
+  },
+  {
+    "ch": 20,
+    "title": "Kapitel 20 – Die Verschleppung",
+    "relative": "Entführungstag 1",
+    "day": 1,
+    "de": "Liora wird entführt; Elian sucht sie; Thomas verspricht ihre Rückkehr.",
+    "en": "Liora is abducted; Elian searches for her; Thomas promises her return.",
+    "date": [
+      349,
+      8,
+      1
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 32,
+    "relative_en": "Abduction timeline: day 1",
+    "people": [
+      "Elian",
+      "Liora",
+      "Thomas"
+    ],
+    "id": "70-19"
+  },
+  {
+    "ch": 21,
+    "title": "Kapitel 21 – Ein fremdes Schicksal",
+    "relative": "Tag 1–8",
+    "day": 1,
+    "de": "Lioras Gefangenschaft; Transport, Verkaufslager, Mitgefangene.",
+    "en": "Liora’s captivity; transport, sales compound and fellow captives.",
+    "date": [
+      349,
+      8,
+      1
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "story",
+    "order": 33,
+    "relative_en": "Abduction timeline: day 1",
+    "people": [
+      "Liora",
+      "Mira",
+      "Dorena"
+    ],
+    "id": "62-20"
+  },
+  {
+    "ch": 23,
+    "title": "Kapitel 23 – Zwei Reisende",
+    "relative": "Tag 3–4",
+    "day": 3,
+    "de": "Elian und Leomar reisen ab und helfen einem Fuhrmann.",
+    "en": "Elian and Leomar set out and help a carter.",
+    "date": [
+      349,
+      8,
+      3
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 34,
+    "relative_en": "Abduction timeline: day 3",
+    "people": [
+      "Elian",
+      "Leomar"
+    ],
+    "id": "53-22"
+  },
+  {
+    "ch": 21,
+    "title": "Kapitel 21 – Ein fremdes Schicksal",
+    "relative": "Tag 4",
+    "day": 4,
+    "de": "Ankunft im Verkaufslager.",
+    "en": "Arrival at the sales compound.",
+    "date": [
+      349,
+      8,
+      4
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "story",
+    "order": 35,
+    "relative_en": "Abduction timeline: day 4",
+    "people": [
+      "Liora",
+      "Mira",
+      "Dorena"
+    ],
+    "id": "25-47"
+  },
+  {
+    "ch": 25,
+    "title": "Kapitel 25 – An der Grenze",
+    "relative": "Tag 5–14",
+    "day": 5,
+    "de": "Reise zur Grenze; Gastbrief; Einreise an Tag 14.",
+    "en": "Journey to the border; guest permit; entry on day 14.",
+    "date": [
+      349,
+      8,
+      5
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 36,
+    "relative_en": "Abduction timeline: day 5",
+    "people": [
+      "Elian",
+      "Leomar"
+    ],
+    "id": "48-24"
+  },
+  {
+    "ch": 21,
+    "title": "Kapitel 21 – Ein fremdes Schicksal",
+    "relative": "Tag 5",
+    "day": 5,
+    "de": "Mira wird verkauft.",
+    "en": "Mira is sold.",
+    "date": [
+      349,
+      8,
+      5
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "story",
+    "order": 37,
+    "relative_en": "Abduction timeline: day 5",
+    "people": [
+      "Liora",
+      "Mira",
+      "Dorena"
+    ],
+    "id": "19-48"
+  },
+  {
+    "ch": 21,
+    "title": "Kapitel 21 – Ein fremdes Schicksal",
+    "relative": "Tag 7–8",
+    "day": 8,
+    "de": "Dorenas Erkrankung; Thomas besucht Liora.",
+    "en": "Dorena falls ill; Thomas visits Liora.",
+    "date": [
+      349,
+      8,
+      8
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "story",
+    "order": 38,
+    "relative_en": "Abduction timeline: day 8",
+    "people": [
+      "Liora",
+      "Thomas",
+      "Mira",
+      "Dorena"
+    ],
+    "id": "41-49"
+  },
+  {
+    "ch": 25,
+    "title": "Kapitel 25 – An der Grenze",
+    "relative": "Tag 8",
+    "day": 8,
+    "de": "Ankunft in der Grenzstadt.",
+    "en": "Arrival in the border town.",
+    "date": [
+      349,
+      8,
+      8
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 39,
+    "relative_en": "Abduction timeline: day 8",
+    "people": [
+      "Elian",
+      "Leomar"
+    ],
+    "id": "26-50"
+  },
+  {
+    "ch": 22,
+    "title": "Kapitel 22 – Das erste Wunder",
+    "relative": "Tag 8–9",
+    "day": 9,
+    "de": "Liora heilt Dorena durch ein Wunder.",
+    "en": "Liora heals Dorena through a miracle.",
+    "date": [
+      349,
+      8,
+      9
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 40,
+    "relative_en": "Abduction timeline: day 9",
+    "people": [
+      "Liora",
+      "Mira",
+      "Dorena"
+    ],
+    "id": "36-21"
+  },
+  {
+    "ch": 25,
+    "title": "Kapitel 25 – An der Grenze",
+    "relative": "Tag 9",
+    "day": 9,
+    "de": "Antrag auf Gastbrief.",
+    "en": "Guest permit application.",
+    "date": [
+      349,
+      8,
+      9
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 41,
+    "relative_en": "Abduction timeline: day 9",
+    "people": [
+      "Elian",
+      "Leomar"
+    ],
+    "id": "21-51"
+  },
+  {
+    "ch": 24,
+    "title": "Kapitel 24 – Die Grenzen der Freiheit",
+    "relative": "Tag 10–12",
+    "day": 10,
+    "de": "Käuferbesichtigungen; Überlegungen zur Flucht.",
+    "en": "Prospective buyers visit; thoughts of escape.",
+    "date": [
+      349,
+      8,
+      10
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "story",
+    "order": 42,
+    "relative_en": "Abduction timeline: day 10",
+    "people": [
+      "Liora"
+    ],
+    "id": "46-23"
+  },
+  {
+    "ch": 26,
+    "title": "Kapitel 26 – Ein neuer Herr",
+    "relative": "Tag 13",
+    "day": 13,
+    "de": "Darven erwirbt Liora; Abreise mit den Schaustellern.",
+    "en": "Darven acquires Liora; departure with the performers.",
+    "date": [
+      349,
+      8,
+      13
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 43,
+    "relative_en": "Abduction timeline: day 13",
+    "people": [
+      "Liora",
+      "Darven"
+    ],
+    "id": "52-25"
+  },
+  {
+    "ch": 27,
+    "title": "Kapitel 27 – Im Reich des lebenden Gottes",
+    "relative": "Tag 14",
+    "day": 14,
+    "de": "Elian und Leomar lernen Karthan kennen.",
+    "en": "Elian and Leomar encounter Karthan.",
+    "date": [
+      349,
+      8,
+      14
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "story",
+    "order": 44,
+    "relative_en": "Abduction timeline: day 14",
+    "people": [
+      "Elian",
+      "Leomar"
+    ],
+    "id": "39-26"
+  },
+  {
+    "ch": 28,
+    "title": "Kapitel 28 – Ein Leben ohne Sorgen",
+    "relative": "Tag 14–18",
+    "day": 14,
+    "de": "Liora lebt und arbeitet in Darvens Gemeinschaft.",
+    "en": "Liora lives and works in Darven’s community.",
+    "date": [
+      349,
+      8,
+      14
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "story",
+    "order": 45,
+    "relative_en": "Abduction timeline: day 14",
+    "people": [
+      "Liora",
+      "Darven"
+    ],
+    "id": "48-27"
+  },
+  {
+    "ch": 29,
+    "title": "Kapitel 29 – Der Preis der Verantwortung",
+    "relative": "Tag 15–18",
+    "day": 15,
+    "de": "Erweiterung der Reisegenehmigung; Suche nach Liora.",
+    "en": "Travel permit extended; search for Liora.",
+    "date": [
+      349,
+      8,
+      15
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 46,
+    "relative_en": "Abduction timeline: day 15",
+    "people": [
+      "Elian",
+      "Liora",
+      "Leomar"
+    ],
+    "id": "51-28"
+  },
+  {
+    "ch": 29,
+    "title": "Kapitel 29 – Der Preis der Verantwortung",
+    "relative": "Tag 16",
+    "day": 16,
+    "de": "Erweiterte Reisegenehmigung.",
+    "en": "Extended travel permit.",
+    "date": [
+      349,
+      8,
+      16
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 47,
+    "relative_en": "Abduction timeline: day 16",
+    "people": [
+      "Elian",
+      "Liora",
+      "Leomar"
+    ],
+    "id": "28-52"
+  },
+  {
+    "ch": 30,
+    "title": "Kapitel 30 – Ein kleines Wunder",
+    "relative": "Tag 19–20",
+    "day": 19,
+    "de": "Liora heilt Erena; Einladung der Schausteller an den Hof.",
+    "en": "Liora heals Erena; performers summoned to court.",
+    "date": [
+      349,
+      8,
+      19
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 48,
+    "relative_en": "Abduction timeline: day 19",
+    "people": [
+      "Liora",
+      "Darven",
+      "Erena"
+    ],
+    "id": "57-29"
+  },
+  {
+    "ch": 30,
+    "title": "Kapitel 30 – Ein kleines Wunder",
+    "relative": "Tag 20",
+    "day": 20,
+    "de": "Königlicher Befehl für Darvens Truppe.",
+    "en": "Royal summons for Darven’s troupe.",
+    "date": [
+      349,
+      8,
+      20
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 49,
+    "relative_en": "Abduction timeline: day 20",
+    "people": [
+      "Liora",
+      "Darven",
+      "Erena"
+    ],
+    "id": "38-53"
+  },
+  {
+    "ch": 31,
+    "title": "Kapitel 31 – Ein unerwartetes Reiseziel",
+    "relative": "Tag 19–26",
+    "day": 22,
+    "de": "Elian erfährt das Reiseziel und erreicht an Tag 25 die Hauptstadt.",
+    "en": "Elian learns the destination and reaches the capital on day 25.",
+    "date": [
+      349,
+      8,
+      22
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 50,
+    "relative_en": "Abduction timeline: day 22",
+    "people": [
+      "Elian",
+      "Liora",
+      "Leomar"
+    ],
+    "id": "66-30"
+  },
+  {
+    "ch": 31,
+    "title": "Kapitel 31 – Ein unerwartetes Reiseziel",
+    "relative": "Tag 25",
+    "day": 25,
+    "de": "Elian und Leomar erreichen die Hauptstadt.",
+    "en": "Elian and Leomar reach the capital.",
+    "date": [
+      349,
+      8,
+      25
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 51,
+    "relative_en": "Abduction timeline: day 25",
+    "people": [
+      "Elian",
+      "Liora",
+      "Leomar"
+    ],
+    "id": "42-54"
+  },
+  {
+    "ch": 31,
+    "title": "Kapitel 31 – Ein unerwartetes Reiseziel",
+    "relative": "Tag 26",
+    "day": 26,
+    "de": "Einladung zur Audienz.",
+    "en": "Invitation to an audience.",
+    "date": [
+      349,
+      8,
+      26
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "travel",
+    "order": 52,
+    "relative_en": "Abduction timeline: day 26",
+    "people": [
+      "Elian",
+      "Liora",
+      "Leomar"
+    ],
+    "id": "22-55"
+  },
+  {
+    "ch": 32,
+    "title": "Kapitel 32 – Eine Audienz beim Gott",
+    "relative": "Tag 27",
+    "day": 27,
+    "de": "Audienz bei Valdran und Selvar.",
+    "en": "Audience with Valdran and Selvar.",
+    "date": [
+      349,
+      8,
+      27
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "rule",
+    "order": 53,
+    "relative_en": "Abduction timeline: day 27",
+    "people": [
+      "Valdran",
+      "Selvar"
+    ],
+    "id": "31-31"
+  },
+  {
+    "ch": 33,
+    "title": "Kapitel 33 – Das Wiedersehen",
+    "relative": "Tag 30",
+    "day": 30,
+    "de": "Wiedersehen von Elian und Liora; Offenbarung ihrer Wunder.",
+    "en": "Elian and Liora reunite; her miracles are revealed.",
+    "date": [
+      349,
+      8,
+      30
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 54,
+    "relative_en": "Abduction timeline: day 30",
+    "people": [
+      "Elian",
+      "Liora",
+      "Mira"
+    ],
+    "id": "58-32"
+  },
+  {
+    "ch": 34,
+    "title": "Kapitel 34 – Die königlichen Festlichkeiten",
+    "relative": "Tag 31",
+    "day": 31,
+    "de": "Königliche Festlichkeiten.",
+    "en": "Royal festivities.",
+    "date": [
+      349,
+      9,
+      1
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "rule",
+    "order": 55,
+    "relative_en": "Abduction timeline: day 31",
+    "people": [
+      "Elian",
+      "Liora",
+      "Valdran",
+      "Selvar"
+    ],
+    "id": "26-33"
+  },
+  {
+    "ch": 35,
+    "title": "Kapitel 35 – Der schwarze Turm",
+    "relative": "Tag 32",
+    "day": 32,
+    "de": "Thomas wird als Berater Valdrans erkannt.",
+    "en": "Thomas is revealed as Valdran’s adviser.",
+    "date": [
+      349,
+      9,
+      2
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "rule",
+    "order": 56,
+    "relative_en": "Abduction timeline: day 32",
+    "people": [
+      "Thomas",
+      "Valdran"
+    ],
+    "id": "41-34"
+  },
+  {
+    "ch": 36,
+    "title": "Kapitel 36 – Die Last einer Entscheidung",
+    "relative": "Tag 33",
+    "day": 33,
+    "de": "Elian lernt die Verwaltung und Versorgungskrise kennen.",
+    "en": "Elian learns about administration and the food supply crisis.",
+    "date": [
+      349,
+      9,
+      3
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "rule",
+    "order": 57,
+    "relative_en": "Abduction timeline: day 33",
+    "people": [
+      "Elian"
+    ],
+    "id": "55-35"
+  },
+  {
+    "ch": 37,
+    "title": "Kapitel 37 – Eine ungewöhnliche Audienz",
+    "relative": "Tag 34",
+    "day": 34,
+    "de": "Liora und Elian sprechen mit Valdran; Suche nach den anderen Frauen zugesagt.",
+    "en": "Liora and Elian meet Valdran; he promises to search for the other women.",
+    "date": [
+      349,
+      9,
+      4
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "rule",
+    "order": 58,
+    "relative_en": "Abduction timeline: day 34",
+    "people": [
+      "Elian",
+      "Liora",
+      "Valdran"
+    ],
+    "id": "77-36"
+  },
+  {
+    "ch": 38,
+    "title": "Kapitel 38 – Ein Brief nach Hause",
+    "relative": "Tag 34–35",
+    "day": 35,
+    "de": "Communicatum; Brief an Lioras Familie.",
+    "en": "Communicatum; letter to Liora’s family.",
+    "date": [
+      349,
+      9,
+      5
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 59,
+    "relative_en": "Abduction timeline: day 35",
+    "people": [
+      "Elian",
+      "Liora"
+    ],
+    "id": "38-37"
+  },
+  {
+    "ch": 39,
+    "title": "Kapitel 39 – Ein unerwarteter Bote",
+    "relative": "Tag 35",
+    "day": 35,
+    "de": "Die Familie erhält den Brief und antwortet.",
+    "en": "The family receives the letter and replies.",
+    "date": [
+      349,
+      9,
+      5
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 60,
+    "relative_en": "Abduction timeline: day 35",
+    "people": [
+      "Liora",
+      "Brenan",
+      "Marena"
+    ],
+    "id": "43-38"
+  },
+  {
+    "ch": 40,
+    "title": "Kapitel 40 – Die Kehrseite",
+    "relative": "Tag 36",
+    "day": 36,
+    "de": "Nelias Tod; Rückkehr der Brieftaube.",
+    "en": "Nelia’s death; the pigeon returns.",
+    "date": [
+      349,
+      9,
+      6
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "magic",
+    "order": 61,
+    "relative_en": "Abduction timeline: day 36",
+    "people": [
+      "Elian",
+      "Liora",
+      "Nelia"
+    ],
+    "id": "36-39"
+  },
+  {
+    "ch": 41,
+    "title": "Kapitel 41 – Zwei Lehrmeister",
+    "relative": "Tag 37",
+    "day": 37,
+    "de": "Valdran und Thomas sprechen über die Nachfolge.",
+    "en": "Valdran and Thomas discuss succession.",
+    "date": [
+      349,
+      9,
+      7
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "rule",
+    "order": 62,
+    "relative_en": "Abduction timeline: day 37",
+    "people": [
+      "Thomas",
+      "Valdran"
+    ],
+    "id": "47-40"
+  },
+  {
+    "ch": 42,
+    "title": "Kapitel 42 – Das Angebot",
+    "relative": "Tag 37",
+    "day": 37,
+    "de": "Elian erhält das Angebot, Thronar zu werden.",
+    "en": "Elian is offered the position of Thronar.",
+    "date": [
+      349,
+      9,
+      7
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "rule",
+    "order": 63,
+    "relative_en": "Abduction timeline: day 37",
+    "people": [
+      "Elian"
+    ],
+    "id": "44-41"
+  },
+  {
+    "ch": 43,
+    "title": "Kapitel 43 – Eine gemeinsame Entscheidung",
+    "relative": "Tag 37–38",
+    "day": 38,
+    "de": "Heiratsantrag; gemeinsame Entscheidung.",
+    "en": "Marriage proposal; joint decision.",
+    "date": [
+      349,
+      9,
+      8
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 64,
+    "relative_en": "Abduction timeline: day 38",
+    "people": [
+      "Elian",
+      "Liora"
+    ],
+    "id": "39-42"
+  },
+  {
+    "ch": 44,
+    "title": "Kapitel 44 – Die Freiheit",
+    "relative": "Tag 42",
+    "day": 42,
+    "de": "Liora erhält ihre Freiheit.",
+    "en": "Liora receives her freedom.",
+    "date": [
+      349,
+      9,
+      12
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 65,
+    "relative_en": "Day 42",
+    "people": [
+      "Liora"
+    ],
+    "id": "55-43"
+  },
+  {
+    "ch": 44,
+    "title": "Kapitel 44 – Die Freiheit",
+    "relative": "Etwa Tag 45",
+    "day": 45,
+    "de": "Liora und Leomar reisen nach Avenor.",
+    "en": "Liora and Leomar leave for Avenor.",
+    "date": [
+      349,
+      9,
+      15
+    ],
+    "book": 1,
+    "status": "approx",
+    "category": "life",
+    "order": 66,
+    "relative_en": "Abduction timeline: day 45",
+    "people": [
+      "Liora",
+      "Leomar"
+    ],
+    "id": "36-56"
+  },
+  {
+    "ch": 45,
+    "title": "Kapitel 45 – Der neue Thronar",
+    "relative": "",
+    "day": null,
+    "de": "Selvar wird entbunden; Elian wird zum Thronar ernannt.",
+    "en": "Selvar is relieved of office; Elian is appointed Thronar.",
+    "date": [
+      349,
+      9,
+      21
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "rule",
+    "order": 67,
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Valdran",
+      "Selvar"
+    ],
+    "id": "54-44"
+  },
+  {
+    "ch": 46,
+    "title": "Kapitel 46 – Die Hochzeit",
+    "relative": "",
+    "day": null,
+    "de": "Hochzeit von Elian und Liora.",
+    "en": "Wedding of Elian and Liora.",
+    "date": [
+      350,
+      1,
+      7
+    ],
+    "book": 1,
+    "status": "fixed",
+    "category": "life",
+    "order": 68,
+    "relative_en": "",
+    "people": [
+      "Liora"
+    ],
+    "id": "64-45"
+  },
+  {
+    "book": 2,
+    "ch": null,
+    "de": "Tod Valdrans; Elian wird König.",
+    "en": "Death of Valdran; Elian becomes king.",
+    "date": [
+      350,
+      2,
+      9
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 69,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Valdran",
+      "Elian"
+    ],
+    "title": "",
+    "id": "v12-92"
+  },
+  {
+    "book": 2,
+    "ch": 1,
+    "de": "Valdrans Beerdigung.",
+    "en": "Valdran’s funeral.",
+    "date": [
+      350,
+      2,
+      12
+    ],
+    "status": "fixed",
+    "category": "history",
+    "order": 70,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Valdran"
+    ],
+    "title": "",
+    "id": "20-63"
+  },
+  {
+    "book": 2,
+    "ch": 1,
+    "de": "Elian erhält den Zauberspiegel und begegnet Aurelia.",
+    "en": "Elian receives the magic mirror and meets Aurelia.",
+    "date": [
+      350,
+      2,
+      12
+    ],
+    "status": "fixed",
+    "category": "magic",
+    "order": 71,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Thomas",
+      "Aurelia"
+    ],
+    "title": "",
+    "id": "52-64"
+  },
+  {
+    "book": 2,
+    "ch": 2,
+    "de": "Selvar übernimmt erneut das Amt des Thronars.",
+    "en": "Selvar resumes the office of Thronar.",
+    "date": [
+      350,
+      2,
+      13
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 72,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Selvar"
+    ],
+    "title": "",
+    "id": "45-65"
+  },
+  {
+    "book": 2,
+    "ch": 2,
+    "de": "Erste gemeinsame Audienz der Provinzherren.",
+    "en": "First joint audience of the provincial lords.",
+    "date": [
+      350,
+      2,
+      13
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 73,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian"
+    ],
+    "title": "",
+    "id": "43-66"
+  },
+  {
+    "book": 2,
+    "ch": 2,
+    "de": "Elian erfährt von Ravendirs Garde und ordnet Änderungen an.",
+    "en": "Elian learns about Ravendir’s guard and orders changes.",
+    "date": [
+      350,
+      2,
+      13
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 74,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Ravendir"
+    ],
+    "title": "",
+    "id": "59-67"
+  },
+  {
+    "book": 2,
+    "ch": 3,
+    "de": "Besuch der Schatzkammer mit Orvan.",
+    "en": "Visit to the treasury with Orvan.",
+    "date": [
+      350,
+      2,
+      14
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 75,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Orvan"
+    ],
+    "title": "",
+    "id": "34-68"
+  },
+  {
+    "book": 2,
+    "ch": 3,
+    "de": "Elian und Liora besuchen die Garde und sprechen mit Kämpferinnen.",
+    "en": "Elian and Liora visit the guard and speak to its fighters.",
+    "date": [
+      350,
+      2,
+      14
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 76,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Tavira",
+      "Ylva",
+      "Nayara",
+      "Ravendir"
+    ],
+    "title": "",
+    "id": "65-69"
+  },
+  {
+    "book": 2,
+    "ch": 4,
+    "de": "Elian erkundigt sich nach den Herrenlosen.",
+    "en": "Elian enquires about the masterless communities.",
+    "date": [
+      350,
+      2,
+      15
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 77,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Aurelia"
+    ],
+    "title": "",
+    "id": "42-70"
+  },
+  {
+    "book": 2,
+    "ch": 4,
+    "de": "Selvar beginnt mit der Vorbereitung einer königlichen Festlichkeit.",
+    "en": "Selvar begins preparations for a royal celebration.",
+    "date": [
+      350,
+      2,
+      15
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 78,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Selvar"
+    ],
+    "title": "",
+    "id": "67-71"
+  },
+  {
+    "book": 2,
+    "ch": 4,
+    "de": "Die Garde erhält ihre neue Aufgabe als persönliche Eskorte.",
+    "en": "The guard receives its new assignment as personal escort.",
+    "date": [
+      350,
+      2,
+      15
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 79,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Thomas",
+      "Ravendir"
+    ],
+    "title": "",
+    "id": "59-72"
+  },
+  {
+    "book": 2,
+    "ch": 5,
+    "de": "Liora reist mit Tavira und Ylva ab.",
+    "en": "Liora departs with Tavira and Ylva.",
+    "date": [
+      350,
+      2,
+      16
+    ],
+    "status": "fixed",
+    "category": "travel",
+    "order": 80,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Liora",
+      "Tavira",
+      "Ylva"
+    ],
+    "title": "",
+    "id": "35-73"
+  },
+  {
+    "book": 2,
+    "ch": 5,
+    "de": "Liora erreicht Miras Gasthaus und schreibt ihren ersten Brief.",
+    "en": "Liora reaches Mira’s inn and writes her first letter.",
+    "date": [
+      350,
+      2,
+      17
+    ],
+    "status": "fixed",
+    "category": "travel",
+    "order": 81,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Mira",
+      "Rendal",
+      "Tavira",
+      "Ylva"
+    ],
+    "title": "",
+    "id": "62-74"
+  },
+  {
+    "book": 2,
+    "ch": 6,
+    "de": "Elian spricht mit Thomas über den grünen Kieselstein.",
+    "en": "Elian speaks with Thomas about the green pebble.",
+    "date": [
+      350,
+      2,
+      17
+    ],
+    "status": "fixed",
+    "category": "story",
+    "order": 82,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "title": "",
+    "id": "53-75"
+  },
+  {
+    "book": 2,
+    "ch": 6,
+    "de": "Erste Einzelaudienz zum geplanten Bewässerungskanal.",
+    "en": "First individual audience about the proposed irrigation canal.",
+    "date": [
+      350,
+      2,
+      17
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 83,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Aurelia"
+    ],
+    "title": "",
+    "id": "52-76"
+  },
+  {
+    "book": 2,
+    "ch": 7,
+    "de": "Tavira erläutert Liora die drei Grundsätze ihrer Ausbildung.",
+    "en": "Tavira explains the three principles of her training to Liora.",
+    "date": [
+      350,
+      2,
+      18
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 84,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Liora",
+      "Tavira",
+      "Ylva"
+    ],
+    "title": "",
+    "id": "60-77"
+  },
+  {
+    "book": 2,
+    "ch": 7,
+    "de": "Lioras erster Brief wird vormittags der zivilen Post übergeben.",
+    "en": "Liora’s first letter is handed to the civilian post in the morning.",
+    "date": [
+      350,
+      2,
+      18
+    ],
+    "status": "fixed",
+    "category": "travel",
+    "order": 85,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Rendal"
+    ],
+    "title": "",
+    "id": "52-78"
+  },
+  {
+    "book": 2,
+    "ch": 7,
+    "de": "Mira möchte vorerst bleiben; Liora schreibt ihren zweiten Brief.",
+    "en": "Mira wishes to stay for now; Liora writes her second letter.",
+    "date": [
+      350,
+      2,
+      18
+    ],
+    "status": "fixed",
+    "category": "life",
+    "order": 86,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Mira",
+      "Rendal"
+    ],
+    "title": "",
+    "id": "64-79"
+  },
+  {
+    "book": 2,
+    "ch": 7,
+    "de": "Vorgesehener Versand von Lioras zweitem Brief.",
+    "en": "Scheduled dispatch of Liora’s second letter.",
+    "date": [
+      350,
+      2,
+      19
+    ],
+    "status": "fixed",
+    "category": "travel",
+    "order": 87,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora",
+      "Rendal"
+    ],
+    "title": "",
+    "id": "46-80"
+  },
+  {
+    "book": 2,
+    "ch": 8,
+    "de": "Elian erlernt Veritas und Vigorum.",
+    "en": "Elian learns Veritas and Vigorum.",
+    "date": [
+      350,
+      2,
+      20
+    ],
+    "status": "fixed",
+    "category": "magic",
+    "order": 88,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "title": "",
+    "id": "34-81"
+  },
+  {
+    "book": 2,
+    "ch": 8,
+    "de": "Elian vereinbart ein begrenztes Experiment zur Zauberausbildung der Garde.",
+    "en": "Elian agrees on a limited experiment in magical education for the guard.",
+    "date": [
+      350,
+      2,
+      20
+    ],
+    "status": "fixed",
+    "category": "magic",
+    "order": 89,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Ravendir"
+    ],
+    "title": "",
+    "id": "74-82"
+  },
+  {
+    "book": 2,
+    "ch": 8,
+    "de": "Selvar erlebt die Wirkung von Veritas.",
+    "en": "Selvar experiences the effect of Veritas.",
+    "date": [
+      350,
+      2,
+      20
+    ],
+    "status": "fixed",
+    "category": "magic",
+    "order": 90,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Selvar"
+    ],
+    "title": "",
+    "id": "38-83"
+  },
+  {
+    "book": 2,
+    "ch": 8,
+    "de": "Elian erhält Lioras ersten Brief und antwortet mit Communicatum.",
+    "en": "Elian receives Liora’s first letter and replies using Communicatum.",
+    "date": [
+      350,
+      2,
+      20
+    ],
+    "status": "fixed",
+    "category": "travel",
+    "order": 91,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora"
+    ],
+    "title": "",
+    "id": "64-84"
+  },
+  {
+    "book": 2,
+    "ch": 9,
+    "de": "Elian erhält Lioras zweiten Brief.",
+    "en": "Elian receives Liora’s second letter.",
+    "date": [
+      350,
+      2,
+      21
+    ],
+    "status": "fixed",
+    "category": "travel",
+    "order": 92,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Liora"
+    ],
+    "title": "",
+    "id": "v12-93"
+  },
+  {
+    "book": 2,
+    "ch": 9,
+    "de": "Ravendir wirkt seine ersten drei Kerzenzauber; Elian erteilt den Ausbildungsauftrag.",
+    "en": "Ravendir casts his first three candle spells; Elian assigns him responsibility for training.",
+    "date": [
+      350,
+      2,
+      21
+    ],
+    "status": "fixed",
+    "category": "magic",
+    "order": 93,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Ravendir"
+    ],
+    "title": "Kapitel 9 – Die ersten Schüler",
+    "id": "v015-1"
+  },
+  {
+    "book": 2,
+    "ch": 9,
+    "de": "Elian genehmigt den neuen Uniformentwurf der Garde.",
+    "en": "Elian approves the guard’s new uniform design.",
+    "date": [
+      350,
+      2,
+      21
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 94,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian",
+      "Ravendir"
+    ],
+    "title": "Kapitel 9 – Die ersten Schüler",
+    "id": "v015-2"
+  },
+  {
+    "book": 2,
+    "ch": 9,
+    "de": "Ravendir erlernt Vigorum und prüft Elians Vigor (85).",
+    "en": "Ravendir learns Vigorum and measures Elian’s Vigor (85).",
+    "date": null,
+    "status": "open",
+    "category": "magic",
+    "order": 95,
+    "relative": "In den folgenden Tagen",
+    "relative_en": "In the following days",
+    "people": [
+      "Elian",
+      "Ravendir"
+    ],
+    "title": "Kapitel 9 – Die ersten Schüler",
+    "id": "v015-3"
+  },
+  {
+    "book": 2,
+    "ch": 9,
+    "de": "Zweite Provinzaudienz zum Bewässerungskanal; Entscheidung bleibt offen.",
+    "en": "Second provincial audience on the irrigation canal; decision remains open.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 96,
+    "relative": "In den folgenden Tagen",
+    "relative_en": "In the following days",
+    "people": [
+      "Elian"
+    ],
+    "title": "Kapitel 9 – Die ersten Schüler",
+    "id": "v015-4"
+  },
+  {
+    "book": 2,
+    "ch": 9,
+    "de": "Selvar erläutert die Geburtstagsfeierlichkeiten; Elian spricht abends mit Aurelia.",
+    "en": "Selvar explains the birthday celebrations; Elian speaks with Aurelia that evening.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 97,
+    "relative": "In den folgenden Tagen",
+    "relative_en": "In the following days",
+    "people": [
+      "Elian",
+      "Selvar",
+      "Aurelia"
+    ],
+    "title": "Kapitel 9 – Die ersten Schüler",
+    "id": "v015-5"
+  },
+  {
+    "book": 2,
+    "ch": null,
+    "de": "Elians zwanzigster Geburtstag; erster Geburtstag als König (bevorstehender Feiertag).",
+    "en": "Elian’s twentieth birthday; first birthday as king (upcoming holiday).",
+    "date": [
+      350,
+      3,
+      24
+    ],
+    "status": "fixed",
+    "category": "rule",
+    "order": 98,
+    "relative": "",
+    "relative_en": "",
+    "people": [
+      "Elian"
+    ],
+    "title": "",
+    "id": "v12-94"
+  },
+  {
+    "book": 2,
+    "ch": 10,
+    "de": "Elian untersucht den Handel mit ausländischen Frauen und erkennt, wie schwierig Valdrans ungelöstes Problem ist.",
+    "en": "Elian investigates the trade in foreign women and recognises the difficulty of the problem Valdran left unresolved.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 99,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Aurelia",
+      "Thomas"
+    ],
+    "title": "Kapitel 10 – Das Erbe Valdrans",
+    "id": "v128-01"
+  },
+  {
+    "book": 2,
+    "ch": 11,
+    "de": "Liora verabschiedet sich von Mira und setzt ihre Reise fort.",
+    "en": "Liora takes leave of Mira and continues her journey.",
+    "date": null,
+    "status": "open",
+    "category": "travel",
+    "order": 100,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Liora",
+      "Mira",
+      "Tavira",
+      "Ylva"
+    ],
+    "title": "Kapitel 11 – Ein erfülltes Versprechen",
+    "id": "v128-02"
+  },
+  {
+    "book": 2,
+    "ch": 11,
+    "de": "Liora besucht Neris in einer Bäckerei; Neris möchte bleiben und das Handwerk erlernen.",
+    "en": "Liora visits Neris at a bakery; Neris wishes to stay and learn the trade.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 101,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Liora",
+      "Neris"
+    ],
+    "title": "Kapitel 11 – Ein erfülltes Versprechen",
+    "id": "v128-03"
+  },
+  {
+    "book": 2,
+    "ch": 12,
+    "de": "Elian befragt einen Aufkäufer und erfährt von Aurelia, wie gut gemeinte Hilfe in Kambodscha unerwünschte Folgen hatte.",
+    "en": "Elian questions a buyer and learns from Aurelia how well-intentioned aid in Cambodia had unintended consequences.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 102,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Aurelia"
+    ],
+    "title": "Kapitel 12 – Mit den besten Absichten",
+    "id": "v128-04"
+  },
+  {
+    "book": 2,
+    "ch": 13,
+    "de": "Liora kauft Dorena frei und begleitet sie nach Avenor, damit sie zu ihrer Familie zurückkehren kann.",
+    "en": "Liora buys Dorena’s freedom and accompanies her to Avenor so that she can return to her family.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 103,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Liora",
+      "Dorena",
+      "Tavira",
+      "Ylva"
+    ],
+    "title": "Kapitel 13 – Die Sehnsucht nach Hause",
+    "id": "v128-05"
+  },
+  {
+    "book": 2,
+    "ch": 14,
+    "de": "Ravendir entdeckt die unerlaubte Weitergabe eines Kerzenzaubers; die Schülerin wird zum Tod verurteilt.",
+    "en": "Ravendir discovers the unauthorised teaching of a candle spell; the pupil is sentenced to death.",
+    "date": null,
+    "status": "open",
+    "category": "magic",
+    "order": 104,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Ravendir"
+    ],
+    "title": "Kapitel 14 – Der letzte Kampf",
+    "id": "v128-06"
+  },
+  {
+    "book": 2,
+    "ch": 14,
+    "de": "Die verurteilte Kämpferin stirbt in der Arena.",
+    "en": "The condemned fighter dies in the arena.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 105,
+    "relative": "Am folgenden Nachmittag",
+    "relative_en": "The following afternoon",
+    "people": [
+      "Ravendir"
+    ],
+    "title": "Kapitel 14 – Der letzte Kampf",
+    "id": "v128-07"
+  },
+  {
+    "book": 2,
+    "ch": 14,
+    "de": "Ravendir nimmt die Freundin der Verstorbenen in den Zauberunterricht auf und denkt über die Grenzen von Simdavelum nach.",
+    "en": "Ravendir admits the deceased pupil’s friend to magical instruction and considers the limits of Simdavelum.",
+    "date": null,
+    "status": "open",
+    "category": "magic",
+    "order": 106,
+    "relative": "Am folgenden Morgen",
+    "relative_en": "The following morning",
+    "people": [
+      "Ravendir"
+    ],
+    "title": "Kapitel 14 – Der letzte Kampf",
+    "id": "v128-08"
+  },
+  {
+    "book": 2,
+    "ch": 15,
+    "de": "Elian bespricht den Bewässerungskanal mit den Provinzherren und bereitet eine Reise zu den Herrenlosen vor.",
+    "en": "Elian discusses the irrigation canal with the provincial lords and prepares a visit to the masterless communities.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 107,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Selvar",
+      "Ravendir"
+    ],
+    "title": "Kapitel 15 – Die Reise des Königs",
+    "id": "v128-09"
+  },
+  {
+    "book": 2,
+    "ch": 15,
+    "de": "Elian reist mit acht Kämpferinnen auf dem königlichen Schiff in den Süden.",
+    "en": "Elian travels south aboard the royal ship with eight fighters.",
+    "date": null,
+    "status": "open",
+    "category": "travel",
+    "order": 108,
+    "relative": "Zwei Tage Flussfahrt",
+    "relative_en": "Two days on the river",
+    "people": [
+      "Elian",
+      "Nayara",
+      "Veyra",
+      "Ivara",
+      "Esme"
+    ],
+    "title": "Kapitel 15 – Die Reise des Königs",
+    "id": "v128-10"
+  },
+  {
+    "book": 2,
+    "ch": 16,
+    "de": "Elian erreicht die Siedlung der Herrenlosen und wird von Borin empfangen.",
+    "en": "Elian reaches the masterless settlement and is received by Borin.",
+    "date": null,
+    "status": "open",
+    "category": "travel",
+    "order": 109,
+    "relative": "Am Morgen nach der Ankunft des Schiffes",
+    "relative_en": "The morning after the ship arrives",
+    "people": [
+      "Elian",
+      "Nayara",
+      "Borin"
+    ],
+    "title": "Kapitel 16 – Die Herrenlosen",
+    "id": "v128-11"
+  },
+  {
+    "book": 2,
+    "ch": 16,
+    "de": "Elian lernt die Selbstverwaltung, die Bedeutung persönlicher Freiheit und die Versorgungsschwierigkeiten der Herrenlosen kennen.",
+    "en": "Elian learns about self-government, personal freedom and the difficulties of providing for members of the masterless community.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 110,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Borin",
+      "Fenna",
+      "Jorek",
+      "Merovan"
+    ],
+    "title": "Kapitel 16 – Die Herrenlosen",
+    "id": "v128-12"
+  },
+  {
+    "book": 2,
+    "ch": 16,
+    "de": "Elian formuliert seine beiden Fragen nach Freiheit ohne Verlust von Sicherheit und Sicherheit ohne Verlust von Freiheit.",
+    "en": "Elian formulates his two questions about freedom without loss of security and security without loss of freedom.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 111,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian"
+    ],
+    "title": "Kapitel 16 – Die Herrenlosen",
+    "id": "v128-13"
+  },
+  {
+    "book": 2,
+    "ch": 17,
+    "de": "Elian kehrt auf dem Schiff nach Kareth zurück; seine Begegnungen mit den Kämpferinnen belasten sein Gewissen.",
+    "en": "Elian returns to Kareth aboard the ship; his encounters with the fighters trouble his conscience.",
+    "date": null,
+    "status": "open",
+    "category": "travel",
+    "order": 112,
+    "relative": "Erster erzählter Verlauf der Rückreise; siehe Kapitel 19",
+    "relative_en": "First narrated version of the return journey; see Chapter 19",
+    "people": [
+      "Elian",
+      "Nayara",
+      "Veyra",
+      "Ivara",
+      "Esme"
+    ],
+    "title": "Kapitel 17 – Die Rückkehr",
+    "id": "v128-14"
+  },
+  {
+    "book": 2,
+    "ch": 18,
+    "de": "Elian vertraut Thomas seine Reue an und bittet ihn um Hilfe.",
+    "en": "Elian confides his remorse to Thomas and asks for help.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 113,
+    "relative": "Nach der Rückkehr im ersten erzählten Verlauf",
+    "relative_en": "After returning in the first narrated version",
+    "people": [
+      "Elian",
+      "Thomas"
+    ],
+    "title": "Kapitel 18 – Ein alter Freund",
+    "id": "v128-15"
+  },
+  {
+    "book": 2,
+    "ch": 19,
+    "de": "Die Rückreise wird in einem veränderten Verlauf erzählt: Elian bleibt Liora treu und erinnert sich nach der Ankunft an seine Bitte an Thomas, aber nicht mehr an deren Grund.",
+    "en": "The return journey is told in an altered version: Elian remains faithful to Liora and, on arrival, remembers asking Thomas for help but no longer recalls why.",
+    "date": null,
+    "status": "open",
+    "category": "magic",
+    "order": 114,
+    "relative": "Alternativer Verlauf derselben Rückreise, keine zweite Fahrt",
+    "relative_en": "Altered version of the same return journey, not a second voyage",
+    "people": [
+      "Elian",
+      "Thomas",
+      "Nayara",
+      "Veyra",
+      "Ivara",
+      "Esme"
+    ],
+    "title": "Kapitel 19 – Was ein Gott kann",
+    "id": "v128-16"
+  },
+  {
+    "book": 2,
+    "ch": 20,
+    "de": "Liora besucht Alena, die ein Kind erwartet und sich mehr Selbstbestimmung bei fortbestehender Versorgung wünscht.",
+    "en": "Liora visits Alena, who is expecting a child and wishes for greater autonomy without losing her security.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 115,
+    "relative": "Einige Tage nach der Rückkehr aus Avenor",
+    "relative_en": "Some days after returning from Avenor",
+    "people": [
+      "Liora",
+      "Alena",
+      "Tavira",
+      "Ylva"
+    ],
+    "title": "Kapitel 20 – Der Wunsch nach Freiheit",
+    "id": "v128-17"
+  },
+  {
+    "book": 2,
+    "ch": 21,
+    "de": "Elian beschließt die Einrichtung eines königlichen Rates mit gleichberechtigten Mitgliedern, die ihm offen widersprechen dürfen. Selvar sagt zu.",
+    "en": "Elian decides to establish a royal council of equal members who may openly disagree with him. Selvar accepts.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 116,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thomas",
+      "Selvar"
+    ],
+    "title": "Kapitel 21 – Die Grenzen eines Tages",
+    "id": "v128-18"
+  },
+  {
+    "book": 2,
+    "ch": 21,
+    "de": "Elian und Selvar planen Kandidaten, Räume und Unterstützung für den Rat.",
+    "en": "Elian and Selvar plan candidates, rooms and support for the council.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 117,
+    "relative": "In den folgenden Tagen",
+    "relative_en": "In the following days",
+    "people": [
+      "Elian",
+      "Selvar"
+    ],
+    "title": "Kapitel 21 – Die Grenzen eines Tages",
+    "id": "v128-19"
+  },
+  {
+    "book": 2,
+    "ch": 22,
+    "de": "Liora besucht die Ärztin Amara und begleitet sie bei Krankenbesuchen. Amara möchte in Karthan bleiben.",
+    "en": "Liora visits the physician Amara and accompanies her on visits to patients. Amara wishes to remain in Karthan.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 118,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Liora",
+      "Amara",
+      "Tavira",
+      "Ylva"
+    ],
+    "title": "Kapitel 22 – Eine andere Vorstellung vom Glück",
+    "id": "v128-20"
+  },
+  {
+    "book": 2,
+    "ch": 23,
+    "de": "Liora kehrt nach Kareth zurück. Sie und Elian tauschen ihre Erfahrungen aus und besprechen Freiheit und Versorgung.",
+    "en": "Liora returns to Kareth. She and Elian exchange their experiences and discuss freedom and provision.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 119,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Liora",
+      "Tavira",
+      "Ylva"
+    ],
+    "title": "Kapitel 23 – Wieder zu Hause",
+    "id": "v128-21"
+  },
+  {
+    "book": 2,
+    "ch": 24,
+    "de": "Nivara untersucht mit Elian die Zahlen zur Einreise ausländischer Frauen; er bietet ihr einen Sitz im Rat an.",
+    "en": "Nivara examines figures on the arrival of foreign women with Elian; he offers her a seat on the council.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 120,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Nivara",
+      "Aurelia"
+    ],
+    "title": "Kapitel 24 – Die Mathematikerin",
+    "id": "v128-22"
+  },
+  {
+    "book": 2,
+    "ch": 24,
+    "de": "Elian formuliert einen ersten Untersuchungsauftrag zu den unterschiedlichen Versorgungsansprüchen der Ratsmitglieder.",
+    "en": "Elian formulates an initial inquiry into the differing entitlements to provision of council members.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 121,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Selvar"
+    ],
+    "title": "Kapitel 24 – Die Mathematikerin",
+    "id": "v128-23"
+  },
+  {
+    "book": 2,
+    "ch": 25,
+    "de": "Selvar erläutert Elian, wie Nivaras Berufung über die zuständigen Amtsträger erfolgen kann, ohne deren Verantwortung zu übergehen.",
+    "en": "Selvar explains how Nivara’s appointment can proceed through the responsible officials without bypassing their authority.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 122,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Selvar",
+      "Nivara"
+    ],
+    "title": "Kapitel 25 – Die Berufung",
+    "id": "v128-24"
+  },
+  {
+    "book": 2,
+    "ch": 26,
+    "de": "Mervan nimmt Elians Einladung in den Rat an.",
+    "en": "Mervan accepts Elian’s invitation to join the council.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 123,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Mervan"
+    ],
+    "title": "Kapitel 26 – Zwei Einladungen",
+    "id": "v128-25"
+  },
+  {
+    "book": 2,
+    "ch": 26,
+    "de": "Thelva erhält Elians persönlichen Brief mit der Einladung nach Kareth.",
+    "en": "Thelva receives Elian’s personal letter inviting her to Kareth.",
+    "date": null,
+    "status": "open",
+    "category": "travel",
+    "order": 124,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thelva"
+    ],
+    "title": "Kapitel 26 – Zwei Einladungen",
+    "id": "v128-26"
+  },
+  {
+    "book": 2,
+    "ch": 27,
+    "de": "Nivara trifft im Palast ein; Sendar nimmt Elians Einladung in den Rat an.",
+    "en": "Nivara arrives at the palace; Sendar accepts Elian’s invitation to join the council.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 125,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Nivara",
+      "Sendar"
+    ],
+    "title": "Kapitel 27 – Der Priester",
+    "id": "v128-27"
+  },
+  {
+    "book": 2,
+    "ch": 27,
+    "de": "Selvar zeigt Elian den Beratungsraum mit sieben gleichwertigen Plätzen am runden Tisch.",
+    "en": "Selvar shows Elian the council chamber with seven equal places at a round table.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 126,
+    "relative": "Am folgenden Vormittag",
+    "relative_en": "The following morning",
+    "people": [
+      "Elian",
+      "Selvar"
+    ],
+    "title": "Kapitel 27 – Der Priester",
+    "id": "v128-28"
+  },
+  {
+    "book": 2,
+    "ch": 28,
+    "de": "Liora nimmt ihr Training wieder auf und entwickelt mit den Gardistinnen Ideen für akrobatische Darbietungen.",
+    "en": "Liora resumes her training and develops ideas for acrobatic performances with the fighters.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 127,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Liora",
+      "Veyra",
+      "Tavira",
+      "Elian"
+    ],
+    "title": "Kapitel 28 – Die Garde",
+    "id": "v128-29"
+  },
+  {
+    "book": 2,
+    "ch": 29,
+    "de": "Liora und die Kämpferinnen entwickeln gemeinsame künstlerische Bewegungsfolgen aus ihrer Kampfkunst.",
+    "en": "Liora and the fighters develop joint artistic movement sequences from their martial skills.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 128,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Liora",
+      "Tavira"
+    ],
+    "title": "Kapitel 29 – Die Kunst der Klingen",
+    "id": "v128-30"
+  },
+  {
+    "book": 2,
+    "ch": 30,
+    "de": "Der Rat erörtert Merovans Stellung und eine lebenslange Rente. Elian entscheidet, Merovan nicht freizulassen, ihm aber die Entscheidung über die Mitarbeit zu überlassen.",
+    "en": "The council discusses Merovan’s status and a lifelong pension. Elian decides not to free Merovan but leaves the decision about joining the council to him.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 129,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Selvar",
+      "Sendar",
+      "Nivara",
+      "Mervan",
+      "Merovan"
+    ],
+    "title": "Kapitel 30 – Der Rat und der König",
+    "id": "v128-31"
+  },
+  {
+    "book": 2,
+    "ch": 30,
+    "de": "Elian entsendet einen Kommandanten mit einem persönlichen Brief, um Merovan nach Kareth bringen zu lassen.",
+    "en": "Elian sends a commander with a personal letter to bring Merovan to Kareth.",
+    "date": null,
+    "status": "open",
+    "category": "travel",
+    "order": 130,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Merovan"
+    ],
+    "title": "Kapitel 30 – Der Rat und der König",
+    "id": "v128-32"
+  },
+  {
+    "book": 2,
+    "ch": 31,
+    "de": "Leomar erhält die Einladung seines ehemaligen Schülers und erklärt sich bereit, nach Kareth zu reisen.",
+    "en": "Leomar receives his former pupil’s invitation and agrees to travel to Kareth.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 131,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Leomar",
+      "Marena",
+      "Elian"
+    ],
+    "title": "Kapitel 31 – Der Lehrmeister",
+    "id": "v128-33"
+  },
+  {
+    "book": 2,
+    "ch": 32,
+    "de": "Thelva kommt in Kareth an und nimmt nach Gesprächen über die Aufgabe und Vergütung ihre Berufung in den Rat an.",
+    "en": "Thelva arrives in Kareth and accepts her appointment after discussing the duties and remuneration.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 132,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thelva",
+      "Liora"
+    ],
+    "title": "Kapitel 32 – Die Lehrerin",
+    "id": "v128-34"
+  },
+  {
+    "book": 2,
+    "ch": 33,
+    "de": "Merovan kommt in den Palast, lernt die Ratsarbeit kennen und entscheidet sich freiwillig für die Mitarbeit, ohne rechtlich frei zu werden.",
+    "en": "Merovan arrives at the palace, learns about the council’s work and chooses to join it without becoming legally free.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 133,
+    "relative": "Entscheidung zwei Tage nach dem Kennenlernen des Rates",
+    "relative_en": "Decision two days after meeting the council",
+    "people": [
+      "Elian",
+      "Merovan"
+    ],
+    "title": "Kapitel 33 – Der Preis der Freiheit",
+    "id": "v128-35"
+  },
+  {
+    "book": 2,
+    "ch": 33,
+    "de": "Elian spricht über seine enttäuschten Reformvorstellungen und gewinnt neue Zuversicht für seine Aufgabe.",
+    "en": "Elian discusses his disappointed hopes for reform and regains confidence in his task.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 134,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Thomas",
+      "Liora"
+    ],
+    "title": "Kapitel 33 – Der Preis der Freiheit",
+    "id": "v128-36"
+  },
+  {
+    "book": 2,
+    "ch": 34,
+    "de": "Leomar erreicht Kareth und sagt als siebtes Mitglied des königlichen Rates zu.",
+    "en": "Leomar reaches Kareth and accepts as the seventh member of the royal council.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 135,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Leomar"
+    ],
+    "title": "Kapitel 34 – Ein alter Freund",
+    "id": "v128-37"
+  },
+  {
+    "book": 2,
+    "ch": 35,
+    "de": "Alle sieben Ratsmitglieder kommen erstmals gemeinsam zusammen und stellen einander ihre Lebenswege vor.",
+    "en": "All seven council members meet together for the first time and introduce their backgrounds.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 136,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Selvar",
+      "Sendar",
+      "Mervan",
+      "Nivara",
+      "Thelva",
+      "Merovan",
+      "Leomar"
+    ],
+    "title": "Kapitel 35 – Sieben Stühle",
+    "id": "v128-38"
+  },
+  {
+    "book": 2,
+    "ch": 36,
+    "de": "Der Rat legt den Entwurf zur Aufnahme ausländischer Frauen vor; Elian stimmt dem Ergebnis zu.",
+    "en": "The council presents its draft on the admission of foreign women; Elian approves the result.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 137,
+    "relative": "Nach mehreren Wochen Beratung; noch kein Erlass",
+    "relative_en": "After several weeks of deliberations; not yet enacted",
+    "people": [
+      "Elian",
+      "Selvar",
+      "Sendar",
+      "Mervan",
+      "Nivara",
+      "Thelva",
+      "Merovan",
+      "Leomar"
+    ],
+    "title": "Kapitel 36 – Ein erster Erfolg",
+    "id": "v128-39"
+  },
+  {
+    "book": 2,
+    "ch": 36,
+    "de": "Elian erzählt Liora und Thomas von dem ersten Erfolg seines Rates.",
+    "en": "Elian tells Liora and Thomas about his council’s first success.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 138,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Liora",
+      "Thomas"
+    ],
+    "title": "Kapitel 36 – Ein erster Erfolg",
+    "id": "v128-40"
+  },
+  {
+    "book": 2,
+    "ch": 37,
+    "de": "Die Kämpferinnen wählen den Namen Klingenschwestern und entwickeln ihre Darbietungen weiter.",
+    "en": "The fighters choose the name Blade Sisters and continue developing their performances.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 139,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Liora",
+      "Tavira"
+    ],
+    "title": "Kapitel 37 – Eine Bühne für Karthan",
+    "id": "v128-41"
+  },
+  {
+    "book": 2,
+    "ch": 37,
+    "de": "Liora und Selvar planen eine öffentliche Veranstaltungsstätte für die Klingenschwestern und weitere Künstler; der Bau hat noch nicht begonnen.",
+    "en": "Liora and Selvar plan a public performance venue for the Blade Sisters and other artists; construction has not yet begun.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 140,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Liora",
+      "Selvar",
+      "Elian"
+    ],
+    "title": "Kapitel 37 – Eine Bühne für Karthan",
+    "id": "v128-42"
+  },
+  {
+    "book": 2,
+    "ch": 38,
+    "de": "Elian informiert die Provinzherren über die geplante Anordnung; auch die Leitung der Priesterschaft wird unterrichtet.",
+    "en": "Elian informs the provincial lords about the planned decree; the leadership of the priesthood is also informed.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 141,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Selvar",
+      "Sendar"
+    ],
+    "title": "Kapitel 38 – Ein Platz in Karthan",
+    "id": "v128-43"
+  },
+  {
+    "book": 2,
+    "ch": 38,
+    "de": "Elian beauftragt den Rat, Bodenrechte, Freiheit, Eigentum und gesellschaftliche Beiträge sowie Justiz für die Herrenlosen zu untersuchen.",
+    "en": "Elian commissions the council to investigate land rights, freedom, property and contributions to society, and justice for the masterless.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 142,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Merovan",
+      "Selvar",
+      "Sendar",
+      "Mervan",
+      "Nivara",
+      "Thelva",
+      "Leomar"
+    ],
+    "title": "Kapitel 38 – Ein Platz in Karthan",
+    "id": "v128-44"
+  },
+  {
+    "book": 2,
+    "ch": 38,
+    "de": "Elian unterzeichnet die Anordnung zur Aufnahme ausländischer Frauen und veranlasst ihre landesweite Bekanntgabe.",
+    "en": "Elian signs the decree on the admission of foreign women and orders its publication throughout the kingdom.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 143,
+    "relative": "Nach der Vorbereitung durch die Provinzherren",
+    "relative_en": "After preparations by the provincial lords",
+    "people": [
+      "Elian"
+    ],
+    "title": "Kapitel 38 – Ein Platz in Karthan",
+    "id": "v128-45"
+  },
+  {
+    "book": 2,
+    "ch": 39,
+    "de": "Ravendir berichtet, dass alle sechs Schülerinnen den Zauber zur beschleunigten Wahrnehmung beherrschen.",
+    "en": "Ravendir reports that all six pupils have mastered the spell that accelerates perception.",
+    "date": null,
+    "status": "open",
+    "category": "magic",
+    "order": 144,
+    "relative": "Nach mehreren Monaten Ausbildung",
+    "relative_en": "After several months of training",
+    "people": [
+      "Elian",
+      "Ravendir"
+    ],
+    "title": "Kapitel 39 – Fünf Minuten",
+    "id": "v128-46"
+  },
+  {
+    "book": 2,
+    "ch": 39,
+    "de": "Elian und Ravendir erleben die gemeinsame Jonglage der Klingenschwestern und Lioras Können ohne Zauberei.",
+    "en": "Elian and Ravendir watch the Blade Sisters juggling together and witness Liora’s skill without magic.",
+    "date": null,
+    "status": "open",
+    "category": "life",
+    "order": 145,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Ravendir",
+      "Liora"
+    ],
+    "title": "Kapitel 39 – Fünf Minuten",
+    "id": "v128-47"
+  },
+  {
+    "ch": 47,
+    "title": "Kapitel 47 – Das letzte Gespräch",
+    "relative": "Viele Jahrzehnte später",
+    "day": null,
+    "de": "Liora stirbt; letztes Gespräch zwischen Elian und Thomas.",
+    "en": "Liora dies; final conversation between Elian and Thomas.",
+    "date": null,
+    "book": 1,
+    "status": "open",
+    "category": "life",
+    "order": 146,
+    "relative_en": "Exact date not established",
+    "people": [
+      "Elian",
+      "Liora",
+      "Thomas"
+    ],
+    "id": "57-46"
+  }
+]
