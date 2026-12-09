@@ -120,6 +120,14 @@ Berufsverteilung, Landwirtschaft, Bewässerung, Getreidereserven, Handwerk und b
 
 [Zum Artikel](welt/produktion.md)
 
+
+## Außenhandel und Beziehungen zwischen Avenor und Karthan
+
+Wirtschaftliche Verflechtungen, Edelmetalle, Grenzverkehr und unterschiedliche Gesellschaftsordnungen.
+
+[Zum Artikel](welt/aussenhandel.md)
+
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/world.html).
