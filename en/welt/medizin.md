@@ -6,7 +6,7 @@ The world
 
 The physician Amara’s experiences reveal differences between medical care in Karthan and Avenor. This article distinguishes medical knowledge from the economic organisation of care.
 
-Basis: *What a God Cannot Do*; *Aurelia – The Art of Change*, reading edition v044 through Chapter 39, especially Chapters 16 and 22; established ownership and monetary arrangements. Historical sources provide comparisons, not rules of the fictional world.
+Basis: *What a God Cannot Do*; *Aurelia – The Art of Change*, novel archive v045 through Chapter 40, especially Chapters 16 and 22; established ownership and monetary arrangements. Historical sources provide comparisons, not rules of the fictional world.
 
 **Contents**
 
@@ -22,7 +22,7 @@ Basis: *What a God Cannot Do*; *Aurelia – The Art of Change*, reading edition 
 
 ## Care within the ownership order
 
-In Karthan, each lord is responsible for providing for the people who belong to him. Illness, old age and incapacity for work do not end that responsibility. Medical treatment therefore does not depend on the patient’s personal wealth. The novel depicts dependable provision within the ownership order; it does not establish gaps in provision there. The duty of care is rooted in the existing morality and ownership order. (Volume II, Chapters 22, 24 and 30.)
+In Karthan, each lord is responsible for providing for the people who belong to him. Illness, old age and incapacity for work do not end that responsibility. Medical treatment therefore does not depend on the patient’s personal wealth. The novel depicts dependable provision within the ownership order; it does not establish gaps in provision there. The duty of care is moral, not an individually enforceable legal entitlement. The absence of documented gaps within the ownership order does not establish that such gaps are impossible. (Volume II, Chapters 22, 24 and 30.)
 
 <a name="finanzierung"></a>
 
@@ -34,19 +34,19 @@ Amara explains to Liora that her patients do not pay her. Her lord bears the cos
 
 ## Amara and medical practice
 
-Amara had already practised as a physician in Avenor. Liora visits her in Karthan and accompanies her on house calls. Amara examines an older man whose hands have become increasingly immobile, recommends a reduction in his workload and intends to speak to his administrator. A patient with a broken leg is provided for during recovery. When a child has a fever, Amara takes time to examine the child, explains to the mother what to watch for and promises a follow-up visit. These examples show home visits, observation, advice and coordination between work and health. The guard’s physician also cares for injured fighters, and training is adjusted to allow for recovery. (Volume II, Chapters 14 and 22.)
+Amara has many years of medical experience. Liora visits her in Karthan and accompanies her on house calls. Amara examines an older man whose hands have become increasingly immobile, recommends a reduction in his workload and intends to speak to his administrator. A patient with a broken leg is provided for during recovery. When a child has a fever, Amara takes time to examine the child, explains to the mother what to watch for and promises a follow-up visit. These examples show home visits, observation, advice and coordination between work and health. The guard’s physician also cares for injured fighters, and training is adjusted to allow for recovery. (Volume II, Chapters 14 and 22.)
 
 <a name="avenor"></a>
 
 ## Comparison with Avenor
 
-Amara recalls that in Avenor she had to pay for her own livelihood, medicines and the supplies needed for her work. She could help people who could not afford treatment only within her own means. Liora likewise remembers how the performers cared for one another during illness, but sometimes had to raise considerable sums to pay a physician. Not every family could afford this. Amara values not having to decide on treatment according to a patient’s wealth in Karthan. She wishes to remain there although her lord legally determines her work. Her personal satisfaction does not make her original abduction voluntary in retrospect. (Volume I; Volume II, Chapter 22.)
+Chapter 22 of the second volume contrasts the Karthanian funding arrangement with conditions in Avenor: physicians must fund their livelihood, medicines and working supplies. Treatment for people who cannot pay depends on available resources and voluntary assistance. Liora likewise remembers how the performers cared for one another during illness, but sometimes had to raise considerable sums to pay a physician. Not every family could afford this. Amara values not having to decide on treatment according to a patient’s wealth in Karthan. She wishes to remain there although her lord legally determines her work. Her personal satisfaction does not change the lack of legal autonomy within the ownership order. (Volume I; Volume II, Chapter 22.)
 
 <a name="freie"></a>
 
 ## The masterless and foreign guests
 
-Jorek, a former carpenter, can no longer work because his hands have become deformed. His former lord provided accommodation, food and medical treatment; in the masterless settlement he depends on the help of others. This is a documented example of inadequate social security outside the ownership order as actually lived, not within it. Free foreign council members do not automatically acquire a lifelong entitlement to provision; their remuneration and pensions are arranged separately. The order governing the admission of foreign women requires intermediaries to fund necessary medical care for the women and children during their stay as guests, even if admission does not occur. (Volume II, Chapters 16, 24, 30, 32 and 38.)
+Jorek, a former carpenter, can no longer work because his hands have become deformed. His former lord provided accommodation, food and medical treatment; in the masterless settlement he depends on the help of others. This is a documented example of inadequate social security outside the ownership order as actually lived, not within it. In Chapter 40, Jorek again expresses his concern about dependable daily provision. Free foreign council members are not automatically covered by lifelong provision through the ownership order; their remuneration and pensions are arranged separately. The order governing the admission of foreign women requires intermediaries to fund necessary medical care for the women and children during their stay as guests, even if admission does not occur. (Volume II, Chapters 16, 24, 30, 32, 38 and 40.)
 
 <a name="wunder"></a>
 

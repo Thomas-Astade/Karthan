@@ -6,7 +6,7 @@ Die Welt
 
 Die Erfahrungen der Ärztin Amara machen die Unterschiede zwischen der medizinischen Versorgung in Karthan und Avenor sichtbar. Der Artikel unterscheidet den medizinischen Wissensstand von der wirtschaftlichen Organisation der Versorgung.
 
-Grundlage: *Was ein Gott nicht kann*; *Aurelia – Die Kunst der Veränderung*, Leseausgabe v044 bis Kapitel 39, insbesondere Kapitel 16 und 22; bestätigte Festlegungen zur Eigentumsordnung und Binnenwährung. Die historischen Quellen sind Vergleiche, keine Festlegungen zur Romanwelt.
+Grundlage: *Was ein Gott nicht kann*; *Aurelia – Die Kunst der Veränderung*, Romanarchiv v045 bis Kapitel 40, insbesondere Kapitel 16 und 22; bestätigte Festlegungen zur Eigentumsordnung und Binnenwährung. Die historischen Quellen sind Vergleiche, keine Festlegungen zur Romanwelt.
 
 **Inhalt**
 
@@ -22,7 +22,7 @@ Grundlage: *Was ein Gott nicht kann*; *Aurelia – Die Kunst der Veränderung*, 
 
 ## Versorgung innerhalb der Eigentumsordnung
 
-In Karthan trägt der jeweilige Herr die Verantwortung für die Versorgung der ihm gehörenden Menschen. Krankheit, Alter und Arbeitsunfähigkeit beenden diese Verantwortung nicht. Die medizinische Behandlung hängt deshalb nicht vom persönlichen Vermögen des Patienten ab. Der Roman zeigt eine verlässliche Versorgung innerhalb der Eigentumsordnung; er belegt dort keine Versorgungslücken. Die Fürsorgepflicht ist in der bestehenden Moral und Eigentumsordnung verankert. (Band II, Kapitel 22, 24 und 30.)
+In Karthan trägt der jeweilige Herr die Verantwortung für die Versorgung der ihm gehörenden Menschen. Krankheit, Alter und Arbeitsunfähigkeit beenden diese Verantwortung nicht. Die medizinische Behandlung hängt deshalb nicht vom persönlichen Vermögen des Patienten ab. Der Roman zeigt eine verlässliche Versorgung innerhalb der Eigentumsordnung; er belegt dort keine Versorgungslücken. Die Fürsorgepflicht ist moralisch begründet, nicht individuell einklagbar. Dass im Roman keine Versorgungslücken innerhalb der Eigentumsordnung nachgewiesen sind, bedeutet nicht, dass sie ausgeschlossen sind. (Band II, Kapitel 22, 24 und 30.)
 
 <a name="finanzierung"></a>
 
@@ -34,19 +34,19 @@ Amara erklärt Liora, dass ihre Patienten sie nicht bezahlen. Ihr Herr trägt di
 
 ## Amara und die ärztliche Praxis
 
-Amara arbeitete bereits in Avenor als Ärztin. Liora besucht sie in Karthan und begleitet sie bei Krankenbesuchen. Die Ärztin untersucht einen älteren Mann mit zunehmend unbeweglichen Händen, empfiehlt eine geringere Arbeitsbelastung und kündigt ein Gespräch mit seinem Verwalter an. Ein Patient mit gebrochenem Bein wird während seiner Genesung versorgt. Bei einem fiebernden Kind nimmt sich Amara Zeit für die Untersuchung, erklärt der Mutter, worauf sie achten soll, und kündigt einen erneuten Besuch an. Die Beispiele zeigen Hausbesuche, Beobachtung, Beratung und die Abstimmung von Arbeit und Gesundheit. Auch der Arzt der Garde versorgt verletzte Kämpferinnen; die Ausbildung wird an die Genesungszeit angepasst. (Band II, Kapitel 14 und 22.)
+Amara verfügt über langjährige ärztliche Erfahrung. Liora besucht sie in Karthan und begleitet sie bei Krankenbesuchen. Die Ärztin untersucht einen älteren Mann mit zunehmend unbeweglichen Händen, empfiehlt eine geringere Arbeitsbelastung und kündigt ein Gespräch mit seinem Verwalter an. Ein Patient mit gebrochenem Bein wird während seiner Genesung versorgt. Bei einem fiebernden Kind nimmt sich Amara Zeit für die Untersuchung, erklärt der Mutter, worauf sie achten soll, und kündigt einen erneuten Besuch an. Die Beispiele zeigen Hausbesuche, Beobachtung, Beratung und die Abstimmung von Arbeit und Gesundheit. Auch der Arzt der Garde versorgt verletzte Kämpferinnen; die Ausbildung wird an die Genesungszeit angepasst. (Band II, Kapitel 14 und 22.)
 
 <a name="avenor"></a>
 
 ## Der Vergleich mit Avenor
 
-Amara berichtet, dass sie in Avenor ihren eigenen Lebensunterhalt, Medikamente und Arbeitsmittel finanzieren musste. Sie konnte Menschen, die sich eine Behandlung nicht leisten konnten, nur im Rahmen ihrer eigenen Möglichkeiten helfen. Auch Liora erinnert sich daran, dass die Schausteller bei Krankheit füreinander sorgten, aber für einen Arzt gelegentlich beträchtliche Geldsummen aufbringen mussten. Nicht alle Familien konnten das leisten. Amara schätzt es, in Karthan nicht nach dem Vermögen eines Patienten entscheiden zu müssen. Sie möchte dort bleiben, obwohl ihr Herr rechtlich über ihre Tätigkeit bestimmen kann. Ihre persönliche Zufriedenheit macht ihre ursprüngliche Entführung nicht nachträglich freiwillig. (Band I; Band II, Kapitel 22.)
+Kapitel 22 des zweiten Bandes stellt der karthanischen Kostenübernahme die Situation in Avenor gegenüber: Ärzte müssen ihren Lebensunterhalt, Medikamente und Arbeitsmittel finanzieren. Die Behandlung mittelloser Menschen ist von verfügbaren Mitteln und freiwilliger Hilfe abhängig. Auch Liora erinnert sich daran, dass die Schausteller bei Krankheit füreinander sorgten, aber für einen Arzt gelegentlich beträchtliche Geldsummen aufbringen mussten. Nicht alle Familien konnten das leisten. Amara schätzt es, in Karthan nicht nach dem Vermögen eines Patienten entscheiden zu müssen. Sie möchte dort bleiben, obwohl ihr Herr rechtlich über ihre Tätigkeit bestimmen kann. Ihre persönliche Zufriedenheit ändert nichts an der fehlenden rechtlichen Selbstbestimmung innerhalb der Eigentumsordnung. (Band I; Band II, Kapitel 22.)
 
 <a name="freie"></a>
 
 ## Die Herrenlosen und ausländische Gäste
 
-Jorek, ein ehemaliger Schreiner, kann wegen seiner verformten Hände nicht mehr arbeiten. Bei seinem früheren Herrn hatte er Unterkunft, Nahrung und ärztliche Behandlung erhalten; in der Siedlung der Herrenlosen ist er auf die Hilfe anderer angewiesen. Das ist ein belegtes Beispiel für mangelnde soziale Sicherheit außerhalb der gelebten Eigentumsordnung, nicht innerhalb dieser Ordnung. Freie ausländische Ratsmitglieder erwerben nicht automatisch einen lebenslangen Versorgungsanspruch; ihre Vergütung und Rente werden gesondert geregelt. Die Anordnung zur Aufnahme ausländischer Frauen verpflichtet die Vermittler, auch die notwendige ärztliche Versorgung der Frauen und Kinder während des Gastaufenthalts zu finanzieren, selbst wenn keine Aufnahme zustande kommt. (Band II, Kapitel 16, 24, 30, 32 und 38.)
+Jorek, ein ehemaliger Schreiner, kann wegen seiner verformten Hände nicht mehr arbeiten. Bei seinem früheren Herrn hatte er Unterkunft, Nahrung und ärztliche Behandlung erhalten; in der Siedlung der Herrenlosen ist er auf die Hilfe anderer angewiesen. Das ist ein belegtes Beispiel für mangelnde soziale Sicherheit außerhalb der gelebten Eigentumsordnung, nicht innerhalb dieser Ordnung. In Kapitel 40 verdeutlicht Jorek erneut seine Sorge um eine verlässliche tägliche Versorgung. Freie ausländische Ratsmitglieder sind nicht automatisch in die lebenslange Versorgung der Eigentumsordnung eingebunden; ihre Vergütung und Rente werden gesondert geregelt. Die Anordnung zur Aufnahme ausländischer Frauen verpflichtet die Vermittler, auch die notwendige ärztliche Versorgung der Frauen und Kinder während des Gastaufenthalts zu finanzieren, selbst wenn keine Aufnahme zustande kommt. (Band II, Kapitel 16, 24, 30, 32, 38 und 40.)
 
 <a name="wunder"></a>
 
