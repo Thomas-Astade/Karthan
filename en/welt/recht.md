@@ -83,6 +83,8 @@ In Chapter 38, Elian assigns the council four questions: legally secure land, re
 
 Encyclopaedia: [Medicine and health care](medizin.md)
 
+Encyclopaedia: [Family, marriage and children in Avenor and Karthan](familie.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/welt/recht.html).

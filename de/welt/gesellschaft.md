@@ -105,6 +105,8 @@ Lexikon: [Recht und Rechtsprechung in Karthan](recht.md)
 
 Lexikon: [Medizin und Gesundheitsversorgung](medizin.md)
 
+Lexikon: [Familie, Ehe und Kinder in Avenor und Karthan](familie.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/welt/gesellschaft.html).

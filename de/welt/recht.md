@@ -83,6 +83,8 @@ Elian beauftragt den Rat in Kapitel 38 mit vier Fragen: rechtlich gesicherter Bo
 
 Lexikon: [Medizin und Gesundheitsversorgung](medizin.md)
 
+Lexikon: [Familie, Ehe und Kinder in Avenor und Karthan](familie.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/welt/recht.html).

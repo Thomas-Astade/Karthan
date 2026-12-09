@@ -96,6 +96,12 @@ Medical practice, provision and settlement in Karthan and Avenor, the masterless
 
 [Read article](welt/medizin.md)
 
+## Family, marriage and children in Avenor and Karthan
+
+Family ties, affiliation at birth, partnerships, provision, inheritance and Elian and Liora’s wedding.
+
+[Read article](welt/familie.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/world.html).

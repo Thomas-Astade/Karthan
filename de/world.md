@@ -96,6 +96,12 @@ Eigentumsrecht, Strafgewalt, Fürsorge, Gastrecht, Begnadigung und Elians Rechts
 
 [Zum Artikel](welt/medizin.md)
 
+## Familie, Ehe und Kinder in Avenor und Karthan
+
+Familiäre Bindungen, Zugehörigkeit bei der Geburt, Partnerschaften, Versorgung, Erbfolge und Elians und Lioras Hochzeit.
+
+[Zum Artikel](welt/familie.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/world.html).
