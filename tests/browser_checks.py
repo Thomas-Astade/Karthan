@@ -142,6 +142,24 @@ def run(inline=False):
                 page.locator('header a.language[hreflang=de]').click();page.wait_for_url(base+'de/**')
                 page.goto(base);page.wait_for_url(base+'de/');expect(page.locator('html')).to_have_attribute('lang','de')
                 print('Language navigation and persistence OK')
+            # Ensure that document-level horizontal scrolling never becomes necessary
+            # on representative desktop, tablet and narrow smartphone pages.
+            samples = ('index.html', 'world.html', 'quellen/index.html', 'rat/index.html',
+                       'rat/003-phase-2-nivara.html', 'welt/magie.html',
+                       'welt/wirtschaft.html', 'characters.html', 'kalender.html',
+                       'frag-aurelia.html')
+            count = 0
+            for width, height in ((1440, 900), (768, 1024), (390, 844), (320, 700)):
+                for lang in ('de', 'en'):
+                    for rel in samples:
+                        load(f'{lang}/{rel}')
+                        page.set_viewport_size({'width': width, 'height': height})
+                        page.evaluate('document.fonts.ready')
+                        sizes = page.evaluate('''() => ({ viewport: document.documentElement.clientWidth,
+                                                         content: document.documentElement.scrollWidth })''')
+                        assert sizes['content'] <= sizes['viewport'] + 2, (lang, rel, width, sizes)
+                        count += 1
+            print(f'Responsive layout: {count} page/viewport checks OK')
             assert not errors, errors
             browser.close()
     finally:

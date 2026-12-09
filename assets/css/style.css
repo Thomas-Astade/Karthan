@@ -19,3 +19,11 @@ nav a[aria-current=page]{color:var(--gold);text-decoration:underline;text-underl
 
 /* Vigor catalogue: isolated gesture cells and compact responsive tables */
 .magic-gestures{display:grid;grid-template-columns:2.5rem minmax(0,1fr);gap:.4rem 1rem}.magic-gestures dt{font-size:1.5rem;text-align:center}.magic-gestures dd{margin:0}.magic-entry{border-top:1px solid var(--line);margin:1.4rem 0;padding-top:.7rem;scroll-margin-top:1rem}.magic-entry h3{color:var(--gold);overflow-wrap:anywhere}.magic-entry summary{cursor:pointer;color:var(--gold);padding:.5rem 0}.magic-steps{width:100%;border-collapse:collapse;table-layout:fixed;margin:.5rem 0 1rem;font:1rem/1.5 system-ui}.magic-steps td,.magic-steps th{padding:.35rem;border:1px solid var(--line);text-align:center;overflow-wrap:anywhere}.magic-steps td bdi{font-size:1.4rem}.magic-index{padding-left:1.5rem}.magic-index li{margin:.35rem 0}
+
+/* Responsive Markdown content: keep long words and tables inside the page. */
+.reading,.source-card,.world article{min-width:0;overflow-wrap:anywhere}
+.reading table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:1.2em 0;font:15px/1.5 system-ui}
+.reading th,.reading td{border:1px solid var(--line);padding:.6em;text-align:left;vertical-align:top}
+.reading th{background:#172231;color:var(--gold)}
+.reading pre{max-width:100%;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:550px){.page{padding-left:16px;padding-right:16px}.page .reading{padding-left:12px;padding-right:12px}.page .band .wrap{padding-left:16px;padding-right:16px}.world article{padding-left:14px}.source-card{padding:16px}.reading ul,.reading ol{padding-left:1.4em}}
