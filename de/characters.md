@@ -2,7 +2,7 @@ Thomas Astade · Personenverzeichnis
 
 # Personenverzeichnis
 
-Figuren aus „Was ein Gott nicht kann“ und „Aurelia – Die Kunst der Veränderung“. Das Verzeichnis berücksichtigt die Handlung beider Bände, Band 2 bis Kapitel 39 (Manuskriptstand v044), einschließlich der Entwicklungen im unveröffentlichten Roman. Die Kapitelangaben beziehen sich auf die jeweilige Erstnennung; ausgewählte wichtige Kapitel des zweiten Bandes sind zusätzlich angegeben. Nicht belegte Herkunftsangaben bleiben offen.
+Figuren aus „Was ein Gott nicht kann“ und „Aurelia – Die Kunst der Veränderung“. Das Verzeichnis berücksichtigt die Handlung beider Bände, Band 2 bis Kapitel 40 (Manuskriptstand v045), einschließlich der Entwicklungen im unveröffentlichten Roman. Die Kapitelangaben beziehen sich auf die jeweilige Erstnennung; ausgewählte wichtige Kapitel des zweiten Bandes sind zusätzlich angegeben. Nicht belegte Herkunftsangaben bleiben offen.
 
 <a name="char-count"></a>
 
@@ -58,11 +58,11 @@ Band 2
 
 ## Borin
 
-Älterer Bewohner der Siedlung der Herrenlosen, der sich um die Angelegenheiten seiner Gemeinschaft kümmert. Schon seine Urgroßeltern wurden dort geboren. Er empfängt Elian und erklärt ihm die Aufnahme von Geflüchteten und die Grenzen der gegenseitigen Hilfe. Elian will später die rechtliche Stellung solcher Gemeinschaften untersuchen lassen.
+Älterer Bewohner der Siedlung der Herrenlosen, der sich um die Angelegenheiten seiner Gemeinschaft kümmert. Schon seine Urgroßeltern wurden dort geboren. Er empfängt Elian und erklärt ihm die Aufnahme von Geflüchteten und die Grenzen der gegenseitigen Hilfe. Elian will später die rechtliche Stellung solcher Gemeinschaften untersuchen lassen. Bei Merovans und Thelvas Besuch befürwortet Borin eine rechtlich gesicherte Ansiedlung und möchte gemeinsame Wege auch bei privatem Landbesitz zugänglich halten.
 
 Erstnennung: Kapitel 16 · Nicht angegeben
 
-Band 2 – wichtige Kapitel: 16, 38
+Band 2 – wichtige Kapitel: 16, 38, 40
 
 Band 1
 
@@ -124,11 +124,11 @@ Band 2
 
 ## Fenna
 
-Junge Schneiderin unter den Herrenlosen, verheiratet und Mutter zweier kleiner Kinder. Sie schätzt die Freiheit, über ihre Tätigkeit zu entscheiden, und würde nicht in einer karthanischen Stadt leben wollen, wenn sie dafür einem Herrn gehören müsste.
+Junge Schneiderin unter den Herrenlosen, verheiratet und Mutter zweier kleiner Kinder. Sie schätzt die Freiheit, über ihre Tätigkeit zu entscheiden, und würde nicht in einer karthanischen Stadt leben wollen, wenn sie dafür einem Herrn gehören müsste. Gegenüber Merovan und Thelva verteidigt sie ihr eigenes Einkommen und gemeinsames Eigentum der Ehepartner.
 
 Erstnennung: Kapitel 16 · Nicht angegeben
 
-Band 2 – wichtige Kapitel: 16, 38
+Band 2 – wichtige Kapitel: 16, 38, 40
 
 Band 1
 
@@ -152,11 +152,11 @@ Band 2
 
 ## Jorek
 
-Alter Schreiner, der seinen Herrn fünf Jahre vor Elians Besuch verlassen hat. Wegen nachlassender Arbeitsfähigkeit gerät er in Not. Er bereut seine Flucht und fürchtet bei einer Rückkehr die Todesstrafe. Sein Schicksal veranlasst Elian, über eine verlässliche soziale Absicherung nachzudenken.
+Alter Schreiner, der seinen Herrn fünf Jahre vor Elians Besuch verlassen hat. Wegen nachlassender Arbeitsfähigkeit gerät er in Not. Er bereut seine Flucht und fürchtet bei einer Rückkehr die Todesstrafe. Sein Schicksal veranlasst Elian, über eine verlässliche soziale Absicherung nachzudenken. Bei einem späteren Besuch macht er deutlich, dass ihm nicht nur rechtliche Sicherheit, sondern auch eine vorhersehbare tägliche Versorgung fehlt.
 
 Erstnennung: Kapitel 16 · Nicht angegeben
 
-Band 2 – wichtige Kapitel: 16, 23–24, 38
+Band 2 – wichtige Kapitel: 16, 23–24, 38, 40
 
 Band 1
 
@@ -208,11 +208,11 @@ Band 2
 
 ## Merovan
 
-Bei Elians Besuch 61-jähriger, hochgebildeter ehemaliger Lehrer einer karthanischen Stadt. Er floh nicht wegen schlechter Behandlung, sondern um selbst über seine Zeit zu bestimmen, und unterrichtete weiterhin Kinder der Herrenlosen. Elian lässt ihn von Soldaten nach Kareth holen. Merovan entscheidet sich für die Mitarbeit im siebenköpfigen Rat; rechtlich gehört er nun Elian. Dieser sichert ihm die Möglichkeit der Rückkehr zu. Seine Erfahrungen mit Freiheit und fehlender Altersversorgung prägen die Beratungen.
+Bei Elians Besuch 61-jähriger, hochgebildeter ehemaliger Lehrer einer karthanischen Stadt. Er floh nicht wegen schlechter Behandlung, sondern um selbst über seine Zeit zu bestimmen, und unterrichtete weiterhin Kinder der Herrenlosen. Elian lässt ihn von Soldaten nach Kareth holen. Merovan entscheidet sich für die Mitarbeit im siebenköpfigen Rat; rechtlich gehört er nun Elian. Dieser sichert ihm die Möglichkeit der Rückkehr zu. Seine Erfahrungen mit Freiheit und fehlender Altersversorgung prägen die Beratungen. Mit Thelva untersucht er sechs südliche Siedlungen der Herrenlosen und kehrt nach ungefähr drei Wochen nach Kareth zurück.
 
 Erstnennung: Kapitel 16 · Nicht angegeben
 
-Band 2 – wichtige Kapitel: 16, 21, 30, 33, 35, 38
+Band 2 – wichtige Kapitel: 16, 21, 30, 33, 35, 38, 40
 
 Band 1
 
@@ -258,7 +258,7 @@ Band 1
 
 Ehemalige Mitgefangene Lioras, die in Karthan in einer Bäckerei arbeitet. Sie liebt ihre Arbeit, ist mit ihrem Leben zufrieden und lehnt Lioras Angebot ab, ihr die Freiheit zurückzugeben. Ihre Entscheidung zeigt Liora, dass Hilfe nicht für alle dasselbe bedeutet.
 
-Erstnennung: Kapitel 21 · Nicht angegeben
+Erstnennung: Kapitel 21 · Avenor
 
 Band 2 – wichtige Kapitel: 11, 13, 20
 
@@ -278,7 +278,7 @@ Band 1
 
 Wirt.
 
-Erstnennung: Kapitel 31 · Karthan
+Erstnennung: Kapitel 40 · Karthan
 
 Band 1
 
@@ -412,11 +412,11 @@ Band 2
 
 ## Thelva
 
-Elians ehemalige Lehrerin aus Avenor, bei der Einladung 62 Jahre alt. Sie hat rund vierzig Jahre unterrichtet und eine Nachfolgerin ausgebildet. Elian gewinnt sie für den Rat; sie bleibt als Avenorerin rechtlich unabhängig. Sie hinterfragt die erlernte Unterordnung in Karthan und stellt die Bedeutung von Bildung und offenem Widerspruch heraus.
+Elians ehemalige Lehrerin aus Avenor, bei der Einladung 62 Jahre alt. Sie hat rund vierzig Jahre unterrichtet und eine Nachfolgerin ausgebildet. Elian gewinnt sie für den Rat; sie bleibt als Avenorerin rechtlich unabhängig. Sie hinterfragt die erlernte Unterordnung in Karthan und stellt die Bedeutung von Bildung und offenem Widerspruch heraus. Gemeinsam mit Merovan untersucht sie sechs südliche Siedlungen; eine abschließende rechtliche Empfehlung liegt noch nicht vor.
 
 Erstnennung: Kapitel 26 · Avenor
 
-Band 2 – wichtige Kapitel: 26, 32, 35–36, 38
+Band 2 – wichtige Kapitel: 26, 32, 35–36, 38, 40
 
 Band 1
 

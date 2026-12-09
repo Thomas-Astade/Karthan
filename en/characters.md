@@ -2,7 +2,7 @@ Thomas Astade · Character index
 
 # Character index
 
-Characters from Was ein Gott nicht kann and Aurelia – Die Kunst der Veränderung. The index covers the events of both volumes, including developments in the unpublished second novel through chapter 39 (manuscript version v044). First-mention chapters refer to the respective volume; selected key chapters in volume 2 are also listed. Unconfirmed origins remain unspecified.
+Characters from Was ein Gott nicht kann and Aurelia – Die Kunst der Veränderung. The index covers the events of both volumes, including developments in the unpublished second novel through chapter 40 (manuscript version v045). First-mention chapters refer to the respective volume; selected key chapters in volume 2 are also listed. Unconfirmed origins remain unspecified.
 
 <a name="char-count"></a>
 
@@ -58,11 +58,11 @@ Volume 2
 
 ## Borin
 
-An older resident of the settlement of people without masters who helps manage its affairs. Even his great-grandparents were born there. He receives Elian and explains the admission of fugitives and the limits of mutual assistance. Elian later commissions an investigation into the legal status of such communities.
+An older resident of the settlement of people without masters who helps manage its affairs. Even his great-grandparents were born there. He receives Elian and explains the admission of fugitives and the limits of mutual assistance. Elian later commissions an investigation into the legal status of such communities. During Merovan and Thelva’s visit, Borin advocates legally secure settlement and wants shared paths to remain accessible even where land is privately owned.
 
 First mention: chapter 16 · Not specified
 
-Volume 2 – key chapters: 16, 38
+Volume 2 – key chapters: 16, 38, 40
 
 Volume 1
 
@@ -124,11 +124,11 @@ Volume 2
 
 ## Fenna
 
-A young seamstress among the people without masters, married with two small children. She values the freedom to choose her work and would not want to live in a Karthanian town if that meant belonging to a master.
+A young seamstress among the people without masters, married with two small children. She values the freedom to choose her work and would not want to live in a Karthanian town if that meant belonging to a master. Speaking to Merovan and Thelva, she defends her own earnings and joint property for spouses.
 
 First mention: chapter 16 · Not specified
 
-Volume 2 – key chapters: 16, 38
+Volume 2 – key chapters: 16, 38, 40
 
 Volume 1
 
@@ -152,11 +152,11 @@ Volume 2
 
 ## Jorek
 
-An elderly carpenter who left his master five years before Elian’s visit. His declining ability to work leaves him in hardship. He regrets fleeing and fears death as punishment if he returns. His fate prompts Elian to consider reliable social provision.
+An elderly carpenter who left his master five years before Elian’s visit. His declining ability to work leaves him in hardship. He regrets fleeing and fears death as punishment if he returns. His fate prompts Elian to consider reliable social provision. During a later visit he makes clear that he lacks not only legal security but also predictable daily provision.
 
 First mention: chapter 16 · Not specified
 
-Volume 2 – key chapters: 16, 23–24, 38
+Volume 2 – key chapters: 16, 23–24, 38, 40
 
 Volume 1
 
@@ -208,11 +208,11 @@ Volume 2
 
 ## Merovan
 
-A highly educated former teacher in a Karthanian town, aged 61 when Elian visits. He fled not because of mistreatment but to control his own time, and continued teaching children in the settlement of people without masters. Elian has soldiers bring him to Kareth. Merovan chooses to join the seven-member council; legally he now belongs to Elian, who promises that he may return. His experience of freedom and lack of old-age provision informs the deliberations.
+A highly educated former teacher in a Karthanian town, aged 61 when Elian visits. He fled not because of mistreatment but to control his own time, and continued teaching children in the settlement of people without masters. Elian has soldiers bring him to Kareth. Merovan chooses to join the seven-member council; legally he now belongs to Elian, who promises that he may return. His experience of freedom and lack of old-age provision informs the deliberations. Together with Thelva he investigates six southern settlements of people without masters and returns to Kareth after approximately three weeks.
 
 First mention: chapter 16 · Not specified
 
-Volume 2 – key chapters: 16, 21, 30, 33, 35, 38
+Volume 2 – key chapters: 16, 21, 30, 33, 35, 38, 40
 
 Volume 1
 
@@ -258,7 +258,7 @@ Volume 1
 
 Liora’s former fellow captive who works in a Karthanian bakery. She loves her work, is content with her life and declines Liora’s offer to restore her freedom. Her decision teaches Liora that help means different things to different people.
 
-First mention: chapter 21 · Not specified
+First mention: chapter 21 · Avenor
 
 Volume 2 – key chapters: 11, 13, 20
 
@@ -278,7 +278,7 @@ Volume 1
 
 Innkeeper.
 
-First mention: chapter 31 · Karthan
+First mention: chapter 40 · Karthan
 
 Volume 1
 
@@ -412,11 +412,11 @@ Volume 2
 
 ## Thelva
 
-Elian’s former teacher from Avenor, aged 62 when invited. She has taught for around forty years and trained a successor. She joins the council while remaining legally independent as an Avenorian. She questions learned subordination in Karthan and stresses education and open disagreement.
+Elian’s former teacher from Avenor, aged 62 when invited. She has taught for around forty years and trained a successor. She joins the council while remaining legally independent as an Avenorian. She questions learned subordination in Karthan and stresses education and open disagreement. Together with Merovan she investigates six southern settlements; no final legal recommendation has yet been made.
 
 First mention: chapter 26 · Avenor
 
-Volume 2 – key chapters: 26, 32, 35–36, 38
+Volume 2 – key chapters: 26, 32, 35–36, 38, 40
 
 Volume 1
 
