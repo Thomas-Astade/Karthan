@@ -8,13 +8,14 @@ import re
 import shutil
 import sys
 import tempfile
+from xml.etree import ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, unquote
 from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.2.0-preview'
+VERSION = '0.3.0-preview'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -80,6 +81,27 @@ def shell(lang, dest, title):
     return s
 
 
+def normalize_navigation(s):
+    lang = s.html.get('lang', 'de')
+    label = 'Über die Romane' if lang == 'de' else 'About the novels'
+    for a in s.select('a[href]'):
+        if posixpath.basename(urlsplit(a['href']).path) == 'sample.html':
+            a.string = label + (' ↗' if '↗' in a.get_text() else '')
+    for tag in s.select('summary'):
+        if tag.get_text(strip=True) in ('Klappentext & Leseprobe', 'Blurb & sample chapter'):
+            tag.string = 'Klappentext' if lang == 'de' else 'Blurb'
+
+
+def sitemap(out, pages):
+    ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
+    root = ET.Element('urlset', xmlns=ns)
+    for dest in sorted(pages):
+        if dest.endswith(('/legal.html', '/privacy.html')):
+            continue
+        ET.SubElement(ET.SubElement(root, 'url'), 'loc').text = BASE + dest
+    ET.ElementTree(root).write(out/'sitemap.xml', encoding='utf-8', xml_declaration=True)
+
+
 def rewrite(s):
     for a in s.select('a[href]'):
         u = urlsplit(a['href'])
@@ -135,7 +157,7 @@ def build(out):
         for p in (ROOT/'templates'/lang/'static').glob('*.html'):pages[f'{lang}/{p.name}']=soup(p.read_text(encoding='utf-8'))
     pages['index.html']=template('index.html')
     for dest,s in pages.items():
-        rewrite(s);preview(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
+        normalize_navigation(s);rewrite(s);preview(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
     for category in ('css','js'):
         for p in (ROOT/'assets'/category).iterdir():shutil.copyfile(p,out/p.name)
     shutil.copytree(ROOT/'assets/images',out/'images')
@@ -155,6 +177,7 @@ def build(out):
             count+=1
             if not (out/target).is_file():failures.append((dest,u.path))
     if failures:raise ValueError('Broken local links: '+str(failures[:20]))
+    sitemap(out, pages)
     (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n',encoding='utf-8')
     (out/'build-info.json').write_text(json.dumps({'schema_version':1,'generator_version':VERSION,'mode':'preview','publishable':False,'pages':len(pages),'local_links_checked':count,'events':len(events)},indent=2)+'\n')
     print(f'PREVIEW: {len(pages)} HTML pages, {count} local links, {len(events)} events. NOT publishable.')
