@@ -1,0 +1,151 @@
+#!/usr/bin/env python3
+"""Browser checks against a generated preview. --inline tests UI without HTTP navigation."""
+import argparse
+import functools
+import http.server
+import json
+import os
+from pathlib import Path
+import threading
+from urllib.parse import urlsplit
+
+from bs4 import BeautifulSoup
+from playwright.sync_api import sync_playwright, expect
+
+ROOT = Path(__file__).resolve().parents[1]
+DIST = ROOT / 'dist'
+
+
+def inline_document(path):
+    """Use exactly the generated document and local JS/CSS, without external requests."""
+    doc = BeautifulSoup(path.read_text(encoding='utf-8'), 'html.parser')
+    for tag in doc.select('script[src]'):
+        src = (path.parent / tag['src']).resolve()
+        assert src.is_relative_to(DIST)
+        del tag['src']
+        tag.string = src.read_text(encoding='utf-8')
+        if tag.has_attr('defer'):
+            del tag['defer']; doc.body.append(tag.extract())
+    for tag in doc.select('link[rel=stylesheet]'):
+        src = (path.parent / tag['href']).resolve()
+        assert src.is_relative_to(DIST)
+        style = doc.new_tag('style'); style.string = src.read_text(encoding='utf-8')
+        tag.replace_with(style)
+    return str(doc)
+
+
+def calendar_checks(page, lang, events):
+    de = lang == 'de'
+    rows = page.locator('#eventlist .chronicle-row')
+    expect(rows).to_have_count(len(events))
+    expect(page.locator('#days .day')).to_have_count(30)
+    expect(page.locator('#days .rest')).to_have_count(3)
+    page.locator('#year').fill('348'); page.locator('#year').press('Tab')
+    page.locator('#thanksbtn').click()
+    expect(page.locator('#days > div')).to_have_count(6)
+    page.locator('#next').click()
+    expect(page.locator('#year')).to_have_value('349')
+    expect(page.locator('#monthtitle')).to_have_text(('Taumond' if de else 'Thaw Moon')+' 349')
+    page.locator('#prev').click(); expect(page.locator('#days > div')).to_have_count(6)
+    page.locator('#year').fill('349');page.locator('#year').press('Tab')
+    expect(page.locator('#days > div')).to_have_count(5)
+    # Date arithmetic, including leap day and year rollover.
+    def set_date(group, year, month, day):
+        page.locator(f'#{group} input').nth(1).fill(str(year))
+        page.locator(f'#{group} select').select_option(str(month))
+        page.locator(f'#{group} input').nth(0).fill(str(day))
+    set_date('a',348,12,6);set_date('b',349,0,1)
+    page.locator('#diff').click()
+    expect(page.locator('#diffout')).to_have_text('1 Tage Abstand' if de else '1 days apart')
+    set_date('c',348,12,6);page.locator('#offset').fill('1');page.locator('#add').click()
+    expect(page.locator('#addout')).to_have_text('1. Taumond 349' if de else '1 Thaw Moon 349')
+    page.locator('#offset').fill('-1');page.locator('#add').click()
+    expect(page.locator('#addout')).to_have_text('5. Tage des Dankes 348' if de else '5. Days of Thanks 348')
+    page.locator('#offset').fill('');page.locator('#add').click()
+    expect(page.locator('#addout')).to_have_text('Bitte gültige Werte eingeben.' if de else 'Please enter valid values.')
+    set_date('a',1,0,1);set_date('b',1,0,1);page.locator('#diff').click()
+    expect(page.locator('#diffout')).to_have_text('0 Tage Abstand' if de else '0 days apart')
+    # Filters must agree with the source JSON, not hardcoded event counts.
+    page.locator('#bookfilter').select_option('2')
+    expect(rows).to_have_count(sum(e['book']==2 for e in events))
+    page.locator('#personfilter').select_option('Elian')
+    expect(rows).to_have_count(sum(e['book']==2 and 'Elian' in e['people'] for e in events))
+    page.locator('#resetfilters').click();expect(rows).to_have_count(len(events))
+    page.locator('#draftdates').uncheck()
+    expect(rows).to_have_count(sum(e['status'] not in ('draft','approx') for e in events))
+    page.locator('#resetfilters').click()
+    page.locator('#statusfilter').select_option('open')
+    expect(rows).to_have_count(sum(e['status']=='open' for e in events))
+    page.locator('#resetfilters').click()
+    page.locator('#eventsearch').fill('xyzzy_no_matching_event');expect(rows).to_have_count(0)
+    page.locator('#resetfilters').click();expect(rows).to_have_count(len(events))
+    # Clicking a dated event moves the calendar; a marked day filters the chronicle.
+    event=next(e for e in events if e['date'] and e['status']=='fixed')
+    page.locator('#eventlist .chronicle-row button').first.click()
+    y,m,d=event['date']
+    expect(page.locator('#year')).to_have_value(str(y))
+    cell=page.locator('#days > div').nth((0 if m==12 else 10)+d-1)
+    expect(cell).to_have_class(__import__('re').compile('eventday'))
+    cell.focus();cell.press('Enter')
+    expect(rows).to_have_count(sum(e['date']==event['date'] for e in events))
+    page.locator('#cleardate').click();expect(rows).to_have_count(len(events))
+
+
+def character_checks(page):
+    cards=page.locator('.character-card');shown=page.locator('.character-card:not([hidden])')
+    total=cards.count();assert total>0
+    expect(shown).to_have_count(total)
+    expect(page.locator('.character-filters')).to_be_visible()
+    page.locator('#char-search').fill('ELIAN')
+    expect(shown).to_have_count(1);expect(shown.locator('h2')).to_have_text('Elian')
+    page.locator('#char-search').fill('xyzzy_no_character');expect(shown).to_have_count(0)
+    expect(page.locator('#char-empty')).to_be_visible()
+    page.locator('#char-search').fill('');expect(shown).to_have_count(total)
+    page.locator('#char-volume').select_option('2');expect(shown).to_have_count(cards.locator('xpath=self::*[contains(concat(" ",@data-volume," ")," 2 ")]').count())
+    page.locator('#char-volume').select_option('')
+    page.locator('#char-country').select_option('Karthan');expect(shown).to_have_count(page.locator('.character-card[data-country=Karthan]').count())
+    page.locator('#char-search').fill('ELIAN');expect(shown).to_have_count(0)
+    page.locator('#char-search').fill('');page.locator('#char-country').select_option('');expect(shown).to_have_count(total)
+
+
+def run(inline=False):
+    events=json.loads((DIST/'data/chronicle.json').read_text(encoding='utf-8'))
+    handler=functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(DIST))
+    server=http.server.ThreadingHTTPServer(('127.0.0.1',0),handler) if not inline else None
+    if server:
+        threading.Thread(target=server.serve_forever,daemon=True).start()
+        base=f'http://127.0.0.1:{server.server_port}/'
+    try:
+        with sync_playwright() as p:
+            launch={'headless':True}
+            if os.environ.get('CHROMIUM_PATH'):launch['executable_path']=os.environ['CHROMIUM_PATH']
+            browser=p.chromium.launch(**launch)
+            context=browser.new_context(viewport={'width':1280,'height':900})
+            errors=[];page=context.new_page();page.on('pageerror',lambda error: errors.append(str(error)))
+            # External links are not needed for this test.
+            if not inline:
+                page.route('**/*',lambda route: route.continue_() if urlsplit(route.request.url).netloc==urlsplit(base).netloc else route.abort())
+            def load(rel):
+                nonlocal page
+                if inline:page.close(); page = context.new_page(); page.on('pageerror',lambda error: errors.append(str(error))); page.set_content(inline_document(DIST/rel))
+                else:
+                    response=page.goto(base+rel);assert response and response.ok
+            for lang in ('de','en'):
+                load(f'{lang}/kalender.html');calendar_checks(page,lang,events)
+                print(f'{lang}: calendar, arithmetic, events and filters OK')
+                load(f'{lang}/characters.html');character_checks(page)
+                print(f'{lang}: character search and filters OK')
+            if not inline:
+                load('de/kalender.html');page.locator('header a.language[hreflang=en]').click();page.wait_for_url(base+'en/kalender.html')
+                expect(page.locator('html')).to_have_attribute('lang','en')
+                page.goto(base);page.wait_for_url(base+'en/');expect(page.locator('html')).to_have_attribute('lang','en')
+                page.locator('header a.language[hreflang=de]').click();page.wait_for_url(base+'de/**')
+                page.goto(base);page.wait_for_url(base+'de/');expect(page.locator('html')).to_have_attribute('lang','de')
+                print('Language navigation and persistence OK')
+            assert not errors, errors
+            browser.close()
+    finally:
+        if server:server.shutdown();server.server_close()
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__);parser.add_argument('--inline',action='store_true');run(parser.parse_args().inline)
