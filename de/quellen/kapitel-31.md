@@ -28,7 +28,7 @@ Erasmus von Rotterdam behandelt 1516 in seiner Schrift über die Erziehung eines
 
 Leomar ist Degenfechtlehrer, nicht aufgrund seines Berufs bereits ein erfahrener Staatsmann. Seine Einladung beruht auf persönlichem Vertrauen und seiner eigenständigen Urteilsfähigkeit. Das Kapitel schildert noch nicht die tatsächliche Mitarbeit im Rat. Weder aus den historischen Fechtlehren noch aus den Fürstenschriften folgt, dass deren Verfasser die konkreten Vorbilder Leomars waren.
 
-Siehe auch [Kapitel 7 – Ausbildung und zivile Post](kapitel-07.md), [Kapitel 21 – Die Grenzen eines Tages](kapitel-21.md) und [Kapitel 26 – Zwei Einladungen](kapitel-26.md).
+Siehe auch [Kapitel 7 – Der Preis der Freiheit](kapitel-07.md), [Kapitel 21 – Die Grenzen eines Tages](kapitel-21.md) und [Kapitel 26 – Zwei Einladungen](kapitel-26.md).
 
 ## Quellen
 

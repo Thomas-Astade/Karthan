@@ -1,6 +1,6 @@
 Aurelia · Historische Quellen
 
-# Kapitel 8 – Magie, Wahrheitsfindung und Ausbildung
+# Kapitel 8 – Die Weitergabe des Wissens
 
 [← Historische Quellen](index.md)
 
@@ -34,7 +34,7 @@ Internet Medieval Sourcebook, Fordham University: Ordeal Formulas. Historische R
 
 [Chronik der Romanwelt ansehen](../kalender.md)
 
-[Historische Quellen](index.md)[Kapitel 7 – Ausbildung und zivile Post](kapitel-07.md)[Kapitel 9 – Die ersten Schüler](kapitel-09.md)
+[Historische Quellen](index.md)[Kapitel 7 – Der Preis der Freiheit](kapitel-07.md)[Kapitel 9 – Die ersten Schüler](kapitel-09.md)
 
 Lexikon: [Zauberei und Vigor – Liber Magicæ](../welt/magie.md)
 

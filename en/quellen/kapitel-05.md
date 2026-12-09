@@ -16,7 +16,7 @@ Liora departs with Tavira and Ylva, visits Mira at an inn and writes her first l
 
 No specific historical inspiration for this chapter has yet been documented in the available source list. The plot is therefore not attributed to a particular historical event or person.
 
-[Historical Sources](index.md)[Chapter 4 – New tasks](kapitel-04.md)[Chapter 6 – The proposed irrigation canal](kapitel-06.md)
+[Historical Sources](index.md)[Chapter 4 – New tasks](kapitel-04.md)[Chapter 6 – The green pebble](kapitel-06.md)
 
 ---
 

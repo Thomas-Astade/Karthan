@@ -40,7 +40,7 @@ National Army Museum: British Civil Wars.
 
 [Kapitel 6 – Bewässerung und Wasserwirtschaft](kapitel-06.md)
 
-[Historische Quellen](index.md)[Kapitel 8 – Magie, Wahrheitsfindung und Ausbildung](kapitel-08.md)[Kapitel 10 – Das Erbe Valdrans](kapitel-10.md)
+[Historische Quellen](index.md)[Kapitel 8 – Die Weitergabe des Wissens](kapitel-08.md)[Kapitel 10 – Das Erbe Valdrans](kapitel-10.md)
 
 Lexikon: [Das Militär Karthans](../welt/militaer.md)
 

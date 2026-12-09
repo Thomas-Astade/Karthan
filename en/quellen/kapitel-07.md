@@ -1,6 +1,6 @@
 Aurelia · Historical Sources
 
-# Chapter 7 – Training and the civilian post
+# Chapter 7 – The price of freedom
 
 [← Historical Sources](index.md)
 
@@ -48,7 +48,7 @@ The Postal Museum: Our history; Mileage Marks.
 
 [View the chronicle of the fictional world](../kalender.md)
 
-[Historical Sources](index.md)[Chapter 6 – The proposed irrigation canal](kapitel-06.md)[Chapter 8 – Magic, truth and training](kapitel-08.md)
+[Historical Sources](index.md)[Chapter 6 – The green pebble](kapitel-06.md)[Chapter 8 – Passing on knowledge](kapitel-08.md)
 
 ---
 

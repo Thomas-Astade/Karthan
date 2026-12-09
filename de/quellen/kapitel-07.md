@@ -1,6 +1,6 @@
 Aurelia · Historische Quellen
 
-# Kapitel 7 – Ausbildung und zivile Post
+# Kapitel 7 – Der Preis der Freiheit
 
 [← Historische Quellen](index.md)
 
@@ -48,7 +48,7 @@ The Postal Museum: Our history; Mileage Marks.
 
 [Chronik der Romanwelt ansehen](../kalender.md)
 
-[Historische Quellen](index.md)[Kapitel 6 – Der geplante Bewässerungskanal](kapitel-06.md)[Kapitel 8 – Magie, Wahrheitsfindung und Ausbildung](kapitel-08.md)
+[Historische Quellen](index.md)[Kapitel 6 – Der grüne Kieselstein](kapitel-06.md)[Kapitel 8 – Die Weitergabe des Wissens](kapitel-08.md)
 
 ---
 

@@ -50,6 +50,8 @@ Encyclopaedia: [Entertainers and culture in Karthan](../welt/schausteller.md)
 
 Encyclopaedia: [Magic and Vigor – Liber Magicæ](../welt/magie.md)
 
+[Chapter 40 – The return](kapitel-40.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/quellen/kapitel-39.html).

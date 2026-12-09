@@ -50,6 +50,8 @@ Lexikon: [Schausteller und Kultur in Karthan](../welt/schausteller.md)
 
 Lexikon: [Zauberei und Vigor – Liber Magicæ](../welt/magie.md)
 
+[Kapitel 40 – Die Rückkehr](kapitel-40.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/quellen/kapitel-39.html).

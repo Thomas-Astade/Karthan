@@ -16,7 +16,7 @@ Liora reist mit Tavira und Ylva ab, besucht Mira in einem Gasthaus und schreibt 
 
 Für dieses Kapitel ist bislang kein konkretes historisches Vorbild im vorliegenden Quellenverzeichnis dokumentiert. Die Handlung wird deshalb nicht einem bestimmten historischen Ereignis oder einer historischen Person zugeordnet.
 
-[Historische Quellen](index.md)[Kapitel 4 – Neue Aufgaben](kapitel-04.md)[Kapitel 6 – Der geplante Bewässerungskanal](kapitel-06.md)
+[Historische Quellen](index.md)[Kapitel 4 – Neue Aufgaben](kapitel-04.md)[Kapitel 6 – Der grüne Kieselstein](kapitel-06.md)
 
 ---
 

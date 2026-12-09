@@ -1,6 +1,6 @@
 Aurelia · Historical Sources
 
-# Chapter 6 – The proposed irrigation canal
+# Chapter 6 – The green pebble
 
 [← Historical Sources](index.md)
 
@@ -36,7 +36,7 @@ UNESCO: Irrigators’ tribunals of the Spanish Mediterranean coast. Intangible c
 
 [View the chronicle of the fictional world](../kalender.md)
 
-[Historical Sources](index.md)[Chapter 5 – A promise made](kapitel-05.md)[Chapter 7 – Training and the civilian post](kapitel-07.md)
+[Historical Sources](index.md)[Chapter 5 – A promise made](kapitel-05.md)[Chapter 7 – The price of freedom](kapitel-07.md)
 
 Encyclopaedia: [Thomas, Aurelia and the nature of the fictional world](../welt/wirklichkeit.md)
 

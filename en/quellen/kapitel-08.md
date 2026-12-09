@@ -1,6 +1,6 @@
 Aurelia · Historical Sources
 
-# Chapter 8 – Magic, truth and training
+# Chapter 8 – Passing on knowledge
 
 [← Historical Sources](index.md)
 
@@ -34,7 +34,7 @@ Internet Medieval Sourcebook, Fordham University: Ordeal Formulas. Historical ri
 
 [View the chronicle of the fictional world](../kalender.md)
 
-[Historical Sources](index.md)[Chapter 7 – Training and the civilian post](kapitel-07.md)[Chapter 9 – The first pupils](kapitel-09.md)
+[Historical Sources](index.md)[Chapter 7 – The price of freedom](kapitel-07.md)[Chapter 9 – The first pupils](kapitel-09.md)
 
 Encyclopaedia: [Magic and Vigor – Liber Magicæ](../welt/magie.md)
 

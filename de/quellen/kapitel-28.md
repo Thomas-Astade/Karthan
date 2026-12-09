@@ -28,7 +28,7 @@ Die UNESCO beschreibt Capoeira als afrobrasilianische Tradition, in der Kampf, T
 
 Im Roman lernen Liora und die Gardistinnen voneinander. Ihre bisherigen Ausbildungen haben unterschiedliche Ziele, bieten aber Anknüpfungspunkte für gemeinsame Übungen. Veyras Eigeninitiative und Taviras rasche Fortschritte sind erzählerische Beobachtungen, keine wissenschaftlichen Aussagen über den allgemeinen Transfer motorischer Fähigkeiten. Auch die rechtliche Stellung der Gardistinnen in Karthan darf nicht mit derjenigen historischer Künstler oder heutiger Sportler gleichgesetzt werden. Die konkrete Ausgestaltung der neuen Kunst bleibt eine Erfindung des Romans.
 
-Siehe auch [Kapitel 7 – Ausbildung und zivile Post](kapitel-07.md) und [Kapitel 9 – Die ersten Schüler](kapitel-09.md).
+Siehe auch [Kapitel 7 – Der Preis der Freiheit](kapitel-07.md) und [Kapitel 9 – Die ersten Schüler](kapitel-09.md).
 
 ## Quellen
 

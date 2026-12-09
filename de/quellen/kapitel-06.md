@@ -1,6 +1,6 @@
 Aurelia · Historische Quellen
 
-# Kapitel 6 – Der geplante Bewässerungskanal
+# Kapitel 6 – Der grüne Kieselstein
 
 [← Historische Quellen](index.md)
 
@@ -36,7 +36,7 @@ UNESCO: Irrigators’ tribunals of the Spanish Mediterranean coast. Immaterielle
 
 [Chronik der Romanwelt ansehen](../kalender.md)
 
-[Historische Quellen](index.md)[Kapitel 5 – Ein gegebenes Versprechen](kapitel-05.md)[Kapitel 7 – Ausbildung und zivile Post](kapitel-07.md)
+[Historische Quellen](index.md)[Kapitel 5 – Ein gegebenes Versprechen](kapitel-05.md)[Kapitel 7 – Der Preis der Freiheit](kapitel-07.md)
 
 Lexikon: [Thomas, Aurelia und die Beschaffenheit der Romanwelt](../welt/wirklichkeit.md)
 

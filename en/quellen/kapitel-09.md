@@ -40,7 +40,7 @@ National Army Museum: British Civil Wars.
 
 [Chapter 6 – Irrigation and water management](kapitel-06.md)
 
-[Historical Sources](index.md)[Chapter 8 – Magic, truth and training](kapitel-08.md)[Chapter 10 – Valdran’s legacy](kapitel-10.md)
+[Historical Sources](index.md)[Chapter 8 – Passing on knowledge](kapitel-08.md)[Chapter 10 – Valdran’s legacy](kapitel-10.md)
 
 Encyclopaedia: [Karthan’s military](../welt/militaer.md)
 
