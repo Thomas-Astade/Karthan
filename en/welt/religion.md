@@ -23,7 +23,7 @@ Basis: established world-building decisions of 29 November, 1 and 7 December 202
 
 ## Divine kingship
 
-The reigning king is regarded as God. There are no other gods in Karthan’s religion. When the king dies, divinity passes to the Thronar who succeeds him. Valdran himself sincerely believed in his divinity. The ownership system is regarded as divinely ordained; obedience and the responsibility to maintain the people one owns have both religious and moral foundations. Elian’s particular knowledge of Thomas as the creator of the fictional world must be distinguished from his subjects’ religious convictions. See [Karthan’s state and system of rule](staat.md).
+The reigning king is regarded as God. There are no other gods in Karthan’s religion. When the king dies, divinity passes to the Thronar who succeeds him. Valdran himself sincerely believed in his divinity. In Karthanian belief, the divine king is nevertheless mortal, neither omniscient nor morally infallible. Prayer serves self-reflection and expresses the wish for wisdom for the king. In ordinary daily life he is referred to as king; the designation as God belongs chiefly to religious contexts. The ownership system is regarded as divinely ordained; obedience and the responsibility to maintain the people one owns have both religious and moral foundations. Elian’s particular knowledge of Thomas as the creator of the fictional world must be distinguished from his subjects’ religious convictions. See [Karthan’s state and system of rule](staat.md).
 
 <a name="priester"></a>
 
@@ -37,7 +37,7 @@ Alongside the economic organisation, the military and the entertainers, the prie
 
 ## Size of the priesthood
 
-The approximate figure approved on 2 December 2026 is 12,000 members of the priesthood, or about 0.27% of the population. Their distribution among communities and hierarchical levels is not established here. See [the sizes of Karthan’s organisations](staat.md#strukturen).
+The approximate figure approved on 2 December 2026 is 12,000 male members of the priesthood, or about 0.27% of the population. Their distribution among communities and hierarchical levels is not established here. See [the sizes of Karthan’s organisations](staat.md#strukturen).
 
 <a name="moral"></a>
 
@@ -67,7 +67,7 @@ The order issued in Chapter 38 requires confidential conversations with the wome
 
 ## Details not yet established
 
-A complete account of religious rituals, prayers, priestly training, titles, sacred buildings and the precise internal organisation of the priesthood is not available here. Such details are not inferred from historical religions or added without an established decision.
+A complete account of religious rituals, forms of prayer, priestly training, titles, sacred buildings and the precise internal organisation of the priesthood is not available here. Such details are not inferred from historical religions or added without an established decision.
 
 ## Further documentation
 

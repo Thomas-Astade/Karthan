@@ -23,7 +23,7 @@ Grundlage: verbindliche Weltfestlegungen vom 29. November, 1. und 7. Dezember 20
 
 ## Das Gottkönigtum
 
-Der jeweils regierende König gilt als Gott. Es gibt keine weiteren Götter in der karthanischen Religion. Die Göttlichkeit geht beim Tod des Königs auf den Thronar über, der ihm nachfolgt. Valdran war selbst von seiner Göttlichkeit überzeugt. Die Eigentumsordnung gilt als göttlich gewollt; Gehorsam und die Verantwortung für die Versorgung der eigenen Menschen sind religiös und moralisch begründet. Elians besondere Kenntnis von Thomas als Schöpfer der Romanwelt ist von den religiösen Überzeugungen seiner Untertanen zu unterscheiden. Siehe [Staats- und Herrschaftssystem](staat.md).
+Der jeweils regierende König gilt als Gott. Es gibt keine weiteren Götter in der karthanischen Religion. Die Göttlichkeit geht beim Tod des Königs auf den Thronar über, der ihm nachfolgt. Valdran war selbst von seiner Göttlichkeit überzeugt. Der Gottkönig ist nach karthanischem Glauben dennoch sterblich, weder allwissend noch moralisch unfehlbar. Gebete dienen der Selbstbesinnung und dem Wunsch nach Weisheit für den König. Im gewöhnlichen Alltag wird er als König bezeichnet; die Bezeichnung als Gott gehört vor allem in religiöse Zusammenhänge. Die Eigentumsordnung gilt als göttlich gewollt; Gehorsam und die Verantwortung für die Versorgung der eigenen Menschen sind religiös und moralisch begründet. Elians besondere Kenntnis von Thomas als Schöpfer der Romanwelt ist von den religiösen Überzeugungen seiner Untertanen zu unterscheiden. Siehe [Staats- und Herrschaftssystem](staat.md).
 
 <a name="priester"></a>
 
@@ -37,7 +37,7 @@ Die Priesterschaft ist neben der Wirtschaftsorganisation, dem Militär und den S
 
 ## Größe der Priesterschaft
 
-Die am 2. Dezember 2026 bestätigte Größenordnung beträgt rund 12.000 Angehörige der Priesterschaft, etwa 0,27 % der Gesamtbevölkerung. Ihre Verteilung auf einzelne Gemeinden und Hierarchieebenen ist hier nicht festgelegt. Siehe [Organisationsgrößen Karthans](staat.md#strukturen).
+Die am 2. Dezember 2026 bestätigte Größenordnung beträgt rund 12.000 männliche Angehörige der Priesterschaft, etwa 0,27 % der Gesamtbevölkerung. Ihre Verteilung auf einzelne Gemeinden und Hierarchieebenen ist hier nicht festgelegt. Siehe [Organisationsgrößen Karthans](staat.md#strukturen).
 
 <a name="moral"></a>
 
@@ -67,7 +67,7 @@ Die in Kapitel 38 erlassene Anordnung verlangt vertrauliche Gespräche mit den F
 
 ## Noch nicht festgelegte Einzelheiten
 
-Eine vollständige Beschreibung der religiösen Rituale, Gebete, Priesterausbildung, Amtsbezeichnungen, Sakralbauten und der genauen inneren Gliederung der Priesterschaft liegt hier nicht vor. Solche Einzelheiten werden nicht aus historischen Religionen abgeleitet oder ohne Festlegung ergänzt.
+Eine vollständige Beschreibung der religiösen Rituale, Gebetsformen, Priesterausbildung, Amtsbezeichnungen, Sakralbauten und der genauen inneren Gliederung der Priesterschaft liegt hier nicht vor. Solche Einzelheiten werden nicht aus historischen Religionen abgeleitet oder ohne Festlegung ergänzt.
 
 ## Weiterführende Dokumentation
 

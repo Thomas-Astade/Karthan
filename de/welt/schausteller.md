@@ -29,7 +29,7 @@ Vor wenigen Jahrzehnten gliederte ein Vorgängerkönig die zuvor örtlich organi
 
 ## Größe der Schaustellerorganisation
 
-Die am 2. Dezember 2026 bestätigte Größenordnung beträgt rund 6.000 Angehörige der Unterhaltungsorganisation, etwa 0,13 % der Gesamtbevölkerung. Wie viele davon selbst auftreten oder andere Aufgaben wahrnehmen, ist hier nicht festgelegt. Siehe [Organisationsgrößen Karthans](staat.md#strukturen).
+Die am 2. Dezember 2026 bestätigte Größenordnung beträgt rund 6.000 Angehörige der Unterhaltungsorganisation, etwa 0,13 % der Gesamtbevölkerung. Eine beispielhafte Aufteilung aus dem Größenmodell sieht 200 mobile Gruppen mit jeweils 25 Angehörigen sowie 1.000 Menschen in stationären Einrichtungen, Ausbildung und Verwaltung vor. Diese Aufteilung ist ein Rechenbeispiel, keine verbindliche Bestandsaufnahme. Die genaue Zahl der auftretenden Künstler ist offen. Siehe [Organisationsgrößen Karthans](staat.md#strukturen).
 
 <a name="feste"></a>
 
@@ -47,13 +47,13 @@ Liora und Elian kennen aus ihrer Jugend das Leben bei den reisenden Schausteller
 
 ## Die Klingenschwestern
 
-Liora entwickelt mit den Kämpferinnen der königlichen Garde neue Darbietungen, bei denen Akrobatik und die erlernte Kampfkunst zusammenwirken (Kapitel 28–29). Die Gruppe gibt sich den Namen Klingenschwestern (Kapitel 37). Veyra interessiert sich besonders für Jonglage; andere entwickeln gemeinsame Darbietungen mit ihren Dolchen. Kapitel 39 zeigt die Arbeit an einer gemeinsamen Jonglage. Die künstlerische Tätigkeit ist keine ausdrücklich vollzogene Überführung der Garde in die Schaustellerhierarchie.
+Liora entwickelt mit den Kämpferinnen der königlichen Garde neue Darbietungen, bei denen Akrobatik und die erlernte Kampfkunst zusammenwirken (Kapitel 28–29). Die Gruppe gibt sich den Namen Klingenschwestern (Kapitel 37). Veyra interessiert sich besonders für Jonglage; andere entwickeln gemeinsame Darbietungen mit ihren Dolchen. Kapitel 39 zeigt die Arbeit an einer gemeinsamen Jonglage. Die Teilnahme an artistischen Darbietungen ist freiwillig. Eleganz, Kraft, Präzision und Körperbeherrschung prägen das künstlerische Konzept, nicht komische Darbietungen. Ravendir bleibt Leiter; Kampftraining und gelegentlicher Personenschutz bleiben erhalten. Die sechs Zauberschülerinnen zeigen in Kapitel 39 eine interne Gruppenjonglage mit Alakazamsi; eine öffentliche Darbietung unter Zauberwirkung ist noch nicht genehmigt. Die künstlerische Tätigkeit ist keine ausdrücklich vollzogene Überführung der Garde in die Schaustellerhierarchie.
 
 <a name="arena"></a>
 
 ## Eine Bühne für Karthan
 
-In Kapitel 37 planen Liora und Selvar eine öffentliche Veranstaltungsstätte für unterschiedliche Darbietungen. Sie berücksichtigen Zuschauerplätze rund um die Spielfläche, Zugänge für Künstler, Vorbereitungsmöglichkeiten und Befestigungspunkte für artistische Geräte. Selvar übernimmt Planung, Bau und späteren Betrieb im Auftrag des Königs; Liora möchte sich um die Vorstellungen kümmern und auch selbst auftreten. Elian sagt die Finanzierung des Baus zu. Am Ende des Kapitels ist noch kein Stein gesetzt. Dieser königliche Bauauftrag legt nicht die allgemeine Finanzierung der Schaustellerorganisation fest.
+In Kapitel 37 planen Liora und Selvar eine öffentliche Veranstaltungsstätte für unterschiedliche Darbietungen. Sie berücksichtigen Zuschauerplätze rund um die Spielfläche, Zugänge für Künstler, Vorbereitungsmöglichkeiten und Befestigungspunkte für artistische Geräte. Selvar übernimmt Planung, Bau und späteren Betrieb im Auftrag des Königs; Liora möchte sich um die Vorstellungen kümmern und auch selbst auftreten. Elian sagt die Finanzierung des Baus zu. Die tägliche Bauorganisation soll delegiert werden, damit Selvar im Rat mitarbeiten kann. Name, genauer Bauort, Größe, Programm und Betriebsmodell bleiben offen. Am Ende des Kapitels ist noch kein Stein gesetzt. Dieser königliche Bauauftrag legt nicht die allgemeine Finanzierung der Schaustellerorganisation fest.
 
 <a name="austausch"></a>
 
