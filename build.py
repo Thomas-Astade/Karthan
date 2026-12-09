@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the bilingual Karthan website preview from the public repository."""
+"""Build the bilingual Karthan website from the public repository."""
 import argparse
 import json
 import os
@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.6.2-preview'
+VERSION = '0.7.0'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -67,10 +67,10 @@ def append_html(node, html):
         node.append(child)
 
 
-def preview(s):
+def robots_metadata(s):
     for tag in s.head.select('meta[name="robots"]'):
         tag.decompose()
-    m = s.new_tag('meta', attrs={'name':'robots','content':'noindex,nofollow'}); s.head.append(m)
+    m = s.new_tag('meta', attrs={'name':'robots','content':'index, follow, max-image-preview:large'}); s.head.append(m)
 
 
 def shell(lang, dest, title):
@@ -310,7 +310,7 @@ def build(out):
         for p in (ROOT/'templates'/lang/'static').glob('*.html'):pages[f'{lang}/{p.name}']=soup(p.read_text(encoding='utf-8'))
     pages['index.html']=template('index.html')
     for dest,s in pages.items():
-        normalize_navigation(s);rewrite(s);normalize_metadata(s,dest);preview(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
+        normalize_navigation(s);rewrite(s);normalize_metadata(s,dest);robots_metadata(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
     for category in ('css','js'):
         for p in (ROOT/'assets'/category).iterdir():shutil.copyfile(p,out/p.name)
     shutil.copytree(ROOT/'assets/images',out/'images')
@@ -337,20 +337,21 @@ def build(out):
     if failures:raise ValueError('Broken local links: '+str(failures[:20]))
     sitemap(out, pages)
     legacy=validate_legacy_paths(out)
-    (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n',encoding='utf-8')
-    (out/'build-info.json').write_text(json.dumps({'schema_version':1,'generator_version':VERSION,'mode':'preview','publishable':False,'pages':len(pages),'local_links_checked':count,'anchors_checked':anchors,'legacy_paths_checked':legacy,'events':len(events)},indent=2)+'\n')
-    print(f'PREVIEW: {len(pages)} HTML pages, {count} local links, {anchors} fragment links, {len(events)} events. NOT publishable.')
+    (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://astade.de/romane/sitemap.xml\n',encoding='utf-8')
+    (out/'build-info.json').write_text(json.dumps({'schema_version':2,'generator':'Karthan','generator_version':VERSION,'pages':len(pages),'local_links_checked':count,'anchors_checked':anchors,'legacy_paths_checked':legacy,'events':len(events)},indent=2)+'\n')
+    print(f'Generated: {len(pages)} HTML pages, {count} local links, {anchors} fragment links, {len(events)} events.')
 
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--version',action='version',version=VERSION);p.add_argument('--require-production',action='store_true');args=p.parse_args()
-    if args.require_production:
-        print('Production release not available; preview only.',file=sys.stderr);return 2
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--version',action='version',version=VERSION);args=p.parse_args()
     output=ROOT/'dist'
     if output.is_symlink() or (output.exists() and not output.is_dir()):raise ValueError('Unsafe dist')
     if output.exists() and any(output.iterdir()):
         marker=output/'build-info.json'
-        if marker.is_symlink() or json.loads(marker.read_text()) .get('mode') not in ('dummy','preview'):raise ValueError('Refusing to overwrite unknown or production output')
+        if marker.is_symlink() or not marker.is_file():raise ValueError('Refusing to overwrite unrecognised output')
+        info=json.loads(marker.read_text())
+        legacy=(info.get('schema_version')==1 and info.get('mode') in ('dummy','preview','production') and 'generator_version' in info)
+        if not (legacy or (info.get('schema_version')==2 and info.get('generator')=='Karthan')):raise ValueError('Refusing to overwrite unrecognised output')
         if any(f.is_symlink() for f in output.rglob('*')):raise ValueError('Symlink in output')
     with tempfile.TemporaryDirectory(prefix='.build-',dir=ROOT) as temp:
         candidate=Path(temp)/'site';candidate.mkdir();build(candidate)
