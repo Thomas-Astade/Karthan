@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.6.0-preview'
+VERSION = '0.6.1-preview'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -42,9 +42,25 @@ def read_md(path):
 
 
 def content(text):
-    # The origin citation is useful on GitHub but not a self-link on the site.
-    return re.sub(r'(?m)^---\s*\n\s*(?:Quelle der Erstübernahme|Original migration source):[^\n]*\n?', '', text)
-
+    # Keep internal provenance in Markdown, not in the reader-facing HTML.
+    text = re.sub(r'(?m)^---\s*\n\s*(?:Quelle der Erstübernahme|Original migration source):[^\n]*\n?', '', text)
+    date = r'(?:\d{1,2}\.?(?:\s+und\s+\d{1,2}\.?)?\s+(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2})'
+    internal = r'(?:verbindliche[nr]?\s+(?:Weltfestlegungen|Festlegungen(?:\s+zur\s+Wirtschaftsordnung)?)|(?:established|confirmed|approved)\s+(?:world[- ]?building|economic)\s+decisions)'
+    # Remove dated provenance prefixes while preserving the factual sentence.
+    text = re.sub(r'(?im)^Nach den am '+date+r'\s+ausdrücklich bestätigten Weltfestlegungen\s+', '', text)
+    text = re.sub(r'(?im)^Under the world[- ]building decisions expressly approved on '+date+r',\s*', '', text)
+    # Remove standalone internal provenance sentences and parenthetical notes.
+    text = re.sub(r'(?i)\s*\('+internal+r'(?:\s+v\d+(?:,\s*v\d+)*(?:\s+und\s+v\d+)?)?(?:\s+(?:vom|am|of|on)\s+'+date+r')?\.?\)', '', text)
+    text = re.sub(r'(?i)[ \t]+(?:Grundlage|Basis):\s*'+internal+r'\s+(?:vom|of)\s+'+date+r'\.', '', text)
+    # Archive identifiers are not bibliographic citations.
+    text = re.sub(r'(?i)\s*\((?:Romanarchiv|novel archive)\s+v\d+\)', '', text)
+    text = re.sub(r'(?i),\s*(?:Romanarchiv|novel archive)\s+v\d+(?=,|;|\.)', '', text)
+    # Simplify mixed source lines without removing chapter references.
+    text = re.sub(r'(?i)(?:;\s*|(?:,\s*)?(?:sowie die|and)\s+)'+internal+r'(?:\s+v\d+(?:,\s*v\d+)*(?:\s+(?:und|and)\s+v\d+)?)?(?:\s+(?:vom|of)\s+'+date+r')?(?=[.;\n])', '', text)
+    text = re.sub(r'(?im)^((?:Grundlage|Basis):\s*)'+internal+r'\s+(?:vom|of)\s+'+date+r';\s*', r'\1', text)
+    # Capitalize sentences after removing a provenance prefix.
+    text = re.sub(r'(?m)^(karthan|hat Karthan)\b', lambda m: 'Karthan' if m[0]=='karthan' else 'Karthan hat', text)
+    return text
 
 def append_html(node, html):
     for child in list(html.contents):
