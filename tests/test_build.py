@@ -28,8 +28,26 @@ class PreviewTests(unittest.TestCase):
             self.assertEqual(json.loads((out/'chronicle-data.js').read_text().strip()[len('const chronicle='):-1]),events)
             ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
             urls={e.text for e in ET.parse(out/'sitemap.xml').findall('s:url/s:loc',ns)}
-            expected={build.BASE+p.relative_to(out).as_posix() for p in out.rglob('*.html') if p.name not in ('legal.html','privacy.html')}
+            expected={build.public_url(p.relative_to(out).as_posix()) for p in out.rglob('*.html') if p != out/'index.html' and p.name not in ('legal.html','privacy.html')}
             self.assertEqual(urls,expected)
+            legacy=json.loads((ROOT/'tests/legacy-paths.json').read_text())
+            self.assertEqual(manifest['legacy_paths_checked'],len(legacy))
+            for path in legacy:self.assertTrue((out/path).is_file(),path)
+            ns['x']='http://www.w3.org/1999/xhtml'
+            for entry in ET.parse(out/'sitemap.xml').findall('s:url',ns):
+                loc=entry.find('s:loc',ns).text
+                rel=loc[len(build.BASE):]
+                alternates={x.attrib['hreflang']:x.attrib['href'] for x in entry.findall('x:link',ns)}
+                self.assertEqual(alternates,{code:build.BASE+('de' if code=='x-default' else code)+rel[2:] for code in ('de','en','x-default')})
+                self.assertTrue(set(alternates.values())<=urls)
+            for p in out.rglob('*.html'):
+                dest=p.relative_to(out).as_posix()
+                doc=BeautifulSoup(p.read_text(),'html.parser')
+                self.assertEqual(len(doc.select('link[rel=canonical]')),1,dest)
+                self.assertEqual(doc.select_one('link[rel=canonical]')['href'],build.BASE+'de/' if dest=='index.html' else build.public_url(dest))
+                self.assertEqual(len(doc.select('link[rel=alternate][hreflang]')),3,dest)
+                self.assertTrue(doc.select_one('meta[name=description]')['content'].strip(),dest)
+                self.assertEqual(doc.select_one('meta[name=robots]')['content'],'noindex,nofollow',dest)
             self.assertIn('Disallow: /',(out/'robots.txt').read_text())
             self.assertGreater(manifest['anchors_checked'],0)
             for lang in ('de','en'):

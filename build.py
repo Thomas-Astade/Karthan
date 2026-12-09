@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.5.0-preview'
+VERSION = '0.6.0-preview'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -97,14 +97,64 @@ def normalize_navigation(s):
             tag.string = 'Klappentext' if lang == 'de' else 'Blurb'
 
 
+def public_url(dest):
+    # Preserve the canonical directory URLs of the two language homepages.
+    return BASE + (dest[:-len('index.html')] if dest in ('de/index.html', 'en/index.html') else dest)
+
+
+def normalize_metadata(s, dest):
+    lang = s.html.get('lang')
+    if dest == 'index.html':
+        canonical = BASE + 'de/'
+    else:
+        canonical = public_url(dest)
+    for link in s.head.select('link[rel=canonical], link[rel=alternate][hreflang]'):
+        link.decompose()
+    s.head.append(s.new_tag('link', rel='canonical', href=canonical))
+    for code in ('de', 'en', 'x-default'):
+        other = 'de' if code == 'x-default' else code
+        target = other + '/index.html' if dest == 'index.html' else other + dest[2:]
+        s.head.append(s.new_tag('link', rel='alternate', hreflang=code, href=public_url(target)))
+    # Use the article's introductory prose rather than merely repeating its title.
+    description = s.head.select_one('meta[name=description]')
+    if description is None:
+        description = s.new_tag('meta', attrs={'name':'description', 'content':'Thomas Astade – philosophische Fantasy / philosophical fantasy'})
+        s.head.append(description)
+    if s.main:
+        for p in s.main.select('p'):
+            text = ' '.join(p.stripped_strings)
+            if len(text) >= 70 and not p.select_one('a') and not text.startswith(('Grundlage:', 'Basis:', 'Quelle:', 'Source:')):
+                if description.get('content','').strip() in (s.title.get_text().split(' | ')[0], ''):
+                    description['content'] = text if len(text) <= 165 else text[:162].rsplit(' ',1)[0] + '…'
+                break
+    for prop in ('og:description','twitter:description'):
+        m=s.head.select_one(f'meta[property="{prop}"], meta[name="{prop}"]')
+        if m:m['content']=description['content']
+    for m in s.head.select('meta[property="og:url"]'):m['content']=canonical
+
+
 def sitemap(out, pages):
     ns = 'http://www.sitemaps.org/schemas/sitemap/0.9'
-    root = ET.Element('urlset', xmlns=ns)
+    xhtml = 'http://www.w3.org/1999/xhtml'
+    ET.register_namespace('', ns)
+    ET.register_namespace('xhtml', xhtml)
+    root = ET.Element(f'{{{ns}}}urlset')
     for dest in sorted(pages):
-        if dest.endswith(('/legal.html', '/privacy.html')):
+        if dest == 'index.html' or dest.endswith(('/legal.html', '/privacy.html')):
             continue
-        ET.SubElement(ET.SubElement(root, 'url'), 'loc').text = BASE + dest
+        entry=ET.SubElement(root, f'{{{ns}}}url')
+        ET.SubElement(entry, f'{{{ns}}}loc').text = public_url(dest)
+        for code in ('de','en','x-default'):
+            other='de' if code=='x-default' else code
+            ET.SubElement(entry,f'{{{xhtml}}}link',rel='alternate',hreflang=code,href=public_url(other+dest[2:]))
     ET.ElementTree(root).write(out/'sitemap.xml', encoding='utf-8', xml_declaration=True)
+
+
+def validate_legacy_paths(out):
+    paths=json.loads((ROOT/'tests/legacy-paths.json').read_text(encoding='utf-8'))
+    missing=[p for p in paths if not (out/p).is_file()]
+    if missing:raise ValueError('Missing legacy paths: '+str(missing))
+    return len(paths)
 
 
 def rewrite(s):
@@ -244,7 +294,7 @@ def build(out):
         for p in (ROOT/'templates'/lang/'static').glob('*.html'):pages[f'{lang}/{p.name}']=soup(p.read_text(encoding='utf-8'))
     pages['index.html']=template('index.html')
     for dest,s in pages.items():
-        normalize_navigation(s);rewrite(s);preview(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
+        normalize_navigation(s);rewrite(s);normalize_metadata(s,dest);preview(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
     for category in ('css','js'):
         for p in (ROOT/'assets'/category).iterdir():shutil.copyfile(p,out/p.name)
     shutil.copytree(ROOT/'assets/images',out/'images')
@@ -270,8 +320,9 @@ def build(out):
                 if unquote(u.fragment) not in targets[target]:failures.append((dest,target+'#'+u.fragment))
     if failures:raise ValueError('Broken local links: '+str(failures[:20]))
     sitemap(out, pages)
+    legacy=validate_legacy_paths(out)
     (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n',encoding='utf-8')
-    (out/'build-info.json').write_text(json.dumps({'schema_version':1,'generator_version':VERSION,'mode':'preview','publishable':False,'pages':len(pages),'local_links_checked':count,'anchors_checked':anchors,'events':len(events)},indent=2)+'\n')
+    (out/'build-info.json').write_text(json.dumps({'schema_version':1,'generator_version':VERSION,'mode':'preview','publishable':False,'pages':len(pages),'local_links_checked':count,'anchors_checked':anchors,'legacy_paths_checked':legacy,'events':len(events)},indent=2)+'\n')
     print(f'PREVIEW: {len(pages)} HTML pages, {count} local links, {anchors} fragment links, {len(events)} events. NOT publishable.')
 
 
