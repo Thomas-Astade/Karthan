@@ -4,7 +4,9 @@ Aurelia · Rat von Karthan
 
 Sieben Menschen mit unterschiedlichen Lebenswegen beraten König Elian. Hier sind die ausführlichen Gespräche und unabhängigen Stellungnahmen zugänglich, aus denen ausgewählte Passagen in den Roman einfließen.
 
-**Hinweis:** Dieses Archiv dokumentiert KI-gestützte Rollensimulationen zum zweiten Roman. Vorschläge, vorläufige Annahmen und endgültige Entscheidungen sind nicht gleichzusetzen. Die Wortprotokolle sind keine zusätzlichen Romankapitel.
+**Hinweis:** Dieses Archiv dokumentiert KI-gestützte Rollensimulationen zum zweiten Roman. Vorschläge, vorläufige Annahmen und endgültige Entscheidungen sind nicht gleichzusetzen. Die Wortprotokolle sind keine zusätzlichen Romankapitel. Der jeweils zeitgenössische Beratungsstand bleibt erhalten; redaktionelle Nachträge kennzeichnen spätere Entwicklungen. Die Freigabe eines Anordnungsentwurfs auf Autorenebene, sein Erlass durch den König und seine praktische Wirkung sind unterschiedliche Sachverhalte.
+
+[English version](../../en/rat/index.md)
 
 ## Die sieben Mitglieder
 
@@ -97,6 +99,12 @@ Alle sieben Ratsmitglieder stellen sich vor. Die vollständige Vorstellungsrunde
 Ergebnis der Untersuchung, freigegebene königliche Anordnung und verbleibende Vorbehalte des Rates.
 
 [Lesen](003-aufnahme-frauen.md)
+
+## Untersuchungsauftrag 004 – Rechtsstatus der Freien
+
+In Kapitel 38 erteilt Elian dem Rat den Auftrag, vier Fragen für tatsächlich frei lebende Menschen zu untersuchen: rechtlich gesicherter Zugang zu Grund und Boden, rechtliche Anerkennung persönlicher Freiheit, persönliches Eigentum und gesellschaftliche Beiträge sowie Rechtsprechung. Das Gastrecht bleibt unverändert. Eine allgemeine Freilassung oder Neugestaltung der Gesellschaft ist nicht Gegenstand dieses Auftrags. In Kapitel 40 kehren Merovan und Thelva von einer rund dreiwöchigen Reise durch sechs südliche Siedlungen zurück. Eine abschließende Empfehlung oder ein königlicher Erlass liegt zu diesem Handlungsstand nicht vor. Die laufende interne Beratung wird hier noch nicht veröffentlicht.
+
+[Recht und Rechtsprechung: offene Reformfragen](../welt/recht.md#reformen)
 
 Lexikon: [Staats- und Herrschaftssystem Karthans](../welt/staat.md)
 

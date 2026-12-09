@@ -4,7 +4,7 @@ Aurelia · Council of Karthan
 
 Seven people with different life experiences advise King Elian. This archive contains the extended discussions and independent assessments from which selected passages enter the novel.
 
-**Note:** This archive documents AI-assisted role simulations for the second novel. Proposals, provisional assumptions and final decisions are distinct. The thirteen main archive entries are available in English translation. All 41 additional public documents for Inquiry 003 are available in full English translation. Use DE above to read the German originals. The transcripts are not additional novel chapters.
+**Note:** This archive documents AI-assisted role simulations for the second novel. Proposals, provisional assumptions and final decisions are distinct. The thirteen main archive entries are available in English translation. All 41 additional public documents for Inquiry 003 are available in full English translation. [German originals](../../de/rat/index.md). The transcripts are not additional novel chapters. Historical stages of the deliberations are preserved; editorial updates identify later developments. Approval of a draft at the authorial level, promulgation by the king and its practical effects are distinct.
 
 ## The seven members
 
@@ -97,6 +97,12 @@ The seven members introduce themselves. The complete introductory dialogue is th
 Findings of the inquiry, approved royal order and the council’s remaining reservations.
 
 [Read English translation](003-aufnahme-frauen.md)
+
+## Inquiry 004 – Legal status of the Free
+
+In chapter 38 Elian commissions the council to investigate four questions for people who actually live freely: legally secure access to land, legal recognition of personal freedom, personal property and contributions to society, and justice. Guest rights remain unchanged. General emancipation or a comprehensive redesign of society is outside the scope of the inquiry. In chapter 40 Merovan and Thelva return from a journey of roughly three weeks through six southern settlements. No final recommendation or royal order exists at this point in the narrative. Ongoing internal deliberations are not published here yet.
+
+[Law and justice: pending reforms](../welt/recht.md#reformen)
 
 Encyclopaedia: [Karthan’s system of government](../welt/staat.md)
 

@@ -6,6 +6,8 @@ Redaktionelle Zusammenfassung der Entscheidung, Rechtsfestlegungen und Briefentw
 
 Inhaltlicher Originaltext · technische Arbeits- und Sicherungsvermerke ausgenommen.
 
+**Redaktioneller Nachtrag (Stand Band 2, Kapitel 40):** Der nachstehende Abschluss dokumentiert den damaligen Stand der Beratung. In Kapitel 33 begnadigt Elian Merovan ausdrücklich für seinen früheren Ungehorsam, unabhängig von seiner Entscheidung über die Ratsmitgliedschaft. Merovan bleibt Elians Eigentum und entscheidet sich für die Mitarbeit im Rat. In Kapitel 35 nimmt er an der ersten Sitzung aller sieben Mitglieder teil. Der Begnadigungs- und Berufungsstatus ist somit nicht mehr offen. Die ursprüngliche Empfehlung zur unwiderruflichen Freilassung wurde nicht umgesetzt. Die spätere Untersuchung der rechtlichen Anerkennung der Freien ist ein eigener Auftrag (004).
+
 Inhaltsverzeichnis
 
 1.  [Abschluss des Untersuchungsauftrags 002 – 7. Dezember 2026](#abschnitt-1)

@@ -8,6 +8,8 @@ Full English translation of the available German text. Use DE above to read the 
 
 English translation of the complete substantive text; technical working and backup notes omitted.
 
+**Editorial update (volume 2, through chapter 40):** The conclusion below records the status of the deliberations at the time. In chapter 33 Elian explicitly pardons Merovan for his earlier disobedience, regardless of his decision on council membership. Merovan remains Elian’s property and chooses to join the council. In chapter 35 he attends the first meeting of all seven members. His pardon and appointment are therefore no longer pending. The original recommendation for irrevocable emancipation was not implemented. The later inquiry into legal recognition of the Free is a separate commission (004).
+
 Contents
 
 1.  [Conclusion of Inquiry 002 – 7 December 2026](#abschnitt-1)
