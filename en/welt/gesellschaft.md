@@ -6,7 +6,7 @@ The World
 
 Karthan’s society is founded on an order in which people are owned by other people. Authority, economic organisation and responsibility for people’s livelihoods are closely connected. This account describes a fictional system; describing its norms does not justify the denial of freedom.
 
-Basis: *Aurelia – Die Kunst der Veränderung*, manuscript version v044, Chapters 1–39; supplemented by the royal council deliberations explicitly documented as role simulations. Not all of those deliberations are events within the narrative.
+Basis: *Aurelia – Die Kunst der Veränderung*, novel archive v045, Chapters 1–40; supplemented by the royal council deliberations explicitly documented as role simulations. Not all of those deliberations are events within the narrative.
 
 **Contents**
 
@@ -22,9 +22,9 @@ Basis: *Aurelia – Die Kunst der Veränderung*, manuscript version v044, Chapte
 
 ## Ownership and responsibility
 
-Under Karthan’s order, native inhabitants are generally assigned to a master. Ownership forms a hierarchy with the king at its summit. Men may themselves be masters over others within this system. Responsibilities and decision-making powers are delegated downwards. The king need not decide every matter personally. Selvar explains to Elian that bypassing the responsible master can be understood as a sign of distrust.
+Under Karthan’s order, native inhabitants are generally assigned to a master. Ownership forms a hierarchy with the king at its summit. Men may themselves be masters over others within this system. Whatever a man owns also belongs to his superior masters, up to the king. Direct and indirect ownership are not distinct legal categories; what differs is the authority and responsibility delegated at each level. Responsibilities and decision-making powers are delegated downwards. The king need not decide every matter personally. Selvar explains to Elian that bypassing the responsible master can be understood as a sign of distrust.
 
-Authority over a person entails responsibility for their maintenance. The lifelong entitlement to maintenance is a foundation of Karthan’s order and continues in illness, old age and permanent incapacity for work. A master may not evade this responsibility by freeing a person. Amara’s medical work and the council members’ entitlements illustrate dependable provision. The narrative so far has established no concrete gaps in maintenance within the ownership system. (Volume II, Chapters 22, 24 and 30.)
+Authority over a person entails responsibility for their maintenance. Lifelong maintenance is a foundation of Karthan’s order and is intended to continue in illness, old age and permanent incapacity for work. The duty of care is moral; no individually enforceable legal entitlement to maintenance is provided. A master may not evade this responsibility by freeing a person. Amara’s medical work and the council members’ entitlements illustrate dependable provision. The narrative so far has established no concrete gaps in maintenance within the ownership system. This does not establish that every master always fulfils his moral duty. (Volume II, Chapters 22, 24 and 30.)
 
 The priesthood is one of four parallel hierarchies, alongside the economic organisation, the military and the entertainers’ organisation. All follow the principle of ownership. See [The four organisational structures](staat.md#strukturen).
 
@@ -33,6 +33,8 @@ The priesthood is one of four parallel hierarchies, alongside the economic organ
 ## The position of women
 
 Women’s legal position differs from that of men. Under the order described, Karthanian women may own neither material wealth nor other people. They may be transferred, given away or sold. Professional education and responsible occupations are nonetheless possible, as the mathematician Nivara and the physician Amara demonstrate. Professional standing does not, however, confer personal legal freedom.
+
+The traditional ownership order has no legal marriage, no inheritance right based on descent alone and no specific maintenance obligation for biological fathers. Motherhood does not confer ownership of a child either. Personal attachments and shared households are possible, but the traditional order presupposes neither a nuclear family nor sexual exclusivity. These statements do not automatically apply to the different ways of life in settlements of the masterless. (Established world-building decisions of 2 December 2026.)
 
 Alena seeks the freedom to decide how to live her own life. Amara, by contrast, decides to remain in Karthan, where she can practise medicine. Neither life story establishes the views of all women. Satisfaction with present circumstances, consent to a past transfer of ownership and the desire for personal freedom are distinct questions. (Volume II, Chapters 11–14, 20, 22 and 36; council inquiry 003.)
 
@@ -50,15 +52,15 @@ In the supplementary role simulation for council inquiry 001, Nivara discusses t
 
 Dependable lifelong maintenance is a strength of Karthan’s existing order. Elian seeks to enable personal freedom without sacrificing this security. Gaps in provision are described among the masterless and in Avenor. Merovan left his former master not because he was mistreated, but because he wanted to decide how to spend his own time; in old age he returns to the ownership system. (Volume II, Chapters 16, 20, 33 and 35.)
 
-The appointment of free Avenorians to the council reveals unequal entitlements: Karthanian members already have an entitlement to lifelong maintenance; free foreign members do not acquire one automatically. Elian makes separate arrangements for the Avenorian members’ pay and subsequent pensions. This agreement is not yet a general pension system for Karthan. (Volume II, Chapters 24, 30, 32–33.)
+The appointment of free Avenorians to the council reveals unequal entitlements: Karthanian members are already covered by lifelong provision through their masters; free foreign members do not acquire such security automatically. Elian makes separate arrangements for the Avenorian members’ pay and subsequent pensions. This agreement is not yet a general pension system for Karthan. (Volume II, Chapters 24, 30, 32–33.)
 
 <a name="herrenlose"></a>
 
 ## The masterless
 
-Settlements of the masterless exist outside the ordinary system of authority. Some inhabitants have lived in such communities for generations. Not every settlement, however, is a society without ownership of people. Elian visits a community of people who actually live in freedom, where families organise their work and possessions themselves. Borin’s account shows that care for elderly and ill people may depend on relatives and voluntary assistance.
+Settlements of the masterless exist outside the ordinary system of authority. Some inhabitants have lived in such communities for generations. Not every settlement, however, is a society without ownership of people. Elian visits a community of people who actually live in freedom, where families organise their work and possessions themselves. Borin’s account shows that care for elderly and ill people may depend on relatives and voluntary assistance. The community visited admits refugees regardless of age, education or ability to work. Admission does not confer an entitlement to maintenance; people without family, property or the ability to work may become homeless. (Established decisions v020.)
 
-De facto freedom does not yet amount to legally recognised freedom under existing Karthanian law: even people whose ancestors were born in such a settlement are still regarded as a master’s property; if no other master can be identified, it is the king. Elian initially seeks to secure the freedom of people already living freely in law. His inquiry covers land, recognition of freedom, personal property and contributions to society, and jurisdiction. No solution has been adopted by Chapter 39. (Volume II, Chapters 16, 33 and 38.)
+De facto freedom does not yet amount to legally recognised freedom under existing Karthanian law: even people whose ancestors were born in such a settlement are still regarded as a master’s property; if no other master can be identified, it is the king. Elian initially seeks to secure the freedom of people already living freely in law. His inquiry covers land, recognition of freedom, personal property and contributions to society, and jurisdiction. No solution has been adopted by Chapter 40. Merovan and Thelva have investigated six southern settlements. They find different forms of shared work and voluntary assistance, and differing needs for dependable provision. These observations do not constitute a new legal order. (Volume II, Chapters 16, 33, 38 and 40.)
 
 <a name="ausland"></a>
 
