@@ -1,17 +1,19 @@
 # Website build interface / Schnittstelle zur Website-Erstellung
 
-The root entry point `python3 build.py` creates the output directory `dist/` relative to the repository, independently of the current working directory. This temporary implementation requires only Python 3 (standard library). It creates a clearly labelled test page and a machine-readable build manifest; it does not render the author website or upload any files.
+## Stable automation contract
 
-## Automation contract
+- `python3 -m pip install -r requirements.txt` installs the build dependencies (a virtual environment is recommended on Ubuntu).
+- `python3 build.py` generates `dist/` relative to the repository, independently of the current working directory. Successful local preview: exit 0. Failure: nonzero.
+- `python3 build.py --version` prints the generator version.
+- `python3 build.py --require-production` returns exit 2 until the production release is explicitly enabled. **Do not deploy the preview.**
+- `dist/build-info.json` keeps schema version 1. Production deployment requires a successful production build and a fresh manifest with `mode == "production"` and `publishable == true`. Missing, malformed or unexpected manifests must block deployment. Use a fresh checkout for unattended builds.
 
-- `python3 build.py`: exit 0 on successful local build, nonzero on failure.
-- `python3 build.py --version`: print generator version.
-- `python3 build.py --require-production`: fail (exit 2) while only the dummy exists. The final generator will accept the same flag and produce the real site on success.
-- `dist/build-info.json`: schema version 1; `mode` is currently `dummy`, `publishable` is `false`. A production deployment must require both a successful production build and a fresh manifest with `mode == "production"` and `publishable == true`. Missing, malformed or unexpected manifests must block deployment. Use a fresh checkout/build directory for unattended builds.
-- `dist/` is generated output and is not a source directory. The dummy refuses to overwrite an existing non-dummy website.
+## Preview 0.2.0
 
-Do not deploy the dummy to the live DomainFactory server. Test packaging and transfer only against a separate staging destination. The final generator will retain the entry point, output path and manifest contract. Dependencies will be declared in `requirements.txt` if required. No credentials belong in this repository.
+The generator renders both language trees from Markdown; the current chronicle JSON is the source for `chronicle-data.js`. It restores the original v146 header/footer, CSS, the two interactive scripts, calendar controls and character cards. Public book covers and the Aurelia portrait are stored under `assets/images`. Original public static informational pages are retained as templates. New paired Markdown pages are discovered automatically. Original `.html` paths are retained and internal `.md` links are rewritten. `dist/` is generated output, not a source directory. Build output is staged and checked before replacing a recognised dummy or preview. A recognised production output is never overwritten by this version. All preview pages receive `noindex,nofollow`; the preview also contains a disallow-all robots.txt. This does not constitute access control.
+
+The preview has placeholders at the sample, imprint and privacy URLs; no original novel excerpts or personal address information are transferred from those pages. Production handling of these pages must be agreed before release. Visual parity (particularly the overview cards and long council pages), anchor checks, metadata/sitemap and browser interaction tests remain release criteria. The generator does not upload anything. No credentials belong in the repository.
 
 ## Deutsch
 
-Der Aufruf `python3 build.py` erzeugt derzeit ausschließlich eine Testseite unter `dist/`. Die produktive Automatisierung muss `python3 build.py --require-production` verwenden und danach `dist/build-info.json` prüfen. Nur `mode: production` und `publishable: true` bei erfolgreichem Build erlauben die Veröffentlichung. Fehlende oder ungültige Angaben verhindern den Upload. Der Dummy liefert bewusst Exitcode 2 für den Produktionsaufruf. Die bestehende Website darf nicht durch die Testseite ersetzt werden.
+Der reguläre Aufruf erzeugt nun eine Website-Vorschau statt der Dummy-Seite. Die Schnittstelle der Ubuntu-Automatisierung bleibt unverändert. **Produktiver Upload weiterhin gesperrt:** `--require-production` liefert Exitcode 2; das Manifest kennzeichnet die Vorschau als `mode: preview`, `publishable: false`. Die Live-Website bleibt unberührt. Für die spätere Freigabe müssen die Gestaltung, Interaktionen, rechtlichen Seiten und der Umgang mit der bestehenden Leseprobe abschließend geklärt sein.

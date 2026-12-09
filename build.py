@@ -1,52 +1,185 @@
 #!/usr/bin/env python3
-"""Temporary build entry point for the Karthan author website."""
+"""Build the bilingual Karthan website preview from the public repository."""
 import argparse
 import json
-from pathlib import Path
+import os
+import posixpath
+import re
+import shutil
 import sys
+import tempfile
+from pathlib import Path
+from urllib.parse import urlsplit, urlunsplit, unquote
+from bs4 import BeautifulSoup
+from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = "0.1.0-dummy"
+VERSION = '0.2.0-preview'
+BASE = 'https://astade.de/romane/'
+MD = MarkdownIt('commonmark', {'html': True}).enable('table')
+LANGS = ('de', 'en')
+
+
+def soup(html):
+    return BeautifulSoup(html, 'html.parser')
+
+
+def render(text):
+    return soup(MD.render(text))
+
+
+def template(name):
+    return soup((ROOT / 'templates' / name).read_text(encoding='utf-8'))
+
+
+def relative(target, dest):
+    return posixpath.relpath(target, posixpath.dirname(dest) or '.')
+
+
+def read_md(path):
+    return (ROOT / path).read_text(encoding='utf-8')
+
+
+def content(text):
+    # The origin citation is useful on GitHub but not a self-link on the site.
+    return re.sub(r'(?m)^---\s*\n\s*(?:Quelle der Erstübernahme|Original migration source):[^\n]*\n?', '', text)
+
+
+def append_html(node, html):
+    for child in list(html.contents):
+        node.append(child)
+
+
+def preview(s):
+    for tag in s.head.select('meta[name="robots"]'):
+        tag.decompose()
+    m = s.new_tag('meta', attrs={'name':'robots','content':'noindex,nofollow'}); s.head.append(m)
+
+
+def shell(lang, dest, title):
+    s = template(f'{lang}/article.html')
+    # The article shell originates at lang/welt/gesellschaft.html. Rebase all chrome links.
+    origin = f'{lang}/welt/gesellschaft.html'
+    for a in s.select('header a[href], footer a[href], link[href]'):
+        u = urlsplit(a['href'])
+        if u.scheme or u.netloc: continue
+        p = posixpath.normpath(posixpath.join(posixpath.dirname(origin), u.path))
+        if u.path.endswith('/'): p += '/index.html'
+        a['href'] = relative(p, dest)
+        a.attrs.pop('aria-current', None)
+    for a in s.select('header a.language'):
+        other = a.get('hreflang'); a['href'] = relative(other + dest[2:], dest)
+        if other == lang: a['aria-current'] = 'page'
+    s.title.string = title + ' | Thomas Astade'
+    for a in s.select('link[rel="canonical"], link[hreflang]'):
+        l = a.get('hreflang',lang); l = 'de' if l == 'x-default' else l
+        a['href'] = BASE + l + dest[2:]
+    for a in s.select('meta[property="og:title"],meta[name="twitter:title"]'):a['content']=s.title.string
+    for a in s.select('meta[property="og:url"]'):a['content']=BASE+dest
+    for a in s.select('meta[name="description"],meta[property="og:description"],meta[name="twitter:description"]'):a['content']=title
+    return s
+
+
+def rewrite(s):
+    for a in s.select('a[href]'):
+        u = urlsplit(a['href'])
+        if not u.scheme and not u.netloc and u.path.endswith('.md'):
+            a['href'] = urlunsplit(('', '', u.path[:-3]+'.html', u.query,u.fragment))
+    for a in s.select('a[name]'):
+        if not a.get('id'):a['id']=a['name']
+
+
+def characters(lang, text):
+    s=template(f'{lang}/characters.html'); raw=content(text)
+    # Each record starts with its volume label followed by an H2.
+    pattern = r'(?m)^(?:Band|Volume) ([12])\n\n## ([^\n]+)\n\n'
+    matches=list(re.finditer(pattern,raw)); assert matches, 'No character records'
+    intro=render(raw[:matches[0].start()]); p=intro.find('h1').find_next('p')
+    s.select_one('.character-index').find('p',recursive=False).string=p.get_text() if p else ''
+    grid=s.select_one('#char-grid')
+    for i,m in enumerate(matches):
+        body=raw[m.end():matches[i+1].start() if i+1<len(matches) else len(raw)].strip()
+        f=re.search(r'(?m)^(?:Erstnennung: Kapitel|First mention: chapter) [^\n]+ · ([^\n]+)$',body)
+        if not f:raise ValueError('Missing first mention for '+m[2])
+        country=f[1] if f[1] in ('Avenor','Karthan') else '?'
+        card=s.new_tag('article',attrs={'class':'source-card character-card','data-country':country,'data-volume':m[1],'data-name':m[2].lower()})
+        badge=s.new_tag('span',attrs={'class':'badge'});badge.string=('Band ' if lang=='de' else 'Volume ')+m[1];card.append(badge)
+        h=s.new_tag('h2');h.string=m[2];card.append(h);append_html(card,render(body));grid.append(card)
+    return s
+
+
+def calendar(lang,text):
+    s=template(f'{lang}/kalender.html'); doc=render(content(text)); h=doc.find('h1');s.select_one('.intro').string=h.find_next('p').get_text()
+    headings=doc.find_all('h2'); ch=headings[0]; n=ch.next_sibling; anchor=s.select_one('#chronicle').h2
+    for item in list(ch.next_siblings):
+        if getattr(item,'name',None)=='h2':break
+        if getattr(item,'name',None)=='p':anchor.insert_after(item);anchor=item
+    last=s.main.find_all('section',recursive=False)[-1]
+    for item in [headings[1],*list(headings[1].next_siblings)]:last.append(item)
+    return s
+
+
+def build(out):
+    pages={}
+    for lang in LANGS:
+        for p in (ROOT/lang).rglob('*.md'):
+            rel=p.relative_to(ROOT).as_posix(); dest=rel[:-3]+'.html'; text=read_md(rel)
+            if not (ROOT/('en' if lang=='de' else 'de')/p.relative_to(ROOT/lang)).is_file():raise ValueError('Missing language pair: '+rel)
+            if p.name=='characters.md':s=characters(lang,text)
+            elif p.name=='kalender.md':s=calendar(lang,text)
+            else:
+                doc=render(content(text)); h=doc.find('h1')
+                if h is None:raise ValueError('Missing title: '+rel)
+                s=shell(lang,dest,h.get_text());section=s.new_tag('section',attrs={'class':'reading sources'});append_html(section,doc);s.main.append(section)
+            pages[dest]=s
+        for p in (ROOT/'templates'/lang/'static').glob('*.html'):pages[f'{lang}/{p.name}']=soup(p.read_text(encoding='utf-8'))
+    pages['index.html']=template('index.html')
+    for dest,s in pages.items():
+        rewrite(s);preview(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
+    for category in ('css','js'):
+        for p in (ROOT/'assets'/category).iterdir():shutil.copyfile(p,out/p.name)
+    shutil.copytree(ROOT/'assets/images',out/'images')
+    (out/'data').mkdir()
+    shutil.copyfile(ROOT/'data/chronicle.json',out/'data/chronicle.json')
+    events=json.loads((out/'data/chronicle.json').read_text(encoding='utf-8'))
+    if len({e['id'] for e in events})!=len(events):raise ValueError('Duplicate chronicle ID')
+    (out/'chronicle-data.js').write_text('const chronicle='+json.dumps(events,ensure_ascii=False)+';\n',encoding='utf-8')
+    # Verify all relative document and asset paths (anchors checked separately before release).
+    failures=[]; count=0
+    for dest,s in pages.items():
+        for a in s.select('[href],[src]'):
+            u=urlsplit(a.get('href',a.get('src','')))
+            if u.scheme or u.netloc or not u.path:continue
+            target=posixpath.normpath(posixpath.join(posixpath.dirname(dest),unquote(u.path)))
+            if target=='.' or u.path.endswith('/'):target=posixpath.join(target,'index.html')
+            count+=1
+            if not (out/target).is_file():failures.append((dest,u.path))
+    if failures:raise ValueError('Broken local links: '+str(failures[:20]))
+    (out/'robots.txt').write_text('User-agent: *\nDisallow: /\n',encoding='utf-8')
+    (out/'build-info.json').write_text(json.dumps({'schema_version':1,'generator_version':VERSION,'mode':'preview','publishable':False,'pages':len(pages),'local_links_checked':count,'events':len(events)},indent=2)+'\n')
+    print(f'PREVIEW: {len(pages)} HTML pages, {count} local links, {len(events)} events. NOT publishable.')
 
 
 def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--version", action="version", version=VERSION)
-    parser.add_argument("--require-production", action="store_true",
-                        help="Fail unless a deployable production build is available.")
-    args = parser.parse_args()
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--version',action='version',version=VERSION);p.add_argument('--require-production',action='store_true');args=p.parse_args()
     if args.require_production:
-        print("Production build not available: dummy generator.", file=sys.stderr)
-        return 2
-    output = ROOT / "dist"
-    marker = output / "build-info.json"
-    # Never overwrite an existing website or follow output symlinks.
-    if output.is_symlink() or (output.exists() and not output.is_dir()):
-        print("Unsafe dist path; build aborted.", file=sys.stderr)
-        return 1
+        print('Production release not available; preview only.',file=sys.stderr);return 2
+    output=ROOT/'dist'
+    if output.is_symlink() or (output.exists() and not output.is_dir()):raise ValueError('Unsafe dist')
     if output.exists() and any(output.iterdir()):
-        try:
-            if marker.is_symlink() or json.loads(marker.read_text(encoding="utf-8"))["mode"] != "dummy":
-                raise ValueError("Not a dummy build")
-            if any(p.is_symlink() or not p.is_file() or p.name not in {"index.html", "build-info.json"}
-                   for p in output.iterdir()):
-                raise ValueError("Unexpected output files")
-        except (OSError, ValueError, KeyError, TypeError):
-            print("Existing dist is not a recognised dummy build; nothing overwritten.", file=sys.stderr)
-            return 1
-    output.mkdir(exist_ok=True)
-    # Write the non-publishable marker first, so an interrupted run is safe.
-    marker.write_text(json.dumps({"schema_version": 1, "generator_version": VERSION,
-                                 "mode": "dummy", "publishable": False}, indent=2) + "\n", encoding="utf-8")
-    (output / "index.html").write_text("""<!doctype html>
-<html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow">
-<title>Karthan – Build-Test</title></head><body><h1>Karthan – Build-Test</h1>
-<p>Nur Testausgabe. Keine produktive Autorenwebsite.</p>
-<p lang="en">Test output only. Not a production website.</p></body></html>
-""", encoding="utf-8")
-    print("DUMMY: dist/index.html and dist/build-info.json generated; NOT publishable.")
+        marker=output/'build-info.json'
+        if marker.is_symlink() or json.loads(marker.read_text()) .get('mode') not in ('dummy','preview'):raise ValueError('Refusing to overwrite unknown or production output')
+        if any(f.is_symlink() for f in output.rglob('*')):raise ValueError('Symlink in output')
+    with tempfile.TemporaryDirectory(prefix='.build-',dir=ROOT) as temp:
+        candidate=Path(temp)/'site';candidate.mkdir();build(candidate)
+        if output.exists():os.replace(output,Path(temp)/'previous')
+        try:os.replace(candidate,output)
+        except OSError:
+            if (Path(temp)/'previous').exists():os.replace(Path(temp)/'previous',output)
+            raise
     return 0
 
-
-if __name__ == "__main__":
-    sys.exit(main())
+if __name__=='__main__':
+    try:sys.exit(main())
+    except (OSError,ValueError,KeyError,AssertionError) as e:
+        print(f'Build failed: {e}',file=sys.stderr);sys.exit(1)
