@@ -6,7 +6,7 @@ Die Welt
 
 Karthan ist ein Königreich, dessen Verwaltung auf der Übertragung von Verantwortung innerhalb der Eigentumshierarchie beruht. Die Herrschaft des Königs ist umfassend; die alltägliche Verwaltung ist dennoch weitgehend dezentral organisiert.
 
-Grundlage: *Aurelia – Die Kunst der Veränderung*, Leseausgabe v044, Kapitel 1–39. Ergänzende Ratsprotokolle sind gesondert als Rollensimulation dokumentiert.
+Grundlage: *Aurelia – Die Kunst der Veränderung*, Romanarchiv v045, Kapitel 1–40. Ergänzende Ratsprotokolle sind gesondert als Rollensimulation dokumentiert.
 
 **Inhalt**
 
@@ -28,7 +28,7 @@ Elian tritt nach Valdrans Tod dessen Nachfolge an. Zu den Aufgaben des Königs g
 
 ## Der Thronar
 
-Der Thronar ist der vorgesehene Nachfolger des Königs. Selvar war bereits unter Valdran Thronar, wurde von dieser Aufgabe entbunden und von Elian erneut berufen. Die Teilnahme an Audienzen gehört zu seinem Amt; Elian vereinbart mit ihm, dass er nur bei Bedarf anwesend sein muss und weiterhin die königlichen Festlichkeiten organisieren kann. Die Ernennung ist eine vorläufige Lösung, die mehrere Jahre dauern kann. (Kapitel 2, S. 18–20; Kapitel 35, S. 282–283.)
+Der Thronar ist der vorgesehene Nachfolger des Königs. Selvar war bereits unter Valdran Thronar, wurde von dieser Aufgabe entbunden und von Elian erneut berufen. Der Status als vorgesehener Nachfolger allein verleiht keine Aufgaben oder Befugnisse. Die Teilnahme an Audienzen und die Organisation königlicher Festlichkeiten sind davon zu unterscheidende, übertragene Aufgaben. Elian vereinbart mit Selvar, dass er nur bei Bedarf an Audienzen teilnehmen muss. Die Ernennung ist eine vorläufige Lösung, die mehrere Jahre dauern kann. (Kapitel 2, S. 18–20; Kapitel 35, S. 282–283.)
 
 <a name="provinzen"></a>
 
@@ -40,9 +40,9 @@ Die Provinzherren tragen Verantwortung für ihre jeweiligen Provinzen. Sie kümm
 
 ## Übertragung von Verantwortung
 
-Der König überträgt einen Teil seiner Verantwortung an andere Herren; diese können wiederum Aufgaben an weitere Verantwortliche weitergeben. Selvar erklärt dieses Prinzip anhand landwirtschaftlicher Betriebe und Nivaras Handelsunternehmen. Obwohl der König rechtlich über sein Eigentum verfügen kann, würde eine direkte Intervention auf einer unteren Ebene die zwischengeschalteten Verantwortlichen übergehen und als Zeichen mangelnden Vertrauens verstanden werden. Elian lernt, die bestehende Hierarchie bei der Berufung seiner Ratsmitglieder zu respektieren. (Kapitel 25, S. 215–219.)
+Der König überträgt einen Teil seiner Verantwortung an andere Herren; diese können wiederum Aufgaben an weitere Verantwortliche weitergeben. Selvar erklärt dieses Prinzip anhand landwirtschaftlicher Betriebe und Nivaras Handelsunternehmen. Obwohl der König rechtlich über sein Eigentum verfügen kann, würde eine direkte Intervention auf einer unteren Ebene die zwischengeschalteten Verantwortlichen übergehen und als Zeichen mangelnden Vertrauens verstanden werden. Elian lernt, die bestehende Hierarchie bei der Berufung seiner Ratsmitglieder zu respektieren. In Angelegenheiten der Wirtschaftsorganisation teilt der König seinen Bedarf dem zuständigen Provinzherrn mit. Wenn die erforderliche Handlung nach der karthanischen Moral selbstverständlich ist, genügt eine solche Mitteilung ohne ausdrücklichen Befehl, Frist oder Bestätigungsforderung. Dies ist eine moralische Konvention, keine gesetzliche Beschränkung der königlichen Macht. (Kapitel 25, S. 215–219.)
 
-Die Priesterschaft besitzt eine eigene Verantwortungshierarchie. Bei der Vorbereitung der neuen Anordnung zur Aufnahme ausländischer Frauen unterrichtet Elian ihre Leitung und überlässt ihr die Vorbereitung der Priester. Sie ist nicht als unabhängige Gegenregierung beschrieben. Zur Eigentumsordnung und Versorgung siehe [Gesellschaftsordnung Karthans](gesellschaft.md). (Kapitel 38, S. 298–299.)
+Die Priesterschaft besitzt eine eigene Verantwortungshierarchie. Sendar bleibt in seiner religiösen Identität Priester, wird für die Ratstätigkeit jedoch aus der Eigentumshierarchie der Priesterschaft gelöst. Dieser Einzelfall begründet keine allgemeine Regelung. Bei der Vorbereitung der neuen Anordnung zur Aufnahme ausländischer Frauen unterrichtet Elian ihre Leitung und überlässt ihr die Vorbereitung der Priester. Sie ist nicht als unabhängige Gegenregierung beschrieben. Zur Eigentumsordnung und Versorgung siehe [Gesellschaftsordnung Karthans](gesellschaft.md). (Kapitel 38, S. 298–299.)
 
 <a name="strukturen"></a>
 
@@ -63,7 +63,7 @@ Nach den am 2. Dezember 2026 ausdrücklich bestätigten Weltfestlegungen hat Kar
 
 ## Der königliche Rat
 
-Elian gründet ein Beratungsorgan mit sieben gleichberechtigten Mitgliedern: Selvar (Thronar), Sendar (Priester), Mervan (Stoffhändler), Nivara (Mathematikerin), Merovan (ehemaliger Lehrer und früherer Herrenloser), Thelva (Lehrerin aus Avenor) und Leomar (Degenfechtlehrer aus Avenor). Sie sammeln Informationen, untersuchen Probleme und erarbeiten Vorschläge. Der König entscheidet über deren Umsetzung. Die Mitgliedschaft verleiht keine Weisungs- oder Entscheidungsbefugnisse; auch der Thronar hat innerhalb des Rates keinen Vorrang. Begründeter Widerspruch gegenüber dem König ist ausdrücklich Teil der Aufgabe. Beim ersten Treffen aller sieben Mitglieder setzt sich Elian auf einen zusätzlichen Stuhl. (Kapitel 21, 27, 35.)
+Elian gründet ein Beratungsorgan mit sieben gleichberechtigten Mitgliedern: Selvar (Thronar), Sendar (Priester), Mervan (Stoffhändler), Nivara (Mathematikerin), Merovan (ehemaliger Lehrer und früherer Herrenloser), Thelva (Lehrerin aus Avenor) und Leomar (Degenfechtlehrer aus Avenor). Die Mitgliedschaft ist freiwillig und hauptberuflich; kein Provinzherr ist Mitglied. Sie sammeln Informationen, untersuchen Probleme und erarbeiten Vorschläge. Bei Bedarf unterstützt die Priesterschaft die Informationsbeschaffung in allen Provinzen; der Rat bestimmt seinen Informationsbedarf selbst. Der König entscheidet über deren Umsetzung. Die Mitgliedschaft verleiht keine Weisungs- oder Entscheidungsbefugnisse; auch der Thronar hat innerhalb des Rates keinen Vorrang. Begründeter Widerspruch gegenüber dem König ist ausdrücklich Teil der Aufgabe. Beim ersten Treffen aller sieben Mitglieder setzt sich Elian auf einen zusätzlichen Stuhl. (Kapitel 21, 27, 35.)
 
 Die freien avenorischen Mitglieder erhalten vier Auronen monatlich und nach dem Ausscheiden zwei Auronen lebenslange monatliche Rente; die karthanischen Mitglieder besitzen bereits einen lebenslangen Versorgungsanspruch. Der Rat ist weder ein Parlament noch eine ausführende Regierung. Seine erste Anordnung zur Aufnahme ausländischer Frauen wird vom König nach Vorbereitung durch Provinzherren und Priesterschaft erlassen. (Kapitel 24, 32, 36, 38.)
 
@@ -71,7 +71,7 @@ Die freien avenorischen Mitglieder erhalten vier Auronen monatlich und nach dem 
 
 ## Stand der Entwicklung
 
-Bis Kapitel 39 ist der Rat vollständig besetzt. Die Anordnung zur Aufnahme ausländischer Frauen gilt; die rechtliche Anerkennung tatsächlich frei lebender Herrenloser ist Gegenstand eines neuen Untersuchungsauftrags. Eine allgemeine neue Verfassung, die vollständige Abgrenzung der zwölf Provinzen und eine abschließende Gerichtsordnung für freie Einwohner sind nicht festgelegt. Eine Entscheidung des Rates ist nicht mit einem königlichen Erlass gleichzusetzen.
+Bis Kapitel 40 ist der Rat vollständig besetzt. Merovan und Thelva haben sechs südliche Siedlungen der Herrenlosen besucht und sind nach etwa drei Wochen nach Kareth zurückgekehrt. Die Ergebnisse sind noch nicht gemeinsam im Rat beraten worden. Die Anordnung zur Aufnahme ausländischer Frauen gilt; die rechtliche Anerkennung tatsächlich frei lebender Herrenloser ist Gegenstand eines neuen Untersuchungsauftrags. Eine allgemeine neue Verfassung, die vollständige Abgrenzung der zwölf Provinzen und eine abschließende Gerichtsordnung für freie Einwohner sind nicht festgelegt. Eine Entscheidung des Rates ist nicht mit einem königlichen Erlass gleichzusetzen.
 
 ## Weiterführende Dokumentation
 

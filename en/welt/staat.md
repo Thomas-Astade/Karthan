@@ -6,7 +6,7 @@ The World
 
 Karthan is a kingdom whose administration rests on the delegation of responsibility within its hierarchy of ownership. The king’s authority is extensive, yet day-to-day administration is largely decentralised.
 
-Basis: *Aurelia – Die Kunst der Veränderung*, reading edition v044, Chapters 1–39. Supplementary council proceedings are separately documented as role simulations.
+Basis: *Aurelia – Die Kunst der Veränderung*, novel archive v045, Chapters 1–40. Supplementary council proceedings are separately documented as role simulations.
 
 **Contents**
 
@@ -28,7 +28,7 @@ Elian succeeds Valdran after his death. The king’s duties include resolving di
 
 ## The Thronar
 
-The Thronar is the king’s designated successor. Selvar previously held this position under Valdran, was relieved of it, and is appointed again by Elian. Attendance at audiences is part of the office; Elian agrees that Selvar need attend only when needed and may continue organising royal festivities. The appointment is an interim arrangement that may last several years. (Chapter 2, pp. 18–20; Chapter 35, pp. 282–283.)
+The Thronar is the king’s designated successor. Selvar previously held this position under Valdran, was relieved of it, and is appointed again by Elian. The status of designated successor alone confers no duties or powers. Attendance at audiences and the organisation of royal festivities are separate delegated responsibilities. Elian agrees that Selvar need attend audiences only when needed. The appointment is an interim arrangement that may last several years. (Chapter 2, pp. 18–20; Chapter 35, pp. 282–283.)
 
 <a name="provinzen"></a>
 
@@ -40,9 +40,9 @@ Provincial lords are responsible for their respective provinces. They oversee ha
 
 ## Delegation of responsibility
 
-The king delegates part of his responsibility to other masters, who may in turn entrust tasks to further individuals. Selvar explains this principle using farms and Nivara’s trading enterprise as examples. Although the king is legally entitled to dispose of his property, direct intervention at a lower level would bypass those entrusted with responsibility and be understood as a sign of distrust. Elian learns to respect the established hierarchy when appointing council members. (Chapter 25, pp. 215–219.)
+The king delegates part of his responsibility to other masters, who may in turn entrust tasks to further individuals. Selvar explains this principle using farms and Nivara’s trading enterprise as examples. Although the king is legally entitled to dispose of his property, direct intervention at a lower level would bypass those entrusted with responsibility and be understood as a sign of distrust. Elian learns to respect the established hierarchy when appointing council members. In matters concerning the economic organisation, the king communicates his needs to the responsible provincial lord. Where the required action is self-evident under Karthanian morality, such a communication suffices without an explicit order, deadline or request for confirmation. This is a moral convention, not a legal restriction on royal authority. (Chapter 25, pp. 215–219.)
 
-The priesthood has its own hierarchy of responsibility. In preparing the new order governing the admission of foreign women, Elian informs its leadership and leaves the preparation of priests to it. It is not described as an independent rival government. On ownership and maintenance, see [Karthan’s social order](gesellschaft.md). (Chapter 38, pp. 298–299.)
+The priesthood has its own hierarchy of responsibility. Sendar remains a priest in his religious identity but is removed from the priesthood’s ownership hierarchy for his council work. This individual case establishes no general rule. In preparing the new order governing the admission of foreign women, Elian informs its leadership and leaves the preparation of priests to it. It is not described as an independent rival government. On ownership and maintenance, see [Karthan’s social order](gesellschaft.md). (Chapter 38, pp. 298–299.)
 
 <a name="strukturen"></a>
 
@@ -63,7 +63,7 @@ Under the world-building decisions expressly approved on 2 December 2026, Kartha
 
 ## The royal council
 
-Elian establishes an advisory body of seven equal members: Selvar (Thronar), Sendar (priest), Mervan (cloth merchant), Nivara (mathematician), Merovan (former teacher and former masterless resident), Thelva (teacher from Avenor) and Leomar (fencing instructor from Avenor). They gather information, investigate problems and develop proposals. The king decides whether to implement them. Membership confers no authority to issue instructions or make decisions; even the Thronar has no precedence within the council. Reasoned disagreement with the king is expressly part of their task. At the first meeting of all seven members, Elian takes an additional chair. (Chapters 21, 27, 35.)
+Elian establishes an advisory body of seven equal members: Selvar (Thronar), Sendar (priest), Mervan (cloth merchant), Nivara (mathematician), Merovan (former teacher and former masterless resident), Thelva (teacher from Avenor) and Leomar (fencing instructor from Avenor). Membership is voluntary and full-time; no provincial lord is a member. They gather information, investigate problems and develop proposals. When needed, the priesthood assists in gathering information across the provinces; the council determines its own information requirements. The king decides whether to implement them. Membership confers no authority to issue instructions or make decisions; even the Thronar has no precedence within the council. Reasoned disagreement with the king is expressly part of their task. At the first meeting of all seven members, Elian takes an additional chair. (Chapters 21, 27, 35.)
 
 The free Avenorian members receive four aurons per month and a lifelong monthly pension of two aurons after leaving the council; Karthanian members already have an entitlement to lifelong maintenance. The council is neither a parliament nor an executive government. Its first proposal for an order governing the admission of foreign women is enacted by the king after preparations by the provincial lords and priesthood. (Chapters 24, 32, 36, 38.)
 
@@ -71,7 +71,7 @@ The free Avenorian members receive four aurons per month and a lifelong monthly 
 
 ## Current state of development
 
-By Chapter 39 the council is complete. The order governing the admission of foreign women is in force; legal recognition of those among the masterless who genuinely live in freedom is the subject of a new inquiry. A comprehensive new constitution, the complete boundaries of the twelve provinces, and a final judicial system for free inhabitants have not been established. A council conclusion is not equivalent to a royal order.
+By Chapter 40 the council is complete. Merovan and Thelva have visited six southern settlements of the masterless and returned to Kareth after about three weeks. The findings have not yet been discussed by the council as a whole. The order governing the admission of foreign women is in force; legal recognition of those among the masterless who genuinely live in freedom is the subject of a new inquiry. A comprehensive new constitution, the complete boundaries of the twelve provinces, and a final judicial system for free inhabitants have not been established. A council conclusion is not equivalent to a royal order.
 
 ## Further documentation
 
