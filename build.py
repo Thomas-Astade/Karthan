@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.6.1-preview'
+VERSION = '0.6.2-preview'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -44,13 +44,13 @@ def read_md(path):
 def content(text):
     # Keep internal provenance in Markdown, not in the reader-facing HTML.
     text = re.sub(r'(?m)^---\s*\n\s*(?:Quelle der Erstübernahme|Original migration source):[^\n]*\n?', '', text)
-    date = r'(?:\d{1,2}\.?(?:\s+und\s+\d{1,2}\.?)?\s+(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2})'
+    date = r'(?:\d{1,2}\.?(?:\s+(?:und|and)\s+\d{1,2}\.?)?\s+(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2})'
     internal = r'(?:verbindliche[nr]?\s+(?:Weltfestlegungen|Festlegungen(?:\s+zur\s+Wirtschaftsordnung)?)|(?:established|confirmed|approved)\s+(?:world[- ]?building|economic)\s+decisions)'
     # Remove dated provenance prefixes while preserving the factual sentence.
-    text = re.sub(r'(?im)^Nach den am '+date+r'\s+ausdrücklich bestätigten Weltfestlegungen\s+', '', text)
+    text = re.sub(r'(?im)^Nach den am '+date+r'\s+ausdrücklich bestätigten Weltfestlegungen\s+hat Karthan\b', 'Karthan hat', text)
     text = re.sub(r'(?im)^Under the world[- ]building decisions expressly approved on '+date+r',\s*', '', text)
     # Remove standalone internal provenance sentences and parenthetical notes.
-    text = re.sub(r'(?i)\s*\('+internal+r'(?:\s+v\d+(?:,\s*v\d+)*(?:\s+und\s+v\d+)?)?(?:\s+(?:vom|am|of|on)\s+'+date+r')?\.?\)', '', text)
+    text = re.sub(r'(?i)\s*\('+internal+r'(?:\s+v\d+(?:,\s*v\d+)*(?:\s+(?:und|and)\s+v\d+)?)?(?:\s+(?:vom|am|of|on)\s+'+date+r')?\.?\)', '', text)
     text = re.sub(r'(?i)[ \t]+(?:Grundlage|Basis):\s*'+internal+r'\s+(?:vom|of)\s+'+date+r'\.', '', text)
     # Archive identifiers are not bibliographic citations.
     text = re.sub(r'(?i)\s*\((?:Romanarchiv|novel archive)\s+v\d+\)', '', text)
