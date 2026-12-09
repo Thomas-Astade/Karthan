@@ -104,6 +104,8 @@ Lexikon: [Recht und Rechtsprechung in Karthan](recht.md)
 
 Lexikon: [Verkehr, Reisen und Nachrichtenübermittlung](verkehr.md)
 
+Lexikon: [Landwirtschaft, Handwerk und Produktion](produktion.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/welt/geografie.html).

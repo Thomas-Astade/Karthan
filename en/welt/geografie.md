@@ -104,6 +104,8 @@ Encyclopaedia: [Law and justice in Karthan](recht.md)
 
 Encyclopaedia: [Transport, travel and communication](verkehr.md)
 
+Encyclopaedia: [Agriculture, crafts and production](produktion.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/welt/geografie.html).

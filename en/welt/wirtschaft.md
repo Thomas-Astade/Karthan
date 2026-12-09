@@ -89,6 +89,8 @@ Encyclopaedia: [Law and justice in Karthan](recht.md)
 
 Encyclopaedia: [Medicine and health care](medizin.md)
 
+Encyclopaedia: [Agriculture, crafts and production](produktion.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/welt/wirtschaft.html).

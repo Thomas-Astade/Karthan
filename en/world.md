@@ -114,6 +114,12 @@ Land and water routes, travel permissions, civilian post, royal messengers and C
 
 [Read article](welt/verkehr.md)
 
+## Agriculture, crafts and production in Avenor and Karthan
+
+Occupational distribution, agriculture, irrigation, grain reserves, crafts and business organisation.
+
+[Read article](welt/produktion.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/world.html).

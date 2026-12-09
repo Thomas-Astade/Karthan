@@ -89,6 +89,8 @@ Lexikon: [Recht und Rechtsprechung in Karthan](recht.md)
 
 Lexikon: [Medizin und Gesundheitsversorgung](medizin.md)
 
+Lexikon: [Landwirtschaft, Handwerk und Produktion](produktion.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/welt/wirtschaft.html).

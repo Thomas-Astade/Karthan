@@ -114,6 +114,12 @@ Land- und Wasserwege, Reiseberechtigungen, zivile Post, königliche Boten und Co
 
 [Zum Artikel](welt/verkehr.md)
 
+## Landwirtschaft, Handwerk und Produktion in Avenor und Karthan
+
+Berufsverteilung, Landwirtschaft, Bewässerung, Getreidereserven, Handwerk und betriebliche Organisation.
+
+[Zum Artikel](welt/produktion.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/world.html).
