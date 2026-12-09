@@ -2204,8 +2204,8 @@
   {
     "book": 2,
     "ch": null,
-    "de": "Elians zwanzigster Geburtstag; erster Geburtstag als König (bevorstehender Feiertag).",
-    "en": "Elian’s twentieth birthday; first birthday as king (upcoming holiday).",
+    "de": "Elians zwanzigster Geburtstag; erster Königsgeburtstag unter Elian (Kalendertermin).",
+    "en": "Elian’s twentieth birthday; first royal birthday under Elian (calendar date).",
     "date": [
       350,
       3,
@@ -2214,8 +2214,8 @@
     "status": "fixed",
     "category": "rule",
     "order": 98,
-    "relative": "",
-    "relative_en": "",
+    "relative": "Kalendertermin; keine erzählte Feier belegt",
+    "relative_en": "Calendar date; no narrated celebration established",
     "people": [
       "Elian"
     ],
@@ -3125,6 +3125,78 @@
     "id": "v128-47"
   },
   {
+    "book": 2,
+    "ch": 40,
+    "de": "Merovan und Thelva brechen im Auftrag des Rates auf einem königlichen Schiff zu sechs südlichen Siedlungen auf.",
+    "en": "Merovan and Thelva set out aboard a royal ship to visit six southern settlements on behalf of the council.",
+    "date": null,
+    "status": "open",
+    "category": "travel",
+    "order": 146,
+    "relative": "Genaues Datum offen",
+    "relative_en": "Exact date not established",
+    "people": [
+      "Merovan",
+      "Thelva"
+    ],
+    "title": "Kapitel 40 – Die Rückkehr",
+    "id": "v012-ch40-1"
+  },
+  {
+    "book": 2,
+    "ch": 40,
+    "de": "Nach rund 130 Kilometern Flussfahrt erreichen sie den Anleger und setzen die Reise am nächsten Morgen zu Pferd fort.",
+    "en": "After approximately 130 kilometres by river, they reach the landing and continue on horseback the next morning.",
+    "date": null,
+    "status": "open",
+    "category": "travel",
+    "order": 147,
+    "relative": "Am Abend des zweiten Reisetages; Weiterreise am nächsten Morgen",
+    "relative_en": "Evening of the second day of travel; onward journey the following morning",
+    "people": [
+      "Merovan",
+      "Thelva"
+    ],
+    "title": "Kapitel 40 – Die Rückkehr",
+    "id": "v012-ch40-2"
+  },
+  {
+    "book": 2,
+    "ch": 40,
+    "de": "In den sechs Siedlungen untersuchen Merovan und Thelva Fragen zu Boden, rechtlicher Freiheit, Eigentum, Versorgung und gesellschaftlichen Beiträgen.",
+    "en": "In the six settlements, Merovan and Thelva examine questions of land, legal freedom, property, provision and contributions to society.",
+    "date": null,
+    "status": "open",
+    "category": "rule",
+    "order": 148,
+    "relative": "Während der Untersuchungsreise; noch keine rechtliche Entscheidung",
+    "relative_en": "During the inquiry journey; no legal decision yet",
+    "people": [
+      "Merovan",
+      "Thelva"
+    ],
+    "title": "Kapitel 40 – Die Rückkehr",
+    "id": "v012-ch40-3"
+  },
+  {
+    "book": 2,
+    "ch": 40,
+    "de": "Merovan und Thelva kehren nach ungefähr drei Wochen nach Kareth zurück.",
+    "en": "Merovan and Thelva return to Kareth after approximately three weeks.",
+    "date": null,
+    "status": "open",
+    "category": "travel",
+    "order": 149,
+    "relative": "Ungefähr drei Wochen nach der Abreise",
+    "relative_en": "Approximately three weeks after departure",
+    "people": [
+      "Merovan",
+      "Thelva"
+    ],
+    "title": "Kapitel 40 – Die Rückkehr",
+    "id": "v012-ch40-4"
+  },
+  {
     "ch": 47,
     "title": "Kapitel 47 – Das letzte Gespräch",
     "relative": "Viele Jahrzehnte später",
@@ -3135,8 +3207,8 @@
     "book": 1,
     "status": "open",
     "category": "life",
-    "order": 146,
-    "relative_en": "Exact date not established",
+    "order": 150,
+    "relative_en": "Many decades later",
     "people": [
       "Elian",
       "Liora",

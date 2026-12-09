@@ -1,6 +1,6 @@
 # Chronicle of both novels
 
-Date values and status fields are copied from the public calendar data. Date format: [year, zero-based month index, day]. `null` means undated. Event order follows the source file.
+Coverage: volume 2 through chapter 40 (novel archive v046). The structured source is [data/chronicle.json](../data/chronicle.json). Date format: [year, zero-based month index, day]. `null` means undated. `fixed` = established, `approx` = approximate, `open` = undetermined. The order follows the narrative; alternative narrated versions do not represent additional journeys.
 
 ## 1. Foundation of Karthan; beginning of the era.
 
@@ -680,7 +680,9 @@ In the following days
 {"book": 2, "ch": 9, "date": null, "status": "open", "category": "rule", "people": ["Elian", "Selvar", "Aurelia"], "id": "v015-5"}
 ```
 
-## 99. Elian’s twentieth birthday; first birthday as king (upcoming holiday).
+## 99. Elian’s twentieth birthday; first royal birthday under Elian (calendar date).
+
+Calendar date; no narrated celebration established
 
 ```json
 {"book": 2, "ch": null, "date": [350, 3, 24], "status": "fixed", "category": "rule", "people": ["Elian"], "id": "v12-94"}
@@ -1062,9 +1064,41 @@ Exact date not established
 {"book": 2, "ch": 39, "date": null, "status": "open", "category": "life", "people": ["Elian", "Ravendir", "Liora"], "id": "v128-47"}
 ```
 
-## 147. Liora dies; final conversation between Elian and Thomas.
+## 147. Merovan and Thelva set out aboard a royal ship to visit six southern settlements on behalf of the council.
 
 Exact date not established
+
+```json
+{"book": 2, "ch": 40, "date": null, "status": "open", "category": "travel", "people": ["Merovan", "Thelva"], "id": "v012-ch40-1"}
+```
+
+## 148. After approximately 130 kilometres by river, they reach the landing and continue on horseback the next morning.
+
+Evening of the second day of travel; onward journey the following morning
+
+```json
+{"book": 2, "ch": 40, "date": null, "status": "open", "category": "travel", "people": ["Merovan", "Thelva"], "id": "v012-ch40-2"}
+```
+
+## 149. In the six settlements, Merovan and Thelva examine questions of land, legal freedom, property, provision and contributions to society.
+
+During the inquiry journey; no legal decision yet
+
+```json
+{"book": 2, "ch": 40, "date": null, "status": "open", "category": "rule", "people": ["Merovan", "Thelva"], "id": "v012-ch40-3"}
+```
+
+## 150. Merovan and Thelva return to Kareth after approximately three weeks.
+
+Approximately three weeks after departure
+
+```json
+{"book": 2, "ch": 40, "date": null, "status": "open", "category": "travel", "people": ["Merovan", "Thelva"], "id": "v012-ch40-4"}
+```
+
+## 151. Liora dies; final conversation between Elian and Thomas.
+
+Many decades later
 
 ```json
 {"book": 1, "ch": 47, "date": null, "status": "open", "category": "life", "people": ["Elian", "Liora", "Thomas"], "id": "57-46"}

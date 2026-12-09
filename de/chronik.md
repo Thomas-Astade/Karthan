@@ -1,6 +1,6 @@
 # Chronik beider Romane
 
-Die Datumswerte und Statusangaben stammen unverändert aus den veröffentlichten Kalenderdaten. Datumsformat: [Jahr, Monatsindex ab 0, Tag]. `null` bedeutet undatiert. Die Ereignisreihenfolge entspricht der Quelldatei.
+Stand: Band 2 bis Kapitel 40 (Romanarchiv v046). Die strukturierte Quelle ist [data/chronicle.json](../data/chronicle.json). Datumsformat: [Jahr, Monatsindex ab 0, Tag]. `null` bedeutet undatiert. `fixed` = festgelegt, `approx` = ungefähr, `open` = offen. Die Reihenfolge folgt der Erzählung; alternative erzählte Verläufe sind keine zusätzlichen Reisen.
 
 ## 1. Gründung Karthans; Beginn der Jahreszählung.
 
@@ -680,7 +680,9 @@ In den folgenden Tagen
 {"book": 2, "ch": 9, "date": null, "status": "open", "category": "rule", "people": ["Elian", "Selvar", "Aurelia"], "id": "v015-5"}
 ```
 
-## 99. Elians zwanzigster Geburtstag; erster Geburtstag als König (bevorstehender Feiertag).
+## 99. Elians zwanzigster Geburtstag; erster Königsgeburtstag unter Elian (Kalendertermin).
+
+Kalendertermin; keine erzählte Feier belegt
 
 ```json
 {"book": 2, "ch": null, "date": [350, 3, 24], "status": "fixed", "category": "rule", "people": ["Elian"], "id": "v12-94"}
@@ -1062,7 +1064,39 @@ Genaues Datum offen
 {"book": 2, "ch": 39, "date": null, "status": "open", "category": "life", "people": ["Elian", "Ravendir", "Liora"], "id": "v128-47"}
 ```
 
-## 147. Liora stirbt; letztes Gespräch zwischen Elian und Thomas.
+## 147. Merovan und Thelva brechen im Auftrag des Rates auf einem königlichen Schiff zu sechs südlichen Siedlungen auf.
+
+Genaues Datum offen
+
+```json
+{"book": 2, "ch": 40, "date": null, "status": "open", "category": "travel", "people": ["Merovan", "Thelva"], "id": "v012-ch40-1"}
+```
+
+## 148. Nach rund 130 Kilometern Flussfahrt erreichen sie den Anleger und setzen die Reise am nächsten Morgen zu Pferd fort.
+
+Am Abend des zweiten Reisetages; Weiterreise am nächsten Morgen
+
+```json
+{"book": 2, "ch": 40, "date": null, "status": "open", "category": "travel", "people": ["Merovan", "Thelva"], "id": "v012-ch40-2"}
+```
+
+## 149. In den sechs Siedlungen untersuchen Merovan und Thelva Fragen zu Boden, rechtlicher Freiheit, Eigentum, Versorgung und gesellschaftlichen Beiträgen.
+
+Während der Untersuchungsreise; noch keine rechtliche Entscheidung
+
+```json
+{"book": 2, "ch": 40, "date": null, "status": "open", "category": "rule", "people": ["Merovan", "Thelva"], "id": "v012-ch40-3"}
+```
+
+## 150. Merovan und Thelva kehren nach ungefähr drei Wochen nach Kareth zurück.
+
+Ungefähr drei Wochen nach der Abreise
+
+```json
+{"book": 2, "ch": 40, "date": null, "status": "open", "category": "travel", "people": ["Merovan", "Thelva"], "id": "v012-ch40-4"}
+```
+
+## 151. Liora stirbt; letztes Gespräch zwischen Elian und Thomas.
 
 Viele Jahrzehnte später
 
