@@ -108,6 +108,12 @@ Wohnverhältnisse, Arbeit, persönliche Versorgung, reisende Gemeinschaften, Kö
 
 [Zum Artikel](welt/alltag.md)
 
+## Verkehr, Reisen und Nachrichtenübermittlung
+
+Land- und Wasserwege, Reiseberechtigungen, zivile Post, königliche Boten und Communicatum.
+
+[Zum Artikel](welt/verkehr.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/world.html).

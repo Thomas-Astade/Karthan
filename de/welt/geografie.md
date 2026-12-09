@@ -102,6 +102,8 @@ Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. I
 
 Lexikon: [Recht und Rechtsprechung in Karthan](recht.md)
 
+Lexikon: [Verkehr, Reisen und Nachrichtenübermittlung](verkehr.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/welt/geografie.html).

@@ -108,6 +108,12 @@ Housing, work, personal provision, travelling communities, the royal court and s
 
 [Read article](welt/alltag.md)
 
+## Transport, travel and communication
+
+Land and water routes, travel permissions, civilian post, royal messengers and Communicatum.
+
+[Read article](welt/verkehr.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/world.html).

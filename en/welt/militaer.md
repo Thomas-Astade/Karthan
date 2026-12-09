@@ -70,6 +70,8 @@ Encyclopaedia: [Magic and Vigor – Liber Magicæ](magie.md)
 
 Encyclopaedia: [Geography and demography of the fictional world](geografie.md)
 
+Encyclopaedia: [Transport, travel and communication](verkehr.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/welt/militaer.html).

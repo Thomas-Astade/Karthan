@@ -102,6 +102,8 @@ A complete world map cannot be derived from the established facts. In particular
 
 Encyclopaedia: [Law and justice in Karthan](recht.md)
 
+Encyclopaedia: [Transport, travel and communication](verkehr.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/welt/geografie.html).

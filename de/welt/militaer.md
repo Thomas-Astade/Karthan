@@ -70,6 +70,8 @@ Lexikon: [Zauberei und Vigor – Liber Magicæ](magie.md)
 
 Lexikon: [Geografie und Demografie der Romanwelt](geografie.md)
 
+Lexikon: [Verkehr, Reisen und Nachrichtenübermittlung](verkehr.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/welt/militaer.html).
