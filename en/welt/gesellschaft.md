@@ -107,6 +107,8 @@ Encyclopaedia: [Medicine and health care](medizin.md)
 
 Encyclopaedia: [Family, marriage and children in Avenor and Karthan](familie.md)
 
+Encyclopaedia: [Everyday life, housing and living conditions](alltag.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/welt/gesellschaft.html).

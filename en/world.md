@@ -102,6 +102,12 @@ Family ties, affiliation at birth, partnerships, provision, inheritance and Elia
 
 [Read article](welt/familie.md)
 
+## Everyday life, housing and living conditions in Avenor and Karthan
+
+Housing, work, personal provision, travelling communities, the royal court and settlements of the masterless.
+
+[Read article](welt/alltag.md)
+
 ---
 
 Original migration source: [Website v146](https://astade.de/romane/en/world.html).

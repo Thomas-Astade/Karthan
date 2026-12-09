@@ -102,6 +102,12 @@ Familiäre Bindungen, Zugehörigkeit bei der Geburt, Partnerschaften, Versorgung
 
 [Zum Artikel](welt/familie.md)
 
+## Alltag, Wohnen und Lebensbedingungen in Avenor und Karthan
+
+Wohnverhältnisse, Arbeit, persönliche Versorgung, reisende Gemeinschaften, Königshof und Siedlungen der Herrenlosen.
+
+[Zum Artikel](welt/alltag.md)
+
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/world.html).

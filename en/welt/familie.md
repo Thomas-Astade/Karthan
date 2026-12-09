@@ -82,3 +82,5 @@ Uniform rules concerning the age of legal protection, marriage and divorce in Av
 - [Character directory](../characters.md)
 
 [The World](../world.md)
+
+Encyclopaedia: [Everyday life, housing and living conditions](alltag.md)
