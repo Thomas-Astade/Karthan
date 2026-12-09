@@ -8,9 +8,9 @@ The novel is not yet published; the source list is being reviewed and expanded.
 
 ## Connection to the novel
 
-Liora visits Amara and accompanies the physician on her rounds. Amara explains that her patients do not pay her directly: her lord covers the costs of her work, while services provided to people belonging to other lords are settled between them. In Avenor, by contrast, she had to consider her patients’ ability to pay as well as the costs of running her practice. Amara does not wish to return to Avenor, although she knows that her lord could forbid her to practise medicine. She explicitly distinguishes her present decision from her earlier involuntary abduction.
+Liora visits Amara and accompanies the physician on her rounds. Amara explains that her patients do not pay her directly: her lord covers the costs of her work, while services provided to people belonging to other lords are settled between them. Liora contrasts this with the costs of healthcare in Avenor. Amara comes from Karthan and was trained there as a physician. After her former lord’s death her sale was arranged. She wishes to retain her present life although her lord could forbid her to practise medicine.
 
-The connection to the novel has been checked against reading edition v044, Chapter 22, pp. 193–198. The following sources are supplementary historical and health-policy comparisons, not established sources of inspiration.
+The connection to the novel has been checked against novel archive v046, Chapter 22. The following sources are supplementary historical and health-policy comparisons, not established sources of inspiration.
 
 ## Medical expertise under enslavement
 
@@ -22,7 +22,7 @@ Britain’s National Health Service was established in 1948 on the principle of 
 
 ## Limits of the analogy
 
-In Karthan, provision of care is connected to a person’s position within the fictional system of ownership. Modern universal health coverage, by contrast, seeks to make healthcare accessible to everyone. Amara’s decision not to return does not constitute retrospective consent to her abduction, nor does it demonstrate that enslavement is a necessary condition of social security. The chapter distinguishes individual satisfaction, access to care and legal autonomy.
+In Karthan, provision of care is connected to a person’s position within the fictional system of ownership. Modern universal health coverage, by contrast, seeks to make healthcare accessible to everyone. Amara’s satisfaction with her present life does not demonstrate that enslavement is a necessary condition of social security. The chapter distinguishes individual satisfaction, access to care and legal autonomy.
 
 See also [Chapter 20 – The desire for freedom](kapitel-20.md).
 

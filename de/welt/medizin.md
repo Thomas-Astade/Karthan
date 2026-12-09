@@ -6,7 +6,7 @@ Die Welt
 
 Die Erfahrungen der Ärztin Amara machen die Unterschiede zwischen der medizinischen Versorgung in Karthan und Avenor sichtbar. Der Artikel unterscheidet den medizinischen Wissensstand von der wirtschaftlichen Organisation der Versorgung.
 
-Grundlage: *Was ein Gott nicht kann*; *Aurelia – Die Kunst der Veränderung*, Romanarchiv v045 bis Kapitel 40, insbesondere Kapitel 16 und 22; bestätigte Festlegungen zur Eigentumsordnung und Binnenwährung. Die historischen Quellen sind Vergleiche, keine Festlegungen zur Romanwelt.
+Grundlage: *Was ein Gott nicht kann*; *Aurelia – Die Kunst der Veränderung*, Romanarchiv v046 bis Kapitel 40, insbesondere Kapitel 16 und 22; bestätigte Festlegungen zur Eigentumsordnung und Binnenwährung. Die historischen Quellen sind Vergleiche, keine Festlegungen zur Romanwelt.
 
 **Inhalt**
 
@@ -34,13 +34,13 @@ Amara erklärt Liora, dass ihre Patienten sie nicht bezahlen. Ihr Herr trägt di
 
 ## Amara und die ärztliche Praxis
 
-Amara verfügt über langjährige ärztliche Erfahrung. Liora besucht sie in Karthan und begleitet sie bei Krankenbesuchen. Die Ärztin untersucht einen älteren Mann mit zunehmend unbeweglichen Händen, empfiehlt eine geringere Arbeitsbelastung und kündigt ein Gespräch mit seinem Verwalter an. Ein Patient mit gebrochenem Bein wird während seiner Genesung versorgt. Bei einem fiebernden Kind nimmt sich Amara Zeit für die Untersuchung, erklärt der Mutter, worauf sie achten soll, und kündigt einen erneuten Besuch an. Die Beispiele zeigen Hausbesuche, Beobachtung, Beratung und die Abstimmung von Arbeit und Gesundheit. Auch der Arzt der Garde versorgt verletzte Kämpferinnen; die Ausbildung wird an die Genesungszeit angepasst. (Band II, Kapitel 14 und 22.)
+Amara stammt aus Karthan. Ihr früherer Herr ermöglichte ihre medizinische Ausbildung. Nach seinem Tod wurde sie zum Verkauf angeboten. Sie verfügt über langjährige ärztliche Erfahrung. Liora besucht sie in Karthan und begleitet sie bei Krankenbesuchen. Die Ärztin untersucht einen älteren Mann mit zunehmend unbeweglichen Händen, empfiehlt eine geringere Arbeitsbelastung und kündigt ein Gespräch mit seinem Verwalter an. Ein Patient mit gebrochenem Bein wird während seiner Genesung versorgt. Bei einem fiebernden Kind nimmt sich Amara Zeit für die Untersuchung, erklärt der Mutter, worauf sie achten soll, und kündigt einen erneuten Besuch an. Die Beispiele zeigen Hausbesuche, Beobachtung, Beratung und die Abstimmung von Arbeit und Gesundheit. Auch der Arzt der Garde versorgt verletzte Kämpferinnen; die Ausbildung wird an die Genesungszeit angepasst. (Band II, Kapitel 14 und 22.)
 
 <a name="avenor"></a>
 
 ## Der Vergleich mit Avenor
 
-Kapitel 22 des zweiten Bandes stellt der karthanischen Kostenübernahme die Situation in Avenor gegenüber: Ärzte müssen ihren Lebensunterhalt, Medikamente und Arbeitsmittel finanzieren. Die Behandlung mittelloser Menschen ist von verfügbaren Mitteln und freiwilliger Hilfe abhängig. Auch Liora erinnert sich daran, dass die Schausteller bei Krankheit füreinander sorgten, aber für einen Arzt gelegentlich beträchtliche Geldsummen aufbringen mussten. Nicht alle Familien konnten das leisten. Amara schätzt es, in Karthan nicht nach dem Vermögen eines Patienten entscheiden zu müssen. Sie möchte dort bleiben, obwohl ihr Herr rechtlich über ihre Tätigkeit bestimmen kann. Ihre persönliche Zufriedenheit ändert nichts an der fehlenden rechtlichen Selbstbestimmung innerhalb der Eigentumsordnung. (Band I; Band II, Kapitel 22.)
+In Kapitel 22 des zweiten Bandes schildert Liora die Situation in Avenor aus ihrer eigenen Erfahrung; Amara beurteilt den Unterschied aus ärztlicher Sicht: Ärzte müssen ihren Lebensunterhalt, Medikamente und Arbeitsmittel finanzieren. Die Behandlung mittelloser Menschen ist von verfügbaren Mitteln und freiwilliger Hilfe abhängig. Auch Liora erinnert sich daran, dass die Schausteller bei Krankheit füreinander sorgten, aber für einen Arzt gelegentlich beträchtliche Geldsummen aufbringen mussten. Nicht alle Familien konnten das leisten. Amara schätzt es, in Karthan nicht nach dem Vermögen eines Patienten entscheiden zu müssen. Sie möchte dort bleiben, obwohl ihr Herr rechtlich über ihre Tätigkeit bestimmen kann. Ihre persönliche Zufriedenheit ändert nichts an der fehlenden rechtlichen Selbstbestimmung innerhalb der Eigentumsordnung. (Band I; Band II, Kapitel 22.)
 
 <a name="freie"></a>
 

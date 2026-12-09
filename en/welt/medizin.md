@@ -6,7 +6,7 @@ The world
 
 The physician Amara’s experiences reveal differences between medical care in Karthan and Avenor. This article distinguishes medical knowledge from the economic organisation of care.
 
-Basis: *What a God Cannot Do*; *Aurelia – The Art of Change*, novel archive v045 through Chapter 40, especially Chapters 16 and 22; established ownership and monetary arrangements. Historical sources provide comparisons, not rules of the fictional world.
+Basis: *What a God Cannot Do*; *Aurelia – The Art of Change*, novel archive v046 through Chapter 40, especially Chapters 16 and 22; established ownership and monetary arrangements. Historical sources provide comparisons, not rules of the fictional world.
 
 **Contents**
 
@@ -34,13 +34,13 @@ Amara explains to Liora that her patients do not pay her. Her lord bears the cos
 
 ## Amara and medical practice
 
-Amara has many years of medical experience. Liora visits her in Karthan and accompanies her on house calls. Amara examines an older man whose hands have become increasingly immobile, recommends a reduction in his workload and intends to speak to his administrator. A patient with a broken leg is provided for during recovery. When a child has a fever, Amara takes time to examine the child, explains to the mother what to watch for and promises a follow-up visit. These examples show home visits, observation, advice and coordination between work and health. The guard’s physician also cares for injured fighters, and training is adjusted to allow for recovery. (Volume II, Chapters 14 and 22.)
+Amara comes from Karthan. Her former lord enabled her medical training. After his death she was offered for sale. She has many years of medical experience. Liora visits her in Karthan and accompanies her on house calls. Amara examines an older man whose hands have become increasingly immobile, recommends a reduction in his workload and intends to speak to his administrator. A patient with a broken leg is provided for during recovery. When a child has a fever, Amara takes time to examine the child, explains to the mother what to watch for and promises a follow-up visit. These examples show home visits, observation, advice and coordination between work and health. The guard’s physician also cares for injured fighters, and training is adjusted to allow for recovery. (Volume II, Chapters 14 and 22.)
 
 <a name="avenor"></a>
 
 ## Comparison with Avenor
 
-Chapter 22 of the second volume contrasts the Karthanian funding arrangement with conditions in Avenor: physicians must fund their livelihood, medicines and working supplies. Treatment for people who cannot pay depends on available resources and voluntary assistance. Liora likewise remembers how the performers cared for one another during illness, but sometimes had to raise considerable sums to pay a physician. Not every family could afford this. Amara values not having to decide on treatment according to a patient’s wealth in Karthan. She wishes to remain there although her lord legally determines her work. Her personal satisfaction does not change the lack of legal autonomy within the ownership order. (Volume I; Volume II, Chapter 22.)
+In Chapter 22 of the second volume, Liora describes conditions in Avenor from her own experience; Amara considers the difference from a physician’s perspective: physicians must fund their livelihood, medicines and working supplies. Treatment for people who cannot pay depends on available resources and voluntary assistance. Liora likewise remembers how the performers cared for one another during illness, but sometimes had to raise considerable sums to pay a physician. Not every family could afford this. Amara values not having to decide on treatment according to a patient’s wealth in Karthan. She wishes to remain there although her lord legally determines her work. Her personal satisfaction does not change the lack of legal autonomy within the ownership order. (Volume I; Volume II, Chapter 22.)
 
 <a name="freie"></a>
 

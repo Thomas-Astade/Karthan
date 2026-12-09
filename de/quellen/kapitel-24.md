@@ -8,9 +8,9 @@ Der Roman ist noch unveröffentlicht; das Quellenverzeichnis wird laufend geprü
 
 ## Bezug zum Roman
 
-Elian lernt die Mathematikerin Nivara kennen. Sie wertet Verkaufszahlen eines Handelsunternehmens aus, um den saisonalen Bedarf an Stoffen besser abzuschätzen. Bei der Untersuchung unfreiwilliger Einreisen nach Karthan weist sie auf fehlende historische Gesamtzahlen hin. Auch Lioras fünf Besuche reichen aus ihrer Sicht nicht aus, um die Wünsche aller betroffenen Frauen zu beurteilen. Aurelia kann weitere Zahlen liefern, aber nicht jede Frage beantworten. Elian bietet Nivara einen Platz in seinem geplanten Rat an.
+Elian lernt die Mathematikerin Nivara kennen. Sie wertet Verkaufszahlen eines Handelsunternehmens aus, um den saisonalen Bedarf an Stoffen besser abzuschätzen. Bei der Untersuchung unfreiwilliger Einreisen nach Karthan weist sie auf fehlende historische Gesamtzahlen hin. Liora besuchte fünf ehemalige Mitgefangene, darunter die Karthanerin Amara. Nur vier waren unfreiwillig aus Avenor eingereist; eine davon wollte zurückkehren. Diese vier Fälle reichen aus Nivaras Sicht nicht aus, um die Wünsche aller betroffenen Frauen zu beurteilen. Aurelia kann weitere Zahlen liefern, aber nicht jede Frage beantworten. Elian bietet Nivara einen Platz in seinem geplanten Rat an.
 
-Der Kapitelbezug wurde mit der Leseausgabe v044, Kapitel 24, S. 205–213, abgeglichen. Die folgenden Quellen sind ergänzende historische und methodische Vergleiche, keine nachgewiesenen Inspirationsquellen.
+Der Kapitelbezug wurde mit der Romanarchiv v046, Kapitel 24, abgeglichen. Die folgenden Quellen sind ergänzende historische und methodische Vergleiche, keine nachgewiesenen Inspirationsquellen.
 
 ## Statistik als Grundlage von Entscheidungen
 

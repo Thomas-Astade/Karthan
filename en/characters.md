@@ -22,7 +22,7 @@ Volume 1
 
 ## Amara
 
-Liora’s former fellow captive and a dedicated physician. She treats people regardless of whether they could pay for treatment themselves. Although brought to Karthan against her will, she does not want to return. Elian considers inviting her to the council, but she is not appointed by chapter 39.
+Karthanian physician and Liora’s former fellow captive. Her former lord enabled her medical training; after his death his superior lord arranged her sale. Amara was not abducted from Avenor. She treats people regardless of their personal ability to pay and wishes to retain her present life in Karthan. Elian considers inviting her to the council, but she is not appointed by chapter 40.
 
 First mention: chapter 21 · Karthan
 

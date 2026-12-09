@@ -8,9 +8,9 @@ Der Roman ist noch unveröffentlicht; das Quellenverzeichnis wird laufend geprü
 
 ## Bezug zum Roman
 
-Liora besucht Amara und begleitet die Ärztin bei Krankenbesuchen. Amara berichtet, dass ihre Patienten sie nicht unmittelbar bezahlen: Ihr Herr trägt die Kosten ihrer Tätigkeit, Leistungen für Menschen anderer Herren werden zwischen diesen abgerechnet. In Avenor musste sie dagegen auch die Zahlungsfähigkeit der Kranken und ihre eigenen Betriebskosten berücksichtigen. Amara möchte nicht nach Avenor zurückkehren, obwohl sie weiß, dass ihr Herr ihr die ärztliche Tätigkeit untersagen könnte. Sie unterscheidet ihre heutige Entscheidung ausdrücklich von ihrer damaligen unfreiwilligen Verschleppung.
+Liora besucht Amara und begleitet die Ärztin bei Krankenbesuchen. Amara berichtet, dass ihre Patienten sie nicht unmittelbar bezahlen: Ihr Herr trägt die Kosten ihrer Tätigkeit, Leistungen für Menschen anderer Herren werden zwischen diesen abgerechnet. Liora schildert dagegen die Kosten medizinischer Versorgung in Avenor. Amara stammt aus Karthan und wurde dort zur Ärztin ausgebildet. Nach dem Tod ihres früheren Herrn wurde ihr Verkauf veranlasst. Sie möchte ihr gegenwärtiges Leben beibehalten, obwohl ihr Herr ihr die ärztliche Tätigkeit untersagen könnte.
 
-Der Kapitelbezug wurde mit der Leseausgabe v044, Kapitel 22, S. 193–198, abgeglichen. Die folgenden Quellen sind ergänzende historische und gesundheitspolitische Vergleiche, keine nachgewiesenen Inspirationsquellen.
+Der Kapitelbezug wurde mit der Romanarchiv v046, Kapitel 22, abgeglichen. Die folgenden Quellen sind ergänzende historische und gesundheitspolitische Vergleiche, keine nachgewiesenen Inspirationsquellen.
 
 ## Medizinische Fachkenntnis unter Unfreiheit
 
@@ -22,7 +22,7 @@ Der britische National Health Service wurde 1948 mit dem Ziel eingeführt, Gesun
 
 ## Grenzen des Vergleichs
 
-In Karthan ist die Versorgung an die Stellung eines Menschen innerhalb der fiktiven Eigentumsordnung gebunden. Moderne allgemeine Gesundheitsversorgung beruht hingegen auf dem Anspruch, allen Menschen Zugang zu medizinischer Hilfe zu ermöglichen. Amaras Entscheidung, nicht zurückzukehren, ist keine nachträgliche Zustimmung zu ihrer Entführung und kein Beleg dafür, dass Unfreiheit eine notwendige Voraussetzung sozialer Sicherheit wäre. Das Kapitel unterscheidet individuelle Lebenszufriedenheit, Zugang zu Versorgung und rechtliche Selbstbestimmung.
+In Karthan ist die Versorgung an die Stellung eines Menschen innerhalb der fiktiven Eigentumsordnung gebunden. Moderne allgemeine Gesundheitsversorgung beruht hingegen auf dem Anspruch, allen Menschen Zugang zu medizinischer Hilfe zu ermöglichen. Amaras Zufriedenheit mit ihrem gegenwärtigen Leben ist kein Beleg dafür, dass Unfreiheit eine notwendige Voraussetzung sozialer Sicherheit wäre. Das Kapitel unterscheidet individuelle Lebenszufriedenheit, Zugang zu Versorgung und rechtliche Selbstbestimmung.
 
 Siehe auch [Kapitel 20 – Der Wunsch nach Freiheit](kapitel-20.md).
 

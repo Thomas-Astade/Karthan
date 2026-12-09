@@ -2,6 +2,8 @@
 
 # Phase 1 – Sendar
 
+**Redaktioneller Hinweis (9. Dezember 2026):** Die ursprünglichen Beratungen bleiben im Wortlaut erhalten. Nach der Kontinuitätskorrektur in Band 2, Kapitel 22 und 24, gilt: Liora besuchte fünf ehemalige Mitgefangene, darunter die Karthanerin Amara. Von den vier unfreiwillig aus Avenor eingereisten Frauen wollte eine zurückkehren, drei wollten bleiben. Amara gehört nicht zu dieser Stichprobe. Die Anordnung 003 bleibt unverändert.
+
 Unabhängige Stellungnahme; noch kein abschließendes Votum.
 
 Fiktionale Weltentwicklung · historischer Arbeitsstand; keine tatsächliche Untersuchung. Originaltext, technische Vermerke ausgenommen.

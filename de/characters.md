@@ -22,7 +22,7 @@ Band 1
 
 ## Amara
 
-Ehemalige Mitgefangene Lioras und engagierte Ärztin. Sie behandelt Menschen unabhängig davon, ob diese die Behandlung selbst bezahlen könnten. Obwohl sie gegen ihren Willen nach Karthan gebracht wurde, möchte sie nicht zurückkehren. Elian erwägt ihre Mitarbeit im Rat, beruft sie aber bis Kapitel 39 nicht.
+Karthanische Ärztin und ehemalige Mitgefangene Lioras. Ihr früherer Herr ermöglichte ihr die medizinische Ausbildung; nach seinem Tod veranlasste der übergeordnete Herr ihren Verkauf. Amara wurde nicht aus Avenor entführt. Sie behandelt Menschen unabhängig von deren persönlicher Zahlungsfähigkeit und möchte ihr gegenwärtiges Leben in Karthan beibehalten. Elian erwägt ihre Mitarbeit im Rat, beruft sie aber bis Kapitel 40 nicht.
 
 Erstnennung: Kapitel 21 · Karthan
 

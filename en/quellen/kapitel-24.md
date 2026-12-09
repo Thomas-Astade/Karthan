@@ -8,9 +8,9 @@ The novel is not yet published; the source list is being reviewed and expanded.
 
 ## Connection to the novel
 
-Elian meets the mathematician Nivara. She analyses a trading business's sales figures to estimate seasonal demand for fabrics. When examining involuntary arrivals in Karthan, she identifies missing historical totals. She also considers Liora's five visits insufficient to establish the wishes of all the women concerned. Aurelia can provide further figures but cannot answer every question. Elian offers Nivara a seat on his proposed council.
+Elian meets the mathematician Nivara. She analyses a trading business's sales figures to estimate seasonal demand for fabrics. When examining involuntary arrivals in Karthan, she identifies missing historical totals. Liora visited five former fellow captives, including Amara, who is Karthanian. Only four had been brought from Avenor against their will; one wished to return. Nivara considers these four cases insufficient to establish the wishes of all the women concerned. Aurelia can provide further figures but cannot answer every question. Elian offers Nivara a seat on his proposed council.
 
-The connection to the novel has been checked against reading edition v044, Chapter 24, pp. 205–213. The following sources are supplementary historical and methodological comparisons, not established sources of inspiration.
+The connection to the novel has been checked against novel archive v046, Chapter 24. The following sources are supplementary historical and methodological comparisons, not established sources of inspiration.
 
 ## Statistics as a basis for decisions
 
