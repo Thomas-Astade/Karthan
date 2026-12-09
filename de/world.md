@@ -20,19 +20,19 @@ Die Romanwelt wird hier schrittweise dokumentiert. Die Artikel unterscheiden zwi
 
 ## Gesellschaftsordnung Karthans
 
-Eigentum an Menschen, Verantwortung, persönliche Freiheit, Fürsorge und Elians Reformen in Karthan bis Kapitel 39.
+Eigentum an Menschen, Verantwortung, persönliche Freiheit, Fürsorge und Elians Reformen in Karthan bis Kapitel 40.
 
 [Zum Artikel](welt/gesellschaft.md)
 
 ## Staats- und Herrschaftssystem Karthans
 
-König, Thronar, Provinzherren, delegierte Verantwortung, Priesterschaft und königlicher Rat bis Kapitel 39.
+König, Thronar, Provinzherren, delegierte Verantwortung, Priesterschaft und königlicher Rat bis Kapitel 40.
 
 [Zum Artikel](welt/staat.md)
 
 ## Wirtschaft und Geldwesen Karthans
 
-Versorgung, Handel, Karth und Auron, königliche Finanzen und wirtschaftliche Reformen bis Kapitel 39.
+Versorgung, Handel, Karth und Auron, königliche Finanzen und wirtschaftliche Reformen bis Kapitel 40.
 
 [Zum Artikel](welt/wirtschaft.md)
 

@@ -6,7 +6,7 @@ The World
 
 Karthan is a kingdom whose administration rests on the delegation of responsibility within its hierarchy of ownership. The king’s authority is extensive, yet day-to-day administration is largely decentralised.
 
-Basis: *Aurelia – Die Kunst der Veränderung*, novel archive v045, Chapters 1–40. Supplementary council proceedings are separately documented as role simulations.
+Basis: *Aurelia – Die Kunst der Veränderung*, novel archive v046, Chapters 1–40. Supplementary council proceedings are separately documented as role simulations.
 
 **Contents**
 
@@ -65,7 +65,7 @@ Under the world-building decisions expressly approved on 2 December 2026, Kartha
 
 Elian establishes an advisory body of seven equal members: Selvar (Thronar), Sendar (priest), Mervan (cloth merchant), Nivara (mathematician), Merovan (former teacher and former masterless resident), Thelva (teacher from Avenor) and Leomar (fencing instructor from Avenor). Membership is voluntary and full-time; no provincial lord is a member. They gather information, investigate problems and develop proposals. When needed, the priesthood assists in gathering information across the provinces; the council determines its own information requirements. The king decides whether to implement them. Membership confers no authority to issue instructions or make decisions; even the Thronar has no precedence within the council. Reasoned disagreement with the king is expressly part of their task. At the first meeting of all seven members, Elian takes an additional chair. (Chapters 21, 27, 35.)
 
-The free Avenorian members receive four aurons per month and a lifelong monthly pension of two aurons after leaving the council; Karthanian members already have an entitlement to lifelong maintenance. The council is neither a parliament nor an executive government. Its first proposal for an order governing the admission of foreign women is enacted by the king after preparations by the provincial lords and priesthood. (Chapters 24, 32, 36, 38.)
+The free Avenorian members receive four aurons per month and a lifelong monthly pension of two aurons after leaving the council; Karthanian members are already covered by lifelong provision through their masters. The council is neither a parliament nor an executive government. Its first proposal for an order governing the admission of foreign women is enacted by the king after preparations by the provincial lords and priesthood. (Chapters 24, 32, 36, 38.)
 
 <a name="offen"></a>
 

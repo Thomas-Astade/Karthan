@@ -6,7 +6,7 @@ Die Welt
 
 Die Rechtsordnung Karthans ist eng mit der Eigentumshierarchie verbunden. Sie unterscheidet sich grundlegend von einer Rechtsordnung, in der alle Menschen selbstständige Rechtssubjekte mit gleichen Rechten sind. Der Überblick beschreibt die fiktive Ordnung und unterscheidet bestehendes Recht von moralischen Erwartungen, königlichen Einzelfallentscheidungen und Reformvorhaben.
 
-Grundlage: *Was ein Gott nicht kann*; *Aurelia – Die Kunst der Veränderung*, Romanarchiv v045 bis Kapitel 40; bestätigte Rechtsfestlegungen zu Ratsaufträgen 002 und 003. Die ergänzenden Ratsprotokolle sind Rollensimulationen, nicht in ihrer Gesamtheit erzählte Romanereignisse.
+Grundlage: *Was ein Gott nicht kann*; *Aurelia – Die Kunst der Veränderung*, Romanarchiv v046 bis Kapitel 40; bestätigte Rechtsfestlegungen zu Ratsaufträgen 002 und 003. Die ergänzenden Ratsprotokolle sind Rollensimulationen, nicht in ihrer Gesamtheit erzählte Romanereignisse.
 
 **Inhalt**
 
@@ -23,7 +23,7 @@ Grundlage: *Was ein Gott nicht kann*; *Aurelia – Die Kunst der Veränderung*, 
 
 ## Eigentum und Rechtsstellung
 
-Einheimische Menschen gehören grundsätzlich einem Herrn. Auch Kinder werden innerhalb dieser Eigentumsordnung geboren. An der Spitze der Hierarchie steht der König. Männer können innerhalb der Hierarchie ihrerseits Menschen besitzen; karthanische Frauen dürfen weder eigenes materielles Vermögen noch andere Menschen besitzen. Die Zuordnung zu einem Herrn ist von der tatsächlichen Lebensweise zu unterscheiden: Wer ohne seinen Herrn lebt, ist deswegen nicht rechtlich frei. Es gibt kein allgemeines Eigentumsregister. Der rechtmäßige Herr ist ermittelbar; im Zweifel ist es der König. (Band I, Gespräche mit Thomas über Karthan; Band II, Kapitel 16, 38; bestätigte Festlegungen zu Ratsauftrag 003.)
+Einheimische Menschen gehören grundsätzlich einem Herrn. Auch Kinder werden innerhalb dieser Eigentumsordnung geboren. An der Spitze der Hierarchie steht der König. Männer können innerhalb der Hierarchie ihrerseits Menschen besitzen; karthanische Frauen dürfen weder eigenes materielles Vermögen noch andere Menschen besitzen. Eigentum ist keine in unmittelbare und mittelbare Rechtsformen getrennte Kategorie; die jeweiligen Befugnisse und Verantwortlichkeiten sind jedoch unterschiedlich. Die Zuordnung zu einem Herrn ist von der tatsächlichen Lebensweise zu unterscheiden: Wer ohne seinen Herrn lebt, ist deswegen nicht rechtlich frei. Es gibt kein allgemeines Eigentumsregister. Der rechtmäßige Herr ist ermittelbar; im Zweifel ist es der König. (Band I, Gespräche mit Thomas über Karthan; Band II, Kapitel 16, 38; bestätigte Festlegungen zu Ratsauftrag 003.)
 
 <a name="pflicht"></a>
 
@@ -35,7 +35,7 @@ Die Fürsorgepflicht wird im ersten Band ausdrücklich als moralische und nicht 
 
 ## Strafgewalt und Zuständigkeit
 
-Die Strafgewalt liegt bei den zuständigen Herren. Auch ein Gesetzeshüter handelt als Herr innerhalb der Eigentumshierarchie, nicht als Teil einer von ihr unabhängigen Justiz. Der Herr bestimmt die Strafe; das bisherige Recht erkennt sogar die Verfügung über das Leben der Untergebenen an. Das bedeutet nicht, dass jede rechtlich zulässige Handlung moralisch gebilligt wird. Die Verantwortungshierarchie ermöglicht die Behandlung von Streitigkeiten durch übergeordnete Herren. Der König entscheidet insbesondere über nicht beigelegte Konflikte zwischen Provinzherren. Ein allgemeines, unabhängiges Gerichtssystem mit einheitlichen Strafrahmen wird hier nicht unterstellt. (Band I, Gespräche mit Thomas; Band II, Kapitel 2, 6, 8; Ratsauftrag 001 und bestätigte Rechtsfestlegungen.)
+Die Strafgewalt liegt bei den zuständigen Herren. Auch ein Gesetzeshüter handelt als Herr innerhalb der Eigentumshierarchie, nicht als Teil einer von ihr unabhängigen Justiz. Der Herr bestimmt die Strafe; das bisherige Recht erkennt sogar die Verfügung über das Leben der Untergebenen an. Das bedeutet nicht, dass jede rechtlich zulässige Handlung moralisch gebilligt wird. Die Verantwortungshierarchie ermöglicht die Behandlung von Streitigkeiten durch übergeordnete Herren. Der König entscheidet insbesondere über nicht beigelegte Konflikte zwischen Provinzherren. Die bewusste Verwendung anvertrauter Mittel außerhalb der eigenen Befugnisse gilt als Untreue, auch ohne persönliche Bereicherung und bei kleinen Beträgen; gutgläubige Fehler innerhalb der Befugnisse sind davon zu unterscheiden (verbindliche Festlegung vom 2. Dezember 2026). Ein allgemeines, unabhängiges Gerichtssystem mit einheitlichen Strafrahmen wird hier nicht unterstellt. (Band I, Gespräche mit Thomas; Band II, Kapitel 2, 6, 8; Ratsauftrag 001 und bestätigte Rechtsfestlegungen.)
 
 <a name="uebergang"></a>
 

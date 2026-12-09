@@ -20,7 +20,7 @@ The distinction between absolute numbers and proportions is crucial: Nivara's hy
 
 ## Equal work, unequal entitlements
 
-In his conversation with Selvar, Elian recognises a further problem: Karthanian council members are entitled to lifelong provision under the existing order, whereas free members from Avenor do not automatically acquire that entitlement. He makes this inequality the council's first investigative assignment. A historical comparison is ILO Convention No. 118 of 1962. Subject to specific conditions, it provides for equal treatment of nationals of participating states in the accepted branches of social security. It is not a universal entitlement to identical benefits for everyone; special schemes for civil servants and public assistance are among its exclusions.
+In his conversation with Selvar, Elian recognises a further problem: Karthanian council members are already covered by lifelong provision through their masters; free members from Avenor do not automatically receive such security. He makes this inequality the council's first investigative assignment. A historical comparison is ILO Convention No. 118 of 1962. Subject to specific conditions, it provides for equal treatment of nationals of participating states in the accepted branches of social security. It is not a universal entitlement to identical benefits for everyone; special schemes for civil servants and public assistance are among its exclusions.
 
 ## Limits of the analogy
 

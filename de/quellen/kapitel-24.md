@@ -20,7 +20,7 @@ Die methodische Unterscheidung zwischen absoluten Zahlen und Anteilen ist zentra
 
 ## Gleiche Arbeit, unterschiedliche Ansprüche
 
-Im Gespräch mit Selvar erkennt Elian ein weiteres Problem: Karthanische Ratsmitglieder haben nach der geltenden Ordnung Anspruch auf lebenslange Versorgung, freie Mitglieder aus Avenor dagegen nicht automatisch. Er macht diese Ungleichheit zum ersten Untersuchungsauftrag des Rates. Einen historischen Vergleich bietet das ILO-Übereinkommen Nr. 118 von 1962. Es sieht unter bestimmten Voraussetzungen die Gleichbehandlung von Staatsangehörigen beteiligter Staaten in den jeweils akzeptierten Zweigen der sozialen Sicherung vor. Es handelt sich nicht um einen allgemeinen Anspruch auf identische Leistungen für alle Menschen; insbesondere sind besondere Systeme für Staatsbedienstete und öffentliche Fürsorge ausgenommen.
+Im Gespräch mit Selvar erkennt Elian ein weiteres Problem: Karthanische Ratsmitglieder sind bereits in die lebenslange Versorgung durch ihre Herren eingebunden; freie Mitglieder aus Avenor erhalten diese Absicherung nicht automatisch. Er macht diese Ungleichheit zum ersten Untersuchungsauftrag des Rates. Einen historischen Vergleich bietet das ILO-Übereinkommen Nr. 118 von 1962. Es sieht unter bestimmten Voraussetzungen die Gleichbehandlung von Staatsangehörigen beteiligter Staaten in den jeweils akzeptierten Zweigen der sozialen Sicherung vor. Es handelt sich nicht um einen allgemeinen Anspruch auf identische Leistungen für alle Menschen; insbesondere sind besondere Systeme für Staatsbedienstete und öffentliche Fürsorge ausgenommen.
 
 ## Grenzen des Vergleichs
 

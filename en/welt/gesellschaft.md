@@ -6,7 +6,7 @@ The World
 
 Karthan’s society is founded on an order in which people are owned by other people. Authority, economic organisation and responsibility for people’s livelihoods are closely connected. This account describes a fictional system; describing its norms does not justify the denial of freedom.
 
-Basis: *Aurelia – Die Kunst der Veränderung*, novel archive v045, Chapters 1–40; supplemented by the royal council deliberations explicitly documented as role simulations. Not all of those deliberations are events within the narrative.
+Basis: *Aurelia – Die Kunst der Veränderung*, novel archive v046, Chapters 1–40; supplemented by the royal council deliberations explicitly documented as role simulations. Not all of those deliberations are events within the narrative.
 
 **Contents**
 

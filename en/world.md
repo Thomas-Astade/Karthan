@@ -20,19 +20,19 @@ The fictional world is documented here step by step. The articles distinguish es
 
 ## Karthan’s social order
 
-Ownership of people, responsibility, personal freedom, welfare and Elian’s reforms in Karthan through Chapter 39.
+Ownership of people, responsibility, personal freedom, welfare and Elian’s reforms in Karthan through Chapter 40.
 
 [Read article](welt/gesellschaft.md)
 
 ## Karthan’s system of government
 
-The king, Thronar, provincial lords, delegated responsibility, priesthood and royal council through Chapter 39.
+The king, Thronar, provincial lords, delegated responsibility, priesthood and royal council through Chapter 40.
 
 [Read article](welt/staat.md)
 
 ## Karthan’s economy and monetary system
 
-Maintenance, trade, karth and aurons, royal finances and economic reforms through Chapter 39.
+Maintenance, trade, karth and aurons, royal finances and economic reforms through Chapter 40.
 
 [Read article](welt/wirtschaft.md)
 

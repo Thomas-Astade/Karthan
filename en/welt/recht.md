@@ -6,7 +6,7 @@ The world
 
 Karthan’s legal order is closely tied to its hierarchy of ownership. It differs fundamentally from a legal system in which all people are independent legal persons with equal rights. This overview describes the fictional order and distinguishes existing law from moral expectations, individual royal decisions and proposed reforms.
 
-Basis: *What a God Cannot Do*; *Aurelia – The Art of Change*, novel archive v045 through Chapter 40; confirmed legal decisions associated with council inquiries 002 and 003. Supplementary council records are role-play simulations, not in their entirety events narrated in the novels.
+Basis: *What a God Cannot Do*; *Aurelia – The Art of Change*, novel archive v046 through Chapter 40; confirmed legal decisions associated with council inquiries 002 and 003. Supplementary council records are role-play simulations, not in their entirety events narrated in the novels.
 
 **Contents**
 
@@ -23,7 +23,7 @@ Basis: *What a God Cannot Do*; *Aurelia – The Art of Change*, novel archive v0
 
 ## Ownership and legal status
 
-Native inhabitants generally belong to a lord. Children, too, are born within this ownership order. The king stands at the head of the hierarchy. Men may themselves own other people within it; Karthanian women may own neither material property nor other people. Legal ownership must be distinguished from actual living arrangements: living away from one’s lord does not confer legal freedom. There is no general ownership register. The lawful lord can be identified; in case of doubt, it is the king. (Volume I, conversations with Thomas about Karthan; Volume II, Chapters 16 and 38; confirmed decisions of inquiry 003.)
+Native inhabitants generally belong to a lord. Children, too, are born within this ownership order. The king stands at the head of the hierarchy. Men may themselves own other people within it; Karthanian women may own neither material property nor other people. Ownership is not divided into direct and indirect legal categories, although the respective powers and responsibilities differ. Legal ownership must be distinguished from actual living arrangements: living away from one’s lord does not confer legal freedom. There is no general ownership register. The lawful lord can be identified; in case of doubt, it is the king. (Volume I, conversations with Thomas about Karthan; Volume II, Chapters 16 and 38; confirmed decisions of inquiry 003.)
 
 <a name="pflicht"></a>
 
@@ -35,7 +35,7 @@ In Volume I, the duty of care is explicitly described as moral rather than statu
 
 ## Punitive authority and jurisdiction
 
-Punitive authority rests with the responsible lords. A law enforcement officer also acts as a lord within the ownership hierarchy, not as part of a judiciary independent of it. The lord determines the punishment; the existing law even recognises the authority to dispose of the lives of dependants. This does not mean that every legally permissible action receives moral approval. The hierarchy of responsibility allows disputes to be addressed by superior lords. The king decides in particular on unresolved conflicts between provincial lords. No general independent judiciary with uniform sentencing ranges is assumed here. (Volume I, conversations with Thomas; Volume II, Chapters 2, 6 and 8; inquiry 001 and confirmed legal decisions.)
+Punitive authority rests with the responsible lords. A law enforcement officer also acts as a lord within the ownership hierarchy, not as part of a judiciary independent of it. The lord determines the punishment; the existing law even recognises the authority to dispose of the lives of dependants. This does not mean that every legally permissible action receives moral approval. The hierarchy of responsibility allows disputes to be addressed by superior lords. The king decides in particular on unresolved conflicts between provincial lords. Knowingly using entrusted resources outside one’s authority constitutes breach of trust, even without personal enrichment and for small amounts; good-faith mistakes within one’s authority are distinct (established decision of 2 December 2026). No general independent judiciary with uniform sentencing ranges is assumed here. (Volume I, conversations with Thomas; Volume II, Chapters 2, 6 and 8; inquiry 001 and confirmed legal decisions.)
 
 <a name="uebergang"></a>
 

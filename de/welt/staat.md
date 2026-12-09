@@ -6,7 +6,7 @@ Die Welt
 
 Karthan ist ein Königreich, dessen Verwaltung auf der Übertragung von Verantwortung innerhalb der Eigentumshierarchie beruht. Die Herrschaft des Königs ist umfassend; die alltägliche Verwaltung ist dennoch weitgehend dezentral organisiert.
 
-Grundlage: *Aurelia – Die Kunst der Veränderung*, Romanarchiv v045, Kapitel 1–40. Ergänzende Ratsprotokolle sind gesondert als Rollensimulation dokumentiert.
+Grundlage: *Aurelia – Die Kunst der Veränderung*, Romanarchiv v046, Kapitel 1–40. Ergänzende Ratsprotokolle sind gesondert als Rollensimulation dokumentiert.
 
 **Inhalt**
 
@@ -65,7 +65,7 @@ Nach den am 2. Dezember 2026 ausdrücklich bestätigten Weltfestlegungen hat Kar
 
 Elian gründet ein Beratungsorgan mit sieben gleichberechtigten Mitgliedern: Selvar (Thronar), Sendar (Priester), Mervan (Stoffhändler), Nivara (Mathematikerin), Merovan (ehemaliger Lehrer und früherer Herrenloser), Thelva (Lehrerin aus Avenor) und Leomar (Degenfechtlehrer aus Avenor). Die Mitgliedschaft ist freiwillig und hauptberuflich; kein Provinzherr ist Mitglied. Sie sammeln Informationen, untersuchen Probleme und erarbeiten Vorschläge. Bei Bedarf unterstützt die Priesterschaft die Informationsbeschaffung in allen Provinzen; der Rat bestimmt seinen Informationsbedarf selbst. Der König entscheidet über deren Umsetzung. Die Mitgliedschaft verleiht keine Weisungs- oder Entscheidungsbefugnisse; auch der Thronar hat innerhalb des Rates keinen Vorrang. Begründeter Widerspruch gegenüber dem König ist ausdrücklich Teil der Aufgabe. Beim ersten Treffen aller sieben Mitglieder setzt sich Elian auf einen zusätzlichen Stuhl. (Kapitel 21, 27, 35.)
 
-Die freien avenorischen Mitglieder erhalten vier Auronen monatlich und nach dem Ausscheiden zwei Auronen lebenslange monatliche Rente; die karthanischen Mitglieder besitzen bereits einen lebenslangen Versorgungsanspruch. Der Rat ist weder ein Parlament noch eine ausführende Regierung. Seine erste Anordnung zur Aufnahme ausländischer Frauen wird vom König nach Vorbereitung durch Provinzherren und Priesterschaft erlassen. (Kapitel 24, 32, 36, 38.)
+Die freien avenorischen Mitglieder erhalten vier Auronen monatlich und nach dem Ausscheiden zwei Auronen lebenslange monatliche Rente; die karthanischen Mitglieder sind bereits in die lebenslange Versorgung durch ihre Herren eingebunden. Der Rat ist weder ein Parlament noch eine ausführende Regierung. Seine erste Anordnung zur Aufnahme ausländischer Frauen wird vom König nach Vorbereitung durch Provinzherren und Priesterschaft erlassen. (Kapitel 24, 32, 36, 38.)
 
 <a name="offen"></a>
 

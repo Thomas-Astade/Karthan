@@ -2,7 +2,7 @@ Thomas Astade · Character index
 
 # Character index
 
-Characters from Was ein Gott nicht kann and Aurelia – Die Kunst der Veränderung. The index covers the events of both volumes, including developments in the unpublished second novel through chapter 40 (manuscript version v045). First-mention chapters refer to the respective volume; selected key chapters in volume 2 are also listed. Unconfirmed origins remain unspecified.
+Characters from Was ein Gott nicht kann and Aurelia – Die Kunst der Veränderung. The index covers the events of both volumes, including developments in the unpublished second novel through chapter 40 (manuscript version v046). First-mention chapters refer to the respective volume; selected key chapters in volume 2 are also listed. Unconfirmed origins remain unspecified.
 
 <a name="char-count"></a>
 

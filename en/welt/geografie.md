@@ -6,7 +6,7 @@ The world
 
 The two novels take place primarily in Avenor and Karthan. This overview combines established geographical facts with places and journeys described in the narrative. A location is specified only where its position is known.
 
-Basis: established worldbuilding decisions of 2 December 2026; national history (council working documents); *What a God Cannot Do* and *Aurelia – The Art of Change*, Volume II through Chapter 39.
+Basis: established worldbuilding decisions of 2 December 2026; national history (council working documents); *What a God Cannot Do* and *Aurelia – The Art of Change*, Volume II through Chapter 40 (novel archive v046).
 
 **Contents**
 
@@ -41,6 +41,12 @@ Average population density
 Provinces  
 12
 
+Districts  
+144
+
+Villages and towns  
+Around 7,200 villages and 100 towns
+
 Capital  
 Kareth, approximately 60,000 inhabitants
 
@@ -56,7 +62,7 @@ Kareth is the capital and royal seat. Its palace is the centre of royal administ
 
 ## Provinces and landscape
 
-The twelve provinces are administered by provincial lords. Provincial boundaries matter to jurisdiction over economic affairs. The dispute over an irrigation canal demonstrates that a river connects several provinces economically and that a project in one province can affect another (Volume II, Chapters 6 and 8). The narrative establishes agriculture, waterways and roads, but not a complete account of topography or climate zones. The names, areas and precise boundaries of the twelve provinces have not been established.
+The twelve historically developed provinces vary in size and are administered by provincial lords. They are economically interdependent. Provincial boundaries matter to jurisdiction over economic affairs. The dispute over an irrigation canal demonstrates that a river connects several provinces economically and that a project in one province can affect another (Volume II, Chapters 6 and 8). The narrative establishes agriculture, waterways and roads, but not a complete account of topography or climate zones. The names, areas and precise boundaries of the twelve provinces have not been established.
 
 <a name="grenze"></a>
 
@@ -68,7 +74,7 @@ The shared border between Avenor and Karthan has guarded crossings. During Elian
 
 ## Roads, waterways and travel times
 
-Travellers go on foot, on horseback or in wagons; inns and commercial traffic are described on the roads. Elian’s journey south and his return aboard the royal ship demonstrate the importance of waterways (Volume II, Chapters 15–19). As he later notes, his own visit to Merovan took twelve days in total (Volume II, Chapter 33). This includes the visit itself and is not a general journey time or a distance. Royal messengers belong to the military; the civilian postal service is separate. Magical pigeon messaging supplements these services without increasing the bird’s natural flight speed.
+Travellers go on foot, on horseback or in wagons; inns and commercial traffic are described on the roads. Elian’s journey south and his return aboard the royal ship demonstrate the importance of waterways (Volume II, Chapters 15–19). As he later notes, his own visit to Merovan took twelve days in total (Volume II, Chapter 33). This includes the visit itself and is not a general journey time or a distance. Merovan and Thelva’s later journey to six southern settlements includes a river voyage of around 130 kilometres and further travel on horseback; they return to Kareth after about three weeks (Volume II, Chapter 40). Royal messengers belong to the military; the civilian postal service is separate. Magical pigeon messaging supplements these services without increasing the bird’s natural flight speed.
 
 <a name="organisation"></a>
 
@@ -80,7 +86,7 @@ Karthan has four parallel organisational structures: the economic organisation, 
 
 ## What remains unmapped
 
-A complete world map cannot be derived from the established facts. In particular, precise border geometry, the names and boundaries of all provinces, the locations of further towns, river names, distances, information on coasts and mountains, and comprehensive climate data remain open. Reliable aggregate figures for Avenor are also lacking. These gaps are not filled with invented locations or distances inferred from travel times.
+A complete world map cannot be derived from the established facts. In particular, precise border geometry, the names and boundaries of all provinces, the locations of further towns, river names, distances, information on coasts and mountains, and comprehensive climate data remain open. Reliable aggregate figures for Avenor are also lacking. The earlier approximate dimensions of the kingdom and the later differing map proposal have not been finally reconciled. No definitive dimensions are therefore given here. These gaps are not filled with invented locations or distances inferred from travel times.
 
 ## Further documentation
 

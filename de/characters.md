@@ -2,7 +2,7 @@ Thomas Astade · Personenverzeichnis
 
 # Personenverzeichnis
 
-Figuren aus „Was ein Gott nicht kann“ und „Aurelia – Die Kunst der Veränderung“. Das Verzeichnis berücksichtigt die Handlung beider Bände, Band 2 bis Kapitel 40 (Manuskriptstand v045), einschließlich der Entwicklungen im unveröffentlichten Roman. Die Kapitelangaben beziehen sich auf die jeweilige Erstnennung; ausgewählte wichtige Kapitel des zweiten Bandes sind zusätzlich angegeben. Nicht belegte Herkunftsangaben bleiben offen.
+Figuren aus „Was ein Gott nicht kann“ und „Aurelia – Die Kunst der Veränderung“. Das Verzeichnis berücksichtigt die Handlung beider Bände, Band 2 bis Kapitel 40 (Manuskriptstand v046), einschließlich der Entwicklungen im unveröffentlichten Roman. Die Kapitelangaben beziehen sich auf die jeweilige Erstnennung; ausgewählte wichtige Kapitel des zweiten Bandes sind zusätzlich angegeben. Nicht belegte Herkunftsangaben bleiben offen.
 
 <a name="char-count"></a>
 

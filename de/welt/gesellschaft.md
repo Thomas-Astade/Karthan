@@ -6,7 +6,7 @@ Die Welt
 
 Die Gesellschaft Karthans beruht auf einer Eigentumsordnung, in der Menschen anderen Menschen gehören. Damit sind Herrschaft, wirtschaftliche Organisation und die Verantwortung für den Lebensunterhalt eng miteinander verbunden. Diese Beschreibung stellt die fiktive Ordnung dar; ihre Normen sind nicht mit einer Rechtfertigung der Unfreiheit gleichzusetzen.
 
-Grundlage: *Aurelia – Die Kunst der Veränderung*, Romanarchiv v045, Kapitel 1–40; ergänzend die ausdrücklich als Rollensimulation dokumentierten Beratungen des königlichen Rates. Die Beratungen sind nicht in ihrer Gesamtheit Ereignisse der Romanhandlung.
+Grundlage: *Aurelia – Die Kunst der Veränderung*, Romanarchiv v046, Kapitel 1–40; ergänzend die ausdrücklich als Rollensimulation dokumentierten Beratungen des königlichen Rates. Die Beratungen sind nicht in ihrer Gesamtheit Ereignisse der Romanhandlung.
 
 **Inhalt**
 

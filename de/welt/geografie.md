@@ -6,7 +6,7 @@ Die Welt
 
 Die beiden Romane spielen vor allem in Avenor und Karthan. Der folgende Überblick verbindet die bisher festgelegten geografischen Eckdaten mit den in der Handlung beschriebenen Orten und Reisen. Die genaue Lage eines Ortes wird nur angegeben, wenn sie bekannt ist.
 
-Grundlage: verbindliche Weltfestlegungen vom 2. Dezember 2026; Landesgeschichte (Arbeitsgrundlage des Rates); *Was ein Gott nicht kann* und *Aurelia – Die Kunst der Veränderung*, Band II bis Kapitel 39.
+Grundlage: verbindliche Weltfestlegungen vom 2. Dezember 2026; Landesgeschichte (Arbeitsgrundlage des Rates); *Was ein Gott nicht kann* und *Aurelia – Die Kunst der Veränderung*, Band II bis Kapitel 40 (Romanarchiv v046).
 
 **Inhalt**
 
@@ -41,6 +41,12 @@ Durchschnittliche Bevölkerungsdichte
 Provinzen  
 12
 
+Bezirke  
+144
+
+Dörfer und Städte  
+Rund 7.200 Dörfer und 100 Städte
+
 Hauptstadt  
 Kareth, rund 60.000 Einwohner
 
@@ -56,7 +62,7 @@ Kareth ist Hauptstadt und Königssitz. Der Palast ist das Zentrum der königlich
 
 ## Provinzen und Landschaft
 
-Die zwölf Provinzen werden von Provinzherren verwaltet. Die Provinzgrenzen sind für die Zuständigkeit bei wirtschaftlichen Fragen wichtig. Der Streit um einen Bewässerungskanal zeigt, dass ein Fluss mehrere Provinzen wirtschaftlich miteinander verbindet und ein Vorhaben auf dem Gebiet einer Provinz Folgen für eine andere haben kann (Band II, Kapitel 6 und 8). Der Roman belegt landwirtschaftliche Nutzung, Wasserwege und Straßen; daraus folgt keine vollständige Beschreibung der Topografie oder der Klimazonen. Die Namen, Flächen und exakten Grenzen der zwölf Provinzen sind noch nicht festgelegt.
+Die zwölf historisch gewachsenen, unterschiedlich großen Provinzen werden von Provinzherren verwaltet. Sie sind wirtschaftlich voneinander abhängig. Die Provinzgrenzen sind für die Zuständigkeit bei wirtschaftlichen Fragen wichtig. Der Streit um einen Bewässerungskanal zeigt, dass ein Fluss mehrere Provinzen wirtschaftlich miteinander verbindet und ein Vorhaben auf dem Gebiet einer Provinz Folgen für eine andere haben kann (Band II, Kapitel 6 und 8). Der Roman belegt landwirtschaftliche Nutzung, Wasserwege und Straßen; daraus folgt keine vollständige Beschreibung der Topografie oder der Klimazonen. Die Namen, Flächen und exakten Grenzen der zwölf Provinzen sind noch nicht festgelegt.
 
 <a name="grenze"></a>
 
@@ -68,7 +74,7 @@ Die gemeinsame Grenze zwischen Avenor und Karthan besitzt bewachte Übergänge. 
 
 ## Straßen, Wasserwege und Reisezeiten
 
-Reisende bewegen sich zu Fuß, zu Pferd oder mit Wagen; es gibt Gasthäuser und Handelsverkehr auf den Straßen. Elians Reise in den Süden und die Rückreise mit dem königlichen Schiff zeigen die Bedeutung der Wasserwege (Band II, Kapitel 15–19). Sein eigener Besuch bei Merovan nahm insgesamt zwölf Tage in Anspruch, wie er später feststellt (Band II, Kapitel 33). Das ist eine Reise einschließlich des Besuchs, keine allgemeine Fahrzeit oder Entfernungsangabe. Königliche Boten gehören zum Militär; die zivile Post ist ein eigener Dienst. Magische Nachrichten durch Tauben ergänzen diese Möglichkeiten, beschleunigen den natürlichen Flug jedoch nicht.
+Reisende bewegen sich zu Fuß, zu Pferd oder mit Wagen; es gibt Gasthäuser und Handelsverkehr auf den Straßen. Elians Reise in den Süden und die Rückreise mit dem königlichen Schiff zeigen die Bedeutung der Wasserwege (Band II, Kapitel 15–19). Sein eigener Besuch bei Merovan nahm insgesamt zwölf Tage in Anspruch, wie er später feststellt (Band II, Kapitel 33). Das ist eine Reise einschließlich des Besuchs, keine allgemeine Fahrzeit oder Entfernungsangabe. Die spätere Reise von Merovan und Thelva zu sechs südlichen Siedlungen umfasst eine Flussfahrt von etwa 130 Kilometern und weitere Wege zu Pferd; nach ungefähr drei Wochen kehren sie nach Kareth zurück (Band II, Kapitel 40). Königliche Boten gehören zum Militär; die zivile Post ist ein eigener Dienst. Magische Nachrichten durch Tauben ergänzen diese Möglichkeiten, beschleunigen den natürlichen Flug jedoch nicht.
 
 <a name="organisation"></a>
 
@@ -80,7 +86,7 @@ Die vier parallelen Organisationsstrukturen Karthans sind Wirtschaftsorganisatio
 
 ## Was noch nicht kartiert ist
 
-Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die Namen und Grenzen aller Provinzen, die Lage weiterer Städte, Flussnamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Für Avenor fehlen zudem verlässliche Gesamtzahlen. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
+Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die Namen und Grenzen aller Provinzen, die Lage weiterer Städte, Flussnamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Für Avenor fehlen zudem verlässliche Gesamtzahlen. Die früher festgelegten ungefähren Landesausdehnungen und der spätere abweichende Kartenentwurf sind noch nicht abschließend miteinander abgeglichen. Deshalb wird hier keine endgültige Ausdehnung angegeben. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
 
 ## Weiterführende Dokumentation
 
