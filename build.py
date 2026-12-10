@@ -15,10 +15,12 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.7.0'
+VERSION = '0.8.0'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
+# Independent documentation areas: source/output directory -> language.
+DOCUMENTATION_AREAS = {'technik': 'de'}
 
 
 def soup(html):
@@ -127,7 +129,7 @@ def normalize_metadata(s, dest):
     for link in s.head.select('link[rel=canonical], link[rel=alternate][hreflang]'):
         link.decompose()
     s.head.append(s.new_tag('link', rel='canonical', href=canonical))
-    for code in ('de', 'en', 'x-default'):
+    for code in (('de', 'en', 'x-default') if dest.split('/')[0] in LANGS or dest == 'index.html' else ()):
         other = 'de' if code == 'x-default' else code
         target = other + '/index.html' if dest == 'index.html' else other + dest[2:]
         s.head.append(s.new_tag('link', rel='alternate', hreflang=code, href=public_url(target)))
@@ -160,7 +162,7 @@ def sitemap(out, pages):
             continue
         entry=ET.SubElement(root, f'{{{ns}}}url')
         ET.SubElement(entry, f'{{{ns}}}loc').text = public_url(dest)
-        for code in ('de','en','x-default'):
+        for code in (('de','en','x-default') if dest.split('/')[0] in LANGS else ()):
             other='de' if code=='x-default' else code
             ET.SubElement(entry,f'{{{xhtml}}}link',rel='alternate',hreflang=code,href=public_url(other+dest[2:]))
     ET.ElementTree(root).write(out/'sitemap.xml', encoding='utf-8', xml_declaration=True)
@@ -294,6 +296,49 @@ def calendar(lang,text):
     return s
 
 
+def documentation_pages(area, lang):
+    """Render a standalone Markdown area with shared styling and local navigation."""
+    source = ROOT / area
+    if not source.exists():
+        return {}
+    if not (source / 'index.md').is_file():
+        raise ValueError('Missing documentation index: ' + area)
+    docs = {}
+    for p in sorted(source.rglob('*.md')):
+        dest = p.relative_to(ROOT).with_suffix('.html').as_posix()
+        doc = render(p.read_text(encoding='utf-8'))
+        heading = doc.find('h1')
+        if heading is None:
+            raise ValueError('Missing title: ' + str(p.relative_to(ROOT)))
+        docs[dest] = (heading.get_text(strip=True), doc)
+    pages = {}
+    home = area + '/index.html'
+    for dest, (title, doc) in docs.items():
+        s = soup('<!DOCTYPE html><html><head><meta charset="utf-8">'
+                 '<meta name="viewport" content="width=device-width, initial-scale=1">'
+                 '<title></title></head><body><header><a class="brand"></a>'
+                 '<nav></nav></header><main class="wrap page"></main><footer></footer></body></html>')
+        s.html['lang'] = lang
+        s.title.string = title + ' | Thomas Astade'
+        s.head.append(s.new_tag('link', rel='stylesheet', href=relative('style.css', dest)))
+        s.head.append(s.new_tag('meta', attrs={'name':'description','content':title}))
+        brand = s.select_one('.brand')
+        brand.string = docs[home][0]
+        brand['href'] = relative(home, dest)
+        for target in [home, *sorted(set(docs) - {home})]:
+            a = s.new_tag('a', href=relative(target, dest))
+            a.string = docs[target][0]
+            if target == dest:
+                a['aria-current'] = 'page'
+            s.nav.append(a)
+        section = tag(s, 'section', 'reading sources')
+        append_html(section, doc)
+        s.main.append(section)
+        s.footer.string = 'Thomas Astade'
+        pages[dest] = s
+    return pages
+
+
 def build(out):
     pages={}
     for lang in LANGS:
@@ -308,9 +353,13 @@ def build(out):
                 s=shell(lang,dest,h.get_text());decorate_article(s,doc,dest)
             pages[dest]=s
         for p in (ROOT/'templates'/lang/'static').glob('*.html'):pages[f'{lang}/{p.name}']=soup(p.read_text(encoding='utf-8'))
+    for area, lang in DOCUMENTATION_AREAS.items():
+        pages.update(documentation_pages(area, lang))
     pages['index.html']=template('index.html')
     for dest,s in pages.items():
-        normalize_navigation(s);rewrite(s);normalize_metadata(s,dest);robots_metadata(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
+        if dest.split('/')[0] not in DOCUMENTATION_AREAS:
+            normalize_navigation(s)
+        rewrite(s);normalize_metadata(s,dest);robots_metadata(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
     for category in ('css','js'):
         for p in (ROOT/'assets'/category).iterdir():shutil.copyfile(p,out/p.name)
     shutil.copytree(ROOT/'assets/images',out/'images')

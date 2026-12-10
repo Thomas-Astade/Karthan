@@ -5,6 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from xml.etree import ElementTree as ET
 from bs4 import BeautifulSoup
 
@@ -17,6 +18,28 @@ class BuildTests(unittest.TestCase):
         proc=subprocess.run([sys.executable,str(ROOT/'build.py'),'--version'],capture_output=True,text=True)
         self.assertEqual(proc.returncode,0)
         self.assertEqual(proc.stdout.strip(),build.VERSION)
+
+    def test_documentation_area(self):
+        with tempfile.TemporaryDirectory() as t:
+            root=Path(t)
+            area=root/'technik'
+            area.mkdir()
+            (area/'index.md').write_text('# Technische Dokumentation\n\n[Regeln](sub/regeln.md)\n')
+            (area/'sub').mkdir()
+            (area/'sub/regeln.md').write_text('# Coding-Regeln\n\n[Start](../index.md)\n')
+            with patch.object(build, 'ROOT', root):
+                pages=build.documentation_pages('technik','de')
+            self.assertEqual(set(pages), {'technik/index.html','technik/sub/regeln.html'})
+            for dest, doc in pages.items():
+                build.rewrite(doc)
+                build.normalize_metadata(doc,dest)
+                self.assertEqual(doc.html['lang'],'de')
+                self.assertEqual(doc.select_one('link[rel=canonical]')['href'],build.BASE+dest)
+                self.assertFalse(doc.select('link[hreflang]'))
+                self.assertEqual(len(doc.select('header nav a')),2)
+                self.assertEqual(doc.select_one('link[rel=stylesheet]')['href'],build.relative('style.css',dest))
+            self.assertEqual(pages['technik/index.html'].select_one('main a')['href'],'sub/regeln.html')
+            self.assertEqual(pages['technik/sub/regeln.html'].select_one('main a')['href'],'../index.html')
 
     def test_site(self):
         with tempfile.TemporaryDirectory() as t:
@@ -40,14 +63,15 @@ class BuildTests(unittest.TestCase):
                 loc=entry.find('s:loc',ns).text
                 rel=loc[len(build.BASE):]
                 alternates={x.attrib['hreflang']:x.attrib['href'] for x in entry.findall('x:link',ns)}
-                self.assertEqual(alternates,{code:build.BASE+('de' if code=='x-default' else code)+rel[2:] for code in ('de','en','x-default')})
+                codes=('de','en','x-default') if rel.split('/')[0] in build.LANGS else ()
+                self.assertEqual(alternates,{code:build.BASE+('de' if code=='x-default' else code)+rel[2:] for code in codes})
                 self.assertTrue(set(alternates.values())<=urls)
             for p in out.rglob('*.html'):
                 dest=p.relative_to(out).as_posix()
                 doc=BeautifulSoup(p.read_text(),'html.parser')
                 self.assertEqual(len(doc.select('link[rel=canonical]')),1,dest)
                 self.assertEqual(doc.select_one('link[rel=canonical]')['href'],build.BASE+'de/' if dest=='index.html' else build.public_url(dest))
-                self.assertEqual(len(doc.select('link[rel=alternate][hreflang]')),3,dest)
+                self.assertEqual(len(doc.select('link[rel=alternate][hreflang]')),3 if dest.split('/')[0] in build.LANGS or dest=='index.html' else 0,dest)
                 self.assertTrue(doc.select_one('meta[name=description]')['content'].strip(),dest)
                 self.assertEqual(doc.select_one('meta[name=robots]')['content'],'index, follow, max-image-preview:large',dest)
             self.assertIn('Allow: /',(out/'robots.txt').read_text())
