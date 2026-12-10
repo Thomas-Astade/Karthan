@@ -6,6 +6,3 @@
 */5 * * * * ~/bin/karthan-backup-sync.sh >> ~/.local/state/karthan/log/karthan-backup-sync.log 2>&1
 # Website-Aktualisierung
 */5 * * * * ~/bin/karthan-update.sh >> ~/.local/state/karthan/log/karthan-update.log 2>&1
-
-# Logrotation (täglich)
-32 3 * * * /usr/sbin/logrotate -s ~/.local/state/karthan/logrotate.status ~/Karthan/assets/downloads/karthan.logrotate

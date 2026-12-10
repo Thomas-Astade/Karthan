@@ -25,16 +25,13 @@ Die neuen Programmnamen entsprechen den [Coding-Regeln](coding-regeln.md). Die b
 */5 * * * * ~/bin/karthan-backup-sync.sh >> ~/.local/state/karthan/log/karthan-backup-sync.log 2>&1
 # Website-Aktualisierung
 */5 * * * * ~/bin/karthan-update.sh >> ~/.local/state/karthan/log/karthan-update.log 2>&1
-
-# Logrotation (täglich)
-32 3 * * * /usr/sbin/logrotate -s ~/.local/state/karthan/logrotate.status ~/Karthan/assets/downloads/karthan.logrotate
 ```
 
 <a download href="downloads/karthan.crontab">Projektbezogene Crontab herunterladen</a>
 
-Die Datei enthält ausschließlich die fünf projektbezogenen Cron-Aufträge einschließlich Logrotation. Sie ist zur Übernahme in die vorhandene Crontab gedacht, nicht zum vollständigen Ersetzen der Benutzer-Crontab. Bearbeitung mit `crontab -e`, Kontrolle mit `crontab -l`. Alte Aufträge ersetzen statt zusätzlich eintragen.
+Die Datei enthält ausschließlich die vier projektbezogenen Cron-Aufträge. Sie ist zur Übernahme in die vorhandene Crontab gedacht, nicht zum vollständigen Ersetzen der Benutzer-Crontab. Bearbeitung mit `crontab -e`, Kontrolle mit `crontab -l`. Alte Aufträge ersetzen statt zusätzlich eintragen.
 
-## Logverzeichnis und Logrotation
+## Logverzeichnis
 
 Vor der Umstellung einmalig anlegen:
 
@@ -43,17 +40,7 @@ mkdir -p ~/.local/state/karthan/log
 chmod 700 ~/.local/state/karthan/log
 ```
 
-Der zusätzliche Cron-Auftrag prüft täglich um 03:32 Uhr die Logs mit dem Linux-Standardprogramm logrotate. Es werden bis zu 14 tägliche Rotationen aufbewahrt, ältere Protokolle komprimiert und leere oder fehlende Logs übersprungen. Die Regeldatei ist eine öffentliche, unveränderliche Betriebsvorgabe im Repository, keine zweite persönliche Konfigurationsdatei. Die Statusdatei liegt unter ~/.local/state/karthan/. Durch copytruncate bleiben geöffnete Dateideskriptoren funktionsfähig; während des Kopierens und Kürzens können allerdings einzelne Logzeilen verloren gehen.
-
-<a download href="downloads/karthan.logrotate">Logrotationsregeln herunterladen</a>
-
-Voraussetzung ist das installierte Programm /usr/sbin/logrotate. Nach Aktualisierung des lokalen Repositorys kann die Konfiguration ohne Änderungen an den Logs geprüft werden:
-
-```bash
-/usr/sbin/logrotate -d -s ~/.local/state/karthan/logrotate.status ~/Karthan/assets/downloads/karthan.logrotate
-```
-
-Die bisherigen Logdateien im Home-Verzeichnis bleiben als historische Protokolle erhalten. Die neue lokale Crontab und die Logrotation sind noch nicht praktisch bestätigt.
+Die Protokolle werden fortlaufend ergänzt. Aufgrund des geringen Datenaufkommens ist keine automatische Logrotation vorgesehen. Bei Bedarf werden die Logs manuell bereinigt. Die bisherigen Logdateien im Home-Verzeichnis bleiben als historische Protokolle erhalten. Die Umstellung der lokalen Crontab ist noch nicht bestätigt.
 
 ## Tatsächlich eingerichtete Aufträge
 

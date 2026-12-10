@@ -17,4 +17,4 @@ Die persönliche Datei wird niemals im öffentlichen Repository abgelegt. SSH-Sc
 
 ## Verzeichnisse
 
-Programme: `~/bin/`. Persönliche Konfiguration: `~/.config/karthan.conf`. Protokolle: `~/.local/state/karthan/log/`. Die öffentliche Logrotationsregel liegt im Repository und ist keine persönliche Konfigurationsdatei. Einzelheiten stehen unter [Crontab](crontab.md).
+Programme: `~/bin/`. Persönliche Konfiguration: `~/.config/karthan.conf`. Protokolle: `~/.local/state/karthan/log/`. Einzelheiten stehen unter [Crontab](crontab.md).
