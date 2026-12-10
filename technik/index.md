@@ -1,0 +1,24 @@
+# Technische Dokumentation
+
+Dieser Bereich dokumentiert die technischen Grundlagen des Projekts Karthan und seiner Autorenwebsite.
+
+## Website-Generator
+
+Die Autorenwebsite und die technische Dokumentation werden gemeinsam mit dem Python-Generator `build.py` aus dem GitHub-Repository erzeugt. Die Inhalte dieses Bereichs werden in Markdown gepflegt und als HTML im Verzeichnis `dist/technik/` ausgegeben.
+
+## Aufbau
+
+- Gemeinsamer Generator für alle Website-Bereiche.
+- Gemeinsame Gestaltung und Veröffentlichung.
+- Eigenständige Navigation der technischen Dokumentation.
+- Keine Verlinkung aus der Hauptnavigation der Autorenwebsite.
+
+## Quellcode
+
+[GitHub-Repository Karthan](https://github.com/Thomas-Astade/Karthan)
+
+[Quellcode des Generators](https://github.com/Thomas-Astade/Karthan/blob/main/build.py)
+
+## Stand der Dokumentation
+
+Diese Startseite dient zunächst der Erprobung des technischen Dokumentationsbereichs. Die verbindlichen Coding-Regeln werden anschließend ergänzt.
