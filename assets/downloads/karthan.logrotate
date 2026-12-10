@@ -1,0 +1,9 @@
+~/.local/state/karthan/log/karthan-*.log {
+    daily
+    rotate 14
+    compress
+    delaycompress
+    missingok
+    notifempty
+    copytruncate
+}

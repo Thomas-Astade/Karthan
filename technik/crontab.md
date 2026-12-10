@@ -4,32 +4,56 @@ Die Automatisierung wird über die Benutzer-Crontab unter Ubuntu gesteuert. Die 
 
 ## Aufgaben und Protokolle
 
-| Zeitplan | Aufgabe | Protokolldatei im Home-Verzeichnis |
+| Zeitplan | Aufgabe | Protokolldatei unter ~/.local/state/karthan/log/ |
 | --- | --- | --- |
-| Alle fünf Minuten | Google Drive lokal spiegeln | ChatGPT-Drive-backup.log |
+| Alle fünf Minuten | Google Drive lokal spiegeln | karthan-backup-sync.log |
 | Alle fünf Minuten | Repository prüfen, bei Änderungen Website generieren und veröffentlichen | karthan-update.log |
-| Stündlich zur Minute 17 | ZIP-Archive prüfen und Sicherungsnachweis hochladen | ChatGPT-Sicherungsnachweis.log |
-| Stündlich zur Minute 50 | Website lokal sichern | website-backup.log |
+| Stündlich zur Minute 17 | ZIP-Archive prüfen und Sicherungsnachweis hochladen | karthan-backup-report.log |
+| Stündlich zur Minute 50 | Website lokal sichern | karthan-website-backup.log |
 | Stündlich zur Minute 0 | Back In Time: lokale historische Sicherung | Durch Back In Time verwaltet; Standardausgabe des Cron-Aufrufs verworfen |
 
 ## Empfohlene projektbezogene Crontab
 
-Die neuen Programmnamen entsprechen den [Coding-Regeln](coding-regeln.md). Die Zeitpläne und die Namen der Logdateien bleiben unverändert.
+Die neuen Programmnamen entsprechen den [Coding-Regeln](coding-regeln.md). Die bisherigen Ausführungszeiten bleiben unverändert. Logdateien erhalten den Namen des jeweiligen Programms mit der Endung .log und liegen zentral unter ~/.local/state/karthan/log/.
 
 ```cron
 # Sicherungsnachweis
-17 * * * * ~/bin/karthan-backup-report.sh >> ~/ChatGPT-Sicherungsnachweis.log 2>&1
+17 * * * * ~/bin/karthan-backup-report.sh >> ~/.local/state/karthan/log/karthan-backup-report.log 2>&1
 # Website-Sicherung
-50 * * * * ~/bin/karthan-website-backup.sh >> ~/website-backup.log 2>&1
+50 * * * * ~/bin/karthan-website-backup.sh >> ~/.local/state/karthan/log/karthan-website-backup.log 2>&1
 # Google-Drive-Spiegelung
-*/5 * * * * ~/bin/karthan-backup-sync.sh >> ~/ChatGPT-Drive-backup.log 2>&1
+*/5 * * * * ~/bin/karthan-backup-sync.sh >> ~/.local/state/karthan/log/karthan-backup-sync.log 2>&1
 # Website-Aktualisierung
-*/5 * * * * ~/bin/karthan-update.sh >> ~/karthan-update.log 2>&1
+*/5 * * * * ~/bin/karthan-update.sh >> ~/.local/state/karthan/log/karthan-update.log 2>&1
+
+# Logrotation (täglich)
+32 3 * * * /usr/sbin/logrotate -s ~/.local/state/karthan/logrotate.status ~/Karthan/assets/downloads/karthan.logrotate
 ```
 
 <a download href="downloads/karthan.crontab">Projektbezogene Crontab herunterladen</a>
 
-Die Datei enthält ausschließlich die vier projektbezogenen Cron-Aufträge. Sie ist zur Übernahme in die vorhandene Crontab gedacht, nicht zum vollständigen Ersetzen der Benutzer-Crontab. Bearbeitung mit `crontab -e`, Kontrolle mit `crontab -l`. Alte Aufträge ersetzen statt zusätzlich eintragen.
+Die Datei enthält ausschließlich die fünf projektbezogenen Cron-Aufträge einschließlich Logrotation. Sie ist zur Übernahme in die vorhandene Crontab gedacht, nicht zum vollständigen Ersetzen der Benutzer-Crontab. Bearbeitung mit `crontab -e`, Kontrolle mit `crontab -l`. Alte Aufträge ersetzen statt zusätzlich eintragen.
+
+## Logverzeichnis und Logrotation
+
+Vor der Umstellung einmalig anlegen:
+
+```bash
+mkdir -p ~/.local/state/karthan/log
+chmod 700 ~/.local/state/karthan/log
+```
+
+Der zusätzliche Cron-Auftrag prüft täglich um 03:32 Uhr die Logs mit dem Linux-Standardprogramm logrotate. Es werden bis zu 14 tägliche Rotationen aufbewahrt, ältere Protokolle komprimiert und leere oder fehlende Logs übersprungen. Die Regeldatei ist eine öffentliche, unveränderliche Betriebsvorgabe im Repository, keine zweite persönliche Konfigurationsdatei. Die Statusdatei liegt unter ~/.local/state/karthan/. Durch copytruncate bleiben geöffnete Dateideskriptoren funktionsfähig; während des Kopierens und Kürzens können allerdings einzelne Logzeilen verloren gehen.
+
+<a download href="downloads/karthan.logrotate">Logrotationsregeln herunterladen</a>
+
+Voraussetzung ist das installierte Programm /usr/sbin/logrotate. Nach Aktualisierung des lokalen Repositorys kann die Konfiguration ohne Änderungen an den Logs geprüft werden:
+
+```bash
+/usr/sbin/logrotate -d -s ~/.local/state/karthan/logrotate.status ~/Karthan/assets/downloads/karthan.logrotate
+```
+
+Die bisherigen Logdateien im Home-Verzeichnis bleiben als historische Protokolle erhalten. Die neue lokale Crontab und die Logrotation sind noch nicht praktisch bestätigt.
 
 ## Tatsächlich eingerichtete Aufträge
 

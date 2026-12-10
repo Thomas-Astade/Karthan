@@ -14,3 +14,7 @@ Die einzige persönliche Konfigurationsdatei lautet `~/.config/karthan.conf`. Si
 | `WEBSITE_REMOTE_PATH` | Quellpfad für die Website-Sicherung |
 
 Die persönliche Datei wird niemals im öffentlichen Repository abgelegt. SSH-Schlüssel und rclone-Anmeldedaten bleiben in ihren bisherigen lokalen Konfigurationen.
+
+## Verzeichnisse
+
+Programme: `~/bin/`. Persönliche Konfiguration: `~/.config/karthan.conf`. Protokolle: `~/.local/state/karthan/log/`. Die öffentliche Logrotationsregel liegt im Repository und ist keine persönliche Konfigurationsdatei. Einzelheiten stehen unter [Crontab](crontab.md).

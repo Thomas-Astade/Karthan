@@ -1,8 +1,11 @@
 # Sicherungsnachweis
-17 * * * * ~/bin/karthan-backup-report.sh >> ~/ChatGPT-Sicherungsnachweis.log 2>&1
+17 * * * * ~/bin/karthan-backup-report.sh >> ~/.local/state/karthan/log/karthan-backup-report.log 2>&1
 # Website-Sicherung
-50 * * * * ~/bin/karthan-website-backup.sh >> ~/website-backup.log 2>&1
+50 * * * * ~/bin/karthan-website-backup.sh >> ~/.local/state/karthan/log/karthan-website-backup.log 2>&1
 # Google-Drive-Spiegelung
-*/5 * * * * ~/bin/karthan-backup-sync.sh >> ~/ChatGPT-Drive-backup.log 2>&1
+*/5 * * * * ~/bin/karthan-backup-sync.sh >> ~/.local/state/karthan/log/karthan-backup-sync.log 2>&1
 # Website-Aktualisierung
-*/5 * * * * ~/bin/karthan-update.sh >> ~/karthan-update.log 2>&1
+*/5 * * * * ~/bin/karthan-update.sh >> ~/.local/state/karthan/log/karthan-update.log 2>&1
+
+# Logrotation (täglich)
+32 3 * * * /usr/sbin/logrotate -s ~/.local/state/karthan/logrotate.status ~/Karthan/assets/downloads/karthan.logrotate
