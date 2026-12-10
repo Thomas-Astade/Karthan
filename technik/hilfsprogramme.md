@@ -22,3 +22,7 @@ Die Dateien herunterladen und mit `install -m 700 DATEI ~/bin/` installieren. Di
 ## Voraussetzungen
 
 Bash, Git, Python 3 mit venv, PlantUML, flock, rsync, SSH, curl, rclone, unzip und die GNU-Basiswerkzeuge. SSH und rclone müssen lokal bereits eingerichtet sein. Die Skripte wurden syntaktisch geprüft; der Funktionstest auf dem Zielrechner steht aus.
+
+## Backup-Bereinigung
+
+Die Aufbewahrungsentscheidungen erfolgen ausschließlich manuell gemäß den [Regeln zur Backup-Bereinigung](backup-bereinigung.md). Die Programme spiegeln und prüfen den Bestand; sie entscheiden nicht über die Redundanz von Archiven.

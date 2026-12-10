@@ -21,7 +21,7 @@ Die Autorenwebsite und die technische Dokumentation werden gemeinsam mit dem Pyt
 
 ## Stand der Dokumentation
 
-Die [Architektur](architektur.md), [Coding-Regeln](coding-regeln.md), [Hilfsprogramme](hilfsprogramme.md), [Konfiguration](konfiguration.md) und [Crontab](crontab.md) dokumentieren das technische System.
+Die [Architektur](architektur.md), [Backup-Bereinigung](backup-bereinigung.md), [Coding-Regeln](coding-regeln.md), [Hilfsprogramme](hilfsprogramme.md), [Konfiguration](konfiguration.md) und [Crontab](crontab.md) dokumentieren das technische System.
 
 ## Suchmaschinen
 

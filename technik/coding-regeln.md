@@ -37,6 +37,7 @@ Diese Regeln sind für die technische Weiterentwicklung des Projekts Karthan ver
 - Die Hilfsprogramme und eine neutrale Beispielkonfiguration sollen herunterladbar sein.
 - Projektbezogene Cron-Aufträge werden dokumentiert. Sollzustand und tatsächlich installierte Konfiguration dürfen nicht verwechselt werden.
 - Keine redundanten Sicherungsarchive für vollständig durch Git abgedeckte Inhalte.
+- Die Google-Drive-Bereinigung erfolgt ausschließlich manuell nach den verbindlichen [Bereinigungsregeln](backup-bereinigung.md). Die automatisierte Spiegelung trifft keine eigenen Aufbewahrungsentscheidungen.
 
 ## Qualitätssicherung
 

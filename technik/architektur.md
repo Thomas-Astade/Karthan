@@ -11,7 +11,7 @@ Das UML-Komponentendiagramm zeigt die technische Infrastruktur der Autorenwebsit
 - GitHub verwaltet die öffentlichen Quellen und technischen Programme.
 - Der Ubuntu-Rechner prüft über Cron das Repository. Das Steuerprogramm ruft Generierung und Veröffentlichung nacheinander auf und vermerkt nur erfolgreiche Veröffentlichungen.
 - Der Generator erzeugt die gesamte Website im Verzeichnis dist/. Der Upload ist Aufgabe des separaten Veröffentlichungsprogramms.
-- Google Drive wird ausschließlich in Richtung Ubuntu gespiegelt. Der Sicherungsnachweis wird in einen separaten Drive-Ordner hochgeladen.
+- Google Drive wird ausschließlich in Richtung Ubuntu gespiegelt. Der Sicherungsnachweis wird in einen separaten Drive-Ordner hochgeladen. Die Auswahl entbehrlicher Archive erfolgt ausschließlich manuell nach den [Regeln zur Backup-Bereinigung](backup-bereinigung.md).
 - Die Website-Sicherung kopiert den Webserverbestand stündlich auf den Ubuntu-Rechner. Back In Time übernimmt die historische lokale Sicherung gemäß seiner lokalen Konfiguration.
 - Die vier Programme mit privaten Einstellungen verwenden dieselbe lokale Konfigurationsdatei. Die Cron-Protokolle werden zentral abgelegt.
 
