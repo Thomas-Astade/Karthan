@@ -27,3 +27,33 @@ nav a[aria-current=page]{color:var(--gold);text-decoration:underline;text-underl
 .reading th{background:#172231;color:var(--gold)}
 .reading pre{max-width:100%;overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere}
 @media(max-width:550px){.page{padding-left:16px;padding-right:16px}.page .reading{padding-left:12px;padding-right:12px}.page .band .wrap{padding-left:16px;padding-right:16px}.world article{padding-left:14px}.source-card{padding:16px}.reading ul,.reading ol{padding-left:1.4em}}
+
+/* Reusable program lists: desktop table, compact cards on narrow screens. */
+.reading .program-table {
+    display:table;
+    width:100%;
+    table-layout:fixed;
+    overflow:visible;
+}
+.program-table col:nth-child(1){width:34%}
+.program-table col:nth-child(2){width:51%}
+.program-table col:nth-child(3){width:15%}
+.reading .program-table th:last-child,
+.reading .program-table td:last-child{text-align:center;white-space:nowrap;overflow-wrap:normal}
+.program-table code{font-size:.92em;overflow-wrap:anywhere}
+.reading .program-table .btn{margin:0;padding:7px 10px;white-space:nowrap}
+@media(min-width:701px){
+    .reading:has(.program-table){max-width:1050px!important}
+}
+@media(max-width:700px){
+    .reading .program-table,.program-table tbody{display:block;width:100%}
+    .program-table colgroup{display:none}
+    .program-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    .program-table tbody tr{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;border:1px solid var(--line);background:#111927;padding:14px;margin-bottom:12px}
+    .reading .program-table tbody td{display:block;border:0;padding:0;min-width:0}
+    .program-table tbody td:first-child{color:var(--gold);font-weight:600}
+    .reading .program-table tbody td:last-child{text-align:left}
+}
+@media(max-width:550px){
+    header .brand{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+}

@@ -159,6 +159,16 @@ def run(inline=False):
                                                          content: document.documentElement.scrollWidth })''')
                         assert sizes['content'] <= sizes['viewport'] + 2, (lang, rel, width, sizes)
                         count += 1
+            for width in (1440, 900, 768, 700, 390, 320):
+                load('technik/hilfsprogramme.html')
+                page.set_viewport_size({'width': width, 'height': 900})
+                table = page.locator('.program-table')
+                expect(table.locator('a[download]')).to_have_count(6)
+                assert table.locator('tbody tr').first.evaluate("(el) => getComputedStyle(el).display") == ('grid' if width <= 700 else 'table-row')
+                assert page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2'), width
+                for link in table.locator('a[download]').all():
+                    assert link.evaluate("(el) => getComputedStyle(el).whiteSpace") == 'nowrap'
+                count += 1
             print(f'Responsive layout: {count} page/viewport checks OK')
             assert not errors, errors
             browser.close()

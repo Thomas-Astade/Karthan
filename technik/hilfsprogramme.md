@@ -2,14 +2,18 @@
 
 Die sechs Programme werden unter `~/bin/` installiert. Der Quellcode wird in Git versioniert; die Downloads werden vom gemeinsamen Generator bereitgestellt.
 
-| Programm | Funktion | Download |
-| --- | --- | --- |
-| `karthan-backup-sync.sh` | Spiegelt Google Drive nach ~/ChatGPT-Sicherungen; lokale Dateien, die in der Cloud fehlen, werden gelöscht. Optional --dry-run. | <a download href="downloads/karthan-backup-sync.sh">Download</a> |
-| `karthan-backup-report.sh` | Prüft ZIP-Archive und lädt den Sicherungsnachweis in einen separaten Drive-Ordner hoch. | <a download href="downloads/karthan-backup-report.sh">Download</a> |
-| `karthan-website-backup.sh` | Spiegelt die Website in das lokale Sicherungsverzeichnis. | <a download href="downloads/karthan-website-backup.sh">Download</a> |
-| `karthan-site.sh` | Aktualisiert Git und erzeugt die Website. Keine Veröffentlichung. | <a download href="downloads/karthan-site.sh">Download</a> |
-| `karthan-publish.sh` | Prüft und überträgt dist; ohne Parameter bzw. mit --dry-run nur Testlauf, mit --publish tatsächlicher Upload. | <a download href="downloads/karthan-publish.sh">Download</a> |
-| `karthan-update.sh` | Prüft main, führt Generierung und Upload nacheinander aus und vermerkt erfolgreiche Veröffentlichungen. | <a download href="downloads/karthan-update.sh">Download</a> |
+<table class="program-table" role="table" aria-label="Hilfsprogramme">
+<colgroup><col><col><col></colgroup>
+<thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Programm</th><th scope="col" role="columnheader">Funktion</th><th scope="col" role="columnheader">Download</th></tr></thead>
+<tbody role="rowgroup">
+<tr role="row"><td role="cell"><code>karthan-backup-sync.sh</code></td><td role="cell">Spiegelt Google Drive nach ~/ChatGPT-Sicherungen; lokale Dateien, die in der Cloud fehlen, werden gelöscht. Optional --dry-run.</td><td role="cell"><a class="btn" download href="downloads/karthan-backup-sync.sh">Download</a></td></tr>
+<tr role="row"><td role="cell"><code>karthan-backup-report.sh</code></td><td role="cell">Prüft ZIP-Archive und lädt den Sicherungsnachweis in einen separaten Drive-Ordner hoch.</td><td role="cell"><a class="btn" download href="downloads/karthan-backup-report.sh">Download</a></td></tr>
+<tr role="row"><td role="cell"><code>karthan-website-backup.sh</code></td><td role="cell">Spiegelt die Website in das lokale Sicherungsverzeichnis.</td><td role="cell"><a class="btn" download href="downloads/karthan-website-backup.sh">Download</a></td></tr>
+<tr role="row"><td role="cell"><code>karthan-site.sh</code></td><td role="cell">Aktualisiert Git und erzeugt die Website. Keine Veröffentlichung.</td><td role="cell"><a class="btn" download href="downloads/karthan-site.sh">Download</a></td></tr>
+<tr role="row"><td role="cell"><code>karthan-publish.sh</code></td><td role="cell">Prüft und überträgt dist; ohne Parameter bzw. mit --dry-run nur Testlauf, mit --publish tatsächlicher Upload.</td><td role="cell"><a class="btn" download href="downloads/karthan-publish.sh">Download</a></td></tr>
+<tr role="row"><td role="cell"><code>karthan-update.sh</code></td><td role="cell">Prüft main, führt Generierung und Upload nacheinander aus und vermerkt erfolgreiche Veröffentlichungen.</td><td role="cell"><a class="btn" download href="downloads/karthan-update.sh">Download</a></td></tr>
+</tbody>
+</table>
 
 ## Installation
 
