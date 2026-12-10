@@ -1,0 +1,28 @@
+# Architektur
+
+Das UML-Komponentendiagramm zeigt die technische Infrastruktur der Autorenwebsite einschließlich der automatisierten Sicherungen. Gestrichelte Pfeile kennzeichnen Aufrufe und Abhängigkeiten, durchgezogene Pfeile Datenflüsse.
+
+<a href="downloads/komponentendiagramm.svg"><img src="downloads/komponentendiagramm.svg" alt="UML-Komponentendiagramm der Karthan-Infrastruktur" style="display:block;width:100%;height:auto;background:#f8fafc"></a>
+
+<a download href="downloads/komponentendiagramm.svg">Diagramm als SVG herunterladen</a> · <a download href="downloads/komponentendiagramm.puml">PlantUML-Quelltext herunterladen</a>
+
+## Verantwortlichkeiten
+
+- GitHub verwaltet die öffentlichen Quellen und technischen Programme.
+- Der Ubuntu-Rechner prüft über Cron das Repository. Das Steuerprogramm ruft Generierung und Veröffentlichung nacheinander auf und vermerkt nur erfolgreiche Veröffentlichungen.
+- Der Generator erzeugt die gesamte Website im Verzeichnis dist/. Der Upload ist Aufgabe des separaten Veröffentlichungsprogramms.
+- Google Drive wird ausschließlich in Richtung Ubuntu gespiegelt. Der Sicherungsnachweis wird in einen separaten Drive-Ordner hochgeladen.
+- Die Website-Sicherung kopiert den Webserverbestand stündlich auf den Ubuntu-Rechner. Back In Time übernimmt die historische lokale Sicherung gemäß seiner lokalen Konfiguration.
+- Die vier Programme mit privaten Einstellungen verwenden dieselbe lokale Konfigurationsdatei. Die Cron-Protokolle werden zentral abgelegt.
+
+## Diagrammerzeugung
+
+Der PlantUML-Quelltext liegt in assets/downloads/komponentendiagramm.puml. Der gemeinsame Website-Generator erzeugt daraus lokal das SVG und stellt beide Dateien bereit. Kein externer Diagrammdienst wird benötigt.
+
+Einmalige Voraussetzung auf Ubuntu:
+
+```bash
+sudo apt install plantuml
+```
+
+Die bestehende Crontab sowie die Hilfsprogramme bleiben unverändert. Änderungen am Diagramm werden zusammen mit den Architekturänderungen in Git versioniert.

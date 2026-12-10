@@ -7,6 +7,7 @@ import posixpath
 import re
 import shutil
 import sys
+import subprocess
 import tempfile
 from xml.etree import ElementTree as ET
 from pathlib import Path
@@ -15,7 +16,7 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.9.0'
+VERSION = '0.10.0'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -377,6 +378,22 @@ def build(out):
             if p.is_symlink() or not p.is_file():
                 raise ValueError('Invalid download asset: ' + p.name)
             shutil.copyfile(p, target / p.name)
+    # Render versioned PlantUML sources locally as scalable SVG downloads.
+    if downloads.is_dir():
+        for source in sorted(downloads.glob('*.puml')):
+            executable = shutil.which('plantuml')
+            if executable is None:
+                raise ValueError('PlantUML fehlt: sudo apt install plantuml')
+            result = subprocess.run(
+                [executable, '-charset', 'UTF-8', '-tsvg', '-pipe'],
+                input=source.read_bytes(), stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE, timeout=120)
+            if result.returncode:
+                raise ValueError('PlantUML failed: ' + result.stderr.decode('utf-8', errors='replace'))
+            svg = ET.fromstring(result.stdout)
+            if svg.tag != '{http://www.w3.org/2000/svg}svg':
+                raise ValueError('Invalid PlantUML SVG: ' + source.name)
+            (out / 'technik' / 'downloads' / source.with_suffix('.svg').name).write_bytes(result.stdout)
     # Verify all relative document and asset paths and fragment targets.
     failures=[]; count=0; anchors=0
     targets={dest: {a.get('id') or a.get('name') for a in page.select('[id], a[name]')} for dest,page in pages.items()}
@@ -422,5 +439,5 @@ def main():
 
 if __name__=='__main__':
     try:sys.exit(main())
-    except (OSError,ValueError,KeyError,AssertionError) as e:
+    except (OSError,ValueError,KeyError,AssertionError,subprocess.TimeoutExpired,ET.ParseError) as e:
         print(f'Build failed: {e}',file=sys.stderr);sys.exit(1)

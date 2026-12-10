@@ -82,6 +82,10 @@ class BuildTests(unittest.TestCase):
             helper=BeautifulSoup((out/'technik/hilfsprogramme.html').read_text(),'html.parser')
             self.assertEqual(len(helper.select('a[download]')),6)
             self.assertEqual(len(BeautifulSoup((out/'technik/konfiguration.html').read_text(),'html.parser').select('a[download]')),1)
+            diagram=out/'technik/downloads/komponentendiagramm.svg'
+            self.assertEqual(ET.parse(diagram).getroot().tag,'{http://www.w3.org/2000/svg}svg')
+            architecture=BeautifulSoup((out/'technik/architektur.html').read_text(),'html.parser')
+            self.assertIsNotNone(architecture.select_one('img[src="downloads/komponentendiagramm.svg"]'))
             self.assertGreater(manifest['anchors_checked'],0)
             for lang in ('de','en'):
                 if (ROOT/lang/'welt/aussenhandel.md').is_file():

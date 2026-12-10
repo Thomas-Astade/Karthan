@@ -21,4 +21,4 @@ Die Dateien herunterladen und mit `install -m 700 DATEI ~/bin/` installieren. Di
 
 ## Voraussetzungen
 
-Bash, Git, Python 3 mit venv, flock, rsync, SSH, curl, rclone, unzip und die GNU-Basiswerkzeuge. SSH und rclone müssen lokal bereits eingerichtet sein. Die Skripte wurden syntaktisch geprüft; der Funktionstest auf dem Zielrechner steht aus.
+Bash, Git, Python 3 mit venv, PlantUML, flock, rsync, SSH, curl, rclone, unzip und die GNU-Basiswerkzeuge. SSH und rclone müssen lokal bereits eingerichtet sein. Die Skripte wurden syntaktisch geprüft; der Funktionstest auf dem Zielrechner steht aus.

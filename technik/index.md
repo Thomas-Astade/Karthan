@@ -21,4 +21,4 @@ Die Autorenwebsite und die technische Dokumentation werden gemeinsam mit dem Pyt
 
 ## Stand der Dokumentation
 
-Diese Startseite dient zunächst der Erprobung des technischen Dokumentationsbereichs. Die verbindlichen Coding-Regeln werden anschließend ergänzt.
+Die [Architektur](architektur.md), [Coding-Regeln](coding-regeln.md), [Hilfsprogramme](hilfsprogramme.md), [Konfiguration](konfiguration.md) und [Crontab](crontab.md) dokumentieren das technische System.

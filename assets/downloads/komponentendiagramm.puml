@@ -1,0 +1,93 @@
+@startuml
+title Karthan – Technische Komponenten
+skinparam componentStyle uml2
+skinparam shadowing false
+skinparam backgroundColor #F8FAFC
+skinparam defaultFontName SansSerif
+skinparam ArrowColor #475569
+skinparam componentBackgroundColor #E8F0FC
+skinparam componentBorderColor #45628B
+skinparam artifactBackgroundColor #FFF4D8
+skinparam databaseBackgroundColor #E7F4E8
+left to right direction
+
+cloud "GitHub" {
+  artifact "Karthan\nRepository (main)" as gitrepo
+}
+cloud "Google Drive" {
+  database "Private\nProjektarchive" as drive
+  artifact "Separater\nSicherungsnachweis" as cloudreport
+}
+node "Ubuntu-Rechner" {
+  component "Cron" as cron
+  package "Website" {
+    component "karthan-update.sh" as update
+    component "karthan-site.sh" as site
+    component "build.py" as build
+    component "karthan-publish.sh" as publish
+    artifact "Lokales Git-Repository\n~/Karthan" as localrepo
+    artifact "dist/\nHTML, CSS, JS, Bilder,\nSitemap, Technik, Downloads" as dist
+    artifact "Zuletzt veröffentlichter Commit" as marker
+  }
+  package "Sicherungen" {
+    component "karthan-backup-sync.sh" as sync
+    component "karthan-backup-report.sh" as report
+    component "karthan-website-backup.sh" as webbackup
+    database "~/ChatGPT-Sicherungen/" as archives
+    artifact "Sicherungsnachweis.txt" as localreport
+    database "~/Website-Backup/astade/" as webcopy
+    component "Back In Time" as bit
+    database "Lokale historische Sicherung" as history
+  }
+  artifact "~/.config/karthan.conf" as config
+  artifact "~/.local/state/karthan/log/" as logs
+}
+node "DomainFactory" {
+  component "Webserver\nastade.de/romane/" as web
+}
+actor "Leser / Suchmaschinen" as readers
+
+cron ..> update : alle 5 Min.
+cron ..> sync : alle 5 Min.
+cron ..> report : stündlich, Min. 17
+cron ..> webbackup : stündlich, Min. 50
+cron ..> bit : stündlich, Min. 0
+update ..> gitrepo : prüft main
+update ..> site : 1. generieren
+update ..> publish : 2. bei Erfolg veröffentlichen
+update --> marker : erst nach Erfolg
+gitrepo --> localrepo : git pull
+site ..> build : startet
+localrepo --> build : Quellen
+build --> dist : erzeugt
+dist --> publish : Ausgabe
+publish --> web : SSH / rsync
+web --> readers : HTTPS
+drive --> sync : rclone
+sync --> archives : nur Cloud nach lokal
+archives --> report : ZIP / SHA-256
+report --> localreport : erstellt
+localreport --> cloudreport : rclone
+web --> webbackup : SSH / rsync
+webbackup --> webcopy : lokale Kopie
+bit --> history : historische Sicherung
+sync ..> config : liest
+report ..> config : liest
+publish ..> config : liest
+webbackup ..> config : liest
+cron --> logs : stdout / stderr
+
+note bottom of update
+  Sperre gegen parallele Steuerläufe.
+  Fehlgeschlagene Veröffentlichung
+  wird beim nächsten Aufruf wiederholt.
+end note
+note bottom of bit
+  Sicherungsumfang gemäß lokaler
+  Back-In-Time-Konfiguration.
+end note
+legend bottom
+  Durchgezogene Pfeile: Datenfluss
+  Gestrichelte Pfeile: Aufruf / Nutzung
+endlegend
+@enduml
