@@ -6,8 +6,6 @@ Die folgenden Hilfsprogramme sind auf dem Ubuntu-Rechner im Verzeichnis `~/bin/`
 | --- | --- | --- |
 | `ChatGPT-Drive-spiegel.sh` | Spiegelt das Google-Drive-Sicherungsverzeichnis auf den lokalen Rechner. | Noch nicht hinterlegt |
 | `ChatGPT-Sicherungsnachweis.sh` | Erstellt einen Sicherungsnachweis mit Prüfsummen und ZIP-Integritätsprüfung. | Noch nicht hinterlegt |
-| `ResourceEdit` | Ressourcenbearbeitung; genaue Funktionsbeschreibung folgt. | Noch nicht hinterlegt |
-| `genMd` | Hilfsprogramm; genaue Funktionsbeschreibung folgt. | Noch nicht hinterlegt |
 | `karthan-publish.sh` | Überträgt die generierte Website auf den Webserver. | Noch nicht hinterlegt |
 | `karthan-site.sh` | Aktualisiert das Repository, generiert die Website und veröffentlicht sie optional mit `--publish`. | Noch nicht hinterlegt |
 | `website-backup.sh` | Erstellt eine lokale Sicherung der Website. | Noch nicht hinterlegt |
