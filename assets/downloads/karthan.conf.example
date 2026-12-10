@@ -1,0 +1,7 @@
+# Lokale Konfiguration: ~/.config/karthan.conf (chmod 600)
+BACKUP_REMOTE='mydrive:'
+BACKUP_FOLDER_ID='REPLACE_WITH_BACKUP_FOLDER_ID'
+REPORT_FOLDER_ID='REPLACE_WITH_REPORT_FOLDER_ID'
+WEBSITE_SERVER='user@example.org'
+KARTHAN_REMOTE_PATH='/path/to/website/romane'
+WEBSITE_REMOTE_PATH='/path/to/website/'

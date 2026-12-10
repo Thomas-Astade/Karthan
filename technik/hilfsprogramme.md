@@ -1,19 +1,20 @@
 # Hilfsprogramme
 
-Die folgenden Hilfsprogramme sind auf dem Ubuntu-Rechner im Verzeichnis `~/bin/` installiert. Ihre Quelltexte beziehungsweise ausführbaren Dateien sollen nach Prüfung im Repository versioniert und zum Download angeboten werden.
+Die sechs Programme werden unter `~/bin/` installiert. Der Quellcode wird in Git versioniert; die Downloads werden vom gemeinsamen Generator bereitgestellt.
 
-| Programm | Beschreibung | Download |
+| Programm | Funktion | Download |
 | --- | --- | --- |
-| `ChatGPT-Drive-spiegel.sh` | Spiegelt das Google-Drive-Sicherungsverzeichnis auf den lokalen Rechner. | Noch nicht hinterlegt |
-| `ChatGPT-Sicherungsnachweis.sh` | Erstellt einen Sicherungsnachweis mit Prüfsummen und ZIP-Integritätsprüfung. | Noch nicht hinterlegt |
-| `karthan-publish.sh` | Überträgt die generierte Website auf den Webserver. | Noch nicht hinterlegt |
-| `karthan-site.sh` | Aktualisiert das Repository, generiert die Website und veröffentlicht sie optional mit `--publish`. | Noch nicht hinterlegt |
-| `website-backup.sh` | Erstellt eine lokale Sicherung der Website. | Noch nicht hinterlegt |
+| `karthan-backup-sync.sh` | Spiegelt Google Drive nach ~/ChatGPT-Sicherungen; lokale Dateien, die in der Cloud fehlen, werden gelöscht. Optional --dry-run. | <a download href="downloads/karthan-backup-sync.sh">Download</a> |
+| `karthan-backup-report.sh` | Prüft ZIP-Archive und lädt den Sicherungsnachweis in einen separaten Drive-Ordner hoch. | <a download href="downloads/karthan-backup-report.sh">Download</a> |
+| `karthan-website-backup.sh` | Spiegelt die Website in das lokale Sicherungsverzeichnis. | <a download href="downloads/karthan-website-backup.sh">Download</a> |
+| `karthan-site.sh` | Aktualisiert Git und erzeugt die Website. Keine Veröffentlichung. | <a download href="downloads/karthan-site.sh">Download</a> |
+| `karthan-publish.sh` | Prüft und überträgt dist; ohne Parameter bzw. mit --dry-run nur Testlauf, mit --publish tatsächlicher Upload. | <a download href="downloads/karthan-publish.sh">Download</a> |
+| `karthan-update.sh` | Prüft main, führt Generierung und Upload nacheinander aus und vermerkt erfolgreiche Veröffentlichungen. | <a download href="downloads/karthan-update.sh">Download</a> |
 
 ## Installation
 
-Die Programme werden in `~/bin/` abgelegt und mit den jeweils erforderlichen Ausführungsrechten versehen. Die programmspezifischen Voraussetzungen und Aufrufparameter werden anhand der tatsächlichen Programmdateien dokumentiert.
+Die Dateien herunterladen und mit `install -m 700 DATEI ~/bin/` installieren. Die [gemeinsame Konfiguration](konfiguration.md) muss vor der Verwendung der Sicherungs- und Upload-Programme eingerichtet sein. Die [Crontab](crontab.md) wird erst nach dem lokalen Abgleich angepasst.
 
-## Sicherheit
+## Voraussetzungen
 
-Die Website und das Repository sind öffentlich. Zugangsdaten, private Schlüssel und Zugriffstokens dürfen nicht Bestandteil der veröffentlichten Programme sein.
+Bash, Git, Python 3 mit venv, flock, rsync, SSH, curl, rclone, unzip und die GNU-Basiswerkzeuge. SSH und rclone müssen lokal bereits eingerichtet sein. Die Skripte wurden syntaktisch geprüft; der Funktionstest auf dem Zielrechner steht aus.

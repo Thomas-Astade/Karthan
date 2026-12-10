@@ -15,7 +15,7 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.8.0'
+VERSION = '0.9.0'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -368,6 +368,15 @@ def build(out):
     events=json.loads((out/'data/chronicle.json').read_text(encoding='utf-8'))
     if len({e['id'] for e in events})!=len(events):raise ValueError('Duplicate chronicle ID')
     (out/'chronicle-data.js').write_text('const chronicle='+json.dumps(events,ensure_ascii=False)+';\n',encoding='utf-8')
+    # Explicitly published, versioned download assets; never copy local configuration.
+    downloads = ROOT / 'assets' / 'downloads'
+    if downloads.is_dir():
+        target = out / 'technik' / 'downloads'
+        target.mkdir(parents=True, exist_ok=True)
+        for p in sorted(downloads.iterdir()):
+            if p.is_symlink() or not p.is_file():
+                raise ValueError('Invalid download asset: ' + p.name)
+            shutil.copyfile(p, target / p.name)
     # Verify all relative document and asset paths and fragment targets.
     failures=[]; count=0; anchors=0
     targets={dest: {a.get('id') or a.get('name') for a in page.select('[id], a[name]')} for dest,page in pages.items()}

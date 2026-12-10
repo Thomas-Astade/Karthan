@@ -77,6 +77,11 @@ class BuildTests(unittest.TestCase):
             self.assertIn('Allow: /',(out/'robots.txt').read_text())
             self.assertNotIn('Disallow: /',(out/'robots.txt').read_text())
             self.assertIn('Sitemap: '+build.BASE+'sitemap.xml',(out/'robots.txt').read_text())
+            for source in (ROOT/'assets/downloads').glob('*'):
+                self.assertEqual((out/'technik/downloads'/source.name).read_bytes(),source.read_bytes())
+            helper=BeautifulSoup((out/'technik/hilfsprogramme.html').read_text(),'html.parser')
+            self.assertEqual(len(helper.select('a[download]')),6)
+            self.assertEqual(len(BeautifulSoup((out/'technik/konfiguration.html').read_text(),'html.parser').select('a[download]')),1)
             self.assertGreater(manifest['anchors_checked'],0)
             for lang in ('de','en'):
                 if (ROOT/lang/'welt/aussenhandel.md').is_file():
