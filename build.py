@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.10.0'
+VERSION = '0.10.1'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -70,10 +70,15 @@ def append_html(node, html):
         node.append(child)
 
 
-def robots_metadata(s):
+def is_documentation_page(dest):
+    return dest.split('/')[0] in DOCUMENTATION_AREAS
+
+
+def robots_metadata(s, dest):
     for tag in s.head.select('meta[name="robots"]'):
         tag.decompose()
-    m = s.new_tag('meta', attrs={'name':'robots','content':'index, follow, max-image-preview:large'}); s.head.append(m)
+    policy = 'noindex, follow' if is_documentation_page(dest) else 'index, follow, max-image-preview:large'
+    m = s.new_tag('meta', attrs={'name':'robots','content':policy}); s.head.append(m)
 
 
 def shell(lang, dest, title):
@@ -159,7 +164,7 @@ def sitemap(out, pages):
     ET.register_namespace('xhtml', xhtml)
     root = ET.Element(f'{{{ns}}}urlset')
     for dest in sorted(pages):
-        if dest == 'index.html' or dest.endswith(('/legal.html', '/privacy.html')):
+        if is_documentation_page(dest) or dest == 'index.html' or dest.endswith(('/legal.html', '/privacy.html')):
             continue
         entry=ET.SubElement(root, f'{{{ns}}}url')
         ET.SubElement(entry, f'{{{ns}}}loc').text = public_url(dest)
@@ -360,7 +365,7 @@ def build(out):
     for dest,s in pages.items():
         if dest.split('/')[0] not in DOCUMENTATION_AREAS:
             normalize_navigation(s)
-        rewrite(s);normalize_metadata(s,dest);robots_metadata(s);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
+        rewrite(s);normalize_metadata(s,dest);robots_metadata(s,dest);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
     for category in ('css','js'):
         for p in (ROOT/'assets'/category).iterdir():shutil.copyfile(p,out/p.name)
     shutil.copytree(ROOT/'assets/images',out/'images')

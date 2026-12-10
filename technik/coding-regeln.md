@@ -33,6 +33,7 @@ Diese Regeln sind für die technische Weiterentwicklung des Projekts Karthan ver
 - GitHub ist die maßgebliche Quelle für Programme, Website-Quellen und technische Dokumentation.
 - Programmänderungen und zugehörige Dokumentationsänderungen werden gemeinsam versioniert.
 - Die technische Website entsteht mit demselben Generator und wird gemeinsam mit der Autorenwebsite veröffentlicht, bleibt aber außerhalb ihrer Hauptnavigation.
+- Technische HTML-Seiten werden aus der Sitemap ausgeschlossen und erhalten `noindex, follow`. Der Abruf bleibt erlaubt; dies ist kein Zugriffsschutz.
 - Die Hilfsprogramme und eine neutrale Beispielkonfiguration sollen herunterladbar sein.
 - Projektbezogene Cron-Aufträge werden dokumentiert. Sollzustand und tatsächlich installierte Konfiguration dürfen nicht verwechselt werden.
 - Keine redundanten Sicherungsarchive für vollständig durch Git abgedeckte Inhalte.

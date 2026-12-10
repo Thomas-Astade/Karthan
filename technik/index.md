@@ -22,3 +22,7 @@ Die Autorenwebsite und die technische Dokumentation werden gemeinsam mit dem Pyt
 ## Stand der Dokumentation
 
 Die [Architektur](architektur.md), [Coding-Regeln](coding-regeln.md), [Hilfsprogramme](hilfsprogramme.md), [Konfiguration](konfiguration.md) und [Crontab](crontab.md) dokumentieren das technische System.
+
+## Suchmaschinen
+
+Die technischen HTML-Seiten bleiben öffentlich über direkte URLs erreichbar, sind jedoch nicht Bestandteil der Sitemap und erhalten die Robots-Metadaten `noindex, follow`. Suchmaschinen dürfen sie abrufen, damit sie den Ausschluss erkennen können. Diese Einstellung ist kein Zugriffsschutz. Downloads und das öffentliche GitHub-Repository bleiben unabhängig davon erreichbar.

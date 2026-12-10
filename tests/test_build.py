@@ -33,6 +33,8 @@ class BuildTests(unittest.TestCase):
             for dest, doc in pages.items():
                 build.rewrite(doc)
                 build.normalize_metadata(doc,dest)
+                build.robots_metadata(doc,dest)
+                self.assertEqual(doc.select_one('meta[name=robots]')['content'],'noindex, follow')
                 self.assertEqual(doc.html['lang'],'de')
                 self.assertEqual(doc.select_one('link[rel=canonical]')['href'],build.BASE+dest)
                 self.assertFalse(doc.select('link[hreflang]'))
@@ -53,8 +55,9 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(json.loads((out/'chronicle-data.js').read_text().strip()[len('const chronicle='):-1]),events)
             ns={'s':'http://www.sitemaps.org/schemas/sitemap/0.9'}
             urls={e.text for e in ET.parse(out/'sitemap.xml').findall('s:url/s:loc',ns)}
-            expected={build.public_url(p.relative_to(out).as_posix()) for p in out.rglob('*.html') if p != out/'index.html' and p.name not in ('legal.html','privacy.html')}
+            expected={build.public_url(p.relative_to(out).as_posix()) for p in out.rglob('*.html') if p != out/'index.html' and p.relative_to(out).parts[0] != 'technik' and p.name not in ('legal.html','privacy.html')}
             self.assertEqual(urls,expected)
+            self.assertFalse(any(url.startswith(build.BASE+'technik/') for url in urls))
             legacy=json.loads((ROOT/'tests/legacy-paths.json').read_text())
             self.assertEqual(manifest['legacy_paths_checked'],len(legacy))
             for path in legacy:self.assertTrue((out/path).is_file(),path)
@@ -73,7 +76,9 @@ class BuildTests(unittest.TestCase):
                 self.assertEqual(doc.select_one('link[rel=canonical]')['href'],build.BASE+'de/' if dest=='index.html' else build.public_url(dest))
                 self.assertEqual(len(doc.select('link[rel=alternate][hreflang]')),3 if dest.split('/')[0] in build.LANGS or dest=='index.html' else 0,dest)
                 self.assertTrue(doc.select_one('meta[name=description]')['content'].strip(),dest)
-                self.assertEqual(doc.select_one('meta[name=robots]')['content'],'index, follow, max-image-preview:large',dest)
+                policy='noindex, follow' if dest.startswith('technik/') else 'index, follow, max-image-preview:large'
+                self.assertEqual(len(doc.select('meta[name=robots]')),1,dest)
+                self.assertEqual(doc.select_one('meta[name=robots]')['content'],policy,dest)
             self.assertIn('Allow: /',(out/'robots.txt').read_text())
             self.assertNotIn('Disallow: /',(out/'robots.txt').read_text())
             self.assertIn('Sitemap: '+build.BASE+'sitemap.xml',(out/'robots.txt').read_text())
