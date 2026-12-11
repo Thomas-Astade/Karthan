@@ -64,7 +64,7 @@ Kareth ist Hauptstadt und Königssitz. Der Palast ist das Zentrum der königlich
 
 ## Provinzen und Landschaft
 
-Die zwölf historisch gewachsenen, unterschiedlich großen Provinzen werden von Provinzherren verwaltet. Sie sind wirtschaftlich voneinander abhängig. Die Provinzgrenzen sind für die Zuständigkeit bei wirtschaftlichen Fragen wichtig. Der Streit um einen Bewässerungskanal zeigt, dass ein Fluss mehrere Provinzen wirtschaftlich miteinander verbindet und ein Vorhaben auf dem Gebiet einer Provinz Folgen für eine andere haben kann (Band II, Kapitel 6 und 8). Der Roman belegt landwirtschaftliche Nutzung, Wasserwege und Straßen; daraus folgt keine vollständige Beschreibung der Topografie oder der Klimazonen. Die Namen, Flächen und exakten Grenzen der zwölf Provinzen sind noch nicht festgelegt.
+Die zwölf historisch gewachsenen, unterschiedlich großen Provinzen werden von Provinzherren verwaltet. Sie sind wirtschaftlich voneinander abhängig. Die Provinzgrenzen sind für die Zuständigkeit bei wirtschaftlichen Fragen wichtig. Der Streit um einen Bewässerungskanal zeigt, dass ein Fluss mehrere Provinzen wirtschaftlich miteinander verbindet und ein Vorhaben auf dem Gebiet einer Provinz Folgen für eine andere haben kann (Band II, Kapitel 6 und 8). Der Roman belegt landwirtschaftliche Nutzung, Wasserwege und Straßen; daraus folgt keine vollständige Beschreibung der Topografie oder der Klimazonen. Die zwölf Provinznamen sind freigegeben: Brelund, Drauketh, Eldrunmark, Karethis, Nemor, Ruskath, Silveth, Skaldrin, Talmek, Theskor, Velmora, Veskara. Flächen und exakte Grenzen bleiben Entwürfe.
 
 <a name="grenze"></a>
 
@@ -116,3 +116,6 @@ Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/welt/geogr
 ## Ergänzung nach Archivabgleich
 
 Festlegungen v004: ca. 600 km West–Ost und 450 km Nord–Süd; v019 (500 × 400 km) ist ausdrücklich Kartenentwurf. Die spätere freigegebene Siedlungsliste umfasst 15 Siedlungen mit 3.200 tatsächlich frei lebenden Menschen und relativen Koordinaten zu Kareth. Einzelheiten, Reisebeziehungen und offene Widersprüche: [Ortsverzeichnis](../places.md#settlements).
+
+
+Die freigegebenen Namen des Hauptflusses und des nördlichen Gebirges lauten Eldrun und Draukar. Alle Namen stehen im [Ortsverzeichnis](../places.md#province-names); die geografischen Entwürfe sind auf der [Arbeitskarte](../map.md) dargestellt.

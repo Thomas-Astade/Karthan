@@ -116,3 +116,6 @@ Original migration source: [Website v146](https://astade.de/romane/en/welt/geogr
 ## Supplement following archive comparison
 
 Decisions v004: approximately 600 km west–east and 450 km north–south; v019 (500 × 400 km) is explicitly a draft map. The later approved settlement list includes 15 settlements with 3,200 people living in actual freedom and relative coordinates from Kareth. Details, travel relationships and unresolved discrepancies: [gazetteer](../places.md#settlements).
+
+
+The approved names of the main river and northern mountain range are Eldrun and Draukar. All names appear in the [gazetteer](../places.md#province-names); the geographical drafts are shown on the [working map](../map.md).

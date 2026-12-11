@@ -90,8 +90,8 @@
 <text transform="translate(30 500) rotate(-90)">Nord / Süd (km)</text>
 </g>
 <g font-family="Georgia, serif" fill="#79533e"><text x="115" y="215" font-size="24" font-style="italic">Avenor</text><text x="115" y="237" font-family="sans-serif" font-size="12">Ausdehnung offen</text><text x="560" y="410" font-size="31" letter-spacing="4" text-anchor="middle" fill="#65794f" opacity=".8">KARTHAN</text></g>
-<text x="310" y="337" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#6d6151">Nördliches Gebirge (Entwurf)</text>
-<g font-family="sans-serif" font-size="13" fill="#28667c" paint-order="stroke" stroke="#fbf8ef" stroke-width="3"><text x="537.2" y="709.4" text-anchor="end">Anleger (Entwurf)</text><text x="600" y="607">Schiffbare Strecke</text></g>
+<text x="310" y="337" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#6d6151">Draukar (Gebirgszone: Entwurf)</text>
+<g font-family="sans-serif" font-size="13" fill="#28667c" paint-order="stroke" stroke="#fbf8ef" stroke-width="3"><text x="537.2" y="709.4" text-anchor="end">Anleger (Entwurf)</text><text x="600" y="607">Eldrun · Schiffsstrecke</text></g>
 <g font-family="Georgia, serif" font-style="italic" font-size="15" fill="#435b3f" text-anchor="middle" paint-order="stroke" stroke="#fbf8ef" stroke-width="3"><text x="390" y="665">Südliche Waldregion</text>
 <text x="222" y="405">Westliche Wälder</text>
 <text x="855" y="419">Östliches Hügelland</text>
