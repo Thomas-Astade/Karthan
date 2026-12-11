@@ -1,0 +1,122 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "proper_names_in_all_languages": true,
+  "proposals": [
+    {
+      "id": "S01",
+      "name": "Dornhain",
+      "province": "PS-A"
+    },
+    {
+      "id": "S02",
+      "name": "Erlental",
+      "province": "PS-A"
+    },
+    {
+      "id": "S03",
+      "name": "Seldufer",
+      "province": "PS-A"
+    },
+    {
+      "id": "S04",
+      "name": "Lichtenried",
+      "province": "PS-B"
+    },
+    {
+      "id": "S05",
+      "name": "Moosgrund",
+      "province": "PS-A"
+    },
+    {
+      "id": "S06",
+      "name": "Waldsaum",
+      "province": "PS-B"
+    },
+    {
+      "id": "N01",
+      "name": "Steintal",
+      "province": "PN-A"
+    },
+    {
+      "id": "N02",
+      "name": "Felswinkel",
+      "province": "PN-A"
+    },
+    {
+      "id": "N03",
+      "name": "Kaldtal",
+      "province": "PN-B"
+    },
+    {
+      "id": "N04",
+      "name": "Hochried",
+      "province": "PN-B"
+    },
+    {
+      "id": "O01",
+      "name": "Hainbuck",
+      "province": "PO-A"
+    },
+    {
+      "id": "O02",
+      "name": "Doppelrain",
+      "province": "PO-A"
+    },
+    {
+      "id": "O03",
+      "name": "Eschenrain",
+      "province": "PO-B"
+    },
+    {
+      "id": "W01",
+      "name": "Grenzhain",
+      "province": "PW-A"
+    },
+    {
+      "id": "W02",
+      "name": "Birkental",
+      "province": "PW-B"
+    }
+  ],
+  "conditional_name_relationships": [
+    {
+      "names": [
+        "Seldufer",
+        "Seldun"
+      ],
+      "condition": "Approval of tributary name Seldun"
+    },
+    {
+      "names": [
+        "Kaldtal",
+        "Kaldreth"
+      ],
+      "condition": "Approval of tributary name Kaldreth"
+    }
+  ],
+  "checks": {
+    "archive_text_files": 430,
+    "archives": [
+      {
+        "name": "Was_ein_Gott_nicht_kann_Archiv_v040_2026-12-08.zip",
+        "text_files": 147,
+        "sha256": "1e85de3909245611f5130b31e770d8f3d36824218921e70cc0265d2c3dc6bc43"
+      },
+      {
+        "name": "Roman_Fortsetzung_v046.zip",
+        "text_files": 283,
+        "sha256": "0aa5181f53cb3e1aa0b82e78e3751861056a2ba2eac77f123078b939c9860e14"
+      }
+    ],
+    "exact_name_matches": 0,
+    "repository_registers": [
+      "de/characters.md",
+      "de/places.md",
+      "data/karthan-names-draft.json",
+      "data/karthan-seat-names-draft.json",
+      "data/karthan-landscape-names-draft.json"
+    ]
+  },
+  "note": "Rural descriptive-sounding proper names. No new landscape details, etymologies, legal status or geographical changes established. Name proposals only; keep approved coordinates, population and province assignments unchanged."
+}
