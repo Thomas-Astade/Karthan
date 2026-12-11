@@ -1,0 +1,92 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "proper_names_in_all_languages": true,
+  "landscape_names": [
+    {
+      "feature": "main-river",
+      "name": "Eldrun"
+    },
+    {
+      "feature": "northern-mountains",
+      "name": "Draukar"
+    }
+  ],
+  "provinces": [
+    {
+      "id": "PC-A",
+      "name": "Eldrunmark"
+    },
+    {
+      "id": "PC-B",
+      "name": "Karethis"
+    },
+    {
+      "id": "PC-C",
+      "name": "Velmora"
+    },
+    {
+      "id": "PN-A",
+      "name": "Drauketh"
+    },
+    {
+      "id": "PN-B",
+      "name": "Skaldrin"
+    },
+    {
+      "id": "PN-C",
+      "name": "Theskor"
+    },
+    {
+      "id": "PO-A",
+      "name": "Talmek"
+    },
+    {
+      "id": "PO-B",
+      "name": "Ruskath"
+    },
+    {
+      "id": "PS-A",
+      "name": "Nemor"
+    },
+    {
+      "id": "PS-B",
+      "name": "Silveth"
+    },
+    {
+      "id": "PW-A",
+      "name": "Veskara"
+    },
+    {
+      "id": "PW-B",
+      "name": "Brelund"
+    }
+  ],
+  "intentional_name_relationships": [
+    [
+      "Eldrun",
+      "Eldrunmark"
+    ],
+    [
+      "Kareth",
+      "Karethis"
+    ],
+    [
+      "Draukar",
+      "Drauketh"
+    ]
+  ],
+  "checks": {
+    "archives": [
+      "Was_ein_Gott_nicht_kann_Archiv_v040_2026-12-08.zip",
+      "Roman_Fortsetzung_v046.zip"
+    ],
+    "text_files_scanned": 430,
+    "exact_name_matches": 0,
+    "repository_registers": [
+      "de/characters.md",
+      "de/places.md"
+    ]
+  },
+  "note": "Naming proposals only. No canonical name changes, no map label changes, no invented etymologies."
+}
