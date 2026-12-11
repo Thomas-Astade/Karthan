@@ -6,9 +6,11 @@
 
 ## The world of the novels
 
+<div class="atlas-zoom-control"><label for="atlas-zoom"><input type="checkbox" id="atlas-zoom"/> Enlarge and pan the map</label></div>
+
 <div class="atlas-viewport" role="region" aria-label="Interactive atlas map of Avenor and Karthan"><iframe src="../images/karthan-avenor-atlas-draft-en.svg" title="Interactive atlas map of Avenor and Karthan" loading="eager"></iframe></div>
 
-Explore the settings of the novels. Select a place name or symbol to continue reading in the gazetteer. The entire map is visible initially; for details, open the large view and zoom in with your browser.
+Explore the settings of the novels. Select a place name or symbol to continue reading in the gazetteer. The entire map is visible initially. Use the enlarge option to inspect details and pan around the map.
 
 <div class="atlas-actions"><a class="btn" href="../images/karthan-avenor-atlas-draft-en.svg">Open large map ↗</a> <a class="atlas-secondary" href="places.md">Gazetteer</a></div>
 

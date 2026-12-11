@@ -6,9 +6,11 @@
 
 ## Die Welt der Romane
 
+<div class="atlas-zoom-control"><label for="atlas-zoom"><input type="checkbox" id="atlas-zoom"/> Karte vergrößern und verschieben</label></div>
+
 <div class="atlas-viewport" role="region" aria-label="Interaktive Atlaskarte von Avenor und Karthan"><iframe src="../images/karthan-avenor-atlas-draft-de.svg" title="Interaktive Atlaskarte von Avenor und Karthan" loading="eager"></iframe></div>
 
-Entdecke die Schauplätze der Romane. Klicke auf einen Ortsnamen oder ein Symbol, um im Weltlexikon weiterzulesen. Die Karte zeigt zunächst das gesamte Gebiet; für Details öffne die große Ansicht und vergrößere sie im Browser.
+Entdecke die Schauplätze der Romane. Klicke auf einen Ortsnamen oder ein Symbol, um im Weltlexikon weiterzulesen. Die Karte zeigt zunächst das gesamte Gebiet. Mit der Vergrößerungsoption kannst du Details betrachten und den Ausschnitt verschieben.
 
 <div class="atlas-actions"><a class="btn" href="../images/karthan-avenor-atlas-draft-de.svg">Große Kartenansicht öffnen ↗</a> <a class="atlas-secondary" href="places.md">Ortsverzeichnis</a></div>
 

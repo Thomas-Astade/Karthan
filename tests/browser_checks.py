@@ -146,6 +146,12 @@ def atlas_checks(page, base, lang):
         box = container.bounding_box()
         assert box and box['width'] >= width * 0.88, (width, box)
         assert abs(box['width'] / box['height'] - 1800 / 1160) < .02, box
+        dimensions = frame.locator('svg').evaluate('el => ({width: el.clientWidth, height: el.clientHeight, viewport: innerWidth})')
+        assert abs(dimensions['width'] - dimensions['viewport']) <= 2, dimensions
+        page.locator('#atlas-zoom').check()
+        assert container.evaluate('(el) => el.scrollWidth > el.clientWidth')
+        page.locator('#atlas-zoom').uncheck()
+        assert container.evaluate('(el) => el.scrollWidth <= el.clientWidth + 2')
         expect(page.locator('.atlas-technical')).to_have_count(4)
         assert page.locator('.atlas-technical[open]').count() == 0
         frame.locator('a.atlas-link[aria-label="Lunavel"] text').click()

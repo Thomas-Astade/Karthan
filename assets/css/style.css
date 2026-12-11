@@ -85,3 +85,9 @@ nav a[aria-current=page]{color:var(--gold);text-decoration:underline;text-underl
 .atlas-technical>summary{font-size:20px;line-height:1.45}
 .atlas-technical[open]>summary{padding-bottom:10px;border-bottom:1px solid var(--line)}
 @media(max-width:550px){.page .reading:has(.atlas-viewport){padding:8px 0 20px}.atlas-technical{padding:10px 12px}}
+
+.atlas-zoom-control{text-align:right;margin:0 0 10px;color:var(--gold);font:15px/1.5 system-ui}
+.atlas-zoom-control label{cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.atlas-zoom-control input{accent-color:var(--gold);width:1.1em;height:1.1em}
+.atlas-zoom-control:has(input:checked)+.atlas-viewport{aspect-ratio:auto;height:min(75vh,880px);overflow:auto}
+.atlas-zoom-control:has(input:checked)+.atlas-viewport iframe{width:max(1800px,160%);height:auto;aspect-ratio:1800/1160}
