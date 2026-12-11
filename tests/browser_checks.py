@@ -131,6 +131,29 @@ def search_checks(page, lang, inline):
     expect(page.locator('#search-status')).to_have_text('0 Treffer' if lang == 'de' else '0 results')
 
 
+def atlas_checks(page, base, lang):
+    name = f'karthan-avenor-atlas-draft-{lang}.svg'
+    url = base + f'{lang}/map.html#atlas'
+    for width in (1280, 390):
+        page.set_viewport_size({'width': width, 'height': 844})
+        response = page.goto(url)
+        assert response and response.ok
+        frame = page.frame_locator(f'iframe[src="../images/{name}"]')
+        expect(frame.locator('a.atlas-link')).to_have_count(52)
+        container = page.locator(f'iframe[src="../images/{name}"]').locator('..')
+        if width == 390:
+            assert container.evaluate('(el) => el.scrollWidth > el.clientWidth')
+        frame.locator('a.atlas-link[aria-label="Lunavel"] text').click()
+        page.wait_for_url(base + f'{lang}/places.html#heimatdorf')
+        expect(page.locator('#heimatdorf')).to_contain_text('Lunavel')
+    response = page.goto(base + 'images/' + name)
+    assert response and response.ok
+    page.locator('a.atlas-link[aria-label="Kareth"] text').click()
+    page.wait_for_url(base + f'{lang}/places.html#kareth')
+    expect(page.locator('#kareth')).to_contain_text('Kareth')
+    print(f'{lang}: atlas links, standalone SVG and mobile scrolling OK')
+
+
 def run(inline=False):
     events=json.loads((DIST/'data/chronicle.json').read_text(encoding='utf-8'))
     handler=functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(DIST))
@@ -161,6 +184,9 @@ def run(inline=False):
                 load(f'{lang}/search.html');search_checks(page,lang,inline)
                 print(f'{lang}: full-text search, highlighting and result links OK')
             if not inline:
+                for lang in ('de', 'en'):
+                    atlas_checks(page, base, lang)
+                page.set_viewport_size({'width':1280,'height':900})
                 load('de/kalender.html');page.locator('header a.language[hreflang=en]').click();page.wait_for_url(base+'en/kalender.html')
                 expect(page.locator('html')).to_have_attribute('lang','en')
                 page.goto(base);page.wait_for_url(base+'en/');expect(page.locator('html')).to_have_attribute('lang','en')

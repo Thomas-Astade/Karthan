@@ -53,7 +53,7 @@ On the first evening of his reign Elian receives a large mirror from Thomas. Aur
 
 Aurelia also possesses extensive knowledge of our world, where magic does not exist. She can describe historical social systems, human experiences and the consequences of decisions. This knowledge does not prove that applying the same measures to Karthan would have the same results. Her knowledge of our world is not necessarily complete or error-free. Her availability is limited and unpredictable, with no fixed daily conversation allowance or timetable. Aurelia can initiate a conversation herself. She decides independently whether to answer a question; a royal command makes no difference.
 
-Her role is to communicate knowledge and ask clarifying questions. She does not advise Elian, evaluate his decisions or proposed solutions, or develop solutions for him. She addresses him by name and is not the king’s subordinate. Responsibility for his decisions remains with him. The mirror is neither an oracle of the future nor another creative authority. The public website feature [Ask Aurelia](https://astade.de/romane/en/frag-aurelia.html) accompanies the novel and should not be equated with the abilities established within the story.
+Her role is to communicate knowledge and ask clarifying questions. She does not advise Elian, evaluate his decisions or proposed solutions, or develop solutions for him. She addresses him by name and is not the king’s subordinate. Responsibility for his decisions remains with him. The mirror is neither an oracle of the future nor another creative authority.
 
 <a name="vergleich"></a>
 

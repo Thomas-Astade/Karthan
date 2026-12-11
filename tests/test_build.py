@@ -157,6 +157,29 @@ class BuildTests(unittest.TestCase):
             architecture=BeautifulSoup((out/'technik/architektur.html').read_text(),'html.parser')
             self.assertIsNotNone(architecture.select_one('img[src="downloads/komponentendiagramm.svg"]'))
             self.assertGreater(manifest['anchors_checked'],0)
+            # SVG documents are copied as assets; verify their actual link targets
+            # against the rendered gazetteer, including anchors in table cells.
+            for lang in build.LANGS:
+                name = f'karthan-avenor-atlas-draft-{lang}.svg'
+                atlas = ET.parse(out/'images'/name).getroot()
+                svg_ns = '{http://www.w3.org/2000/svg}'
+                self.assertEqual(atlas.tag, svg_ns+'svg')
+                links = atlas.findall('.//'+svg_ns+'a')
+                self.assertEqual(len(links), 52)
+                gazetteer = BeautifulSoup((out/lang/'places.html').read_text(), 'html.parser')
+                for link in links:
+                    href = link.attrib['href']
+                    self.assertEqual(href, link.attrib['{http://www.w3.org/1999/xlink}href'])
+                    self.assertEqual(link.attrib['target'], '_top')
+                    path, fragment = href.split('#', 1)
+                    self.assertEqual(path, f'../{lang}/places.html')
+                    self.assertEqual(len(gazetteer.select(f'[id="{fragment}"]')), 1, href)
+                self.assertEqual(len({link.attrib['href'] for link in links}), 52)
+                page = BeautifulSoup((out/lang/'map.html').read_text(), 'html.parser')
+                self.assertIsNotNone(page.select_one(f'iframe[src="../images/{name}"]'))
+                fallback = page.select('details a[href^="places.html#"]')
+                self.assertEqual({a['href'] for a in fallback},
+                                 {link.attrib['href'].removeprefix(f'../{lang}/') for link in links})
             glossaries = []
             for lang in build.LANGS:
                 glossary = BeautifulSoup((out/lang/'glossary.html').read_text(), 'html.parser')
