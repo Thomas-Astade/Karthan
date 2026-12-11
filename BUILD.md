@@ -60,3 +60,5 @@ Die Vorbereitung der Kartenerweiterung nach Avenor verwendet `data/avenor-place-
 Die Reisechronologie für die Avenor-Erweiterung ist in `data/avenor-travel-chronology.json` und `places.md#avenor-travel` (DE/EN) abgelegt. Romanbelege, erschlossene Datierungen und nicht verbindliche Richtwerte aus v036 sind getrennt. Der Textwiderspruch zu Leomars Abreise in Band I, Kapitel 23, wird dokumentiert, nicht im Manuskript korrigiert. Koordinaten und Tagesleistungen sind noch nicht festgelegt.
 
 Nachtrag 11.12.2026: Die freigegebene Zeitkorrektur in Kapitel 23 ist im Romanarchiv v041 umgesetzt. `data/avenor-travel-chronology.json` (Revision 2) und Ortsregister DE/EN führen den Textbefund als behoben; übrige geografische Unsicherheiten bleiben erhalten.
+
+Avenor-Koordinatenentwurf 01: `data/avenor-coordinates-draft.json` und `places.md#avenor-coordinates` (DE/EN). 14 Punktlagen einschließlich unveränderter G1/G2 und ein lokaler Flussabschnitt. Geometrische Lage- und Richtungsprüfungen erfolgreich; Reisezeit-/Straßennetzprüfung und zeichnerische Erweiterung stehen aus. Keine Änderungen an Karthan-Geometrie, Generator oder verbindlichen Namen.

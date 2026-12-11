@@ -6,7 +6,7 @@
 
 Source-based working register for the world map, checked against geographically relevant details in all 47 chapters of Volume I (archive v040) and 40 chapters of Volume II (archive v046) and their associated decisions. Descriptive names are not proper names; unlocated scenes and groups may overlap. Binding world decisions, manuscript evidence, reference models and non-binding drafts are distinguished. The register will be supplemented as further details emerge.
 
-[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Avenorian border region](#avenor-register) · [Avenor travel chronology](#avenor-travel) · [Province names](#province-names) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
+[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Avenorian border region](#avenor-register) · [Avenor travel chronology](#avenor-travel) · [Coordinate draft](#avenor-coordinates) · [Province names](#province-names) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
 
 <a name="letter-a"></a>
 
@@ -389,6 +389,49 @@ Decisions v036 explicitly describes these as internal modelling assumptions, not
 | Capital–entertainers (straight line) | 300–450 km |
 
 These ranges can be used to check the plausibility of a later draft, not as measured distances. In particular, the unknown crossing used by the abductors is not equated with G1 or G2. Karthan’s existing coordinate grid and the 15 approved settlement positions remain unchanged.
+
+<a name="avenor-coordinates"></a>
+
+## Avenor – coordinate draft 01
+
+Basis: [travel chronology](#avenor-travel), manuscript v041 and the existing Karthan draft. Kareth remains the origin (0/0); east and north positive, kilometres. Proposed display extent: −600 to +300 km east, −250 to +250 km north. The additional western area is a map window, not a definition of Avenor's area or external boundaries.
+
+| Code | Setting | East (km) | North (km) | Status |
+| --- | --- | ---: | ---: | --- |
+| AV01 | [Elian’s home village](#heimatdorf) | -530 | 90 | New position proposal |
+| AV02 | [Woodland clearing with Thomas’s wagon](#lichtung) | -509 | 80 | New position proposal |
+| AV03 | [First entertainers’ village](#erstes-schaustellerdorf) | -495 | 70 | New position proposal |
+| AV04 | [Meadow of the raid](#ueberfall-wiese) | -490 | -55 | New position proposal |
+| AV05 | [Intended fair town](#jahrmarkt) | -439 | -75 | New position proposal |
+| AV06 | [Town of Liora’s abduction](#entfuehrungsstadt) | -425 | 30 | New position proposal |
+| AV07 | [River on Leomar’s map](#avenor-fluss) | — | — | Local river section, not a point |
+| AV08 | [Village visited to help a traveller](#suchreise-dorf) | -410 | 15 | New position proposal |
+| AV09 | [Fortified river bridge](#avenor-bruecke) | -355 | 25 | New position proposal |
+| AV10 | [More northern border crossing](#grenze-nord) | -287.5 | 10 | Existing draft unchanged |
+| AV11 | [Border trading town](#grenzstadt) | -265 | -65 | New position proposal |
+| AV12 | [More southern border crossing](#grenze-sued) | -255 | -60 | Existing draft unchanged |
+| KA01 | [Holding and sale premises in Karthan](#verkaufslager) | -248 | 0 | New position proposal |
+| KA02 | [First town after Elian’s border crossing](#grenznahe-stadt) | -230 | -30 | New position proposal |
+| KA03 | [Administrative town](#verwaltungsstadt) | -211 | -49 | New position proposal |
+
+AV07 is a local river segment through bridge AV09, without an established flow direction, source or mouth. The home village, clearing and first entertainers' village form a freely positioned group. Their orientation and the positions of the raid meadow and intended fair town are modelling choices; the manuscript does not establish their relationship to AV06. AV08 lies west of the assumed search corridor, not at a measured accident location. KA02 lies on existing proposed road R04, KA03 southeast of it. KA01 is a separate position proposal; the crossing used by the abductors remains unknown.
+
+### Geometric checks
+
+| Relationship | Straight-line distance (km) |
+| --- | ---: |
+| AV01 – AV02 | 23.3 |
+| AV02 – AV03 | 17.2 |
+| AV04 – AV05 | 54.8 |
+| AV06 – AV09 | 70.2 |
+| AV06 – AV10 | 138.9 |
+| AV10 – AV11 | 78.3 |
+| AV11 – AV12 | 11.2 |
+| AV12 – KA02 | 39.1 |
+| KA02 – KA03 | 26.9 |
+| AV06 – Kareth | 426.1 |
+
+These straight-line distances show orders of magnitude, not narrated journey lengths. The earlier v036 ranges are non-binding and in part have no defined distance metric. AV06 is 426.1 km from Kareth in a straight line; its distance from G1 does not identify the unknown crossing used by the abductors. Compatibility with travel speeds or continuous road routes has not yet been demonstrated. All proposed Avenorian points lie outside the Karthan outline and the three new Karthanian points inside; G1/G2 remain unchanged. The bridge lies on the proposed river; relative directions agree with documented relationships. Avenor's external borders and principalities remain open.
 
 <a name="province-names"></a>
 

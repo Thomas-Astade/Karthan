@@ -1,0 +1,250 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "source": {
+    "chronology": "data/avenor-travel-chronology.json",
+    "chronology_revision": 2,
+    "register": "data/avenor-place-register.json",
+    "manuscript": "Was_ein_Gott_nicht_kann_Archiv_v041_2026-12-11.zip"
+  },
+  "coordinate_system": {
+    "origin": "Kareth",
+    "unit": "km",
+    "axes": [
+      "east",
+      "north"
+    ]
+  },
+  "proposed_display_extent": {
+    "east_min": -600,
+    "east_max": 300,
+    "north_min": -250,
+    "north_max": 250
+  },
+  "places": [
+    {
+      "id": "AV01",
+      "coordinates": [
+        -530,
+        90
+      ],
+      "status": "draft-not-approved",
+      "note": "free placement of childhood group; birth not explicit"
+    },
+    {
+      "id": "AV02",
+      "coordinates": [
+        -509,
+        80
+      ],
+      "status": "draft-not-approved",
+      "note": "one walking day from AV01; direction assumed"
+    },
+    {
+      "id": "AV03",
+      "coordinates": [
+        -495,
+        70
+      ],
+      "status": "draft-not-approved",
+      "note": "following morning wagon journey; direction assumed"
+    },
+    {
+      "id": "AV04",
+      "coordinates": [
+        -490,
+        -55
+      ],
+      "status": "draft-not-approved",
+      "note": "independent group; no established relation to AV06"
+    },
+    {
+      "id": "AV05",
+      "coordinates": [
+        -439,
+        -75
+      ],
+      "status": "draft-not-approved",
+      "note": "planned destination beyond AV04; assumed direction, identity with later fair unresolved"
+    },
+    {
+      "id": "AV06",
+      "coordinates": [
+        -425,
+        30
+      ],
+      "status": "draft-not-approved",
+      "note": "eastward search and broad non-binding distance model"
+    },
+    {
+      "id": "AV08",
+      "coordinates": [
+        -410,
+        15
+      ],
+      "status": "draft-not-approved",
+      "note": "illustrative position west of the presumed eastward search corridor; actual accident location unknown"
+    },
+    {
+      "id": "AV09",
+      "coordinates": [
+        -355,
+        25
+      ],
+      "status": "draft-not-approved",
+      "note": "on local draft river segment west of G1"
+    },
+    {
+      "id": "AV10",
+      "coordinates": [
+        -287.5,
+        10
+      ],
+      "status": "existing-draft-unchanged",
+      "note": "unchanged G1"
+    },
+    {
+      "id": "AV11",
+      "coordinates": [
+        -265,
+        -65
+      ],
+      "status": "draft-not-approved",
+      "note": "outside Karthan near G2"
+    },
+    {
+      "id": "AV12",
+      "coordinates": [
+        -255,
+        -60
+      ],
+      "status": "existing-draft-unchanged",
+      "note": "unchanged G2"
+    },
+    {
+      "id": "KA01",
+      "coordinates": [
+        -248,
+        0
+      ],
+      "status": "draft-not-approved",
+      "note": "free position near western frontier; crossing used unknown; no abduction route inferred"
+    },
+    {
+      "id": "KA02",
+      "coordinates": [
+        -230,
+        -30
+      ],
+      "status": "draft-not-approved",
+      "note": "on existing draft R04 at a bend; no identification with provincial seat"
+    },
+    {
+      "id": "KA03",
+      "coordinates": [
+        -211,
+        -49
+      ],
+      "status": "draft-not-approved",
+      "note": "southeast of KA02; separate provisional town"
+    }
+  ],
+  "river_segment": {
+    "id": "AV07",
+    "vertices": [
+      [
+        -367,
+        95
+      ],
+      [
+        -360,
+        66
+      ],
+      [
+        -355,
+        25
+      ],
+      [
+        -364,
+        -9
+      ],
+      [
+        -351,
+        -42
+      ]
+    ],
+    "status": "illustrative-local-segment",
+    "flow_direction": null,
+    "source": null,
+    "mouth": null
+  },
+  "straight_line_distances": [
+    {
+      "from": "AV01",
+      "to": "AV02",
+      "straight_line_km": 23.3
+    },
+    {
+      "from": "AV02",
+      "to": "AV03",
+      "straight_line_km": 17.2
+    },
+    {
+      "from": "AV04",
+      "to": "AV05",
+      "straight_line_km": 54.8
+    },
+    {
+      "from": "AV06",
+      "to": "AV09",
+      "straight_line_km": 70.2
+    },
+    {
+      "from": "AV06",
+      "to": "AV10",
+      "straight_line_km": 138.9
+    },
+    {
+      "from": "AV10",
+      "to": "AV11",
+      "straight_line_km": 78.3
+    },
+    {
+      "from": "AV11",
+      "to": "AV12",
+      "straight_line_km": 11.2
+    },
+    {
+      "from": "AV12",
+      "to": "KA02",
+      "straight_line_km": 39.1
+    },
+    {
+      "from": "KA02",
+      "to": "KA03",
+      "straight_line_km": 26.9
+    },
+    {
+      "from": "AV06",
+      "to": "Kareth",
+      "straight_line_km": 426.1
+    }
+  ],
+  "checks": {
+    "country_side_of_draft_border": true,
+    "crossings_unchanged": true,
+    "bridge_on_river": true,
+    "relative_directions": true,
+    "all_points_in_display_extent": true
+  },
+  "constraints": {
+    "no_changes_to_karthan_geometry": true,
+    "avenor_outer_boundary": null,
+    "principalities": null,
+    "abductors_crossing": null,
+    "abduction_route": null,
+    "actual_road_distances": null,
+    "travel_speed_assumptions": null
+  },
+  "note": "One possible arrangement of underdetermined locations. Coordinates and river geometry are not canonical. Distances are geometric, not travel lengths. No route or elapsed-day fit is claimed."
+}

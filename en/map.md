@@ -163,7 +163,7 @@ The border routes are of the same order as the earlier non-binding modelling ass
 
 ## Extension towards Avenor – preparation
 
-The [Avenorian border-region gazetteer](places.md#avenor-register) covers key settings from Volume I including Elian’s home village, Thomas’s clearing, the meadow of the raid and the town of Liora’s abduction. The next draft will extend the map westward without changing the scale or existing coordinates of Karthan. The [travel chronology and spatial relationships](places.md#avenor-travel) have been reviewed, with the Chapter 23 discrepancy resolved in manuscript v041 and remaining uncertainties documented. A coordinate model follows. No new coordinates, borders or names are established for Avenor.
+The [Avenorian border-region gazetteer](places.md#avenor-register) covers key settings from Volume I including Elian’s home village, Thomas’s clearing, the meadow of the raid and the town of Liora’s abduction. The next draft will extend the map westward without changing the scale or existing coordinates of Karthan. The [travel chronology and spatial relationships](places.md#avenor-travel) have been reviewed, with the Chapter 23 discrepancy resolved in manuscript v041 and remaining uncertainties documented. A [coordinate draft 01](places.md#avenor-coordinates) is available. The next step is the graphical extension; no new boundaries or names have been established.
 
 ## What is intentionally omitted
 

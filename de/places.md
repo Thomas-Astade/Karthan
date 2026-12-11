@@ -6,7 +6,7 @@
 
 Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografisch relevanten Angaben der 47 Kapitel von Band I (Archiv v040) und 40 Kapitel von Band II (Archiv v046) sowie den zugehörigen Festlegungen. Beschreibende Namen sind keine Eigennamen; nicht lokalisierte Schauplätze und Ortsgruppen können sich überschneiden. Verbindliche Weltfestlegungen, Romanbelege, Referenzmodelle und unverbindliche Kartenentwürfe werden unterschieden. Das Register wird mit weiteren Handlungsdetails ergänzt.
 
-[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Avenor-Grenzraum](#avenor-register) · [Reisechronologie Avenor](#avenor-travel) · [Provinznamen](#province-names) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
+[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Avenor-Grenzraum](#avenor-register) · [Reisechronologie Avenor](#avenor-travel) · [Koordinatenentwurf](#avenor-coordinates) · [Provinznamen](#province-names) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
 
 <a name="letter-a"></a>
 
@@ -391,6 +391,49 @@ Festlegungen v036 bezeichnet diese Werte ausdrücklich als interne Modellannahme
 | Hauptstadt–Schausteller (Luftlinie) | 300–450 km |
 
 Die Richtwerte dürfen zur Plausibilitätskontrolle eines späteren Entwurfs dienen, nicht als vermessene Kilometerangaben. Insbesondere wird der unbekannte Übergang der Entführer nicht mit G1 oder G2 gleichgesetzt. Das bisherige Koordinatennetz Karthans und die 15 freigegebenen Siedlungslagen bleiben unverändert.
+
+<a name="avenor-coordinates"></a>
+
+## Avenor – Koordinatenentwurf 01
+
+Grundlage: [Reisechronologie](#avenor-travel), Manuskript v041 und der bestehende Karthan-Entwurf. Kareth bleibt Ursprung (0/0); Ost und Nord positiv, Einheit Kilometer. Vorgeschlagener Darstellungsbereich: −600 bis +300 km Ost, −250 bis +250 km Nord. Der zusätzliche westliche Raum ist ein Kartenausschnitt, keine Flächen- oder Grenzfestlegung Avenors.
+
+| Kennung | Schauplatz | Ost (km) | Nord (km) | Status |
+| --- | --- | ---: | ---: | --- |
+| AV01 | [Elians Heimatdorf](#heimatdorf) | -530 | 90 | Neuer Lageentwurf |
+| AV02 | [Waldlichtung mit Thomas’ Wagen](#lichtung) | -509 | 80 | Neuer Lageentwurf |
+| AV03 | [Erstes Schaustellerdorf](#erstes-schaustellerdorf) | -495 | 70 | Neuer Lageentwurf |
+| AV04 | [Lagerwiese des Überfalls](#ueberfall-wiese) | -490 | -55 | Neuer Lageentwurf |
+| AV05 | [Geplante Jahrmarktstadt](#jahrmarkt) | -439 | -75 | Neuer Lageentwurf |
+| AV06 | [Stadt der Entführung Lioras](#entfuehrungsstadt) | -425 | 30 | Neuer Lageentwurf |
+| AV07 | [Fluss auf Leomars Karte](#avenor-fluss) | — | — | Lokaler Flussabschnitt, kein Punkt |
+| AV08 | [Dorf der Hilfeleistung](#suchreise-dorf) | -410 | 15 | Neuer Lageentwurf |
+| AV09 | [Befestigte Flussbrücke](#avenor-bruecke) | -355 | 25 | Neuer Lageentwurf |
+| AV10 | [Nördlicher Grenzübergang](#grenze-nord) | -287.5 | 10 | Bestehender Entwurf unverändert |
+| AV11 | [Grenzhandelsstadt](#grenzstadt) | -265 | -65 | Neuer Lageentwurf |
+| AV12 | [Südlicher Grenzübergang](#grenze-sued) | -255 | -60 | Bestehender Entwurf unverändert |
+| KA01 | [Verkaufslager in Karthan](#verkaufslager) | -248 | 0 | Neuer Lageentwurf |
+| KA02 | [Erste Stadt nach Elians Grenzübertritt](#grenznahe-stadt) | -230 | -30 | Neuer Lageentwurf |
+| KA03 | [Verwaltungsstadt](#verwaltungsstadt) | -211 | -49 | Neuer Lageentwurf |
+
+AV07 ist nur ein lokaler Flussabschnitt durch die Brücke AV09, ohne festgelegte Fließrichtung, Quelle oder Mündung. Das Heimatdorf, die Lichtung und das erste Schaustellerdorf bilden eine frei positionierte Gruppe. Ihre Ausrichtung sowie die Lage der Lagerwiese und der geplanten Jahrmarktstadt sind Modellentscheidungen; die Verbindung zwischen diesen Gruppen und AV06 ist nicht aus dem Roman ableitbar. AV08 ist westlich des angenommenen Suchkorridors platziert, nicht als vermessene Unfallstelle. KA02 liegt auf dem bestehenden Straßenentwurf R04, KA03 südöstlich davon. Die Lage des Verkaufslagers KA01 ist ein separater Vorschlag; der von den Entführern benutzte Grenzübergang bleibt unbekannt.
+
+### Geometrische Kontrolle
+
+| Beziehung | Luftlinie (km) |
+| --- | ---: |
+| AV01 – AV02 | 23,3 |
+| AV02 – AV03 | 17,2 |
+| AV04 – AV05 | 54,8 |
+| AV06 – AV09 | 70,2 |
+| AV06 – AV10 | 138,9 |
+| AV10 – AV11 | 78,3 |
+| AV11 – AV12 | 11,2 |
+| AV12 – KA02 | 39,1 |
+| KA02 – KA03 | 26,9 |
+| AV06 – Kareth | 426,1 |
+
+Die Luftlinien zeigen Größenordnungen, nicht erzählte Weglängen. Die älteren Richtwerte v036 sind unverbindlich und teilweise ohne definierte Distanzart. Insbesondere liegt AV06 in Luftlinie 426,1 km von Kareth entfernt; aus der Luftlinie zu G1 ergibt sich keine Identität mit dem unbekannten Übergang der Entführer. Eine Anpassung an Reisegeschwindigkeiten oder durchgängige Straßenverläufe wurde noch nicht nachgewiesen. Alle vorgeschlagenen avenorischen Punkte liegen außerhalb des Karthan-Umrisses, die drei neuen karthanischen Punkte innerhalb; G1/G2 bleiben unverändert. Die Brücke liegt auf dem Flussentwurf; die relativen Richtungen entsprechen den belegten Beziehungen. Die äußeren Grenzen und Fürstentümer Avenors bleiben offen.
 
 <a name="province-names"></a>
 
