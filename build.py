@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.11.2'
+VERSION = '0.11.3'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -500,6 +500,7 @@ def build(out):
         rewrite(s);normalize_metadata(s,dest);robots_metadata(s,dest);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
     for category in ('css','js'):
         for p in (ROOT/'assets'/category).iterdir():shutil.copyfile(p,out/p.name)
+    shutil.copyfile(ROOT/'assets/server/.htaccess',out/'.htaccess')
     shutil.copytree(ROOT/'assets/images',out/'images')
     (out/'data').mkdir()
     shutil.copyfile(ROOT/'data/chronicle.json',out/'data/chronicle.json')

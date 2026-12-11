@@ -1,0 +1,4 @@
+# Revalidate cached resources before reuse; retain ETag and Last-Modified.
+<IfModule mod_headers.c>
+    Header always set Cache-Control "no-cache"
+</IfModule>

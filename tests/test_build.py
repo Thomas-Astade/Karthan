@@ -103,6 +103,7 @@ class BuildTests(unittest.TestCase):
     def test_site(self):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t); build.build(out)
+            self.assertEqual((out/'.htaccess').read_bytes(), (ROOT/'assets/server/.htaccess').read_bytes())
             manifest=json.loads((out/'build-info.json').read_text())
             self.assertEqual(manifest['schema_version'],2);self.assertEqual(manifest['generator'],'Karthan')
             self.assertNotIn('publishable',manifest);self.assertNotIn('mode',manifest)

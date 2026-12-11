@@ -30,3 +30,7 @@ Version 0.11.1: responsive search form and result cards, accent-insensitive high
 ## Git-Kennung / Git revision (0.11.2)
 
 Jede erzeugte HTML-Seite zeigt in der Fußzeile die ersten zehn Zeichen des tatsächlich ausgecheckten Git-Commits, mit Link zum vollständigen Commit auf GitHub. Das Manifest enthält zusätzlich `git_commit` (vollständige ID) und `git_dirty` (lokale Änderungen in den Eingabebereichen). Nicht versionierte Eingaben werden bei der Prüfung berücksichtigt; ignorierte Dateien bleiben ausgenommen. Bei fehlender Git-Information wird die Kennung ausdrücklich als unbekannt angezeigt (`null` im Manifest). Ein Build ohne Git bleibt möglich. Die Kennung bezeichnet den Quellstand, nicht den Veröffentlichungszeitpunkt. Die Upload-Schnittstelle bleibt unverändert.
+
+## HTTP-Cache (0.11.3)
+
+`assets/server/.htaccess` wird unverändert nach `dist/.htaccess` kopiert und mit den übrigen Dateien übertragen. Die Regel `Header always set Cache-Control "no-cache"` (mit Prüfung auf mod_headers) verlangt eine erneute Validierung vor Wiederverwendung des Browsercaches. ETag und Last-Modified bleiben erhalten. Keine Git-Parameter in Ressourcen-URLs. Nur der Website-Unterordner ist betroffen. Ob der vorgeschaltete nginx den Header auch bei statischen Ressourcen ausliefert, ist nach der Übertragung mit `curl -I https://astade.de/romane/style.css` und einer bedingten Anfrage mit dem aktuellen ETag zu prüfen. Bei fehlendem Header ist die Hosting-Konfiguration zu klären; bei HTTP 500 die Regel zurücknehmen.

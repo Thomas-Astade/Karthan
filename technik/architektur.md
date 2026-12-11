@@ -26,3 +26,7 @@ sudo apt install plantuml
 ```
 
 Die bestehende Crontab sowie die Hilfsprogramme bleiben unverändert. Änderungen am Diagramm werden zusammen mit den Architekturänderungen in Git versioniert.
+
+## HTTP-Cache
+
+Die versionierte Serverkonfiguration `assets/server/.htaccess` wird unverändert in das Ausgabeverzeichnis übernommen. Sie verlangt per `Cache-Control: no-cache` die HTTP-Validierung zwischengespeicherter Ressourcen vor Wiederverwendung, sofern der Webserver die Regel unterstützt. Die Übertragung bleibt Aufgabe von `karthan-publish.sh`. Die Wirksamkeit der Regel ist am öffentlichen HTTP-Header zu prüfen. Es werden keine Versionsparameter an CSS- und JavaScript-URLs angehängt.
