@@ -48,8 +48,21 @@ Mountainous terrain in the north is documented in the approved settlement descri
 
 The proposed mountain outline changes neither territorial area nor settlement positions. An elevation model, watersheds, river sources and passes remain undefined. In particular, the mountain river documented at N03 is not automatically the main river at Kareth.
 
+## River system – draft 01
+
+The river at Kareth flows downstream towards the south. The royal voyage to the landing takes two travel days and covers approximately 130 km (Volume II, Chapter 40); the overland journey from there to S01 is about 20 km (approved settlement positions). These are travel distances, not straight-line distances. A mountain river at N03 and a tributary at S03 are documented; their connection with the river at Kareth is not established.
+
+**Proposal:** A river rises in the northern mountains, passes through Kareth and leaves the proposed national outline in the south. The proposed landing is at (−8, −119) km; a short overland route connects it to S01. Two smaller tributaries pass near N03 and S03. All dashed blue lines are drafts; the heavier segment represents the modelled reach of the documented voyage. The dotted brown line at the landing is only a proposed short overland route to S01, not a surveyed road.
+
+| Journey | Documented | Modelled draft |
+| --- | ---: | ---: |
+| Kareth–landing, by river | approx. 130 km | 129.5 km |
+| Landing–S01, overland | approx. 20 km | 19.9 km |
+
+These values are calculated by summing straight segments of the map lines. They are not more precise narrative facts. The proposed river touches the draft national outline only at its southern exit. Beyond Karthan its course and mouth remain open; no sea is presumed. Names, elevation profile, discharge, further navigability and the connection with the river in the irrigation dispute also remain open. The planned irrigation canal will be located only in conjunction with provincial boundaries.
+
 ## What is intentionally omitted
 
-The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. Rivers, roads, provincial boundaries, coasts and unlocated places remain open. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.
+The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. The wider water network, roads, provincial boundaries, coasts and unlocated places remain open. The plotted river system is a geometric proposal. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.
 
 [Open mapping questions and consistency checks](places.md#mapping)

@@ -1,0 +1,211 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "outline_revision": 1,
+  "mountains_revision": 1,
+  "coordinate_system": {
+    "origin": "Kareth",
+    "unit": "km",
+    "axes": [
+      "east",
+      "north"
+    ]
+  },
+  "main_river": {
+    "upstream": [
+      [
+        -46,
+        195
+      ],
+      [
+        -38,
+        161
+      ],
+      [
+        -15,
+        143
+      ],
+      [
+        0,
+        125
+      ],
+      [
+        -12,
+        105
+      ],
+      [
+        -22,
+        80
+      ],
+      [
+        -8,
+        60
+      ],
+      [
+        10,
+        37
+      ],
+      [
+        8,
+        19
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "navigated_reach": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        -15
+      ],
+      [
+        -10,
+        -32
+      ],
+      [
+        -13,
+        -47
+      ],
+      [
+        -4,
+        -63
+      ],
+      [
+        2,
+        -78
+      ],
+      [
+        -7,
+        -93
+      ],
+      [
+        -12,
+        -108
+      ],
+      [
+        -8,
+        -119
+      ]
+    ],
+    "downstream": [
+      [
+        -8,
+        -119
+      ],
+      [
+        -18,
+        -140
+      ],
+      [
+        -24,
+        -161
+      ],
+      [
+        -17,
+        -178
+      ],
+      [
+        -20,
+        -200
+      ]
+    ],
+    "downstream_endpoint": "draft-border-exit-not-mouth"
+  },
+  "tributaries": [
+    {
+      "near": "N03",
+      "vertices": [
+        [
+          80,
+          193
+        ],
+        [
+          70,
+          162
+        ],
+        [
+          52,
+          144
+        ],
+        [
+          30,
+          122
+        ],
+        [
+          8,
+          115
+        ],
+        [
+          -12,
+          105
+        ]
+      ]
+    },
+    {
+      "near": "S03",
+      "vertices": [
+        [
+          100,
+          -114
+        ],
+        [
+          75,
+          -146
+        ],
+        [
+          47,
+          -153
+        ],
+        [
+          24,
+          -163
+        ],
+        [
+          5,
+          -170
+        ],
+        [
+          -17,
+          -178
+        ]
+      ]
+    }
+  ],
+  "landing": {
+    "coordinates": [
+      -8,
+      -119
+    ],
+    "status": "draft-not-approved"
+  },
+  "land_link_to_S01": [
+    [
+      -8,
+      -119
+    ],
+    [
+      -2,
+      -124
+    ],
+    [
+      10,
+      -125
+    ]
+  ],
+  "documented_approximate_distances_km": {
+    "voyage": 130,
+    "land": 20
+  },
+  "modelled_distances_km": {
+    "voyage": 129.5,
+    "land": 19.9
+  },
+  "irrigation_canal": null,
+  "elevation_profile": null,
+  "river_mouth": null
+}

@@ -48,8 +48,21 @@ Das Vorhandensein einer Gebirgslandschaft im Norden ist durch die freigegebenen 
 
 Der vorgeschlagene Gebirgsumriss ändert weder Landesfläche noch Siedlungslagen. Ein Höhenmodell, Wasserscheiden, Flussquellen und Gebirgspässe sind noch nicht festgelegt. Insbesondere ist der bei N03 belegte Gebirgsfluss nicht automatisch der Hauptfluss bei Kareth.
 
+## Flusssystem – Entwurf 01
+
+Der Fluss bei Kareth führt flussabwärts nach Süden. Die königliche Schiffsreise zum Anleger dauert zwei Reisetage und umfasst ungefähr 130 km (Band II, Kapitel 40); von dort beträgt der Landweg nach S01 rund 20 km (freigegebene Siedlungslagen). Diese Entfernungen sind Wegstrecken, keine Luftlinien. Bei N03 ist ein Gebirgsfluss und bei S03 ein Nebenfluss belegt; ihre Verbindung mit dem Fluss bei Kareth ist nicht festgelegt.
+
+**Vorschlag:** Ein Fluss entspringt im nördlichen Gebirge, führt durch Kareth und verlässt den entworfenen Landesumriss im Süden. Der vorgeschlagene Anleger liegt bei (−8, −119) km; ein kurzer Landweg verbindet ihn mit S01. Zwei kleinere Zuflüsse verlaufen in der Nähe von N03 und S03. Alle blauen gestrichelten Linien sind Entwürfe; der kräftigere Abschnitt kennzeichnet die modellierte Strecke der belegten Schiffsreise. Die braun gepunktete Linie am Anleger ist nur der vorgeschlagene kurze Landweg nach S01, kein vermessener Straßenverlauf.
+
+| Strecke | Belegt | Modellierter Entwurf |
+| --- | ---: | ---: |
+| Kareth–Anleger, auf dem Fluss | ca. 130 km | 129,5 km |
+| Anleger–S01, auf dem Landweg | ca. 20 km | 19,9 km |
+
+Die Werte ergeben sich aus der Summe der geraden Teilstrecken der Kartenlinien. Es handelt sich nicht um genauere Romanangaben. Der entworfene Fluss berührt keine bereits festgelegten Staatsgrenzen außer am vorgeschlagenen südlichen Austritt. Außerhalb Karthans bleiben sein Verlauf und seine Mündung offen; ein Meer wird damit nicht vorausgesetzt. Auch Namen, Höhenprofil, Wasserführung, weitere Schiffbarkeit und die Verbindung mit dem Fluss des Bewässerungsstreits bleiben offen. Der geplante Bewässerungskanal wird erst zusammen mit den Provinzgrenzen lokalisiert.
+
 ## Was bewusst fehlt
 
-Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Flüsse, Straßen, Provinzgrenzen, Küsten und unlokalisierte Orte bleiben offen. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
+Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Das weitere Gewässernetz, Straßen, Provinzgrenzen, Küsten und unlokalisierte Orte bleiben offen. Das eingezeichnete Flusssystem ist ein geometrischer Vorschlag. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
 
 [Offene Kartenfragen und Konsistenzprüfung](places.md#mapping)
