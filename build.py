@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.10.1'
+VERSION = '0.11.0'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -345,6 +345,64 @@ def documentation_pages(area, lang):
     return pages
 
 
+def search_pages(pages, out):
+    """Build language-specific indexes from rendered reader-facing content."""
+    for lang in LANGS:
+        dest = f'{lang}/search.html'
+        title = 'Suche' if lang == 'de' else 'Search'
+        if dest in pages:
+            raise ValueError('Search page already exists: ' + dest)
+        records = []
+        for path, page in sorted(pages.items()):
+            if not path.startswith(lang + '/') or not page.main:
+                continue
+            main = soup(str(page.main))
+            for node in main.select('script, style, noscript, nav, [hidden]'):
+                node.decompose()
+            records.append({
+                'url': relative(path, dest),
+                'title': page.title.get_text(strip=True).split(' | ')[0],
+                'text': ' '.join(main.stripped_strings),
+            })
+        index = json.dumps(records, ensure_ascii=False, separators=(',', ':'))
+        (out / f'search-{lang}.js').write_text(
+            'window.karthanSearchIndex = ' + index + ';\n', encoding='utf-8')
+        page = shell(lang, dest, title)
+        section = tag(page, 'section', 'reading')
+        heading = page.new_tag('h1')
+        heading.string = title
+        section.append(heading)
+        form = page.new_tag('form', id='site-search')
+        label = page.new_tag('label', attrs={'for': 'search-query'})
+        label.string = 'Suchbegriffe' if lang == 'de' else 'Search terms'
+        form.append(label)
+        form.append(page.new_tag('input', id='search-query', type='search',
+                                 required='', autocomplete='off'))
+        button = page.new_tag('button', type='submit', attrs={'class': 'btn'})
+        button.string = title
+        form.append(button)
+        section.append(form)
+        section.append(page.new_tag('p', id='search-status', role='status'))
+        section.append(page.new_tag('ol', id='search-results'))
+        note = page.new_tag('noscript')
+        note.string = ('Die Suche benötigt JavaScript.' if lang == 'de'
+                       else 'Search requires JavaScript.')
+        section.append(note)
+        page.main.append(section)
+        for script in (f'search-{lang}.js', 'search.js'):
+            page.body.append(page.new_tag('script', src=relative(script, dest), defer=''))
+        pages[dest] = page
+    for dest, page in pages.items():
+        lang = dest.split('/')[0]
+        if lang not in LANGS:
+            continue
+        link = page.new_tag('a', href=relative(f'{lang}/search.html', dest))
+        link.string = 'Suche' if lang == 'de' else 'Search'
+        if dest == f'{lang}/search.html':
+            link['aria-current'] = 'page'
+        page.select_one('header nav').append(link)
+
+
 def build(out):
     pages={}
     for lang in LANGS:
@@ -361,6 +419,7 @@ def build(out):
         for p in (ROOT/'templates'/lang/'static').glob('*.html'):pages[f'{lang}/{p.name}']=soup(p.read_text(encoding='utf-8'))
     for area, lang in DOCUMENTATION_AREAS.items():
         pages.update(documentation_pages(area, lang))
+    search_pages(pages, out)
     pages['index.html']=template('index.html')
     for dest,s in pages.items():
         if dest.split('/')[0] not in DOCUMENTATION_AREAS:

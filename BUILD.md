@@ -20,3 +20,7 @@ For browser checks install requirements-test.txt and Chromium, generate the site
 ## Ubuntu-Automatisierung
 
 Die bisherige Schnittstelle mit --require-production und Manifest-Schema 1 entfällt. Die lokale Automatisierung muss vor ihrer nächsten erfolgreichen Übertragung auf die neue Schnittstelle umgestellt werden: frischer Checkout, erfolgreicher normaler Generatorlauf, Prüfung des neuen Manifests und des Zielpfads. Die Übertragung ist eine getrennte Aufgabe. Siehe automation/README.md.
+
+## Volltextsuche / Full-text search (0.11.0)
+
+Der Generator erzeugt je Sprache einen lokalen Suchindex aus den aufbereiteten HTML-Hauptinhalten. Die technische Dokumentation bleibt ausgeschlossen. Die Suche läuft ohne Serverdienst, externe Bibliothek oder Übermittlung der Suchbegriffe im Browser. Dynamisch dargestellte Chronikereignisse sind weiterhin über die eigene Chronik-Suche zugänglich.

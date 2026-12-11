@@ -43,6 +43,25 @@ class BuildTests(unittest.TestCase):
             self.assertEqual(pages['technik/index.html'].select_one('main a')['href'],'sub/regeln.html')
             self.assertEqual(pages['technik/sub/regeln.html'].select_one('main a')['href'],'../index.html')
 
+    def test_search(self):
+        with tempfile.TemporaryDirectory() as t:
+            out = Path(t)
+            pages = {
+                'de/world.html': build.shell('de', 'de/world.html', 'Welt'),
+                'en/world.html': build.shell('en', 'en/world.html', 'World'),
+                'technik/index.html': build.soup('<html><head><title>Tech</title></head><body><main>Internal</main></body></html>'),
+            }
+            pages['de/world.html'].main.append('Karth und Auron')
+            build.search_pages(pages, out)
+            for lang in build.LANGS:
+                raw = (out / f'search-{lang}.js').read_text()
+                records = json.loads(raw[len('window.karthanSearchIndex = '):].rstrip().rstrip(';'))
+                self.assertEqual(len(records), 1)
+                self.assertEqual(records[0]['url'], 'world.html')
+                self.assertNotIn('Internal', raw)
+                self.assertIsNotNone(pages[f'{lang}/search.html'].select_one('#search-query'))
+            self.assertIn('Karth und Auron', (out/'search-de.js').read_text())
+
     def test_site(self):
         with tempfile.TemporaryDirectory() as t:
             out=Path(t); build.build(out)
