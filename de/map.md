@@ -23,7 +23,15 @@ Der gestrichelte Umriss ist ein geometrischer Vorschlag, **noch keine verbindlic
 | Nord–Süd | 450 km | ca. 450 km |
 | Bekannte Siedlungen innerhalb | 15 von 15 | 15 |
 
-Der Umriss ist ein einfaches Polygon im ebenen relativen Koordinatensystem. Die Fläche wurde aus seinen Eckpunkten berechnet; die Abweichung vom Richtwert beträgt rund 0,11 %. Kareth bleibt der Koordinatenursprung. Der westliche Rand ist noch nicht mit einer konkreten Grenze zu Avenor gleichgesetzt. Auch die Ausgestaltung der anderen Nachbargebiete bleibt offen.
+Der Umriss ist ein einfaches Polygon im ebenen relativen Koordinatensystem. Die Fläche wurde aus seinen Eckpunkten berechnet; die Abweichung vom Richtwert beträgt rund 0,11 %. Kareth bleibt der Koordinatenursprung. Die westliche Teilgrenze zu Avenor ist Gegenstand des folgenden Vorschlags. Die anderen Nachbargebiete bleiben offen.
+
+## Gemeinsame Grenze mit Avenor – Entwurf 01
+
+Avenor liegt nach den Romanen westlich von Karthan. Zwei bewachte Übergänge sind belegt; der auf Elians Reise benutzte Übergang liegt südlich des damals gesperrten Übergangs (Band I, Kapitel 25). W01 liegt in einem Waldgebiet nahe Avenor. Diese Angaben bestimmen noch keine Grenzkoordinaten.
+
+**Vorschlag:** Die braun gestrichelte Linie bezeichnet einen zusammenhängenden Abschnitt des bestehenden Umrisses vom Punkt (−230, +140) bis (−210, −130), entlang der westlichen Ausbuchtung. Seine geometrische Länge beträgt rund 321 km; das ist ein Entwurfswert, keine historisch oder im Roman belegte Grenzlänge. Fläche und Umriss Karthans bleiben unverändert.
+
+Die Beschriftung Avenors kennzeichnet lediglich seine belegte Richtung. Weder seine Fläche noch seine äußeren Grenzen oder die Grenzen seiner Fürstentümer werden festgelegt. Die Lage der beiden Grenzübergänge, ihre Entfernung zueinander und ihre Straßenanbindungen bleiben offen; es werden keine Übergänge als Punkte erfunden. Auch die Identität der vier später genannten Grenzorte mit den Übergängen ist nicht gesichert.
 
 ## Was bewusst fehlt
 

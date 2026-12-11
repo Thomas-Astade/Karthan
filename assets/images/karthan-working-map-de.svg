@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1030" viewBox="0 0 1120 1030" role="img" aria-labelledby="title description">
 <title id="title">Karthan · Geografische Arbeitskarte</title>
-<desc id="description">Maßstäbliches Koordinatennetz in Kilometern. Kareth und 15 freigegebene Siedlungslagen; gestrichelter Landesumriss als unverbindlicher Entwurf (179.800 km²). Keine Straßen oder Flüsse.</desc>
+<desc id="description">Maßstäbliche Arbeitskarte mit Kareth und 15 freigegebenen Siedlungen. Grüner gestrichelter Landesumriss und braun gestrichelte gemeinsame Grenze mit Avenor sind Entwürfe. Grenzübergänge noch nicht lokalisiert.</desc>
 <rect width="1120" height="1030" fill="#f3efe3"/>
 <rect x="18" y="18" width="1084" height="994" rx="8" fill="none" stroke="#9e9177"/>
 <g font-family="Georgia, serif" fill="#343a36">
@@ -10,6 +10,7 @@
 </g>
 <rect x="80" y="100" width="960" height="800" fill="#fbf8ef" stroke="#968d79" stroke-width="1"/>
 <polygon id="outline-draft" points="80,444 136,340 192,276 272,252 344,204 456,140 560,188 664,164 760,164 832,244 864,316 936,356 992,396 1040,484 976,548 920,604 888,692 800,740 768,820 664,860 560,820 464,820 376,796 296,732 224,708 168,668 152,596 120,524" fill="#dce4c9" fill-opacity="0.76" stroke="#65794f" stroke-width="2.5" stroke-dasharray="8 5" stroke-linejoin="round"><title>Landesumriss – Entwurf, nicht freigegeben</title></polygon>
+<polyline id="avenor-border-draft" points="224,708 168,668 152,596 120,524 80,444 136,340 192,276" fill="none" stroke="#996144" stroke-width="4" stroke-dasharray="9 5" stroke-linejoin="round"><title>Vorgeschlagene gemeinsame Grenze mit Avenor</title></polyline>
 <g font-family="sans-serif" font-size="13" fill="#6a6d65" text-anchor="middle">
 <line x1="80" y1="100" x2="80" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
 <text x="80" y="919">-300</text>
@@ -62,6 +63,7 @@
 <text x="560" y="940">Ost / West (km)</text>
 <text transform="translate(30 500) rotate(-90)">Nord / Süd (km)</text>
 </g>
+<g font-family="Georgia, serif" fill="#79533e"><text x="115" y="215" font-size="24" font-style="italic">Avenor</text><text x="115" y="237" font-family="sans-serif" font-size="12">Ausdehnung offen</text><text x="560" y="410" font-size="31" letter-spacing="4" text-anchor="middle" fill="#65794f" opacity=".8">KARTHAN</text></g>
 <g transform="translate(976 165)" fill="#5b594b" stroke="#5b594b" font-family="Georgia, serif" font-size="15" text-anchor="middle">
 <path d="M0 -32 L8 0 L0 -5 L-8 0 Z" fill="#5b594b"/>
 <path d="M0 32 L8 0 L0 5 L-8 0 Z" fill="#ded5c0"/>
@@ -91,6 +93,6 @@
 <path d="M240 960 L247 967 L240 974 L233 967 Z" fill="#984e2e"/><text x="255" y="972">Hauptstadt</text>
 <rect x="405" y="959" width="29" height="15" rx="2" fill="#dce4c9" stroke="#65794f" stroke-width="2" stroke-dasharray="6 4"/><text x="445" y="972">Landesumriss (Entwurf)</text>
 <g transform="translate(840 956)"><path d="M0 0 V10 H160 V0 M80 0 V10" fill="none" stroke="#41463e" stroke-width="2"/><rect x="0" y="3" width="80" height="7" fill="#41463e"/><text x="0" y="27" text-anchor="middle">0</text><text x="80" y="27" text-anchor="middle">50</text><text x="160" y="27" text-anchor="middle">100 km</text></g>
-<text x="80" y="994" font-size="13">Entwurf: 179.800 km² · 600 × 450 km. Grenzen noch nicht freigegeben.</text>
+<text x="80" y="994" font-size="13">Entwurf: 179.800 km² · 600 × 450 km · braun gestrichelt: Avenor-Grenze (Vorschlag).</text>
 </g>
 </svg>

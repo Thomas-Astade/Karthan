@@ -23,7 +23,15 @@ The dashed outline is a geometric proposal, **not yet a binding world decision**
 | North–south | 450 km | approx. 450 km |
 | Known settlements within | 15 of 15 | 15 |
 
-The outline is a simple polygon in the planar relative coordinate system. Its area is calculated from its vertices; the difference from the target is about 0.11%. Kareth remains the coordinate origin. The western edge is not yet identified with a specific border with Avenor. Other neighbouring regions also remain undefined.
+The outline is a simple polygon in the planar relative coordinate system. Its area is calculated from its vertices; the difference from the target is about 0.11%. Kareth remains the coordinate origin. The western border section with Avenor is the subject of the following proposal. Other neighbouring regions remain undefined.
+
+## Shared border with Avenor – draft 01
+
+The novels establish Avenor west of Karthan. Two guarded crossings are documented; the crossing used on Elian’s journey lies south of the one closed at the time (Volume I, Chapter 25). W01 lies in woodland near Avenor. These facts do not establish border coordinates.
+
+**Proposal:** The dashed brown line marks a continuous part of the existing outline from (−230, +140) to (−210, −130), following its western bulge. Its geometric length is about 321 km; this is a draft value, not a historically or narratively attested border length. Karthan’s area and outline are unchanged.
+
+The label Avenor indicates only its documented direction. Neither its area nor its outer borders or internal principality boundaries are established. The positions of the two crossings, the distance between them and their road connections remain open; no invented crossing points are plotted. The identity of the four later-mentioned border locations with the crossings is also unconfirmed.
 
 ## What is intentionally omitted
 

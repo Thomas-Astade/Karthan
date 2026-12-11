@@ -1,0 +1,21 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "outline_revision": 1,
+  "outline_vertex_indices_zero_based": [
+    24,
+    25,
+    26,
+    27,
+    0,
+    1,
+    2
+  ],
+  "approximate_length_km": 321,
+  "known_crossings": {
+    "minimum": 2,
+    "coordinates": null,
+    "relative_order": "southern crossing south of northern crossing"
+  },
+  "avenor_outer_boundary": null
+}
