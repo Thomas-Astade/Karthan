@@ -447,28 +447,28 @@ Die Namen sind am 11.12.2026 übernommen worden. Die Geometrieentwürfe behalten
 
 | Provinzkennung | Name | Ortskennung |
 | --- | --- | --- |
-| PC-A | Feldaris | H-PC-A |
+| PC-A | <span id="seat-pc-a">Feldaris</span> | H-PC-A |
 | PC-B | Kareth | Kareth |
-| PC-C | Velmorath | H-PC-C |
-| PN-A | Keldros | H-PN-A |
-| PN-B | Vardek | H-PN-B |
-| PN-C | Marneth | H-PN-C |
-| PO-A | Talmera | H-PO-A |
-| PO-B | Ruskell | H-PO-B |
-| PS-A | Nemrath | H-PS-A |
-| PS-B | Ildesk | H-PS-B |
-| PW-A | Othrek | H-PW-A |
-| PW-B | Brelvik | H-PW-B |
+| PC-C | <span id="seat-pc-c">Velmorath</span> | H-PC-C |
+| PN-A | <span id="seat-pn-a">Keldros</span> | H-PN-A |
+| PN-B | <span id="seat-pn-b">Vardek</span> | H-PN-B |
+| PN-C | <span id="seat-pn-c">Marneth</span> | H-PN-C |
+| PO-A | <span id="seat-po-a">Talmera</span> | H-PO-A |
+| PO-B | <span id="seat-po-b">Ruskell</span> | H-PO-B |
+| PS-A | <span id="seat-ps-a">Nemrath</span> | H-PS-A |
+| PS-B | <span id="seat-ps-b">Ildesk</span> | H-PS-B |
+| PW-A | <span id="seat-pw-a">Othrek</span> | H-PW-A |
+| PW-B | <span id="seat-pw-b">Brelvik</span> | H-PW-B |
 
 ### Gewässer und Landschaften
 
 | Name | Bedeutung im Kartenentwurf |
 | --- | --- |
-| Kaldreth | Nördlicher Nebenfluss nahe N03 |
-| Seldun | Südlicher Nebenfluss nahe S03 |
-| Nemoral | Südliche Waldlandschaft |
-| Veskarn | Westliches Waldgebiet |
-| Talmesh | Östliches bewaldetes Hügelland |
+| <span id="river-kaldreth">Kaldreth</span> | Nördlicher Nebenfluss nahe N03 |
+| <span id="river-seldun">Seldun</span> | Südlicher Nebenfluss nahe S03 |
+| <span id="landscape-nemoral">Nemoral</span> | Südliche Waldlandschaft |
+| <span id="landscape-veskarn">Veskarn</span> | Westliches Waldgebiet |
+| <span id="landscape-talmesh">Talmesh</span> | Östliches bewaldetes Hügelland |
 
 ### Schauplätze des ersten Romans
 
@@ -505,20 +505,20 @@ Relative Koordinaten in Kilometern zu Kareth (0/0), Ost und Nord positiv. Gerund
 | ID | Name | Einwohner | E (km) | N (km) | Provinz | Lage | Zugang |
 | --- | --- | ---: | ---: | ---: | --- | --- | --- |
 | S01 | Dornhain | 380 | 10 | -125 | PS-A | Waldgebiet südlich Kareth; Borins Siedlung | 130 km Fluss, 20 km Landweg |
-| S02 | Erlental | 307 | -30 | -120 | PS-A | Bewaldetes Seitental westlich S01 | Waldweg aus Richtung S01 |
-| S03 | Seldufer | 263 | 20 | -165 | PS-A | Weiter südlich an Nebenfluss | Uferweg, zuletzt zu Fuß |
-| S04 | Lichtenried | 211 | 60 | -130 | PS-B | Waldlichtung östlich S01 | Waldweg von östlicher Landstraße |
-| S05 | Moosgrund | 176 | -65 | -170 | PS-A | Südwestliches Waldtal | Schmaler Talweg |
-| S06 | Waldsaum | 143 | 90 | -175 | PS-B | Südöstlicher Waldrand | Landweg und Fußpfad |
-| N01 | Steintal | 207 | 5 | 125 | PN-A | Tal am südlichen Gebirgsrand | Talstraße, Abzweig |
-| N02 | Felswinkel | 173 | -75 | 165 | PN-A | Nordwestliches Gebirgstal | Talpfad |
-| N03 | Kaldtal | 139 | 65 | 160 | PN-B | Oberlauf eines Gebirgsflusses | Flusstal, zuletzt zu Fuß |
-| N04 | Hochried | 101 | 110 | 185 | PN-B | Hochgelegenes nordöstliches Seitental | Bergpfad, wetterabhängig |
-| O01 | Hainbuck | 288 | 165 | 20 | PO-A | Bewaldetes Hügelland | Nebenweg von Landstraße |
-| O02 | Doppelrain | 243 | 195 | -30 | PO-A | Tal zwischen zwei Höhenzügen | Talweg |
-| O03 | Eschenrain | 179 | 240 | 30 | PO-B | Östliches Randgebiet abseits großer Wege | Nebenweg, zuletzt zu Fuß |
-| W01 | Grenzhain | 227 | -235 | 25 | PW-A | Waldgebiet nahe Avenor | Abzweig vom westlichen Landweg |
-| W02 | Birkental | 163 | -205 | -100 | PW-B | Südwestliches Tal innerhalb Karthans | Talweg |
+| S02 | <span id="settlement-s02">Erlental</span> | 307 | -30 | -120 | PS-A | Bewaldetes Seitental westlich S01 | Waldweg aus Richtung S01 |
+| S03 | <span id="settlement-s03">Seldufer</span> | 263 | 20 | -165 | PS-A | Weiter südlich an Nebenfluss | Uferweg, zuletzt zu Fuß |
+| S04 | <span id="settlement-s04">Lichtenried</span> | 211 | 60 | -130 | PS-B | Waldlichtung östlich S01 | Waldweg von östlicher Landstraße |
+| S05 | <span id="settlement-s05">Moosgrund</span> | 176 | -65 | -170 | PS-A | Südwestliches Waldtal | Schmaler Talweg |
+| S06 | <span id="settlement-s06">Waldsaum</span> | 143 | 90 | -175 | PS-B | Südöstlicher Waldrand | Landweg und Fußpfad |
+| N01 | <span id="settlement-n01">Steintal</span> | 207 | 5 | 125 | PN-A | Tal am südlichen Gebirgsrand | Talstraße, Abzweig |
+| N02 | <span id="settlement-n02">Felswinkel</span> | 173 | -75 | 165 | PN-A | Nordwestliches Gebirgstal | Talpfad |
+| N03 | <span id="settlement-n03">Kaldtal</span> | 139 | 65 | 160 | PN-B | Oberlauf eines Gebirgsflusses | Flusstal, zuletzt zu Fuß |
+| N04 | <span id="settlement-n04">Hochried</span> | 101 | 110 | 185 | PN-B | Hochgelegenes nordöstliches Seitental | Bergpfad, wetterabhängig |
+| O01 | <span id="settlement-o01">Hainbuck</span> | 288 | 165 | 20 | PO-A | Bewaldetes Hügelland | Nebenweg von Landstraße |
+| O02 | <span id="settlement-o02">Doppelrain</span> | 243 | 195 | -30 | PO-A | Tal zwischen zwei Höhenzügen | Talweg |
+| O03 | <span id="settlement-o03">Eschenrain</span> | 179 | 240 | 30 | PO-B | Östliches Randgebiet abseits großer Wege | Nebenweg, zuletzt zu Fuß |
+| W01 | <span id="settlement-w01">Grenzhain</span> | 227 | -235 | 25 | PW-A | Waldgebiet nahe Avenor | Abzweig vom westlichen Landweg |
+| W02 | <span id="settlement-w02">Birkental</span> | 163 | -205 | -100 | PW-B | Südwestliches Tal innerhalb Karthans | Talweg |
 
 Süd 1.480, Nord 620, Ost 710, West 390; insgesamt 3.200 tatsächlich frei lebende Menschen in 15 Siedlungen. Nicht alle Gemeinschaften der Herrenlosen sind darin enthalten.
 

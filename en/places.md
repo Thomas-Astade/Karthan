@@ -445,28 +445,28 @@ The names were adopted on 11 December 2026. Geographical drafts retain their pro
 
 | Province code | Name | Place code |
 | --- | --- | --- |
-| PC-A | Feldaris | H-PC-A |
+| PC-A | <span id="seat-pc-a">Feldaris</span> | H-PC-A |
 | PC-B | Kareth | Kareth |
-| PC-C | Velmorath | H-PC-C |
-| PN-A | Keldros | H-PN-A |
-| PN-B | Vardek | H-PN-B |
-| PN-C | Marneth | H-PN-C |
-| PO-A | Talmera | H-PO-A |
-| PO-B | Ruskell | H-PO-B |
-| PS-A | Nemrath | H-PS-A |
-| PS-B | Ildesk | H-PS-B |
-| PW-A | Othrek | H-PW-A |
-| PW-B | Brelvik | H-PW-B |
+| PC-C | <span id="seat-pc-c">Velmorath</span> | H-PC-C |
+| PN-A | <span id="seat-pn-a">Keldros</span> | H-PN-A |
+| PN-B | <span id="seat-pn-b">Vardek</span> | H-PN-B |
+| PN-C | <span id="seat-pn-c">Marneth</span> | H-PN-C |
+| PO-A | <span id="seat-po-a">Talmera</span> | H-PO-A |
+| PO-B | <span id="seat-po-b">Ruskell</span> | H-PO-B |
+| PS-A | <span id="seat-ps-a">Nemrath</span> | H-PS-A |
+| PS-B | <span id="seat-ps-b">Ildesk</span> | H-PS-B |
+| PW-A | <span id="seat-pw-a">Othrek</span> | H-PW-A |
+| PW-B | <span id="seat-pw-b">Brelvik</span> | H-PW-B |
 
 ### Rivers and landscapes
 
 | Name | Meaning in the draft map |
 | --- | --- |
-| Kaldreth | Northern tributary near N03 |
-| Seldun | Southern tributary near S03 |
-| Nemoral | Southern woodland region |
-| Veskarn | Western woodland |
-| Talmesh | Eastern wooded hills |
+| <span id="river-kaldreth">Kaldreth</span> | Northern tributary near N03 |
+| <span id="river-seldun">Seldun</span> | Southern tributary near S03 |
+| <span id="landscape-nemoral">Nemoral</span> | Southern woodland region |
+| <span id="landscape-veskarn">Veskarn</span> | Western woodland |
+| <span id="landscape-talmesh">Talmesh</span> | Eastern wooded hills |
 
 ### Volume I settings
 
@@ -509,20 +509,20 @@ Relative coordinates in kilometres from Kareth (0/0), east and north positive. R
 | ID | Name | Population | E (km) | N (km) | Province | Setting | Access |
 | --- | --- | ---: | ---: | ---: | --- | --- | --- |
 | S01 | Dornhain | 380 | 10 | -125 | PS-A | Woodland south of Kareth; Borin’s settlement | 130 km by river, 20 km overland |
-| S02 | Erlental | 307 | -30 | -120 | PS-A | Wooded side valley west of S01 | Forest track from S01 |
-| S03 | Seldufer | 263 | 20 | -165 | PS-A | Farther south on a tributary | Riverbank path, final section on foot |
-| S04 | Lichtenried | 211 | 60 | -130 | PS-B | Forest clearing east of S01 | Forest track from eastern road |
-| S05 | Moosgrund | 176 | -65 | -170 | PS-A | Southwestern wooded valley | Narrow valley track |
-| S06 | Waldsaum | 143 | 90 | -175 | PS-B | Southeastern forest edge | Road and footpath |
-| N01 | Steintal | 207 | 5 | 125 | PN-A | Valley at southern mountain edge | Valley road, branch |
-| N02 | Felswinkel | 173 | -75 | 165 | PN-A | Northwestern mountain valley | Valley path |
-| N03 | Kaldtal | 139 | 65 | 160 | PN-B | Upper reaches of a mountain river | River valley, final section on foot |
-| N04 | Hochried | 101 | 110 | 185 | PN-B | High northeastern side valley | Mountain path, weather-dependent |
-| O01 | Hainbuck | 288 | 165 | 20 | PO-A | Wooded hills | Side track from road |
-| O02 | Doppelrain | 243 | 195 | -30 | PO-A | Valley between two ridges | Valley track |
-| O03 | Eschenrain | 179 | 240 | 30 | PO-B | Eastern fringe away from major roads | Side track, final section on foot |
-| W01 | Grenzhain | 227 | -235 | 25 | PW-A | Woodland near Avenor | Branch from western road |
-| W02 | Birkental | 163 | -205 | -100 | PW-B | Southwestern valley within Karthan | Valley track |
+| S02 | <span id="settlement-s02">Erlental</span> | 307 | -30 | -120 | PS-A | Wooded side valley west of S01 | Forest track from S01 |
+| S03 | <span id="settlement-s03">Seldufer</span> | 263 | 20 | -165 | PS-A | Farther south on a tributary | Riverbank path, final section on foot |
+| S04 | <span id="settlement-s04">Lichtenried</span> | 211 | 60 | -130 | PS-B | Forest clearing east of S01 | Forest track from eastern road |
+| S05 | <span id="settlement-s05">Moosgrund</span> | 176 | -65 | -170 | PS-A | Southwestern wooded valley | Narrow valley track |
+| S06 | <span id="settlement-s06">Waldsaum</span> | 143 | 90 | -175 | PS-B | Southeastern forest edge | Road and footpath |
+| N01 | <span id="settlement-n01">Steintal</span> | 207 | 5 | 125 | PN-A | Valley at southern mountain edge | Valley road, branch |
+| N02 | <span id="settlement-n02">Felswinkel</span> | 173 | -75 | 165 | PN-A | Northwestern mountain valley | Valley path |
+| N03 | <span id="settlement-n03">Kaldtal</span> | 139 | 65 | 160 | PN-B | Upper reaches of a mountain river | River valley, final section on foot |
+| N04 | <span id="settlement-n04">Hochried</span> | 101 | 110 | 185 | PN-B | High northeastern side valley | Mountain path, weather-dependent |
+| O01 | <span id="settlement-o01">Hainbuck</span> | 288 | 165 | 20 | PO-A | Wooded hills | Side track from road |
+| O02 | <span id="settlement-o02">Doppelrain</span> | 243 | 195 | -30 | PO-A | Valley between two ridges | Valley track |
+| O03 | <span id="settlement-o03">Eschenrain</span> | 179 | 240 | 30 | PO-B | Eastern fringe away from major roads | Side track, final section on foot |
+| W01 | <span id="settlement-w01">Grenzhain</span> | 227 | -235 | 25 | PW-A | Woodland near Avenor | Branch from western road |
+| W02 | <span id="settlement-w02">Birkental</span> | 163 | -205 | -100 | PW-B | Southwestern valley within Karthan | Valley track |
 
 South 1,480, north 620, east 710, west 390; total 3,200 people living in actual freedom in 15 settlements. Not all masterless communities are included.
 
