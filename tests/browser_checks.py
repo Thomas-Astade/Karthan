@@ -172,7 +172,7 @@ def run(inline=False):
             samples = ('index.html', 'world.html', 'quellen/index.html', 'rat/index.html',
                        'rat/003-phase-2-nivara.html', 'welt/magie.html',
                        'welt/wirtschaft.html', 'characters.html', 'kalender.html',
-                       'frag-aurelia.html', 'search.html')
+                       'contact.html', 'search.html')
             count = 0
             for width, height in ((1440, 900), (768, 1024), (390, 844), (320, 700)):
                 for lang in ('de', 'en'):

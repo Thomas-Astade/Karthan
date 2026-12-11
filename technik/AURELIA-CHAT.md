@@ -1,6 +1,10 @@
 # Aurelia – öffentlicher KI-Zugang
 
-Stand: 2026-12-10. Architekturentwurf, noch nicht implementiert.
+Stand: 2026-12-11. Architekturentwurf, noch nicht implementiert.
+
+## Betriebsstatus
+
+Die bisherige E-Mail-Funktion „Frag Aurelia“ wurde am 11.12.2026 auf Wunsch des Autors vorläufig eingestellt. Die vier aktiven ChatGPT-Aufgaben (Leserpost, Autorenregister, Postfachpflege und Betriebsüberwachung) sind deaktiviert. Die deutsch- und englischsprachigen Angebotsseiten, Navigationseinträge und Einladungen wurden aus den Website-Quellen entfernt; die Sitemap und der Suchindex werden entsprechend neu erzeugt. Die historische Korrespondenz bleibt unverändert erhalten. Eine erneute Aktivierung erfolgt erst nach einer geeigneten technischen Umsetzung und ausdrücklicher Entscheidung des Autors.
 
 ## Anforderungen
 
@@ -12,7 +16,7 @@ Stand: 2026-12-10. Architekturentwurf, noch nicht implementiert.
 - Generator erzeugt statische Oberfläche und öffentlichen Wissensindex; kein Upload und keine API-Aufrufe während des Builds. Deployment bleibt getrennt.
 - PHP-Endpunkt nur bei bestätigter Hosting-Unterstützung; PHP mit cURL, JSON, HTTPS, sicherer privater Konfiguration und transaktionsfähigem Speicher (z.B. SQLite). Schlüssel und Laufzeitdaten außerhalb des Webroots und des Repositorys.
 - Serverseitige Größen-, Token-, Frequenz- und Budgetgrenzen; keine HTML-Ausgabe aus Modellantworten, keine ungeprüften Links; keine offenen CORS-Freigaben. Besucherlimit durch datensparsame Kennung, nicht als alleiniger Missbrauchsschutz.
-- Standardmäßig deaktiviert bis Konfiguration, Datenschutzprüfung, Tests und bewusste Aktivierung des Dienstes abgeschlossen sind. Bestehende Leserpost unabhängig.
+- Standardmäßig deaktiviert bis Konfiguration, Datenschutzprüfung, Tests und bewusste Aktivierung des Dienstes abgeschlossen sind. Die bisherige automatisierte Leserpost bleibt ausgesetzt.
 
 ## Einrichtung und Prüfung
 
