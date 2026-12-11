@@ -356,7 +356,7 @@ Quelle: Band I, Archiv v040, Kapiteldateien 001, 002, 013, 016, 020, 021, 023, 0
 | 20–21 | Entführungstag | AV06 | Drei Tage Aufenthalt der Schausteller vor Lioras Verschwinden; Rückweg vom Markt. |
 | 21 | Vierter Tag der Wagenreise | AV06 → KA01 | Ankunft in einem ummauerten Hof; Stadtdächer in der Ferne. Grenzübergang unbekannt. |
 | 20 | Tag nach der Entführung | AV06 | Reisevorbereitung; am Abend zeigt Lorianum nach Osten. |
-| 20, 23 | Reisetag 1 (R1) | AV06 → ? | Morgens Abritt, überwiegend ostwärts; abends Lichtung an einem Bach. Leomar trifft dort ein; siehe Textwiderspruch. |
+| 20, 23 | Reisetag 1 (R1) | AV06 → ? | Morgens Abritt, überwiegend ostwärts; abends Lichtung an einem Bach. Leomar trifft dort ein; Gespräch mit Brenan unmittelbar nach Elians Abreise (v041). |
 | 23 | R2 | ? → AV08 → ? | Vor Mittag Unfall; Dorf beinahe entgegen der Ostrichtung, laut Auskunft etwa zwei Stunden entfernt. Hilfeleistung kostet beinahe den ganzen Tag. |
 | 25 | Wahrscheinlich R3, mittags | AV09 | Flussüberquerung; Landschaft mit lichteren Wäldern, sanften Hügeln und Feldern. Datierung aus der Abfolge erschlossen. |
 | 25 | R5, nachmittags | AV10 / G1 | Nördlicher Übergang für ausländische Gäste gesperrt. |
@@ -374,9 +374,9 @@ Quelle: Band I, Archiv v040, Kapiteldateien 001, 002, 013, 016, 020, 021, 023, 0
 - AV10/G1 liegt nördlich von AV12/G2. AV11 liegt in Avenor nahe AV12. KA02 wird nach der Einreise mittags erreicht; KA03 liegt von dort südöstlich. Der von den Entführern benutzte Übergang und die Lage von KA01 sind nicht belegt; aus ihrer Wagenreise folgt keine konkrete Route.
 - Reisezeiten einschließlich Rast, Versorgung, Hilfeleistung und Verwaltungsaufenthalt sind keine reinen Fahrzeiten. Es werden keine festen Tagesleistungen aus diesen Abschnitten abgeleitet.
 
-### Offener Textbefund
+### Behobener Textbefund und offene Datierung
 
-Kapitel 23 beginnt am Tag von Elians Abreise; Leomar holt ihn bei Sonnenuntergang ein. Sein anschließender Bericht datiert jedoch das Gespräch mit Brenan auf den Morgen **nach** Elians Abreise. Beides passt bei durchgehend gleicher Tageszählung nicht zusammen. Die frühere Datierung des Zusammentreffens bleibt vorläufig; keine Manuskriptänderung. Die Brücke am mutmaßlichen dritten Reisetag ist ebenfalls eine aus dem Ablauf erschlossene Zuordnung; der fünfte Reisetag an der Grenze ist ausdrücklich genannt.
+Der zeitliche Widerspruch in Kapitel 23 wurde mit Autorenfreigabe in Manuskript v041 (11. Dezember 2026) behoben: Leomars Gespräch mit Brenan findet unmittelbar nach Elians Abreise statt. Das Zusammentreffen am ersten Abend bleibt unverändert. Die Brücke am mutmaßlichen dritten Reisetag ist weiterhin eine aus dem Ablauf erschlossene Zuordnung; der fünfte Reisetag an der Grenze ist ausdrücklich genannt.
 
 ### Frühere Entfernungsannahmen (nicht freigegeben)
 

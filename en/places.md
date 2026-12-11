@@ -354,7 +354,7 @@ Source: Volume I, archive v040, chapter files 001, 002, 013, 016, 020, 021, 023,
 | 20–21 | Day of abduction | AV06 | Entertainers have been in town for three days before Liora disappears on her return from the market. |
 | 21 | Fourth day of wagon journey | AV06 → KA01 | Arrival in a walled courtyard; town roofs visible in the distance. Border crossing unknown. |
 | 20 | Day after abduction | AV06 | Preparations; in the evening Lorianum points east. |
-| 20, 23 | Travel day 1 (R1) | AV06 → ? | Morning departure, broadly eastward; evening clearing near a stream. Leomar arrives there; see textual discrepancy. |
+| 20, 23 | Travel day 1 (R1) | AV06 → ? | Morning departure, broadly eastward; evening clearing near a stream. Leomar arrives there; conversation with Brenan immediately after Elian’s departure (v041). |
 | 23 | R2 | ? → AV08 → ? | Accident before noon; village almost opposite the eastward direction, said to be about two hours away. Assistance takes almost the entire day. |
 | 25 | Probably R3, noon | AV09 | River crossing; landscape with thinner woodland, gentle hills and fields. Day inferred from sequence. |
 | 25 | R5, afternoon | AV10 / G1 | More northern crossing closed to foreign guests. |
@@ -372,9 +372,9 @@ Source: Volume I, archive v040, chapter files 001, 002, 013, 016, 020, 021, 023,
 - AV10/G1 lies north of AV12/G2. AV11 is in Avenor near AV12. KA02 is reached at noon after entry; KA03 is southeast of it. Neither the crossing used by the abductors nor the position of KA01 is documented; their wagon journey establishes no specific route.
 - Travel times include rest, supplies, assistance and administrative delays and are not pure movement times. No fixed daily travel rates are derived from these passages.
 
-### Open textual issue
+### Resolved textual issue and remaining dating uncertainty
 
-Chapter 23 starts on Elian’s departure day; Leomar catches up at sunset. However, his subsequent account dates his conversation with Brenan to the morning **after** Elian’s departure. These do not fit a consistent day count. The earlier dating of the meeting remains provisional; no manuscript change is made. The bridge on probable travel day three is also inferred from the sequence; the fifth travel day at the border is explicit.
+The timing discrepancy in Chapter 23 was corrected with author approval in manuscript v041 (11 December 2026): Leomar speaks with Brenan immediately after Elian’s departure. Their reunion on the first evening is unchanged. The bridge on probable travel day three remains inferred from the sequence; the fifth travel day at the border is explicit.
 
 ### Earlier distance assumptions (not approved)
 

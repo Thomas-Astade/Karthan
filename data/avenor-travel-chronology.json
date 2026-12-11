@@ -1,9 +1,9 @@
 {
   "status": "source-based-analysis",
-  "revision": 1,
+  "revision": 2,
   "source": {
-    "archive": "Was_ein_Gott_nicht_kann_Archiv_v040_2026-12-08.zip",
-    "sha256": "1e85de3909245611f5130b31e770d8f3d36824218921e70cc0265d2c3dc6bc43",
+    "archive": "Was_ein_Gott_nicht_kann_Archiv_v041_2026-12-11.zip",
+    "sha256": "180a7928e28b73edfe43a2f90ba72c232c297ccaad6f1301ec462441a99f08a9",
     "internal_model": "Festlegungen_v036_Intern.md"
   },
   "relative_day_system": "R1 = Elian's search departure; abduction calendar day +2",
@@ -91,10 +91,10 @@
       "time_de": "Reisetag 1 (R1)",
       "time_en": "Travel day 1 (R1)",
       "places": "AV06 → ?",
-      "evidence_de": "Morgens Abritt, überwiegend ostwärts; abends Lichtung an einem Bach. Leomar trifft dort ein; siehe Textwiderspruch.",
-      "evidence_en": "Morning departure, broadly eastward; evening clearing near a stream. Leomar arrives there; see textual discrepancy.",
+      "evidence_de": "Morgens Abritt, überwiegend ostwärts; abends Lichtung an einem Bach. Leomar trifft dort ein; Gespräch mit Brenan unmittelbar nach Elians Abreise (v041).",
+      "evidence_en": "Morning departure, broadly eastward; evening clearing near a stream. Leomar arrives there; his conversation with Brenan occurred immediately after Elian's departure (v041).",
       "mode": "horseback",
-      "status": "documented-with-discrepancy"
+      "status": "documented"
     },
     {
       "id": "search-2",
@@ -216,11 +216,6 @@
   },
   "open_issues": [
     {
-      "id": "leomar-departure",
-      "chapter": 23,
-      "description": "First evening meeting conflicts with account of conversation on morning after departure."
-    },
-    {
       "id": "bridge-day",
       "chapter": 25,
       "description": "Day 3 inferred, not explicit."
@@ -239,5 +234,14 @@
     }
   ],
   "coordinates": null,
-  "travel_speed_assumptions": null
+  "travel_speed_assumptions": null,
+  "resolved_issues": [
+    {
+      "id": "leomar-departure",
+      "chapter": 23,
+      "description": "First evening meeting conflicts with account of conversation on morning after departure.",
+      "resolution": "Author-approved correction in v041: conversation immediately after Elian's departure, same-day reunion unchanged.",
+      "date": "2026-12-11"
+    }
+  ]
 }
