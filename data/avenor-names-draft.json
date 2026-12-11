@@ -1,0 +1,130 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "proper_names_in_all_languages": true,
+  "source_register": "data/avenor-place-register.json",
+  "proposals": [
+    {
+      "id": "AV01",
+      "name": "Lunavel",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV02",
+      "name": "Sorelin",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV03",
+      "name": "Tavelle",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV04",
+      "name": "Beloran",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV05",
+      "name": "Ceralune",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV06",
+      "name": "Lysaven",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV07",
+      "name": "Vaelis",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV08",
+      "name": "Mireval",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV09",
+      "name": "Vaelisar",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV10",
+      "name": "Drevan",
+      "country": "Avenor/Karthan",
+      "existing_crossing_id": "G1"
+    },
+    {
+      "id": "AV11",
+      "name": "Rovelane",
+      "country": "Avenor"
+    },
+    {
+      "id": "AV12",
+      "name": "Sarneth",
+      "country": "Avenor/Karthan",
+      "existing_crossing_id": "G2"
+    },
+    {
+      "id": "KA01",
+      "name": "Varkesh",
+      "country": "Karthan",
+      "scope": "holding premises only, adjacent town unnamed"
+    },
+    {
+      "id": "KA02",
+      "name": "Grasken",
+      "country": "Karthan"
+    },
+    {
+      "id": "KA03",
+      "name": "Tervosk",
+      "country": "Karthan"
+    }
+  ],
+  "intentional_name_relationships": [
+    [
+      "Vaelis",
+      "Vaelisar"
+    ]
+  ],
+  "naming_style": {
+    "avenor": "Softer, more vowel-rich proper names; no established historical etymology or formal language.",
+    "karthan_and_crossings": "More consonant-rich names consistent with existing Karthan proposals."
+  },
+  "checks": {
+    "archives": [
+      {
+        "name": "Was_ein_Gott_nicht_kann_Archiv_v041_2026-12-11.zip",
+        "sha256": "180a7928e28b73edfe43a2f90ba72c232c297ccaad6f1301ec462441a99f08a9",
+        "text_files_scanned": 149
+      },
+      {
+        "name": "Roman_Fortsetzung_v046.zip",
+        "sha256": "0aa5181f53cb3e1aa0b82e78e3751861056a2ba2eac77f123078b939c9860e14",
+        "text_files_scanned": 283
+      }
+    ],
+    "text_extensions": [
+      "md",
+      "txt",
+      "json",
+      "csv",
+      "html",
+      "xml",
+      "yaml",
+      "yml"
+    ],
+    "exact_name_matches": 0,
+    "repository_registers": [
+      "de/characters.md",
+      "de/places.md",
+      "data/karthan-names-draft.json",
+      "data/karthan-seat-names-draft.json",
+      "data/karthan-landscape-names-draft.json",
+      "data/karthan-settlement-names-draft.json"
+    ]
+  },
+  "note": "Names only, no geographical or manuscript changes; names of clearings, meadows, bridge and holding premises are optional proposed local designations. All remain subject to author approval."
+}
