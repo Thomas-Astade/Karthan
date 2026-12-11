@@ -260,25 +260,25 @@ The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. Al
 
 <a name="avenor-principalities"></a>
 
-## Avenor – principalities, draft 02
+## Avenor – principalities, draft 03
 
-<a href="../images/avenor-principalities-draft-en.svg"><img src="../images/avenor-principalities-draft-en.svg" alt="Avenor – nine principalities, draft 02" style="display:block;width:100%;height:auto"></a>
+<a href="../images/avenor-principalities-draft-en.svg"><img src="../images/avenor-principalities-draft-en.svg" alt="Avenor – nine principalities, draft 03" style="display:block;width:100%;height:auto"></a>
 
 [Open full-size principality map (SVG)](../images/avenor-principalities-draft-en.svg)
 
-Draft 02 retains the nine territories of draft 01 and adapts three shared boundaries to the approved terrain model: AV-P01/AV-P04 along the southern mountain margin, AV-P04/AV-P05 along the main river and AV-P06/AV-P09 along the Vaelis. Other boundaries remain geometric proposals. Reference points are not capitals; historical reasons for the borders remain open.
+Draft 03 preserves the three existing terrain-related sections (southern mountain margin, Aelorn and Vaelis) and refines the remaining shared borders with irregular, scaled lines. The external outline and border junctions are unchanged. Existing settings and proposed seats remain in their respective principalities. The new lines are cartographic proposals, not new rivers or historical treaties.
 
 | Code | Principality | Area (km²) | Existing settings and crossings |
 | --- | --- | ---: | --- |
-| AV-P01 | [Arvelon](places.md#principality-av-p01) | 27,433 | – |
-| AV-P02 | [Lunareth](places.md#principality-av-p02) | 31,770 | Lunavel, Sorelin, Tavelle |
-| AV-P03 | [Caelvor](places.md#principality-av-p03) | 25,050 | – |
-| AV-P04 | [Thalorin](places.md#principality-av-p04) | 29,894 | – |
-| AV-P05 | [Meralen](places.md#principality-av-p05) | 28,980 | Beloran |
-| AV-P06 | [Varelune](places.md#principality-av-p06) | 25,386 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
-| AV-P07 | [Sylvaren](places.md#principality-av-p07) | 26,343 | – |
-| AV-P08 | [Aelorin](places.md#principality-av-p08) | 29,204 | – |
-| AV-P09 | [Rovenal](places.md#principality-av-p09) | 25,665 | Rovelane, Sarneth |
+| AV-P01 | [Arvelon](places.md#principality-av-p01) | 27,364 | – |
+| AV-P02 | [Lunareth](places.md#principality-av-p02) | 32,134 | Lunavel, Sorelin, Tavelle |
+| AV-P03 | [Caelvor](places.md#principality-av-p03) | 24,436 | – |
+| AV-P04 | [Thalorin](places.md#principality-av-p04) | 29,695 | – |
+| AV-P05 | [Meralen](places.md#principality-av-p05) | 29,040 | Beloran |
+| AV-P06 | [Varelune](places.md#principality-av-p06) | 25,778 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
+| AV-P07 | [Sylvaren](places.md#principality-av-p07) | 26,449 | – |
+| AV-P08 | [Aelorin](places.md#principality-av-p08) | 29,284 | – |
+| AV-P09 | [Rovenal](places.md#principality-av-p09) | 25,544 | Rovelane, Sarneth |
 
 Total area: 249,725 km² (sum of unrounded areas). The nine principality names were approved on 11 December 2026. Seats, populations and internal borders remain open. The allocation of story locations depends on their still-provisional coordinates.
 

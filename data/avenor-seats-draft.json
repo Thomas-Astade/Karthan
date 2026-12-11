@@ -1,10 +1,11 @@
 {
   "status": "draft-not-approved",
-  "revision": 1,
+  "revision": 2,
   "source": {
     "principalities": "data/avenor-principalities-draft.json",
     "geography": "data/avenor-regional-geography-draft.json",
-    "locations": "data/avenor-coordinates-draft.json"
+    "locations": "data/avenor-coordinates-draft.json",
+    "principalities_revision": 3
   },
   "coordinate_system": {
     "origin": "Kareth",
@@ -48,7 +49,7 @@
       "reason_en": "Northern edge of the Lumeran plain, near the Neravil; potential agricultural and trading centre.",
       "nearest_referenced_river": "Neravil",
       "river_distance_km": 4.8,
-      "distance_to_proposed_boundary_km": 42,
+      "distance_to_proposed_boundary_km": 40.2,
       "nearest_existing_story_location_km": 69.8
     },
     {
@@ -66,7 +67,7 @@
       "reason_en": "Upper Vaelis valley; potential crossing and regional trading centre.",
       "nearest_referenced_river": "Vaelis",
       "river_distance_km": 7.2,
-      "distance_to_proposed_boundary_km": 56.5,
+      "distance_to_proposed_boundary_km": 43.2,
       "nearest_existing_story_location_km": 126.4
     },
     {
@@ -120,7 +121,7 @@
       "reason_en": "East of the Vaelis, north of Vaelisar; potential trading centre in the eastern principality.",
       "nearest_referenced_river": "Vaelis",
       "river_distance_km": 8.7,
-      "distance_to_proposed_boundary_km": 31,
+      "distance_to_proposed_boundary_km": 40.6,
       "nearest_existing_story_location_km": 23.8
     },
     {
@@ -156,7 +157,7 @@
       "reason_en": "East of the lower Aelorn; potential market and transshipment centre if the river is navigable.",
       "nearest_referenced_river": "Aelorn",
       "river_distance_km": 16.4,
-      "distance_to_proposed_boundary_km": 11.1,
+      "distance_to_proposed_boundary_km": 10.8,
       "nearest_existing_story_location_km": 164.6
     },
     {
