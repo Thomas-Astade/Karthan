@@ -231,6 +231,31 @@ Five landscape mosaics build on the settings and travel observations in Volume I
 
 All zones lie within Avenor’s approved outline. Western terrain, mountains, climate, river sources and mouths, roads and precise land use remain open. The nine principality boundaries are unchanged here. The landscapes will be added to the historical atlas after approval.
 
+<a name="avenor-regional-geography"></a>
+
+## Avenor – landscapes and rivers, draft 02
+
+<a href="../images/avenor-regional-geography-draft-en.svg"><img src="../images/avenor-regional-geography-draft-en.svg" alt="Avenor – landscapes and rivers, draft 02" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size landscape and river map (SVG)](../images/avenor-regional-geography-draft-en.svg)
+
+New large-scale proposal, not derived from the novel. The five local landscape mosaics remain unchanged and supplement the larger regions. Elevation ranges and river heights are hypothetical modelling values, not surveyed or a continuous elevation model.
+
+| Code | Region | Approx. elevation range | Character |
+| --- | --- | --- | --- |
+| AV-G01 | Northwestern mountains | 500–2200 m | Proposed upland to mountain range with wooded slopes and headwaters; highest peaks around 2,200 m. |
+| AV-G02 | Central plain | 100–350 m | Fertile basin and valley plain with arable land, meadows, settlements and patches of woodland. Local landscape mosaics remain as finer descriptions. |
+| AV-G03 | Southwestern wooded uplands | 200–650 m | Proposed wooded uplands with pastures and smaller valleys. |
+
+| Code | River | Polyline length (km) | Source and end elevation (model) |
+| --- | --- | ---: | --- |
+| AV-R01 | Central main river | 468.7 | 1350 → 35 m |
+| AV-R02 | Vaelis | 525.4 | 650 → 105 m |
+| AV-R03 | Western tributary | 117 | 960 → 350 m |
+| AV-R04 | Northern tributary | 235 | 520 → 190 m |
+
+The main river rises in the northwestern mountains and receives three tributaries, including the Vaelis. All rivers descend in the model's flow direction; confluence elevations match. The existing Vaelis segment and Vaelisar bridge remain unchanged. The main river leaves Avenor at its southern border; its continuation and actual mouth remain open. Navigability, discharge, climate, further names and internal borders are not yet established. Historical atlas maps remain unchanged until this draft is approved.
+
 <a name="avenor-principalities"></a>
 
 ## Avenor – principalities, draft 01

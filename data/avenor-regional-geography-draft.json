@@ -1,0 +1,445 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "source": {
+    "approved_outline": "data/avenor-outline-draft.json",
+    "local_landscapes": "data/avenor-landscape-draft.json",
+    "existing_river": "data/avenor-coordinates-draft.json"
+  },
+  "coordinate_system": {
+    "origin": "Kareth",
+    "unit": "km",
+    "axes": [
+      "east",
+      "north"
+    ]
+  },
+  "zones": [
+    {
+      "id": "AV-G01",
+      "kind": "mountain-region",
+      "de": "Nordwestliches Gebirge",
+      "en": "Northwestern mountains",
+      "vertices": [
+        [
+          -775,
+          150
+        ],
+        [
+          -735,
+          190
+        ],
+        [
+          -680,
+          220
+        ],
+        [
+          -620,
+          213
+        ],
+        [
+          -600,
+          180
+        ],
+        [
+          -620,
+          138
+        ],
+        [
+          -650,
+          98
+        ],
+        [
+          -710,
+          75
+        ],
+        [
+          -760,
+          100
+        ]
+      ],
+      "elevation_range_m": [
+        500,
+        2200
+      ],
+      "note_de": "Vorgeschlagenes Mittel- bis Hochgebirge mit bewaldeten Flanken und Quellgebieten; höchste Gipfel etwa 2.200 m.",
+      "note_en": "Proposed upland to mountain range with wooded slopes and headwaters; highest peaks around 2,200 m."
+    },
+    {
+      "id": "AV-G02",
+      "kind": "agricultural-lowland-mosaic",
+      "de": "Zentrale Ebene",
+      "en": "Central plain",
+      "vertices": [
+        [
+          -650,
+          98
+        ],
+        [
+          -620,
+          138
+        ],
+        [
+          -600,
+          180
+        ],
+        [
+          -550,
+          180
+        ],
+        [
+          -495,
+          157
+        ],
+        [
+          -450,
+          110
+        ],
+        [
+          -470,
+          60
+        ],
+        [
+          -468,
+          28
+        ],
+        [
+          -448,
+          -5
+        ],
+        [
+          -410,
+          -14
+        ],
+        [
+          -388,
+          -10
+        ],
+        [
+          -375,
+          -65
+        ],
+        [
+          -410,
+          -115
+        ],
+        [
+          -480,
+          -150
+        ],
+        [
+          -555,
+          -170
+        ],
+        [
+          -620,
+          -140
+        ],
+        [
+          -660,
+          -85
+        ],
+        [
+          -680,
+          -10
+        ]
+      ],
+      "elevation_range_m": [
+        100,
+        350
+      ],
+      "note_de": "Fruchtbare Becken- und Talebene mit Ackerland, Wiesen, Siedlungen und Waldinseln. Die lokalen Landschaftsmosaike bleiben als feinere Beschreibung erhalten.",
+      "note_en": "Fertile basin and valley plain with arable land, meadows, settlements and patches of woodland. Local landscape mosaics remain as finer descriptions."
+    },
+    {
+      "id": "AV-G03",
+      "kind": "wooded-uplands",
+      "de": "Südwestliches Waldhügelland",
+      "en": "Southwestern wooded uplands",
+      "vertices": [
+        [
+          -775,
+          -90
+        ],
+        [
+          -720,
+          -75
+        ],
+        [
+          -680,
+          -110
+        ],
+        [
+          -665,
+          -155
+        ],
+        [
+          -620,
+          -190
+        ],
+        [
+          -640,
+          -232
+        ],
+        [
+          -700,
+          -220
+        ],
+        [
+          -750,
+          -175
+        ]
+      ],
+      "elevation_range_m": [
+        200,
+        650
+      ],
+      "note_de": "Vorgeschlagenes waldreiches Hügelland mit Weiden und kleineren Tälern.",
+      "note_en": "Proposed wooded uplands with pastures and smaller valleys."
+    }
+  ],
+  "rivers": [
+    {
+      "id": "AV-R01",
+      "name": null,
+      "de": "Zentraler Hauptfluss",
+      "en": "Central main river",
+      "vertices": [
+        [
+          -710,
+          175
+        ],
+        [
+          -685,
+          138
+        ],
+        [
+          -650,
+          100
+        ],
+        [
+          -640,
+          45
+        ],
+        [
+          -615,
+          -20
+        ],
+        [
+          -600,
+          -75
+        ],
+        [
+          -590,
+          -130
+        ],
+        [
+          -610,
+          -190
+        ],
+        [
+          -600,
+          -260
+        ]
+      ],
+      "elevation_m": [
+        1350,
+        780,
+        350,
+        240,
+        190,
+        145,
+        105,
+        65,
+        35
+      ],
+      "receives": [
+        "AV-R02",
+        "AV-R03",
+        "AV-R04"
+      ],
+      "outlet_status": "continues beyond southern boundary; downstream geography unknown",
+      "polyline_length_km": 468.7
+    },
+    {
+      "id": "AV-R02",
+      "name": "Vaelis",
+      "de": "Vaelis",
+      "en": "Vaelis",
+      "vertices": [
+        [
+          -395,
+          195
+        ],
+        [
+          -380,
+          145
+        ],
+        [
+          -367,
+          95
+        ],
+        [
+          -360,
+          66
+        ],
+        [
+          -355,
+          25
+        ],
+        [
+          -364,
+          -9
+        ],
+        [
+          -351,
+          -42
+        ],
+        [
+          -380,
+          -90
+        ],
+        [
+          -440,
+          -125
+        ],
+        [
+          -510,
+          -145
+        ],
+        [
+          -590,
+          -130
+        ]
+      ],
+      "elevation_m": [
+        650,
+        460,
+        310,
+        270,
+        240,
+        210,
+        185,
+        160,
+        140,
+        120,
+        105
+      ],
+      "joins": {
+        "river": "AV-R01",
+        "point": [
+          -590,
+          -130
+        ]
+      },
+      "note": "Existing local segment retained verbatim; source and southward flow are proposals.",
+      "polyline_length_km": 525.4
+    },
+    {
+      "id": "AV-R03",
+      "name": null,
+      "de": "Westlicher Nebenfluss",
+      "en": "Western tributary",
+      "vertices": [
+        [
+          -752,
+          136
+        ],
+        [
+          -728,
+          113
+        ],
+        [
+          -692,
+          93
+        ],
+        [
+          -650,
+          100
+        ]
+      ],
+      "elevation_m": [
+        960,
+        690,
+        440,
+        350
+      ],
+      "joins": {
+        "river": "AV-R01",
+        "point": [
+          -650,
+          100
+        ]
+      },
+      "polyline_length_km": 117
+    },
+    {
+      "id": "AV-R04",
+      "name": null,
+      "de": "Nördlicher Nebenfluss",
+      "en": "Northern tributary",
+      "vertices": [
+        [
+          -550,
+          205
+        ],
+        [
+          -565,
+          153
+        ],
+        [
+          -574,
+          103
+        ],
+        [
+          -586,
+          50
+        ],
+        [
+          -603,
+          10
+        ],
+        [
+          -615,
+          -20
+        ]
+      ],
+      "elevation_m": [
+        520,
+        375,
+        310,
+        260,
+        215,
+        190
+      ],
+      "joins": {
+        "river": "AV-R01",
+        "point": [
+          -615,
+          -20
+        ]
+      },
+      "polyline_length_km": 235
+    }
+  ],
+  "checks": {
+    "within_approved_outline": true,
+    "major_zones_no_proper_edge_crossings": true,
+    "river_segments_no_unintended_intersections": true,
+    "downstream_elevations_decrease": true,
+    "confluence_elevations_match": true,
+    "vaelis_original_vertices_unchanged": true,
+    "main_river_exits_southern_border": true
+  },
+  "constraints": {
+    "coastlines": null,
+    "sea_mouth": null,
+    "downstream_country": null,
+    "navigability": null,
+    "discharge": null,
+    "climate": null,
+    "land_use_statistics": null,
+    "internal_boundaries_unchanged": true
+  },
+  "note": "New creative model; local landscapes retain separate draft status. Elevations are illustrative control-point hypotheses, not a continuous terrain model. River lengths are polyline lengths only. No political boundaries, place positions or names changed."
+}

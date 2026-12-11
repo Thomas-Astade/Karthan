@@ -231,6 +231,31 @@ Fünf Landschaftsmosaike knüpfen an die im ersten Roman beschriebenen Schauplä
 
 Alle Zonen liegen innerhalb des freigegebenen Avenor-Umrisses. Der westliche Landesteil, Gebirge, Klima, Quellen und Mündungen, Straßen und genaue Landnutzung bleiben offen. Die Grenzen der neun Fürstentümer werden hier nicht verändert. Erst nach Freigabe werden die Landschaften in die historische Atlaskarte übernommen.
 
+<a name="avenor-regional-geography"></a>
+
+## Avenor – Landschaften und Gewässer, Entwurf 02
+
+<a href="../images/avenor-regional-geography-draft-de.svg"><img src="../images/avenor-regional-geography-draft-de.svg" alt="Avenor – Landschaften und Gewässer, Entwurf 02" style="display:block;width:100%;height:auto"></a>
+
+[Landschafts- und Gewässerkarte in voller Größe öffnen (SVG)](../images/avenor-regional-geography-draft-de.svg)
+
+Neuer großräumiger Entwurf, nicht aus dem Roman abgeleitet. Die fünf lokalen Landschaftsmosaike bleiben unverändert und ergänzen die größeren Regionen. Die Höhenbereiche und Flusshöhen sind hypothetische Modellwerte, keine Vermessung oder durchgängiges Höhenmodell.
+
+| Kennung | Region | Höhenbereich ca. | Charakter |
+| --- | --- | --- | --- |
+| AV-G01 | Nordwestliches Gebirge | 500–2200 m | Vorgeschlagenes Mittel- bis Hochgebirge mit bewaldeten Flanken und Quellgebieten; höchste Gipfel etwa 2.200 m. |
+| AV-G02 | Zentrale Ebene | 100–350 m | Fruchtbare Becken- und Talebene mit Ackerland, Wiesen, Siedlungen und Waldinseln. Die lokalen Landschaftsmosaike bleiben als feinere Beschreibung erhalten. |
+| AV-G03 | Südwestliches Waldhügelland | 200–650 m | Vorgeschlagenes waldreiches Hügelland mit Weiden und kleineren Tälern. |
+
+| Kennung | Gewässer | Polygonzuglänge (km) | Quell- und Endhöhe (Modell) |
+| --- | --- | ---: | --- |
+| AV-R01 | Zentraler Hauptfluss | 468,7 | 1350 → 35 m |
+| AV-R02 | Vaelis | 525,4 | 650 → 105 m |
+| AV-R03 | Westlicher Nebenfluss | 117 | 960 → 350 m |
+| AV-R04 | Nördlicher Nebenfluss | 235 | 520 → 190 m |
+
+Der Hauptfluss entspringt im nordwestlichen Gebirge und nimmt drei Nebenflüsse auf, darunter den Vaelis. Alle Flüsse fallen im Modell in Fließrichtung ab; die Höhen an den Zusammenflüssen stimmen überein. Der bisherige Vaelis-Abschnitt und die Brücke Vaelisar bleiben unverändert. Der Hauptfluss verlässt Avenor an der Südgrenze; sein weiterer Verlauf und seine tatsächliche Mündung bleiben offen. Schiffbarkeit, Wasserführung, Klima, weitere Namen und innere Grenzen werden noch nicht festgelegt. Die historischen Atlaskarten bleiben bis zur Freigabe dieses Entwurfs unverändert.
+
 <a name="avenor-principalities"></a>
 
 ## Avenor – Fürstentümer, Entwurf 01
