@@ -165,7 +165,7 @@ class BuildTests(unittest.TestCase):
                 svg_ns = '{http://www.w3.org/2000/svg}'
                 self.assertEqual(atlas.tag, svg_ns+'svg')
                 links = atlas.findall('.//'+svg_ns+'a')
-                self.assertEqual(len(links), 52)
+                self.assertEqual(len(links), 58)
                 gazetteer = BeautifulSoup((out/lang/'places.html').read_text(), 'html.parser')
                 for link in links:
                     href = link.attrib['href']
@@ -174,7 +174,7 @@ class BuildTests(unittest.TestCase):
                     path, fragment = href.split('#', 1)
                     self.assertEqual(path, f'../{lang}/places.html')
                     self.assertEqual(len(gazetteer.select(f'[id="{fragment}"]')), 1, href)
-                self.assertEqual(len({link.attrib['href'] for link in links}), 52)
+                self.assertEqual(len({link.attrib['href'] for link in links}), 58)
                 home = BeautifulSoup((out/lang/'index.html').read_text(), 'html.parser')
                 self.assertIsNotNone(home.select_one('header nav a[href="map.html#atlas"]'))
                 page = BeautifulSoup((out/lang/'map.html').read_text(), 'html.parser')

@@ -139,7 +139,7 @@ def atlas_checks(page, base, lang):
         response = page.goto(url)
         assert response and response.ok
         frame = page.frame_locator(f'iframe[src="../images/{name}"]')
-        expect(frame.locator('a.atlas-link')).to_have_count(52)
+        expect(frame.locator('a.atlas-link')).to_have_count(58)
         container = page.locator(f'iframe[src="../images/{name}"]').locator('..')
         assert container.evaluate('(el) => el.scrollWidth <= el.clientWidth + 2')
         assert page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2')
