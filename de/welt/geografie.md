@@ -139,3 +139,5 @@ Die freigegebenen Namen des Hauptflusses und des nördlichen Gebirges lauten Eld
 Die weiteren geografischen Namen einschließlich der Provinzhauptorte, Siedlungen, Nebenflüsse, Waldlandschaften und Schauplätze Avenors stehen im [Namensregister](../places.md#geographic-names). Kartenlagen und Grenzgeometrien bleiben von der Namensfreigabe getrennt.
 
 Der [Landesumriss Avenors](../map.md#avenor-outline) ist seit 11.12.2026 freigegeben: 249.725 km² geometrische Fläche, 605 × 545 km maximale Ausdehnung. Die gemeinsame Grenze mit Karthan ist 321,2 km lang. Küsten, weitere Nachbarländer und innere Grenzen bleiben offen.
+
+Seit 11.12.2026 sind Avenors [Landschafts- und Gewässermodell](../map.md#avenor-regional-geography) sowie fünf lokale Landschaftsmosaike freigegeben. Das nordwestliche Gebirge erreicht etwa 2.200 m, die zentrale Ebene ist landwirtschaftlich geprägt, das südwestliche Hügelland waldreich. Der Vaelis und zwei weitere Nebenflüsse münden in den zentralen Hauptfluss, der Avenor nach Süden verlässt. Die weitere Mündung, Schiffbarkeit und die inneren Grenzen bleiben offen.

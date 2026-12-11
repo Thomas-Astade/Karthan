@@ -14,13 +14,14 @@
   "open": {
     "principalities": null,
     "principality_capitals": null,
-    "regional_population_distribution": null,
-    "terrain": null
+    "regional_population_distribution": null
   },
   "note": "Approved approximate aggregate figures and territorial outline. Point coordinates and internal boundaries remain provisional.",
   "approved_outline": "data/avenor-outline-draft.json",
   "extent_km": {
     "west_east": 605,
     "north_south": 545
-  }
+  },
+  "approved_regional_geography": "data/avenor-regional-geography-draft.json",
+  "approved_local_landscapes": "data/avenor-landscape-draft.json"
 }

@@ -229,7 +229,7 @@ Fünf Landschaftsmosaike knüpfen an die im ersten Roman beschriebenen Schauplä
 | AV-L04 | Wald- und Bachlandschaft östlich von Lysaven | 20, 23 | Auf der Suche nach Liora erste Übernachtung auf einer Lichtung an einem Bach. Die Lage der Lichtung und der genaue Reiseweg sind unbekannt; das Umfeld ist ein Vorschlag. |
 | AV-L05 | Hügelland und Felder am Vaelis | 25 | Bei der Flussüberquerung werden die Wälder lichter; sanfte Hügel und Felder prägen die Landschaft. Die Fortsetzung zur Grenzstadt ist eine Annahme. |
 
-Alle Zonen liegen innerhalb des freigegebenen Avenor-Umrisses. Der westliche Landesteil, Gebirge, Klima, Quellen und Mündungen, Straßen und genaue Landnutzung bleiben offen. Die Grenzen der neun Fürstentümer werden hier nicht verändert. Erst nach Freigabe werden die Landschaften in die historische Atlaskarte übernommen.
+Alle Zonen liegen innerhalb des freigegebenen Avenor-Umrisses. Der westliche Landesteil, Gebirge, Klima, Quellen und Mündungen, Straßen und genaue Landnutzung bleiben offen. Die Grenzen der neun Fürstentümer werden hier nicht verändert. Die Landschaftsmosaike sind seit 11.12.2026 freigegeben und in der historischen Atlaskarte enthalten.
 
 <a name="avenor-regional-geography"></a>
 
@@ -239,7 +239,7 @@ Alle Zonen liegen innerhalb des freigegebenen Avenor-Umrisses. Der westliche Lan
 
 [Landschafts- und Gewässerkarte in voller Größe öffnen (SVG)](../images/avenor-regional-geography-draft-de.svg)
 
-Neuer großräumiger Entwurf, nicht aus dem Roman abgeleitet. Die fünf lokalen Landschaftsmosaike bleiben unverändert und ergänzen die größeren Regionen. Die Höhenbereiche und Flusshöhen sind hypothetische Modellwerte, keine Vermessung oder durchgängiges Höhenmodell.
+Freigegebenes großräumiges Modell (11.12.2026), nicht unmittelbar aus dem Roman abgeleitet. Die fünf lokalen Landschaftsmosaike bleiben unverändert und ergänzen die größeren Regionen. Die Höhenbereiche und Flusshöhen sind hypothetische Modellwerte, keine Vermessung oder durchgängiges Höhenmodell.
 
 | Kennung | Region | Höhenbereich ca. | Charakter |
 | --- | --- | --- | --- |
@@ -254,7 +254,7 @@ Neuer großräumiger Entwurf, nicht aus dem Roman abgeleitet. Die fünf lokalen 
 | AV-R03 | Westlicher Nebenfluss | 117 | 960 → 350 m |
 | AV-R04 | Nördlicher Nebenfluss | 235 | 520 → 190 m |
 
-Der Hauptfluss entspringt im nordwestlichen Gebirge und nimmt drei Nebenflüsse auf, darunter den Vaelis. Alle Flüsse fallen im Modell in Fließrichtung ab; die Höhen an den Zusammenflüssen stimmen überein. Der bisherige Vaelis-Abschnitt und die Brücke Vaelisar bleiben unverändert. Der Hauptfluss verlässt Avenor an der Südgrenze; sein weiterer Verlauf und seine tatsächliche Mündung bleiben offen. Schiffbarkeit, Wasserführung, Klima, weitere Namen und innere Grenzen werden noch nicht festgelegt. Die historischen Atlaskarten bleiben bis zur Freigabe dieses Entwurfs unverändert.
+Der Hauptfluss entspringt im nordwestlichen Gebirge und nimmt drei Nebenflüsse auf, darunter den Vaelis. Alle Flüsse fallen im Modell in Fließrichtung ab; die Höhen an den Zusammenflüssen stimmen überein. Der bisherige Vaelis-Abschnitt und die Brücke Vaelisar bleiben unverändert. Der Hauptfluss verlässt Avenor an der Südgrenze; sein weiterer Verlauf und seine tatsächliche Mündung bleiben offen. Schiffbarkeit, Wasserführung, Klima, weitere Namen und innere Grenzen werden noch nicht festgelegt. Das Landschafts- und Gewässermodell ist seit 11.12.2026 freigegeben und in die historische Atlaskarte übernommen.
 
 <a name="avenor-principalities"></a>
 

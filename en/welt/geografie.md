@@ -139,3 +139,5 @@ The approved names of the main river and northern mountain range are Eldrun and 
 The remaining geographical names, including provincial seats, settlements, tributaries, woodlands and Avenorian settings, are listed in the [name register](../places.md#geographic-names). Map positions and border geometry remain separate from name approval.
 
 The [territorial outline of Avenor](../map.md#avenor-outline) was approved on 11 December 2026: 249,725 km² geometric area, maximum extent 605 × 545 km. The shared border with Karthan is 321.2 km long. Coasts, other neighbours and internal boundaries remain open.
+
+Since 11 December 2026 Avenor’s [landscape and river model](../map.md#avenor-regional-geography) and five local landscape mosaics have been approved. The northwestern mountains rise to around 2,200 m, the central plain is agricultural, and the southwestern uplands are wooded. The Vaelis and two further tributaries join the central main river, which leaves Avenor to the south. Its eventual mouth, navigability and internal borders remain open.

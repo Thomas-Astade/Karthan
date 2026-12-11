@@ -1,5 +1,5 @@
 {
-  "status": "draft-not-approved",
+  "status": "approved",
   "revision": 1,
   "source": {
     "approved_outline": "data/avenor-outline-draft.json",
@@ -441,5 +441,6 @@
     "land_use_statistics": null,
     "internal_boundaries_unchanged": true
   },
-  "note": "New creative model; local landscapes retain separate draft status. Elevations are illustrative control-point hypotheses, not a continuous terrain model. River lengths are polyline lengths only. No political boundaries, place positions or names changed."
+  "note": "Author-approved regional landscape and river model, including the five local landscape mosaics. Elevations and lengths are approximate modelling values, not a continuous terrain survey. Political boundaries, place positions, river names except Vaelis and unspecified geography remain open.",
+  "approval_date": "2026-12-11"
 }

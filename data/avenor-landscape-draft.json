@@ -1,5 +1,5 @@
 {
-  "status": "draft-not-approved",
+  "status": "approved",
   "revision": 1,
   "source": {
     "outline": "data/avenor-outline-draft.json",
@@ -272,5 +272,6 @@
     "land_use_statistics": null,
     "principality_boundaries_unchanged": true
   },
-  "note": "Five local landscape mosaics, not exhaustive land use or precise forest outlines. Locations remain provisional; no new roads, waterways or actual travel routes."
+  "note": "Author-approved local landscape mosaics; not exhaustive land use or precise forest outlines. Locations remain provisional; no new roads or actual travel routes.",
+  "approval_date": "2026-12-11"
 }

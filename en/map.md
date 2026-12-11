@@ -229,7 +229,7 @@ Five landscape mosaics build on the settings and travel observations in Volume I
 | AV-L04 | Woodland and stream landscape east of Lysaven | 20, 23 | During the search for Liora the first overnight stop is a clearing by a stream. The location of the clearing and exact route are unknown; the landscape is proposed. |
 | AV-L05 | Rolling hills and fields near the Vaelis | 25 | Around the river crossing the woodland becomes thinner; gentle hills and fields characterise the landscape. Extension towards the border town is an assumption. |
 
-All zones lie within Avenor’s approved outline. Western terrain, mountains, climate, river sources and mouths, roads and precise land use remain open. The nine principality boundaries are unchanged here. The landscapes will be added to the historical atlas after approval.
+All zones lie within Avenor’s approved outline. Western terrain, mountains, climate, river sources and mouths, roads and precise land use remain open. The nine principality boundaries are unchanged here. The landscape mosaics were approved on 11 December 2026 and are included in the historical atlas.
 
 <a name="avenor-regional-geography"></a>
 
@@ -239,7 +239,7 @@ All zones lie within Avenor’s approved outline. Western terrain, mountains, cl
 
 [Open full-size landscape and river map (SVG)](../images/avenor-regional-geography-draft-en.svg)
 
-New large-scale proposal, not derived from the novel. The five local landscape mosaics remain unchanged and supplement the larger regions. Elevation ranges and river heights are hypothetical modelling values, not surveyed or a continuous elevation model.
+Approved large-scale model (11 December 2026), not directly derived from the novel. The five local landscape mosaics remain unchanged and supplement the larger regions. Elevation ranges and river heights are hypothetical modelling values, not surveyed or a continuous elevation model.
 
 | Code | Region | Approx. elevation range | Character |
 | --- | --- | --- | --- |
@@ -254,7 +254,7 @@ New large-scale proposal, not derived from the novel. The five local landscape m
 | AV-R03 | Western tributary | 117 | 960 → 350 m |
 | AV-R04 | Northern tributary | 235 | 520 → 190 m |
 
-The main river rises in the northwestern mountains and receives three tributaries, including the Vaelis. All rivers descend in the model's flow direction; confluence elevations match. The existing Vaelis segment and Vaelisar bridge remain unchanged. The main river leaves Avenor at its southern border; its continuation and actual mouth remain open. Navigability, discharge, climate, further names and internal borders are not yet established. Historical atlas maps remain unchanged until this draft is approved.
+The main river rises in the northwestern mountains and receives three tributaries, including the Vaelis. All rivers descend in the model's flow direction; confluence elevations match. The existing Vaelis segment and Vaelisar bridge remain unchanged. The main river leaves Avenor at its southern border; its continuation and actual mouth remain open. Navigability, discharge, climate, further names and internal borders are not yet established. The landscape and river model was approved on 11 December 2026 and is included in the historical atlas.
 
 <a name="avenor-principalities"></a>
 
