@@ -175,6 +175,8 @@ class BuildTests(unittest.TestCase):
                     self.assertEqual(path, f'../{lang}/places.html')
                     self.assertEqual(len(gazetteer.select(f'[id="{fragment}"]')), 1, href)
                 self.assertEqual(len({link.attrib['href'] for link in links}), 52)
+                home = BeautifulSoup((out/lang/'index.html').read_text(), 'html.parser')
+                self.assertIsNotNone(home.select_one('header nav a[href="map.html#atlas"]'))
                 page = BeautifulSoup((out/lang/'map.html').read_text(), 'html.parser')
                 self.assertIsNotNone(page.select_one(f'iframe[src="../images/{name}"]'))
                 fallback = page.select('details a[href^="places.html#"]')
