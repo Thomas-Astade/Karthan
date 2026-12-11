@@ -144,7 +144,9 @@
           -12,
           105
         ]
-      ]
+      ],
+      "name": "Kaldreth",
+      "name_status": "approved"
     },
     {
       "near": "S03",
@@ -173,7 +175,9 @@
           -17,
           -178
         ]
-      ]
+      ],
+      "name": "Seldun",
+      "name_status": "approved"
     }
   ],
   "landing": {

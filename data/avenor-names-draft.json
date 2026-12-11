@@ -1,5 +1,5 @@
 {
-  "status": "draft-not-approved",
+  "status": "approved",
   "revision": 1,
   "proper_names_in_all_languages": true,
   "source_register": "data/avenor-place-register.json",
@@ -7,80 +7,95 @@
     {
       "id": "AV01",
       "name": "Lunavel",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV02",
       "name": "Sorelin",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV03",
       "name": "Tavelle",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV04",
       "name": "Beloran",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV05",
       "name": "Ceralune",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV06",
       "name": "Lysaven",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV07",
       "name": "Vaelis",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV08",
       "name": "Mireval",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV09",
       "name": "Vaelisar",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV10",
       "name": "Drevan",
       "country": "Avenor/Karthan",
-      "existing_crossing_id": "G1"
+      "existing_crossing_id": "G1",
+      "status": "approved"
     },
     {
       "id": "AV11",
       "name": "Rovelane",
-      "country": "Avenor"
+      "country": "Avenor",
+      "status": "approved"
     },
     {
       "id": "AV12",
       "name": "Sarneth",
       "country": "Avenor/Karthan",
-      "existing_crossing_id": "G2"
+      "existing_crossing_id": "G2",
+      "status": "approved"
     },
     {
       "id": "KA01",
       "name": "Varkesh",
       "country": "Karthan",
-      "scope": "holding premises only, adjacent town unnamed"
+      "scope": "holding premises only, adjacent town unnamed",
+      "status": "approved"
     },
     {
       "id": "KA02",
       "name": "Grasken",
-      "country": "Karthan"
+      "country": "Karthan",
+      "status": "approved"
     },
     {
       "id": "KA03",
       "name": "Tervosk",
-      "country": "Karthan"
+      "country": "Karthan",
+      "status": "approved"
     }
   ],
   "intentional_name_relationships": [
@@ -126,5 +141,7 @@
       "data/karthan-settlement-names-draft.json"
     ]
   },
-  "note": "Names only, no geographical or manuscript changes; names of clearings, meadows, bridge and holding premises are optional proposed local designations. All remain subject to author approval."
+  "note": "Names adopted; no etymologies or geographical geometry approved by this step.",
+  "approval_date": "2026-12-11",
+  "approval_basis": "Author's instruction to continue after the naming proposals and decision to defer etymology; names only, geometry unchanged."
 }

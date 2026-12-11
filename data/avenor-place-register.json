@@ -17,7 +17,9 @@
       "evidence_de": "Ort der Kindheit; morgens Aufbruch zu Fuß. Die Geburt im Dorf ist naheliegend, aber nicht ausdrücklich lokalisiert.",
       "evidence_en": "Childhood home; departure on foot in the morning. Birth in the village is plausible but not explicitly located.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Lunavel",
+      "name_status": "approved"
     },
     {
       "id": "AV02",
@@ -29,7 +31,9 @@
       "evidence_de": "Am Abend desselben Fußreisetages, abseits des Weges im Wald; keine Kilometerangabe.",
       "evidence_en": "Reached on the evening of the same walking day, off the woodland road; no distance given.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Sorelin",
+      "name_status": "approved"
     },
     {
       "id": "AV03",
@@ -41,7 +45,9 @@
       "evidence_de": "Am nächsten Tag mit Thomas’ Wagen gegen Mittag erreicht; Wiese am Dorfrand.",
       "evidence_en": "Reached around noon the following day in Thomas’s wagon; meadow at the village edge.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Tavelle",
+      "name_status": "approved"
     },
     {
       "id": "AV04",
@@ -53,7 +59,9 @@
       "evidence_de": "Wiese hinter einem kleinen Waldstück, bereits früher als Lagerplatz benutzt; nicht Lioras Entführungsort.",
       "evidence_en": "Meadow beyond a small woodland, used as a campsite before; not Liora’s abduction site.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Beloran",
+      "name_status": "approved"
     },
     {
       "id": "AV05",
@@ -65,7 +73,9 @@
       "evidence_de": "Vor dem Aufbruch in drei Tagen erreichbar; Überfall unterbricht Reise. Identität mit Jahrmarkt aus Kapitel 16 nicht belegt.",
       "evidence_en": "Reachable in three days from the intended departure point; raid interrupts journey. Identity with the fair in Chapter 16 is not established.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Ceralune",
+      "name_status": "approved"
     },
     {
       "id": "AV06",
@@ -77,7 +87,9 @@
       "evidence_de": "Wohlhabende Kleinstadt; Schausteller seit drei Tagen dort. Liora verschwindet auf dem Rückweg vom Markt. Ausgangsort der Suche nach ihr.",
       "evidence_en": "Prosperous small town; entertainers had been there for three days. Liora disappears on her return from the market. Starting point of the search.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Lysaven",
+      "name_status": "approved"
     },
     {
       "id": "AV07",
@@ -89,7 +101,9 @@
       "evidence_de": "Östlich der Reisenden in Kapitel 23; später überquert.",
       "evidence_en": "East of the travellers in Chapter 23; crossed later.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Vaelis",
+      "name_status": "approved"
     },
     {
       "id": "AV08",
@@ -101,7 +115,9 @@
       "evidence_de": "Abstecher zu einem Dorf mit Stellmacher; liegt beinahe entgegen Elians gewünschter Ostrichtung.",
       "evidence_en": "Detour to a village with a wheelwright, almost opposite Elian’s desired eastward direction.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Mireval",
+      "name_status": "approved"
     },
     {
       "id": "AV09",
@@ -113,7 +129,9 @@
       "evidence_de": "Über den in Kapitel 23 auf der Karte gezeigten Fluss, vor Erreichen der Staatsgrenze.",
       "evidence_en": "Across the river shown on the map in Chapter 23, before reaching the national border.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Vaelisar",
+      "name_status": "approved"
     },
     {
       "id": "AV10",
@@ -125,7 +143,9 @@
       "evidence_de": "Am fünften Reisetag erreicht; gesperrt für ausländische Gäste. Bestehender Kartenentwurf G1.",
       "evidence_en": "Reached on the fifth travel day; closed to foreign guests. Existing map proposal G1.",
       "coordinates": null,
-      "existing_crossing_proposal": "G1"
+      "existing_crossing_proposal": "G1",
+      "name": "Drevan",
+      "name_status": "approved"
     },
     {
       "id": "AV11",
@@ -137,7 +157,9 @@
       "evidence_de": "Am späten Nachmittag des folgenden Reisetages erreicht; kurze Wegstrecke zum südlicheren Übergang.",
       "evidence_en": "Reached late the next travel day; a short distance from the more southern crossing.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Rovelane",
+      "name_status": "approved"
     },
     {
       "id": "AV12",
@@ -149,7 +171,9 @@
       "evidence_de": "Südlich des ersten; Einreise nach Beantragung des Gastbriefs. Bestehender Kartenentwurf G2.",
       "evidence_en": "South of the first; entry after application for the guest letter. Existing map proposal G2.",
       "coordinates": null,
-      "existing_crossing_proposal": "G2"
+      "existing_crossing_proposal": "G2",
+      "name": "Sarneth",
+      "name_status": "approved"
     },
     {
       "id": "KA01",
@@ -161,7 +185,9 @@
       "evidence_de": "Lioras Wagenreise endet vorläufig am vierten Tag an einem ummauerten Hof eines größeren Gebäudes; Stadtdächer in der Ferne. Grenzübergang und konkrete Stadt unbekannt.",
       "evidence_en": "Liora’s wagon journey provisionally ends on day four in a walled courtyard of a larger building; town roofs visible in the distance. Crossing and town unknown.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Varkesh",
+      "name_status": "approved"
     },
     {
       "id": "KA02",
@@ -173,7 +199,9 @@
       "evidence_de": "Nach dem Grenzübertritt und einem kleinen Dorf gegen Mittag erreicht; weitere Verwaltungsgrenze auf der Straße.",
       "evidence_en": "Reached around noon after the crossing and a small village; another administrative boundary lies along the road.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Grasken",
+      "name_status": "approved"
     },
     {
       "id": "KA03",
@@ -185,7 +213,9 @@
       "evidence_de": "Etwa ein halber Tagesritt südöstlich von KA02; zuständig für Erweiterung des Gastbriefs.",
       "evidence_en": "About half a day’s ride southeast of KA02; responsible for extending the guest letter.",
       "coordinates": null,
-      "existing_crossing_proposal": null
+      "existing_crossing_proposal": null,
+      "name": "Tervosk",
+      "name_status": "approved"
     }
   ],
   "constraints": {

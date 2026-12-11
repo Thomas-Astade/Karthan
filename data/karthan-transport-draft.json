@@ -20,9 +20,10 @@
         -192,
         126
       ],
-      "name": null,
+      "name": "Marneth",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PN-A",
@@ -31,9 +32,10 @@
         -33,
         139
       ],
-      "name": null,
+      "name": "Keldros",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PN-B",
@@ -42,9 +44,10 @@
         145,
         128
       ],
-      "name": null,
+      "name": "Vardek",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PW-A",
@@ -53,9 +56,10 @@
         -210,
         -5
       ],
-      "name": null,
+      "name": "Othrek",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PO-B",
@@ -64,9 +68,10 @@
         249,
         -10
       ],
-      "name": null,
+      "name": "Ruskell",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PO-A",
@@ -75,9 +80,10 @@
         150,
         -5
       ],
-      "name": null,
+      "name": "Talmera",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PC-A",
@@ -86,9 +92,10 @@
         -75,
         39
       ],
-      "name": null,
+      "name": "Feldaris",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PC-B",
@@ -99,7 +106,8 @@
       ],
       "name": "Kareth",
       "population": 60000,
-      "status": "capital-established-provincial-seat-proposed"
+      "status": "capital-established-provincial-seat-proposed",
+      "name_status": "approved"
     },
     {
       "province": "PC-C",
@@ -108,9 +116,10 @@
         -90,
         -45
       ],
-      "name": null,
+      "name": "Velmorath",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PW-B",
@@ -119,9 +128,10 @@
         -170,
         -113
       ],
-      "name": null,
+      "name": "Brelvik",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PS-A",
@@ -130,9 +140,10 @@
         -15,
         -98
       ],
-      "name": null,
+      "name": "Nemrath",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     },
     {
       "province": "PS-B",
@@ -141,9 +152,10 @@
         110,
         -105
       ],
-      "name": null,
+      "name": "Ildesk",
       "population": null,
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name_status": "approved"
     }
   ],
   "crossings": [
@@ -153,7 +165,9 @@
         -287.5,
         10
       ],
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name": "Drevan",
+      "name_status": "approved"
     },
     {
       "id": "G2",
@@ -161,7 +175,9 @@
         -255,
         -60
       ],
-      "status": "draft-not-approved"
+      "status": "draft-not-approved",
+      "name": "Sarneth",
+      "name_status": "approved"
     }
   ],
   "routes": [

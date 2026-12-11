@@ -1,32 +1,37 @@
 {
-  "status": "draft-not-approved",
+  "status": "approved",
   "revision": 1,
   "proper_names_in_all_languages": true,
   "proposals": [
     {
       "feature": "tributary",
       "near": "N03",
-      "name": "Kaldreth"
+      "name": "Kaldreth",
+      "status": "approved"
     },
     {
       "feature": "tributary",
       "near": "S03",
-      "name": "Seldun"
+      "name": "Seldun",
+      "status": "approved"
     },
     {
       "feature": "landscape-zone",
       "id": "south-woodland",
-      "name": "Nemoral"
+      "name": "Nemoral",
+      "status": "approved"
     },
     {
       "feature": "landscape-zone",
       "id": "west-woodland",
-      "name": "Veskarn"
+      "name": "Veskarn",
+      "status": "approved"
     },
     {
       "feature": "landscape-zone",
       "id": "east-hills",
-      "name": "Talmesh"
+      "name": "Talmesh",
+      "status": "approved"
     }
   ],
   "intentional_name_relationships": [
@@ -63,5 +68,7 @@
       "data/karthan-seat-names-draft.json"
     ]
   },
-  "note": "Names only, no geographical changes or established etymology. Eastern zone is wooded hills, not an entirely forested area. Provincial seat name proposals remain separately pending."
+  "note": "Names adopted; no etymologies or geographical geometry approved by this step.",
+  "approval_date": "2026-12-11",
+  "approval_basis": "Author's instruction to continue after the naming proposals and decision to defer etymology; names only, geometry unchanged."
 }

@@ -1,82 +1,97 @@
 {
-  "status": "draft-not-approved",
+  "status": "approved",
   "revision": 1,
   "proper_names_in_all_languages": true,
   "proposals": [
     {
       "id": "S01",
       "name": "Dornhain",
-      "province": "PS-A"
+      "province": "PS-A",
+      "status": "approved"
     },
     {
       "id": "S02",
       "name": "Erlental",
-      "province": "PS-A"
+      "province": "PS-A",
+      "status": "approved"
     },
     {
       "id": "S03",
       "name": "Seldufer",
-      "province": "PS-A"
+      "province": "PS-A",
+      "status": "approved"
     },
     {
       "id": "S04",
       "name": "Lichtenried",
-      "province": "PS-B"
+      "province": "PS-B",
+      "status": "approved"
     },
     {
       "id": "S05",
       "name": "Moosgrund",
-      "province": "PS-A"
+      "province": "PS-A",
+      "status": "approved"
     },
     {
       "id": "S06",
       "name": "Waldsaum",
-      "province": "PS-B"
+      "province": "PS-B",
+      "status": "approved"
     },
     {
       "id": "N01",
       "name": "Steintal",
-      "province": "PN-A"
+      "province": "PN-A",
+      "status": "approved"
     },
     {
       "id": "N02",
       "name": "Felswinkel",
-      "province": "PN-A"
+      "province": "PN-A",
+      "status": "approved"
     },
     {
       "id": "N03",
       "name": "Kaldtal",
-      "province": "PN-B"
+      "province": "PN-B",
+      "status": "approved"
     },
     {
       "id": "N04",
       "name": "Hochried",
-      "province": "PN-B"
+      "province": "PN-B",
+      "status": "approved"
     },
     {
       "id": "O01",
       "name": "Hainbuck",
-      "province": "PO-A"
+      "province": "PO-A",
+      "status": "approved"
     },
     {
       "id": "O02",
       "name": "Doppelrain",
-      "province": "PO-A"
+      "province": "PO-A",
+      "status": "approved"
     },
     {
       "id": "O03",
       "name": "Eschenrain",
-      "province": "PO-B"
+      "province": "PO-B",
+      "status": "approved"
     },
     {
       "id": "W01",
       "name": "Grenzhain",
-      "province": "PW-A"
+      "province": "PW-A",
+      "status": "approved"
     },
     {
       "id": "W02",
       "name": "Birkental",
-      "province": "PW-B"
+      "province": "PW-B",
+      "status": "approved"
     }
   ],
   "conditional_name_relationships": [
@@ -118,5 +133,7 @@
       "data/karthan-landscape-names-draft.json"
     ]
   },
-  "note": "Rural descriptive-sounding proper names. No new landscape details, etymologies, legal status or geographical changes established. Name proposals only; keep approved coordinates, population and province assignments unchanged."
+  "note": "Names adopted; no etymologies or geographical geometry approved by this step.",
+  "approval_date": "2026-12-11",
+  "approval_basis": "Author's instruction to continue after the naming proposals and decision to defer etymology; names only, geometry unchanged."
 }

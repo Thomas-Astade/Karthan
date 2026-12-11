@@ -88,7 +88,9 @@
         "S04",
         "S05",
         "S06"
-      ]
+      ],
+      "name": "Nemoral",
+      "name_status": "approved"
     },
     {
       "id": "west-woodland",
@@ -125,7 +127,9 @@
       ],
       "settlement_constraints": [
         "W01"
-      ]
+      ],
+      "name": "Veskarn",
+      "name_status": "approved"
     },
     {
       "id": "east-hills",
@@ -171,7 +175,9 @@
       "settlement_constraints": [
         "O01",
         "O02"
-      ]
+      ],
+      "name": "Talmesh",
+      "name_status": "approved"
     },
     {
       "id": "central-agriculture",

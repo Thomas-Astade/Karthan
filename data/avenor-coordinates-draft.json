@@ -29,7 +29,9 @@
         90
       ],
       "status": "draft-not-approved",
-      "note": "free placement of childhood group; birth not explicit"
+      "note": "free placement of childhood group; birth not explicit",
+      "name": "Lunavel",
+      "name_status": "approved"
     },
     {
       "id": "AV02",
@@ -38,7 +40,9 @@
         80
       ],
       "status": "draft-not-approved",
-      "note": "one walking day from AV01; direction assumed"
+      "note": "one walking day from AV01; direction assumed",
+      "name": "Sorelin",
+      "name_status": "approved"
     },
     {
       "id": "AV03",
@@ -47,7 +51,9 @@
         70
       ],
       "status": "draft-not-approved",
-      "note": "following morning wagon journey; direction assumed"
+      "note": "following morning wagon journey; direction assumed",
+      "name": "Tavelle",
+      "name_status": "approved"
     },
     {
       "id": "AV04",
@@ -56,7 +62,9 @@
         -55
       ],
       "status": "draft-not-approved",
-      "note": "independent group; no established relation to AV06"
+      "note": "independent group; no established relation to AV06",
+      "name": "Beloran",
+      "name_status": "approved"
     },
     {
       "id": "AV05",
@@ -65,7 +73,9 @@
         -75
       ],
       "status": "draft-not-approved",
-      "note": "planned destination beyond AV04; assumed direction, identity with later fair unresolved"
+      "note": "planned destination beyond AV04; assumed direction, identity with later fair unresolved",
+      "name": "Ceralune",
+      "name_status": "approved"
     },
     {
       "id": "AV06",
@@ -74,7 +84,9 @@
         30
       ],
       "status": "draft-not-approved",
-      "note": "eastward search and broad non-binding distance model"
+      "note": "eastward search and broad non-binding distance model",
+      "name": "Lysaven",
+      "name_status": "approved"
     },
     {
       "id": "AV08",
@@ -83,7 +95,9 @@
         15
       ],
       "status": "draft-not-approved",
-      "note": "illustrative position west of the presumed eastward search corridor; actual accident location unknown"
+      "note": "illustrative position west of the presumed eastward search corridor; actual accident location unknown",
+      "name": "Mireval",
+      "name_status": "approved"
     },
     {
       "id": "AV09",
@@ -92,7 +106,9 @@
         25
       ],
       "status": "draft-not-approved",
-      "note": "on local draft river segment west of G1"
+      "note": "on local draft river segment west of G1",
+      "name": "Vaelisar",
+      "name_status": "approved"
     },
     {
       "id": "AV10",
@@ -101,7 +117,9 @@
         10
       ],
       "status": "existing-draft-unchanged",
-      "note": "unchanged G1"
+      "note": "unchanged G1",
+      "name": "Drevan",
+      "name_status": "approved"
     },
     {
       "id": "AV11",
@@ -110,7 +128,9 @@
         -65
       ],
       "status": "draft-not-approved",
-      "note": "outside Karthan near G2"
+      "note": "outside Karthan near G2",
+      "name": "Rovelane",
+      "name_status": "approved"
     },
     {
       "id": "AV12",
@@ -119,7 +139,9 @@
         -60
       ],
       "status": "existing-draft-unchanged",
-      "note": "unchanged G2"
+      "note": "unchanged G2",
+      "name": "Sarneth",
+      "name_status": "approved"
     },
     {
       "id": "KA01",
@@ -128,7 +150,9 @@
         0
       ],
       "status": "draft-not-approved",
-      "note": "free position near western frontier; crossing used unknown; no abduction route inferred"
+      "note": "free position near western frontier; crossing used unknown; no abduction route inferred",
+      "name": "Varkesh",
+      "name_status": "approved"
     },
     {
       "id": "KA02",
@@ -137,7 +161,9 @@
         -30
       ],
       "status": "draft-not-approved",
-      "note": "on existing draft R04 at a bend; no identification with provincial seat"
+      "note": "on existing draft R04 at a bend; no identification with provincial seat",
+      "name": "Grasken",
+      "name_status": "approved"
     },
     {
       "id": "KA03",
@@ -146,7 +172,9 @@
         -49
       ],
       "status": "draft-not-approved",
-      "note": "southeast of KA02; separate provisional town"
+      "note": "southeast of KA02; separate provisional town",
+      "name": "Tervosk",
+      "name_status": "approved"
     }
   ],
   "river_segment": {
@@ -176,7 +204,9 @@
     "status": "illustrative-local-segment",
     "flow_direction": null,
     "source": null,
-    "mouth": null
+    "mouth": null,
+    "name": "Vaelis",
+    "name_status": "approved"
   },
   "straight_line_distances": [
     {
