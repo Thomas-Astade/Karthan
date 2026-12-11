@@ -1,6 +1,6 @@
 # Geographic working map of Karthan
 
-[← World overview](world.md) · [Gazetteer](places.md) · [Settlement coordinates](places.md#settlements) · [Combined Avenor/Karthan map](#avenor)
+[← World overview](world.md) · [Gazetteer](places.md) · [Settlement coordinates](places.md#settlements) · [Combined Avenor/Karthan map](#avenor) · [Atlas map](#atlas)
 
 The first scaled working map contains Kareth as the coordinate origin and the 15 approved settlement positions. Each grid interval represents 50 km. Coordinates are rounded positions, not exact survey measurements.
 
@@ -178,6 +178,16 @@ The map window expands from 600 to 900 km east–west (−600 to +300 km relativ
 The second map retains existing provincial areas, seats, roads and rivers in Karthan unchanged. Approved province names remain visible. New Avenorian settings are positioned identically in both views. No new roads, abduction route, external borders or principalities of Avenor are established. Travel-time checks and approval of the new coordinates remain pending.
 
 Sources: [Gazetteer](places.md#avenor-register) · [Travel chronology](places.md#avenor-travel) · [Coordinate draft 01](places.md#avenor-coordinates).
+
+<a name="atlas"></a>
+
+## Historical atlas map – draft 01
+
+<a href="../images/karthan-avenor-atlas-draft-en.svg"><img src="../images/karthan-avenor-atlas-draft-en.svg" alt="Historical-style map of Avenor and Karthan with Draukar, rivers and named settings" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size atlas map (SVG)](../images/karthan-avenor-atlas-draft-en.svg)
+
+An artistic view of the existing geography in historical cartographic style. The scale remains uniform (900 × 500 km map window, 1.8 SVG units per km). The draft retains the national outline, shared border, four rivers, landscape zones, existing roads and the 41 named point positions plus the landing from previous data. Relief symbols, woodland and field patterns and typography are illustrative, not new geographical decisions. Provincial boundaries and names remain in the separate [political map](#provinces) for legibility. No external boundaries of Avenor, additional roads or unknown landscapes are invented. Some places and roads remain provisional; the technical working maps remain available.
 
 ## What is intentionally omitted
 

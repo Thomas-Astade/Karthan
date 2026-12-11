@@ -1,6 +1,6 @@
 # Geografische Arbeitskarte Karthans
 
-[← Zur Weltübersicht](world.md) · [Ortsverzeichnis](places.md) · [Siedlungskoordinaten](places.md#settlements) · [Gemeinsame Karte Avenor/Karthan](#avenor)
+[← Zur Weltübersicht](world.md) · [Ortsverzeichnis](places.md) · [Siedlungskoordinaten](places.md#settlements) · [Gemeinsame Karte Avenor/Karthan](#avenor) · [Atlaskarte](#atlas)
 
 Die erste maßstäbliche Arbeitskarte enthält Kareth als Koordinatenursprung und die 15 freigegebenen Siedlungslagen. Jede Rastereinheit entspricht 50 km. Die Koordinaten sind gerundete Lageangaben, keine exakten Vermessungen.
 
@@ -178,6 +178,16 @@ Der Kartenausschnitt ist von 600 auf 900 km West–Ost erweitert (−600 bis +30
 Die zweite Karte übernimmt die bestehenden Provinzflächen, Hauptorte, Straßen und Flüsse Karthans unverändert. Die freigegebenen Provinznamen bleiben sichtbar. Die neuen Avenor-Schauplätze sind in beiden Ansichten identisch positioniert. Keine neuen Straßentrassen, keine Entführungsroute, keine äußeren Grenzen oder Fürstentümer Avenors werden festgelegt. Die Reisezeitprüfung und die Freigabe der neuen Koordinaten stehen noch aus.
 
 Grundlagen: [Ortsregister](places.md#avenor-register) · [Reisechronologie](places.md#avenor-travel) · [Koordinatenentwurf 01](places.md#avenor-coordinates).
+
+<a name="atlas"></a>
+
+## Historische Atlaskarte – Entwurf 01
+
+<a href="../images/karthan-avenor-atlas-draft-de.svg"><img src="../images/karthan-avenor-atlas-draft-de.svg" alt="Historische Landkarte von Avenor und Karthan mit Draukar, Flüssen und benannten Schauplätzen" style="display:block;width:100%;height:auto"></a>
+
+[Atlaskarte in voller Größe öffnen (SVG)](../images/karthan-avenor-atlas-draft-de.svg)
+
+Eine künstlerische Ansicht der vorhandenen Geografie im historischen Kartenstil. Der Maßstab bleibt einheitlich (900 × 500 km Kartenausschnitt, 1,8 SVG-Einheiten pro km). Der Entwurf übernimmt den Landesumriss, die gemeinsame Grenze, die vier Flüsse, Landschaftszonen, vorhandene Straßen und die 41 benannten Punktlagen sowie den Anleger aus den bisherigen Daten. Die Reliefzeichen, Wald- und Feldmuster sowie die Typografie sind illustrativ und keine neuen geografischen Festlegungen. Provinzgrenzen und -namen sind zugunsten der Lesbarkeit in der separaten [politischen Karte](#provinces) zu finden. Äußere Grenzen Avenors, zusätzliche Straßen und unbekannte Landschaften werden nicht erfunden. Die Ortslagen und Wege bleiben zum Teil vorläufig; die technischen Arbeitskarten bleiben erhalten.
 
 ## Was bewusst fehlt
 
