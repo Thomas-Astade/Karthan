@@ -136,6 +136,15 @@ def search_checks(page, lang, inline):
     expect(page.locator('#search-status')).to_have_text('0 Treffer' if lang == 'de' else '0 results')
 
 
+def expect_gazetteer_entry(page, anchor, name):
+    """A fragment can address a heading directly or an empty anchor before it."""
+    target = page.locator(f'[id="{anchor}"]')
+    expect(target).to_have_count(1)
+    heading = target.locator('xpath=self::h3 | self::a/following::h3[1]')
+    expect(heading).to_have_count(1)
+    expect(heading).to_contain_text(name)
+
+
 def atlas_checks(page, base, lang):
     name = f'karthan-avenor-atlas-draft-{lang}.svg'
     url = base + f'{lang}/map.html#atlas'
@@ -161,12 +170,12 @@ def atlas_checks(page, base, lang):
         assert page.locator('.atlas-technical[open]').count() == 0
         frame.locator('a.atlas-link[aria-label="Lunavel"] text').click()
         page.wait_for_url(base + f'{lang}/places.html#heimatdorf')
-        expect(page.locator('#heimatdorf')).to_contain_text('Lunavel')
+        expect_gazetteer_entry(page, 'heimatdorf', 'Lunavel')
     response = page.goto(base + 'images/' + name)
     assert response and response.ok
     page.locator('a.atlas-link[aria-label="Kareth"] text').click()
     page.wait_for_url(base + f'{lang}/places.html#kareth')
-    expect(page.locator('#kareth')).to_contain_text('Kareth')
+    expect_gazetteer_entry(page, 'kareth', 'Kareth')
     print(f'{lang}: atlas links, standalone SVG and full-map responsive layout OK')
 
 
