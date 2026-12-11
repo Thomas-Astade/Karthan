@@ -141,8 +141,13 @@ def atlas_checks(page, base, lang):
         frame = page.frame_locator(f'iframe[src="../images/{name}"]')
         expect(frame.locator('a.atlas-link')).to_have_count(52)
         container = page.locator(f'iframe[src="../images/{name}"]').locator('..')
-        if width == 390:
-            assert container.evaluate('(el) => el.scrollWidth > el.clientWidth')
+        assert container.evaluate('(el) => el.scrollWidth <= el.clientWidth + 2')
+        assert page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2')
+        box = container.bounding_box()
+        assert box and box['width'] >= width * 0.88, (width, box)
+        assert abs(box['width'] / box['height'] - 1800 / 1160) < .02, box
+        expect(page.locator('.atlas-technical')).to_have_count(4)
+        assert page.locator('.atlas-technical[open]').count() == 0
         frame.locator('a.atlas-link[aria-label="Lunavel"] text').click()
         page.wait_for_url(base + f'{lang}/places.html#heimatdorf')
         expect(page.locator('#heimatdorf')).to_contain_text('Lunavel')
@@ -151,7 +156,7 @@ def atlas_checks(page, base, lang):
     page.locator('a.atlas-link[aria-label="Kareth"] text').click()
     page.wait_for_url(base + f'{lang}/places.html#kareth')
     expect(page.locator('#kareth')).to_contain_text('Kareth')
-    print(f'{lang}: atlas links, standalone SVG and mobile scrolling OK')
+    print(f'{lang}: atlas links, standalone SVG and full-map responsive layout OK')
 
 
 def run(inline=False):

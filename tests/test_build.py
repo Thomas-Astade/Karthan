@@ -179,6 +179,11 @@ class BuildTests(unittest.TestCase):
                 self.assertIsNotNone(home.select_one('header nav a[href="map.html#atlas"]'))
                 page = BeautifulSoup((out/lang/'map.html').read_text(), 'html.parser')
                 self.assertIsNotNone(page.select_one(f'iframe[src="../images/{name}"]'))
+                self.assertEqual(len(page.select('details.atlas-technical')), 4)
+                self.assertFalse(page.select('details.atlas-technical[open]'))
+                for anchor in ('atlas', 'provinces', 'transport', 'avenor'):
+                    self.assertIsNotNone(page.find(id=anchor))
+                self.assertIsNotNone(page.select_one('.atlas-viewport iframe'))
                 fallback = page.select('details a[href^="places.html#"]')
                 self.assertEqual({a['href'] for a in fallback},
                                  {link.attrib['href'].removeprefix(f'../{lang}/') for link in links})

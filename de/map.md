@@ -1,6 +1,28 @@
-# Geografische Arbeitskarte Karthans
+# Landkarte von Avenor und Karthan
 
-[← Zur Weltübersicht](world.md) · [Ortsverzeichnis](places.md) · [Siedlungskoordinaten](places.md#settlements) · [Gemeinsame Karte Avenor/Karthan](#avenor) · [Atlaskarte](#atlas)
+[← Zur Weltübersicht](world.md) · [Ortsverzeichnis](places.md)
+
+<a name="atlas"></a>
+
+## Die Welt der Romane
+
+<div class="atlas-viewport" role="region" aria-label="Interaktive Atlaskarte von Avenor und Karthan"><iframe src="../images/karthan-avenor-atlas-draft-de.svg" title="Interaktive Atlaskarte von Avenor und Karthan" loading="eager"></iframe></div>
+
+Entdecke die Schauplätze der Romane. Klicke auf einen Ortsnamen oder ein Symbol, um im Weltlexikon weiterzulesen. Die Karte zeigt zunächst das gesamte Gebiet; für Details öffne die große Ansicht und vergrößere sie im Browser.
+
+<div class="atlas-actions"><a class="btn" href="../images/karthan-avenor-atlas-draft-de.svg">Große Kartenansicht öffnen ↗</a> <a class="atlas-secondary" href="places.md">Ortsverzeichnis</a></div>
+
+<details><summary>Alle Kartenorte und Landschaften als Textlinks</summary><p><a href="places.md#anleger">Anleger</a> · <a href="places.md#avenor">Avenor</a> · <a href="places.md#ueberfall-wiese">Beloran</a> · <a href="places.md#settlement-w02">Birkental</a> · <a href="places.md#seat-pw-b">Brelvik</a> · <a href="places.md#jahrmarkt">Ceralune</a> · <a href="places.md#settlement-o02">Doppelrain</a> · <a href="places.md#borin-siedlung">Dornhain</a> · <a href="places.md#draukar">Draukar</a> · <a href="places.md#grenze-nord">Drevan</a> · <a href="places.md#fluss">Eldrun</a> · <a href="places.md#settlement-s02">Erlental</a> · <a href="places.md#settlement-o03">Eschenrain</a> · <a href="places.md#seat-pc-a">Feldaris</a> · <a href="places.md#settlement-n02">Felswinkel</a> · <a href="places.md#grenznahe-stadt">Grasken</a> · <a href="places.md#settlement-w01">Grenzhain</a> · <a href="places.md#settlement-o01">Hainbuck</a> · <a href="places.md#settlement-n04">Hochried</a> · <a href="places.md#seat-ps-b">Ildesk</a> · <a href="places.md#river-kaldreth">Kaldreth</a> · <a href="places.md#settlement-n03">Kaldtal</a> · <a href="places.md#kareth">Kareth</a> · <a href="places.md#karthan">Karthan</a> · <a href="places.md#seat-pn-a">Keldros</a> · <a href="places.md#settlement-s04">Lichtenried</a> · <a href="places.md#heimatdorf">Lunavel</a> · <a href="places.md#entfuehrungsstadt">Lysaven</a> · <a href="places.md#seat-pn-c">Marneth</a> · <a href="places.md#suchreise-dorf">Mireval</a> · <a href="places.md#settlement-s05">Moosgrund</a> · <a href="places.md#landscape-nemoral">Nemoral</a> · <a href="places.md#seat-ps-a">Nemrath</a> · <a href="places.md#seat-pw-a">Othrek</a> · <a href="places.md#grenzstadt">Rovelane</a> · <a href="places.md#seat-po-b">Ruskell</a> · <a href="places.md#grenze-sued">Sarneth</a> · <a href="places.md#settlement-s03">Seldufer</a> · <a href="places.md#river-seldun">Seldun</a> · <a href="places.md#lichtung">Sorelin</a> · <a href="places.md#settlement-n01">Steintal</a> · <a href="places.md#seat-po-a">Talmera</a> · <a href="places.md#landscape-talmesh">Talmesh</a> · <a href="places.md#erstes-schaustellerdorf">Tavelle</a> · <a href="places.md#verwaltungsstadt">Tervosk</a> · <a href="places.md#avenor-fluss">Vaelis</a> · <a href="places.md#avenor-bruecke">Vaelisar</a> · <a href="places.md#seat-pn-b">Vardek</a> · <a href="places.md#verkaufslager">Varkesh</a> · <a href="places.md#seat-pc-c">Velmorath</a> · <a href="places.md#landscape-veskarn">Veskarn</a> · <a href="places.md#settlement-s06">Waldsaum</a></p></details>
+
+
+
+Eine künstlerische Ansicht der vorhandenen Geografie im historischen Kartenstil. Der Maßstab bleibt einheitlich (900 × 500 km Kartenausschnitt, 1,8 SVG-Einheiten pro km). Der Entwurf übernimmt den Landesumriss, die gemeinsame Grenze, die vier Flüsse, Landschaftszonen, vorhandene Straßen und die 41 benannten Punktlagen sowie den Anleger aus den bisherigen Daten. Die Reliefzeichen, Wald- und Feldmuster sowie die Typografie sind illustrativ und keine neuen geografischen Festlegungen. Provinzgrenzen und -namen sind zugunsten der Lesbarkeit in der separaten [politischen Karte](#provinces) zu finden. Äußere Grenzen Avenors, zusätzliche Straßen und unbekannte Landschaften werden nicht erfunden. Die Ortslagen und Wege bleiben zum Teil vorläufig; die technischen Arbeitskarten bleiben erhalten.
+
+## Geografische Dokumentation
+
+Die folgenden Arbeitskarten und Erläuterungen dokumentieren die Entwicklung der Romanwelt.
+
+<details class="atlas-technical"><summary>Geografische Grundlagen, Gebirge, Flüsse und Landschaften</summary>
 
 Die erste maßstäbliche Arbeitskarte enthält Kareth als Koordinatenursprung und die 15 freigegebenen Siedlungslagen. Jede Rastereinheit entspricht 50 km. Die Koordinaten sind gerundete Lageangaben, keine exakten Vermessungen.
 
@@ -90,6 +112,10 @@ Die Dorfakte Lindar v005 enthält ein angenommenes Referenzmodell mit 542 Einwoh
 
 Dieses Rechenbeispiel belegt lediglich, dass ein Dorfgebietsmodell dieser Größenordnung rechnerisch in die Landesfläche von ca. 180.000 km² passt (28.800 km² verbleiben für andere Flächen). Die tatsächliche Verteilung hängt von der unterschiedlichen Dorfgröße, den Städten, Gebirgen, regionalen Böden und dem Klima ab; eine Hochrechnung der Erträge oder der Selbstversorgung ist ohne Angaben zu Ernteerträgen, Fruchtfolgen, Viehhaltung, Saatgut, Verlusten und Vorräten nicht möglich. Die gezeichneten Landschaftszonen sind deshalb keine flächendeckende Landnutzungsbilanz und dürfen nicht mit diesen Rechenwerten gleichgesetzt werden.
 
+</details>
+
+<details class="atlas-technical"><summary>Provinzen und Verwaltung</summary>
+
 <a name="provinces"></a>
 
 ## Die zwölf Provinzen – Entwurf 01
@@ -120,6 +146,10 @@ Die Einzelwerte sind auf 100 km² gerundet; die genaue geometrische Summe beträ
 ### Bewässerungsstreit
 
 Ein Teil des Flusses nördlich von Kareth bildet im Entwurf die Grenze zwischen PC-A und PC-B. Dieser Abschnitt ist ein möglicher Ansatzpunkt für die Handlung um den Bewässerungskanal (Band II, Kapitel 6 und 8; Ortsverzeichnis). Er legt weder den tatsächlichen Schauplatz noch die beteiligten Provinzen oder die Kanaltrasse verbindlich fest. Dazu müssen unter anderem Gefälle, Wasserentnahme und landwirtschaftliche Nutzung noch konkretisiert werden. Die übrigen Grenzverläufe orientieren sich im Groben an der Lage der Gebirgs-, Wald- und Agrarregionen; genaue Wasserscheiden und historische Grenzverträge sind nicht belegt.
+
+</details>
+
+<details class="atlas-technical"><summary>Städte und Verkehrswege</summary>
 
 <a name="transport"></a>
 
@@ -161,6 +191,10 @@ Die beiden vorgeschlagenen Grenzübergänge G1 (−287,5 / +10 km) und G2 (−25
 
 Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Modellannahme von etwa 300–450 km. Die Landverbindung von S06 nach Kareth ermöglicht eine Rückreise ohne Schiff, wie in den Festlegungen zu Kapitel 40 vorgesehen. Der Widerspruch S05–S03 bleibt ungelöst; dafür wird keine konkrete Route erfunden. Die Straßenausbaugrade, Reisezeiten, übrigen Städte, Bezirksorte und der tatsächliche Verlauf von Wegen der Herrenlosen bleiben offen. Die Grenzstadt in Avenor und die Verwaltungsstadt aus Band I werden noch keinem neuen Hauptort gleichgesetzt.
 
+</details>
+
+<details class="atlas-technical"><summary>Gemeinsame Arbeitskarten und offene Fragen</summary>
+
 <a name="avenor"></a>
 
 ## Avenor und Karthan – gemeinsame Arbeitskarte, Entwurf 01
@@ -179,20 +213,6 @@ Die zweite Karte übernimmt die bestehenden Provinzflächen, Hauptorte, Straßen
 
 Grundlagen: [Ortsregister](places.md#avenor-register) · [Reisechronologie](places.md#avenor-travel) · [Koordinatenentwurf 01](places.md#avenor-coordinates).
 
-<a name="atlas"></a>
-
-## Historische Atlaskarte – Entwurf 01
-
-<div style="max-width:100%;overflow-x:auto;" role="region" aria-label="Interaktive Atlaskarte von Avenor und Karthan" tabindex="0"><iframe src="../images/karthan-avenor-atlas-draft-de.svg" title="Interaktive Atlaskarte von Avenor und Karthan" style="display:block;width:100%;min-width:1200px;height:auto;aspect-ratio:1800/1160;border:0" loading="lazy"></iframe></div>
-
-Ortszeichen und Namen sind anklickbar und führen zum jeweiligen Eintrag oder Tabellenabschnitt im Ortsverzeichnis. Auf kleinen Bildschirmen lässt sich die Karte seitlich verschieben; die Vollbildansicht kann mit der üblichen Browser-Vergrößerung genutzt werden.
-
-<details><summary>Alle Kartenorte und Landschaften als Textlinks</summary><p><a href="places.md#anleger">Anleger</a> · <a href="places.md#avenor">Avenor</a> · <a href="places.md#ueberfall-wiese">Beloran</a> · <a href="places.md#settlement-w02">Birkental</a> · <a href="places.md#seat-pw-b">Brelvik</a> · <a href="places.md#jahrmarkt">Ceralune</a> · <a href="places.md#settlement-o02">Doppelrain</a> · <a href="places.md#borin-siedlung">Dornhain</a> · <a href="places.md#draukar">Draukar</a> · <a href="places.md#grenze-nord">Drevan</a> · <a href="places.md#fluss">Eldrun</a> · <a href="places.md#settlement-s02">Erlental</a> · <a href="places.md#settlement-o03">Eschenrain</a> · <a href="places.md#seat-pc-a">Feldaris</a> · <a href="places.md#settlement-n02">Felswinkel</a> · <a href="places.md#grenznahe-stadt">Grasken</a> · <a href="places.md#settlement-w01">Grenzhain</a> · <a href="places.md#settlement-o01">Hainbuck</a> · <a href="places.md#settlement-n04">Hochried</a> · <a href="places.md#seat-ps-b">Ildesk</a> · <a href="places.md#river-kaldreth">Kaldreth</a> · <a href="places.md#settlement-n03">Kaldtal</a> · <a href="places.md#kareth">Kareth</a> · <a href="places.md#karthan">Karthan</a> · <a href="places.md#seat-pn-a">Keldros</a> · <a href="places.md#settlement-s04">Lichtenried</a> · <a href="places.md#heimatdorf">Lunavel</a> · <a href="places.md#entfuehrungsstadt">Lysaven</a> · <a href="places.md#seat-pn-c">Marneth</a> · <a href="places.md#suchreise-dorf">Mireval</a> · <a href="places.md#settlement-s05">Moosgrund</a> · <a href="places.md#landscape-nemoral">Nemoral</a> · <a href="places.md#seat-ps-a">Nemrath</a> · <a href="places.md#seat-pw-a">Othrek</a> · <a href="places.md#grenzstadt">Rovelane</a> · <a href="places.md#seat-po-b">Ruskell</a> · <a href="places.md#grenze-sued">Sarneth</a> · <a href="places.md#settlement-s03">Seldufer</a> · <a href="places.md#river-seldun">Seldun</a> · <a href="places.md#lichtung">Sorelin</a> · <a href="places.md#settlement-n01">Steintal</a> · <a href="places.md#seat-po-a">Talmera</a> · <a href="places.md#landscape-talmesh">Talmesh</a> · <a href="places.md#erstes-schaustellerdorf">Tavelle</a> · <a href="places.md#verwaltungsstadt">Tervosk</a> · <a href="places.md#avenor-fluss">Vaelis</a> · <a href="places.md#avenor-bruecke">Vaelisar</a> · <a href="places.md#seat-pn-b">Vardek</a> · <a href="places.md#verkaufslager">Varkesh</a> · <a href="places.md#seat-pc-c">Velmorath</a> · <a href="places.md#landscape-veskarn">Veskarn</a> · <a href="places.md#settlement-s06">Waldsaum</a></p></details>
-
-[Interaktive Atlaskarte in voller Größe öffnen (SVG)](../images/karthan-avenor-atlas-draft-de.svg)
-
-Eine künstlerische Ansicht der vorhandenen Geografie im historischen Kartenstil. Der Maßstab bleibt einheitlich (900 × 500 km Kartenausschnitt, 1,8 SVG-Einheiten pro km). Der Entwurf übernimmt den Landesumriss, die gemeinsame Grenze, die vier Flüsse, Landschaftszonen, vorhandene Straßen und die 41 benannten Punktlagen sowie den Anleger aus den bisherigen Daten. Die Reliefzeichen, Wald- und Feldmuster sowie die Typografie sind illustrativ und keine neuen geografischen Festlegungen. Provinzgrenzen und -namen sind zugunsten der Lesbarkeit in der separaten [politischen Karte](#provinces) zu finden. Äußere Grenzen Avenors, zusätzliche Straßen und unbekannte Landschaften werden nicht erfunden. Die Ortslagen und Wege bleiben zum Teil vorläufig; die technischen Arbeitskarten bleiben erhalten.
-
 ## Was bewusst fehlt
 
 Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Das weitere Gewässernetz, zusätzliche Straßen, Küsten und unlokalisierte Orte bleiben offen; Provinzgrenzen und Verkehrstrassen sind bislang nur vorgeschlagen. Das eingezeichnete Flusssystem ist ein geometrischer Vorschlag. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
@@ -203,3 +223,5 @@ Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass
 ## Namensgebung
 
 Die geografischen Namen sind übernommen; siehe [Namensregister](places.md#geographic-names). Die Freigabe der Namen ändert nicht den Entwurfsstatus von Grenzen, neuen Ortslagen und Verkehrswegen. Die Etymologie bleibt offen.
+
+</details>
