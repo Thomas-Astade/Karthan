@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1030" viewBox="0 0 1120 1030" role="img" aria-labelledby="title description">
+<title id="title">Karthan · Geografische Arbeitskarte</title>
+<desc id="description">Maßstäbliches Koordinatennetz in Kilometern. Kareth im Ursprung. Die 15 Siedlungen sind entsprechend der gerundeten, freigegebenen relativen Koordinaten eingetragen. Keine Landesgrenzen oder Straßen.</desc>
+<rect width="1120" height="1030" fill="#f3efe3"/>
+<rect x="18" y="18" width="1084" height="994" rx="8" fill="none" stroke="#9e9177"/>
+<g font-family="Georgia, serif" fill="#343a36">
+<text x="50" y="49" font-size="29" font-weight="bold">Karthan · Geografische Arbeitskarte</text>
+<text x="50" y="77" font-size="17">Kareth und 15 freigegebene Siedlungslagen · relative Koordinaten</text>
+</g>
+<rect x="80" y="100" width="960" height="800" fill="#fbf8ef" stroke="#968d79" stroke-width="1"/>
+<g font-family="sans-serif" font-size="13" fill="#6a6d65" text-anchor="middle">
+<line x1="80" y1="100" x2="80" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="80" y="919">-300</text>
+<line x1="160" y1="100" x2="160" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="160" y="919">-250</text>
+<line x1="240" y1="100" x2="240" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="240" y="919">-200</text>
+<line x1="320" y1="100" x2="320" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="320" y="919">-150</text>
+<line x1="400" y1="100" x2="400" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="400" y="919">-100</text>
+<line x1="480" y1="100" x2="480" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="480" y="919">-50</text>
+<line x1="560" y1="100" x2="560" y2="900" stroke="#a59c86" stroke-width="1.6" />
+<text x="560" y="919">0</text>
+<line x1="640" y1="100" x2="640" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="640" y="919">50</text>
+<line x1="720" y1="100" x2="720" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="720" y="919">100</text>
+<line x1="800" y1="100" x2="800" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="800" y="919">150</text>
+<line x1="880" y1="100" x2="880" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="880" y="919">200</text>
+<line x1="960" y1="100" x2="960" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="960" y="919">250</text>
+<line x1="1040" y1="100" x2="1040" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="1040" y="919">300</text>
+<line x1="80" y1="900" x2="1040" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="905" text-anchor="end">-250</text>
+<line x1="80" y1="820" x2="1040" y2="820" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="825" text-anchor="end">-200</text>
+<line x1="80" y1="740" x2="1040" y2="740" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="745" text-anchor="end">-150</text>
+<line x1="80" y1="660" x2="1040" y2="660" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="665" text-anchor="end">-100</text>
+<line x1="80" y1="580" x2="1040" y2="580" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="585" text-anchor="end">-50</text>
+<line x1="80" y1="500" x2="1040" y2="500" stroke="#a59c86" stroke-width="1.6" />
+<text x="68" y="505" text-anchor="end">0</text>
+<line x1="80" y1="420" x2="1040" y2="420" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="425" text-anchor="end">50</text>
+<line x1="80" y1="340" x2="1040" y2="340" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="345" text-anchor="end">100</text>
+<line x1="80" y1="260" x2="1040" y2="260" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="265" text-anchor="end">150</text>
+<line x1="80" y1="180" x2="1040" y2="180" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="185" text-anchor="end">200</text>
+<line x1="80" y1="100" x2="1040" y2="100" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
+<text x="68" y="105" text-anchor="end">250</text>
+<text x="560" y="940">Ost / West (km)</text>
+<text transform="translate(30 500) rotate(-90)">Nord / Süd (km)</text>
+</g>
+<g transform="translate(976 165)" fill="#5b594b" stroke="#5b594b" font-family="Georgia, serif" font-size="15" text-anchor="middle">
+<path d="M0 -32 L8 0 L0 -5 L-8 0 Z" fill="#5b594b"/>
+<path d="M0 32 L8 0 L0 5 L-8 0 Z" fill="#ded5c0"/>
+<path d="M-25 0 H25 M0 -32 V32" fill="none"/>
+<g stroke="none"><text y="-39">N</text><text x="36" y="5">O</text><text y="46">S</text><text x="-36" y="5">W</text></g>
+</g>
+<g font-family="sans-serif" font-size="15" font-weight="600" fill="#263e3a" stroke="#fbf8ef" stroke-width="4" paint-order="stroke">
+<g id="S01" data-east-km="10" data-north-km="-125"><title>S01 · 380 Einwohner · 10, -125 km</title><circle cx="576" cy="700" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="588" y="690" text-anchor="start">S01 · Borins Siedlung</text></g>
+<g id="S02" data-east-km="-30" data-north-km="-120"><title>S02 · 307 Einwohner · -30, -120 km</title><circle cx="512" cy="692" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="524" y="682" text-anchor="start">S02</text></g>
+<g id="S03" data-east-km="20" data-north-km="-165"><title>S03 · 263 Einwohner · 20, -165 km</title><circle cx="592" cy="764" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="604" y="754" text-anchor="start">S03</text></g>
+<g id="S04" data-east-km="60" data-north-km="-130"><title>S04 · 211 Einwohner · 60, -130 km</title><circle cx="656" cy="708" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="668" y="698" text-anchor="start">S04</text></g>
+<g id="S05" data-east-km="-65" data-north-km="-170"><title>S05 · 176 Einwohner · -65, -170 km</title><circle cx="456" cy="772" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="468" y="762" text-anchor="start">S05</text></g>
+<g id="S06" data-east-km="90" data-north-km="-175"><title>S06 · 143 Einwohner · 90, -175 km</title><circle cx="704" cy="780" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="716" y="770" text-anchor="start">S06</text></g>
+<g id="N01" data-east-km="5" data-north-km="125"><title>N01 · 207 Einwohner · 5, 125 km</title><circle cx="568" cy="300" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="580" y="290" text-anchor="start">N01</text></g>
+<g id="N02" data-east-km="-75" data-north-km="165"><title>N02 · 173 Einwohner · -75, 165 km</title><circle cx="440" cy="236" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="452" y="226" text-anchor="start">N02</text></g>
+<g id="N03" data-east-km="65" data-north-km="160"><title>N03 · 139 Einwohner · 65, 160 km</title><circle cx="664" cy="244" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="676" y="234" text-anchor="start">N03</text></g>
+<g id="N04" data-east-km="110" data-north-km="185"><title>N04 · 101 Einwohner · 110, 185 km</title><circle cx="736" cy="204" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="748" y="194" text-anchor="start">N04</text></g>
+<g id="O01" data-east-km="165" data-north-km="20"><title>O01 · 288 Einwohner · 165, 20 km</title><circle cx="824" cy="468" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="836" y="458" text-anchor="start">O01</text></g>
+<g id="O02" data-east-km="195" data-north-km="-30"><title>O02 · 243 Einwohner · 195, -30 km</title><circle cx="872" cy="548" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="884" y="538" text-anchor="start">O02</text></g>
+<g id="O03" data-east-km="240" data-north-km="30"><title>O03 · 179 Einwohner · 240, 30 km</title><circle cx="944" cy="452" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="932" y="442" text-anchor="end">O03</text></g>
+<g id="W01" data-east-km="-235" data-north-km="25"><title>W01 · 227 Einwohner · -235, 25 km</title><circle cx="184" cy="460" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="196" y="450" text-anchor="start">W01</text></g>
+<g id="W02" data-east-km="-205" data-north-km="-100"><title>W02 · 163 Einwohner · -205, -100 km</title><circle cx="232" cy="660" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="244" y="650" text-anchor="start">W02</text></g>
+<g id="kareth"><title>Kareth (0, 0)</title><path d="M560 489 L571 500 L560 511 L549 500 Z" fill="#984e2e" stroke="#fffdf5" stroke-width="2"/><text x="578" y="488" font-size="20" fill="#803e23">Kareth</text><text x="578" y="508" font-size="13" font-weight="normal">(0, 0)</text></g>
+</g>
+<g font-family="sans-serif" fill="#41463e" font-size="14">
+<circle cx="80" cy="967" r="6" fill="#366e67"/><text x="94" y="972">Siedlung</text>
+<path d="M240 960 L247 967 L240 974 L233 967 Z" fill="#984e2e"/><text x="255" y="972">Hauptstadt</text>
+<g transform="translate(840 956)"><path d="M0 0 V10 H160 V0 M80 0 V10" fill="none" stroke="#41463e" stroke-width="2"/><rect x="0" y="3" width="80" height="7" fill="#41463e"/><text x="0" y="27" text-anchor="middle">0</text><text x="80" y="27" text-anchor="middle">50</text><text x="160" y="27" text-anchor="middle">100 km</text></g>
+<text x="80" y="994" font-size="13">Kartenausschnitt, kein Landesumriss. Koordinaten gerundet; keine Wegstrecken.</text>
+</g>
+</svg>

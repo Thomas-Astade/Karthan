@@ -34,3 +34,7 @@ Jede erzeugte HTML-Seite zeigt in der Fußzeile die ersten zehn Zeichen des tats
 ## HTTP-Cache (0.11.3)
 
 `assets/server/.htaccess` wird unverändert nach `dist/.htaccess` kopiert und mit den übrigen Dateien übertragen. Die Regel `Header always set Cache-Control "no-cache"` (mit Prüfung auf mod_headers) verlangt eine erneute Validierung vor Wiederverwendung des Browsercaches. ETag und Last-Modified bleiben erhalten. Keine Git-Parameter in Ressourcen-URLs. Nur der Website-Unterordner ist betroffen. Ob der vorgeschaltete nginx den Header auch bei statischen Ressourcen ausliefert, ist nach der Übertragung mit `curl -I https://astade.de/romane/style.css` und einer bedingten Anfrage mit dem aktuellen ETag zu prüfen. Bei fehlendem Header ist die Hosting-Konfiguration zu klären; bei HTTP 500 die Regel zurücknehmen.
+
+## Geografische Arbeitskarte / Geographic working map
+
+Die beiden SVG-Dateien in `assets/images/karthan-working-map-*.svg` sind maßstäbliche Darstellungen der freigegebenen Koordinatentabellen in `de/places.md` und `en/places.md` (50-km-Raster; 1,6 SVG-Einheiten pro km). Der Generator kopiert sie wie andere Bilddateien unverändert. Bei Änderungen der Koordinaten müssen beide SVG-Dateien und beide Tabellen gemeinsam aktualisiert werden. Der Kartenrahmen ist kein Landesumriss. Die Seite `map.md` verlinkt auf die vergrößerbare SVG-Darstellung und die zugrunde liegenden Tabellen.

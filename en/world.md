@@ -6,6 +6,8 @@
 
 [Browse the gazetteer and spatial relationships](places.md)
 
+[View the geographic working map](map.md)
+
 ## Avenor
 
 Elian's homeland and the starting point of his journey.

@@ -6,6 +6,8 @@
 
 [Zum Ortsverzeichnis und den geografischen Lagebeziehungen](places.md)
 
+[Zur geografischen Arbeitskarte](map.md)
+
 ## Avenor
 
 Elians Heimat und der Ausgangspunkt seiner Reise.

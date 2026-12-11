@@ -2,6 +2,8 @@
 
 [← World overview](world.md) · [Geography and demography](welt/geografie.md) · [Chronology and calendar](kalender.md)
 
+[View the scaled working map](map.md)
+
 Source-based working register for the world map, checked against geographically relevant details in all 47 chapters of Volume I (archive v040) and 40 chapters of Volume II (archive v046) and their associated decisions. Descriptive names are not proper names; unlocated scenes and groups may overlap. Binding world decisions, manuscript evidence, reference models and non-binding drafts are distinguished. The register will be supplemented as further details emerge.
 
 [A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
