@@ -4,6 +4,8 @@
 
 [Browse the alphabetical glossary](glossary.md)
 
+[Browse the gazetteer and spatial relationships](places.md)
+
 ## Avenor
 
 Elian's homeland and the starting point of his journey.

@@ -4,6 +4,8 @@ The world
 
 [← Back to the world overview](../world.md)
 
+[Browse the gazetteer](../places.md)
+
 The two novels take place primarily in Avenor and Karthan. This overview combines established geographical facts with places and journeys described in the narrative. A location is specified only where its position is known.
 
 Basis: established worldbuilding decisions of 2 December 2026; national history (council working documents); *What a God Cannot Do* and *Aurelia – The Art of Change*, Volume II through Chapter 40 (novel archive v046).

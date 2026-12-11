@@ -4,6 +4,8 @@
 
 [Zum alphabetischen Begriffslexikon](glossary.md)
 
+[Zum Ortsverzeichnis und den geografischen Lagebeziehungen](places.md)
+
 ## Avenor
 
 Elians Heimat und der Ausgangspunkt seiner Reise.

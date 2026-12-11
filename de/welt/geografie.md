@@ -4,6 +4,8 @@ Die Welt
 
 [← Zurück zur Weltübersicht](../world.md)
 
+[Zum Ortsverzeichnis](../places.md)
+
 Die beiden Romane spielen vor allem in Avenor und Karthan. Der folgende Überblick verbindet die bisher festgelegten geografischen Eckdaten mit den in der Handlung beschriebenen Orten und Reisen. Die genaue Lage eines Ortes wird nur angegeben, wenn sie bekannt ist.
 
 Grundlage: verbindliche Weltfestlegungen vom 2. Dezember 2026; Landesgeschichte (Arbeitsgrundlage des Rates); *Was ein Gott nicht kann* und *Aurelia – Die Kunst der Veränderung*, Band II bis Kapitel 40 (Romanarchiv v046).
