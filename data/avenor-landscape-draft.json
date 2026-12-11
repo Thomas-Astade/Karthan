@@ -1,0 +1,276 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "source": {
+    "outline": "data/avenor-outline-draft.json",
+    "coordinates": "data/avenor-coordinates-draft.json",
+    "chronology": "data/avenor-travel-chronology.json"
+  },
+  "coordinate_system": {
+    "origin": "Kareth",
+    "unit": "km",
+    "axes": [
+      "east",
+      "north"
+    ]
+  },
+  "zones": [
+    {
+      "id": "AV-L01",
+      "kind": "agricultural-mosaic",
+      "de": "Feld- und Wiesenland um Lunavel",
+      "en": "Fields and meadows around Lunavel",
+      "vertices": [
+        [
+          -590,
+          125
+        ],
+        [
+          -555,
+          145
+        ],
+        [
+          -530,
+          128
+        ],
+        [
+          -524,
+          101
+        ],
+        [
+          -525,
+          82
+        ],
+        [
+          -541,
+          72
+        ],
+        [
+          -570,
+          63
+        ],
+        [
+          -601,
+          90
+        ]
+      ],
+      "anchors": [
+        "AV01"
+      ],
+      "chapters": "1",
+      "evidence_de": "Zu Beginn der Fußreise Felder, Wiesen und kleine Gehölze; Ausdehnung und Richtung nicht belegt.",
+      "evidence_en": "Fields, meadows and small groves at the beginning of the walking journey; extent and direction unknown."
+    },
+    {
+      "id": "AV-L02",
+      "kind": "woodland-mosaic",
+      "de": "Waldlandschaft um Sorelin und Tavelle",
+      "en": "Woodland around Sorelin and Tavelle",
+      "vertices": [
+        [
+          -523,
+          115
+        ],
+        [
+          -490,
+          120
+        ],
+        [
+          -462,
+          96
+        ],
+        [
+          -470,
+          60
+        ],
+        [
+          -495,
+          52
+        ],
+        [
+          -518,
+          66
+        ],
+        [
+          -521,
+          88
+        ]
+      ],
+      "anchors": [
+        "AV02",
+        "AV03"
+      ],
+      "chapters": "1–2",
+      "evidence_de": "Wald mit Lichtung und schmaler werdendem Weg, anschließend Dorf mit Wiese am Rand. Die Ausdehnung ist vorgeschlagen.",
+      "evidence_en": "Woodland with a clearing and narrowing road, followed by a village with a meadow at its edge. Extent proposed."
+    },
+    {
+      "id": "AV-L03",
+      "kind": "local-meadow-woodland-mosaic",
+      "de": "Kleine Wald- und Wiesenlandschaft bei Beloran",
+      "en": "Local woodland and meadow mosaic near Beloran",
+      "vertices": [
+        [
+          -500,
+          -49
+        ],
+        [
+          -492,
+          -46
+        ],
+        [
+          -481,
+          -50
+        ],
+        [
+          -479,
+          -59
+        ],
+        [
+          -488,
+          -64
+        ],
+        [
+          -500,
+          -60
+        ]
+      ],
+      "anchors": [
+        "AV04"
+      ],
+      "chapters": "13",
+      "evidence_de": "Lagerwiese hinter einem kleinen Waldstück. Die Zone stellt nur das mögliche Umfeld dar, nicht die tatsächliche Größe des Waldstücks.",
+      "evidence_en": "Camp meadow beyond a small woodland. The zone depicts only possible surroundings, not the actual size of the woodland."
+    },
+    {
+      "id": "AV-L04",
+      "kind": "woodland-mosaic",
+      "de": "Wald- und Bachlandschaft östlich von Lysaven",
+      "en": "Woodland and stream landscape east of Lysaven",
+      "vertices": [
+        [
+          -455,
+          65
+        ],
+        [
+          -430,
+          72
+        ],
+        [
+          -390,
+          62
+        ],
+        [
+          -378,
+          38
+        ],
+        [
+          -388,
+          -10
+        ],
+        [
+          -410,
+          -14
+        ],
+        [
+          -448,
+          -5
+        ],
+        [
+          -468,
+          28
+        ]
+      ],
+      "anchors": [
+        "AV06",
+        "AV08"
+      ],
+      "chapters": "20, 23",
+      "evidence_de": "Auf der Suche nach Liora erste Übernachtung auf einer Lichtung an einem Bach. Die Lage der Lichtung und der genaue Reiseweg sind unbekannt; das Umfeld ist ein Vorschlag.",
+      "evidence_en": "During the search for Liora the first overnight stop is a clearing by a stream. The location of the clearing and exact route are unknown; the landscape is proposed."
+    },
+    {
+      "id": "AV-L05",
+      "kind": "wooded-hill-agricultural-mosaic",
+      "de": "Hügelland und Felder am Vaelis",
+      "en": "Rolling hills and fields near the Vaelis",
+      "vertices": [
+        [
+          -389,
+          100
+        ],
+        [
+          -350,
+          112
+        ],
+        [
+          -311,
+          75
+        ],
+        [
+          -310,
+          36
+        ],
+        [
+          -292,
+          -12
+        ],
+        [
+          -278,
+          -40
+        ],
+        [
+          -259,
+          -72
+        ],
+        [
+          -302,
+          -112
+        ],
+        [
+          -350,
+          -104
+        ],
+        [
+          -375,
+          -65
+        ],
+        [
+          -388,
+          -10
+        ],
+        [
+          -378,
+          38
+        ],
+        [
+          -390,
+          62
+        ]
+      ],
+      "anchors": [
+        "AV09",
+        "AV11"
+      ],
+      "chapters": "25",
+      "evidence_de": "Bei der Flussüberquerung werden die Wälder lichter; sanfte Hügel und Felder prägen die Landschaft. Die Fortsetzung zur Grenzstadt ist eine Annahme.",
+      "evidence_en": "Around the river crossing the woodland becomes thinner; gentle hills and fields characterise the landscape. Extension towards the border town is an assumption."
+    }
+  ],
+  "checks": {
+    "within_approved_outline": true,
+    "anchor_positions_unchanged": true,
+    "no_proper_zone_edge_crossings": true
+  },
+  "constraints": {
+    "western_terrain": null,
+    "northern_mountains": null,
+    "river_source": null,
+    "river_mouth": null,
+    "river_flow_direction": null,
+    "climate": null,
+    "land_use_statistics": null,
+    "principality_boundaries_unchanged": true
+  },
+  "note": "Five local landscape mosaics, not exhaustive land use or precise forest outlines. Locations remain provisional; no new roads, waterways or actual travel routes."
+}

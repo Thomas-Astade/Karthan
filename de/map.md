@@ -211,6 +211,26 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 
 **Freigegeben am 11.12.2026.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die neun Fürstentümer, Küsten, Nachbarländer, Gelände und die Reisezeitprüfung bleiben offen. Die historische Atlaskarte zeigt jetzt beide Länder vollständig.
 
+<a name="avenor-landscape"></a>
+
+## Avenor – Landschaftsentwurf 01
+
+<a href="../images/avenor-landscape-draft-de.svg"><img src="../images/avenor-landscape-draft-de.svg" alt="Avenor – Landschaftsentwurf 01" style="display:block;width:100%;height:auto"></a>
+
+[Landschaftskarte in voller Größe öffnen (SVG)](../images/avenor-landscape-draft-de.svg)
+
+Fünf Landschaftsmosaike knüpfen an die im ersten Roman beschriebenen Schauplätze und Reisebeobachtungen an. Die Umrisse sind neue Vorschläge, keine aus dem Roman ableitbaren Flächengrenzen.
+
+| Kennung | Landschaft | Band I, Kapitel | Beleg und Annahme |
+| --- | --- | --- | --- |
+| AV-L01 | Feld- und Wiesenland um Lunavel | 1 | Zu Beginn der Fußreise Felder, Wiesen und kleine Gehölze; Ausdehnung und Richtung nicht belegt. |
+| AV-L02 | Waldlandschaft um Sorelin und Tavelle | 1–2 | Wald mit Lichtung und schmaler werdendem Weg, anschließend Dorf mit Wiese am Rand. Die Ausdehnung ist vorgeschlagen. |
+| AV-L03 | Kleine Wald- und Wiesenlandschaft bei Beloran | 13 | Lagerwiese hinter einem kleinen Waldstück. Die Zone stellt nur das mögliche Umfeld dar, nicht die tatsächliche Größe des Waldstücks. |
+| AV-L04 | Wald- und Bachlandschaft östlich von Lysaven | 20, 23 | Auf der Suche nach Liora erste Übernachtung auf einer Lichtung an einem Bach. Die Lage der Lichtung und der genaue Reiseweg sind unbekannt; das Umfeld ist ein Vorschlag. |
+| AV-L05 | Hügelland und Felder am Vaelis | 25 | Bei der Flussüberquerung werden die Wälder lichter; sanfte Hügel und Felder prägen die Landschaft. Die Fortsetzung zur Grenzstadt ist eine Annahme. |
+
+Alle Zonen liegen innerhalb des freigegebenen Avenor-Umrisses. Der westliche Landesteil, Gebirge, Klima, Quellen und Mündungen, Straßen und genaue Landnutzung bleiben offen. Die Grenzen der neun Fürstentümer werden hier nicht verändert. Erst nach Freigabe werden die Landschaften in die historische Atlaskarte übernommen.
+
 <a name="avenor-principalities"></a>
 
 ## Avenor – Fürstentümer, Entwurf 01

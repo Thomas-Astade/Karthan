@@ -211,6 +211,26 @@ The border routes are of the same order as the earlier non-binding modelling ass
 
 **Approved on 11 December 2026.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. The nine principalities, coasts, neighbouring countries, terrain and travel-time checks remain open. The historical atlas now shows both countries in full.
 
+<a name="avenor-landscape"></a>
+
+## Avenor – landscape draft 01
+
+<a href="../images/avenor-landscape-draft-en.svg"><img src="../images/avenor-landscape-draft-en.svg" alt="Avenor – landscape draft 01" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size landscape map (SVG)](../images/avenor-landscape-draft-en.svg)
+
+Five landscape mosaics build on the settings and travel observations in Volume I. Their outlines are new proposals, not boundaries derivable from the novel.
+
+| Code | Landscape | Volume I, chapters | Evidence and assumption |
+| --- | --- | --- | --- |
+| AV-L01 | Fields and meadows around Lunavel | 1 | Fields, meadows and small groves at the beginning of the walking journey; extent and direction unknown. |
+| AV-L02 | Woodland around Sorelin and Tavelle | 1–2 | Woodland with a clearing and narrowing road, followed by a village with a meadow at its edge. Extent proposed. |
+| AV-L03 | Local woodland and meadow mosaic near Beloran | 13 | Camp meadow beyond a small woodland. The zone depicts only possible surroundings, not the actual size of the woodland. |
+| AV-L04 | Woodland and stream landscape east of Lysaven | 20, 23 | During the search for Liora the first overnight stop is a clearing by a stream. The location of the clearing and exact route are unknown; the landscape is proposed. |
+| AV-L05 | Rolling hills and fields near the Vaelis | 25 | Around the river crossing the woodland becomes thinner; gentle hills and fields characterise the landscape. Extension towards the border town is an assumption. |
+
+All zones lie within Avenor’s approved outline. Western terrain, mountains, climate, river sources and mouths, roads and precise land use remain open. The nine principality boundaries are unchanged here. The landscapes will be added to the historical atlas after approval.
+
 <a name="avenor-principalities"></a>
 
 ## Avenor – principalities, draft 01
