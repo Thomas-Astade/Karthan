@@ -20,7 +20,7 @@ Die folgenden Arbeitskarten und Erläuterungen dokumentieren die Entwicklung der
 
 <details class="atlas-technical"><summary>Geografische Grundlagen, Gebirge, Flüsse und Landschaften</summary>
 
-Eine künstlerische Ansicht der vorhandenen Geografie im historischen Kartenstil. Der Maßstab bleibt einheitlich (900 × 500 km Kartenausschnitt, 1,8 SVG-Einheiten pro km). Der Entwurf übernimmt den Landesumriss, die gemeinsame Grenze, die vier Flüsse, Landschaftszonen, vorhandene Straßen und die 41 benannten Punktlagen sowie den Anleger aus den bisherigen Daten. Die weich gezeichneten Landschaftsübergänge, Federzeichnungen und geglätteten Flusslinien sind illustrativ. Alle Stützpunkte, Ortslagen und die exakten Arbeitskartengeometrien bleiben unverändert. Provinzgrenzen und -namen sind zugunsten der Lesbarkeit in der separaten [politischen Karte](#provinces) zu finden. Äußere Grenzen Avenors, zusätzliche Straßen und unbekannte Landschaften werden nicht erfunden. Die Ortslagen und Wege bleiben zum Teil vorläufig; die technischen Arbeitskarten bleiben erhalten.
+Eine künstlerische Ansicht der vorhandenen Geografie im historischen Kartenstil. Der Maßstab bleibt einheitlich (1,8 SVG-Einheiten pro km, beide Landesumrisse vollständig sichtbar). Der Entwurf übernimmt den Landesumriss, die gemeinsame Grenze, die vier Flüsse, Landschaftszonen, vorhandene Straßen und die 41 benannten Punktlagen sowie den Anleger aus den bisherigen Daten. Die weich gezeichneten Landschaftsübergänge, Federzeichnungen und geglätteten Flusslinien sind illustrativ. Alle Stützpunkte, Ortslagen und die exakten Arbeitskartengeometrien bleiben unverändert. Provinzgrenzen und -namen sind zugunsten der Lesbarkeit in der separaten [politischen Karte](#provinces) zu finden. Avenors freigegebener Umriss ist übernommen; zusätzliche Straßen und unbekannte Landschaften bleiben offen. Die Ortslagen und Wege bleiben zum Teil vorläufig; die technischen Arbeitskarten bleiben erhalten.
 
 Die erste maßstäbliche Arbeitskarte enthält Kareth als Koordinatenursprung und die 15 freigegebenen Siedlungslagen. Jede Rastereinheit entspricht 50 km. Die Koordinaten sind gerundete Lageangaben, keine exakten Vermessungen.
 
@@ -209,7 +209,7 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 | Maximale Ausdehnung Nord–Süd | 545 km |
 | Gemeinsame Grenze (unverändert) | 321,2 km |
 
-**Freigegeben am 11.12.2026.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die neun Fürstentümer, Küsten, Nachbarländer, Gelände und die Reisezeitprüfung bleiben offen. Die historische Atlaskarte wird auf Grundlage des freigegebenen Umrisses erweitert.
+**Freigegeben am 11.12.2026.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die neun Fürstentümer, Küsten, Nachbarländer, Gelände und die Reisezeitprüfung bleiben offen. Die historische Atlaskarte zeigt jetzt beide Länder vollständig.
 
 <a name="avenor"></a>
 

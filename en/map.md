@@ -20,7 +20,7 @@ The following working maps and notes document the development of the fictional w
 
 <details class="atlas-technical"><summary>Geographical foundations, mountains, rivers and landscapes</summary>
 
-An artistic view of the existing geography in historical cartographic style. The scale remains uniform (900 × 500 km map window, 1.8 SVG units per km). The draft retains the national outline, shared border, four rivers, landscape zones, existing roads and the 41 named point positions plus the landing from previous data. Soft landscape transitions, pen-style drawings and smoothed river lines are illustrative. All control points, locations and exact working-map geometries remain unchanged. Provincial boundaries and names remain in the separate [political map](#provinces) for legibility. No external boundaries of Avenor, additional roads or unknown landscapes are invented. Some places and roads remain provisional; the technical working maps remain available.
+An artistic view of the existing geography in historical cartographic style. The scale remains uniform (1.8 SVG units per km, both territorial outlines fully visible). The draft retains the national outline, shared border, four rivers, landscape zones, existing roads and the 41 named point positions plus the landing from previous data. Soft landscape transitions, pen-style drawings and smoothed river lines are illustrative. All control points, locations and exact working-map geometries remain unchanged. Provincial boundaries and names remain in the separate [political map](#provinces) for legibility. Avenor’s approved outline is included; additional roads and unknown landscapes remain open. Some places and roads remain provisional; the technical working maps remain available.
 
 The first scaled working map contains Kareth as the coordinate origin and the 15 approved settlement positions. Each grid interval represents 50 km. Coordinates are rounded positions, not exact survey measurements.
 
@@ -209,7 +209,7 @@ The border routes are of the same order as the earlier non-binding modelling ass
 | Maximum north–south extent | 545 km |
 | Shared border (unchanged) | 321.2 km |
 
-**Approved on 11 December 2026.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. The nine principalities, coasts, neighbouring countries, terrain and travel-time checks remain open. The historical atlas will be extended using the approved outline.
+**Approved on 11 December 2026.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. The nine principalities, coasts, neighbouring countries, terrain and travel-time checks remain open. The historical atlas now shows both countries in full.
 
 <a name="avenor"></a>
 

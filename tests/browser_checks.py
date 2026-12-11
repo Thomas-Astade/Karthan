@@ -145,7 +145,7 @@ def atlas_checks(page, base, lang):
         assert page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2')
         box = container.bounding_box()
         assert box and box['width'] >= width * 0.90, (width, box)
-        assert abs(box['width'] / box['height'] - 1800 / 1160) < .02, box
+        assert abs(box['width'] / box['height'] - 2320 / 1380) < .02, box
         dimensions = frame.locator('svg').evaluate('el => ({width: el.clientWidth, height: el.clientHeight, viewport: innerWidth})')
         assert abs(dimensions['width'] - dimensions['viewport']) <= 2, dimensions
         page.locator('#atlas-zoom').check()
