@@ -7,7 +7,7 @@ import json
 import os
 from pathlib import Path
 import threading
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urljoin, urlsplit
 
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright, expect
@@ -119,10 +119,15 @@ def search_checks(page, lang, inline):
         link = results.locator('a[href*="#"]').first
         href = link.get_attribute('href')
         assert href
-        link.click()
-        fragment = urlsplit(page.url).fragment
+        target_url = urljoin(page.url, href)
+        fragment = unquote(urlsplit(target_url).fragment)
         assert fragment
-        assert page.evaluate('(id) => !!document.getElementById(decodeURIComponent(id))', fragment)
+        link.click()
+        page.wait_for_url(target_url, wait_until='domcontentloaded')
+        # Navigation may update the URL before the target DOM is complete.
+        page.wait_for_function(
+            '(id) => !!document.getElementById(id)', arg=fragment)
+        assert page.evaluate('(id) => !!document.getElementById(id)', fragment), target_url
         page.go_back()
         query = page.locator('#search-query')
     query.fill('xyzzy_no_matching_page')
