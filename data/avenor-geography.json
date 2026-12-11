@@ -1,0 +1,23 @@
+{
+  "status": "approved",
+  "revision": 1,
+  "approval_date": "2026-12-11",
+  "approval_source": "Author approval of proposed geographic and demographic figures",
+  "country": "Avenor",
+  "area_km2_approx": 250000,
+  "population_approx": 6000000,
+  "population_density_per_km2_calculated": 24,
+  "political_structure": "independent principalities",
+  "principality_count": 9,
+  "common_capital": null,
+  "common_capital_exists": false,
+  "open": {
+    "outer_boundary": null,
+    "dimensions": null,
+    "principalities": null,
+    "principality_capitals": null,
+    "regional_population_distribution": null,
+    "terrain": null
+  },
+  "note": "Approved approximate aggregate figures; no approval of geographic outlines, point coordinates or internal boundaries."
+}

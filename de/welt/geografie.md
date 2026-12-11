@@ -13,6 +13,7 @@ Grundlage: verbindliche Weltfestlegungen vom 2. Dezember 2026; Landesgeschichte 
 **Inhalt**
 
 - [Avenor und Karthan](#laender)
+- [Avenor in Zahlen](#avenor-zahlen)
 - [Karthan in Zahlen](#zahlen)
 - [Kareth und andere Siedlungen](#kareth)
 - [Provinzen und Landschaft](#provinzen)
@@ -25,7 +26,21 @@ Grundlage: verbindliche Weltfestlegungen vom 2. Dezember 2026; Landesgeschichte 
 
 ## Avenor und Karthan
 
-Avenor liegt westlich von Karthan und besteht aus unabhängigen Fürstentümern. Es ist Elians und Lioras Heimat. In Avenor ziehen Schaustellergruppen mit ihren Wagen von Ort zu Ort. Der erste Roman beschreibt unter anderem Elians Heimatdorf, die Schule, die Lichtung mit Thomas’ Wagen und die Reise der Schausteller. Die Namen und die Zahl der Fürstentümer sowie die Fläche und Einwohnerzahl Avenors sind nicht festgelegt. Karthan ist dagegen ein einheitliches Königreich mit einer gemeinsamen Herrschafts- und Eigentumsordnung.
+Avenor liegt westlich von Karthan und besteht aus unabhängigen Fürstentümern. Es ist Elians und Lioras Heimat. In Avenor ziehen Schaustellergruppen mit ihren Wagen von Ort zu Ort. Der erste Roman beschreibt unter anderem Elians Heimatdorf, die Schule, die Lichtung mit Thomas’ Wagen und die Reise der Schausteller. Seit der Freigabe vom 11. Dezember 2026 sind die Gesamtfläche, Einwohnerzahl und Anzahl der Fürstentümer verbindlich als Größenordnungen festgelegt. Avenor hat keine gemeinsame Hauptstadt. Die Namen, Hauptorte und Grenzen der einzelnen Fürstentümer bleiben offen. Karthan ist dagegen ein einheitliches Königreich mit einer gemeinsamen Herrschafts- und Eigentumsordnung.
+
+<a name="avenor-zahlen"></a>
+
+## Avenor in Zahlen
+
+| Merkmal | Freigegebene Größenordnung |
+| --- | ---: |
+| Gesamtfläche | ca. 250.000 km² |
+| Einwohner | ca. 6.000.000 |
+| Durchschnittliche Bevölkerungsdichte (rechnerisch) | 24 Einwohner/km² |
+| Unabhängige Fürstentümer | 9 |
+| Gemeinsame Hauptstadt | Keine |
+
+Die Zahlen beschreiben den gesamten Landesverbund, nicht ein einheitliches Königreich. Sie legen weder die Bevölkerungsverteilung noch die Größe der einzelnen Fürstentümer fest. Die Landesgrenzen und die bisher provisorischen Ortskoordinaten sind damit nicht freigegeben.
 
 <a name="zahlen"></a>
 
@@ -88,7 +103,7 @@ Die vier parallelen Organisationsstrukturen Karthans sind Wirtschaftsorganisatio
 
 ## Was noch nicht kartiert ist
 
-Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die genauen Grenzen aller Provinzen, die Lage weiterer Städte, weitere Gewässernamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Für Avenor fehlen zudem verlässliche Gesamtzahlen. Die bestätigte Größenordnung v004 beträgt ca. 600 km West–Ost und 450 km Nord–Süd. Die 500 × 400 km in v019 sind ein unverbindlicher Entwurf. Die freigegebenen relativen Lagen von 15 Siedlungen stehen im [Ortsverzeichnis](../places.md#settlements). Ein endgültiger Landesumriss ist nicht festgelegt. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
+Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die genauen Grenzen aller Provinzen, die Lage weiterer Städte, weitere Gewässernamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Avenors Gesamtfläche und Einwohnerzahl sind festgelegt; seine geografische Ausdehnung und inneren Grenzen bleiben offen. Die bestätigte Größenordnung v004 beträgt ca. 600 km West–Ost und 450 km Nord–Süd. Die 500 × 400 km in v019 sind ein unverbindlicher Entwurf. Die freigegebenen relativen Lagen von 15 Siedlungen stehen im [Ortsverzeichnis](../places.md#settlements). Ein endgültiger Landesumriss ist nicht festgelegt. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
 
 ## Weiterführende Dokumentation
 

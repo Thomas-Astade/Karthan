@@ -13,6 +13,7 @@ Basis: established worldbuilding decisions of 2 December 2026; national history 
 **Contents**
 
 - [Avenor and Karthan](#laender)
+- [Avenor in figures](#avenor-zahlen)
 - [Karthan in figures](#zahlen)
 - [Kareth and other settlements](#kareth)
 - [Provinces and landscape](#provinzen)
@@ -25,7 +26,21 @@ Basis: established worldbuilding decisions of 2 December 2026; national history 
 
 ## Avenor and Karthan
 
-Avenor lies to the west of Karthan and consists of independent principalities. It is the homeland of Elian and Liora. Travelling performers move from place to place in wagons. The first novel describes Elian’s home village, its school, the clearing with Thomas’s wagon and the performers’ travels. The names and number of the principalities, the area and the population of Avenor have not been established. Karthan, by contrast, is a single kingdom with a shared system of government and ownership.
+Avenor lies to the west of Karthan and consists of independent principalities. It is the homeland of Elian and Liora. Travelling performers move from place to place in wagons. The first novel describes Elian’s home village, its school, the clearing with Thomas’s wagon and the performers’ travels. The aggregate area, population and number of principalities were established by the author's approval on 11 December 2026. Avenor has no common capital. The names, seats and boundaries of its individual principalities remain open. Karthan, by contrast, is a single kingdom with a shared system of government and ownership.
+
+<a name="avenor-zahlen"></a>
+
+## Avenor in figures
+
+| Feature | Approved approximate figure |
+| --- | ---: |
+| Total area | approx. 250,000 km² |
+| Population | approx. 6,000,000 |
+| Average population density (calculated) | 24 inhabitants/km² |
+| Independent principalities | 9 |
+| Common capital | None |
+
+These figures describe the entire association of principalities, not a single kingdom. They do not determine the population distribution or the size of individual principalities. Neither national boundaries nor provisional place coordinates are approved by this decision.
 
 <a name="zahlen"></a>
 
@@ -88,7 +103,7 @@ Karthan has four parallel organisational structures: the economic organisation, 
 
 ## What remains unmapped
 
-A complete world map cannot be derived from the established facts. In particular, precise border geometry, the exact boundaries of all provinces, the locations of further towns, river names, distances, information on coasts and mountains, and comprehensive climate data remain open. Reliable aggregate figures for Avenor are also lacking. The earlier approximate dimensions of the kingdom and the later differing map proposal have not been finally reconciled. No definitive dimensions are therefore given here. These gaps are not filled with invented locations or distances inferred from travel times.
+A complete world map cannot be derived from the established facts. In particular, precise border geometry, the exact boundaries of all provinces, the locations of further towns, river names, distances, information on coasts and mountains, and comprehensive climate data remain open. Avenor's aggregate area and population are established; its geographical extent and internal boundaries remain open. The earlier approximate dimensions of the kingdom and the later differing map proposal have not been finally reconciled. No definitive dimensions are therefore given here. These gaps are not filled with invented locations or distances inferred from travel times.
 
 ## Further documentation
 

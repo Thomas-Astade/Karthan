@@ -51,7 +51,7 @@ The novels establish Avenor west of Karthan. Two guarded crossings are documente
 
 **Proposal:** The dashed brown line marks a continuous part of the existing outline from (−230, +140) to (−210, −130), following its western bulge. Its geometric length is about 321 km; this is a draft value, not a historically or narratively attested border length. Karthan’s area and outline are unchanged.
 
-The label Avenor indicates only its documented direction. Neither its area nor its outer borders or internal principality boundaries are established. The positions of the two crossings, the distance between them and their road connections remain open; no invented crossing points are plotted. The identity of the four later-mentioned border locations with the crossings is also unconfirmed.
+The label Avenor indicates only its documented direction. Avenor's approved total area is approximately 250,000 km². Its external boundaries and the boundaries of its nine principalities remain open. The positions of the two crossings, the distance between them and their road connections remain open; no invented crossing points are plotted. The identity of the four later-mentioned border locations with the crossings is also unconfirmed.
 
 ## Draukar – mountain draft 01
 
@@ -207,7 +207,7 @@ The map window expands from 600 to 900 km east–west (−600 to +300 km relativ
 
 [Open full-size transport and province map (SVG)](../images/karthan-avenor-transport-draft-en.svg)
 
-The second map retains existing provincial areas, seats, roads and rivers in Karthan unchanged. Approved province names remain visible. New Avenorian settings are positioned identically in both views. No new roads, abduction route, external borders or principalities of Avenor are established. Travel-time checks and approval of the new coordinates remain pending.
+The second map retains existing provincial areas, seats, roads and rivers in Karthan unchanged. Approved province names remain visible. New Avenorian settings are positioned identically in both views. The map establishes no new roads, abduction route or external or internal boundaries of Avenor. Travel-time checks and approval of the new coordinates remain pending.
 
 Sources: [Gazetteer](places.md#avenor-register) · [Travel chronology](places.md#avenor-travel) · [Coordinate draft 01](places.md#avenor-coordinates).
 

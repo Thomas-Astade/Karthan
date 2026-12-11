@@ -51,7 +51,7 @@ Avenor liegt nach den Romanen westlich von Karthan. Zwei bewachte Übergänge si
 
 **Vorschlag:** Die braun gestrichelte Linie bezeichnet einen zusammenhängenden Abschnitt des bestehenden Umrisses vom Punkt (−230, +140) bis (−210, −130), entlang der westlichen Ausbuchtung. Seine geometrische Länge beträgt rund 321 km; das ist ein Entwurfswert, keine historisch oder im Roman belegte Grenzlänge. Fläche und Umriss Karthans bleiben unverändert.
 
-Die Beschriftung Avenors kennzeichnet lediglich seine belegte Richtung. Weder seine Fläche noch seine äußeren Grenzen oder die Grenzen seiner Fürstentümer werden festgelegt. Die Lage der beiden Grenzübergänge, ihre Entfernung zueinander und ihre Straßenanbindungen bleiben offen; es werden keine Übergänge als Punkte erfunden. Auch die Identität der vier später genannten Grenzorte mit den Übergängen ist nicht gesichert.
+Die Beschriftung Avenors kennzeichnet lediglich seine belegte Richtung. Avenors freigegebene Gesamtfläche beträgt rund 250.000 km². Seine äußeren Grenzen und die Grenzen seiner neun Fürstentümer bleiben offen. Die Lage der beiden Grenzübergänge, ihre Entfernung zueinander und ihre Straßenanbindungen bleiben offen; es werden keine Übergänge als Punkte erfunden. Auch die Identität der vier später genannten Grenzorte mit den Übergängen ist nicht gesichert.
 
 ## Draukar – Gebirgsentwurf 01
 
@@ -207,7 +207,7 @@ Der Kartenausschnitt ist von 600 auf 900 km West–Ost erweitert (−600 bis +30
 
 [Verkehrs- und Provinzkarte in voller Größe (SVG)](../images/karthan-avenor-transport-draft-de.svg)
 
-Die zweite Karte übernimmt die bestehenden Provinzflächen, Hauptorte, Straßen und Flüsse Karthans unverändert. Die freigegebenen Provinznamen bleiben sichtbar. Die neuen Avenor-Schauplätze sind in beiden Ansichten identisch positioniert. Keine neuen Straßentrassen, keine Entführungsroute, keine äußeren Grenzen oder Fürstentümer Avenors werden festgelegt. Die Reisezeitprüfung und die Freigabe der neuen Koordinaten stehen noch aus.
+Die zweite Karte übernimmt die bestehenden Provinzflächen, Hauptorte, Straßen und Flüsse Karthans unverändert. Die freigegebenen Provinznamen bleiben sichtbar. Die neuen Avenor-Schauplätze sind in beiden Ansichten identisch positioniert. Die Karte legt keine neuen Straßentrassen, keine Entführungsroute und keine äußeren oder inneren Grenzen Avenors fest. Die Reisezeitprüfung und die Freigabe der neuen Koordinaten stehen noch aus.
 
 Grundlagen: [Ortsregister](places.md#avenor-register) · [Reisechronologie](places.md#avenor-travel) · [Koordinatenentwurf 01](places.md#avenor-coordinates).
 

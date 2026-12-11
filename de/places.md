@@ -28,7 +28,8 @@ Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografis
 
 **Art:** Landesverbund  
 **Belegt:** Westlich von Karthan; unabhängige Fürstentümer, Heimat Elians und Lioras.  
-**Offen:** Fläche, Einwohnerzahl, Namen und Grenzen der Fürstentümer, äußere Landesgrenzen.
+**Freigegeben (11.12.2026):** Rund 250.000 km², 6 Millionen Einwohner, rechnerisch 24 Einwohner/km², neun unabhängige Fürstentümer, keine gemeinsame Hauptstadt.  
+**Offen:** Namen, Hauptorte, Flächen und Grenzen der einzelnen Fürstentümer sowie äußere Landesgrenzen.
 
 [Quelle und Zusammenhang](welt/geografie.md#laender)
 
