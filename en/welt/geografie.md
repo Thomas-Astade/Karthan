@@ -88,7 +88,7 @@ Karthan has four parallel organisational structures: the economic organisation, 
 
 ## What remains unmapped
 
-A complete world map cannot be derived from the established facts. In particular, precise border geometry, the names and boundaries of all provinces, the locations of further towns, river names, distances, information on coasts and mountains, and comprehensive climate data remain open. Reliable aggregate figures for Avenor are also lacking. The earlier approximate dimensions of the kingdom and the later differing map proposal have not been finally reconciled. No definitive dimensions are therefore given here. These gaps are not filled with invented locations or distances inferred from travel times.
+A complete world map cannot be derived from the established facts. In particular, precise border geometry, the exact boundaries of all provinces, the locations of further towns, river names, distances, information on coasts and mountains, and comprehensive climate data remain open. Reliable aggregate figures for Avenor are also lacking. The earlier approximate dimensions of the kingdom and the later differing map proposal have not been finally reconciled. No definitive dimensions are therefore given here. These gaps are not filled with invented locations or distances inferred from travel times.
 
 ## Further documentation
 
@@ -119,3 +119,6 @@ Decisions v004: approximately 600 km west–east and 450 km north–south; v019 
 
 
 The approved names of the main river and northern mountain range are Eldrun and Draukar. All names appear in the [gazetteer](../places.md#province-names); the geographical drafts are shown on the [working map](../map.md).
+
+
+The remaining geographical names, including provincial seats, settlements, tributaries, woodlands and Avenorian settings, are listed in the [name register](../places.md#geographic-names). Map positions and border geometry remain separate from name approval.

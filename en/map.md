@@ -59,7 +59,7 @@ The Eldrun flows downstream towards the south at Kareth; its name is approved. T
 | Kareth–landing, by river | approx. 130 km | 129.5 km |
 | Landing–S01, overland | approx. 20 km | 19.9 km |
 
-These values are calculated by summing straight segments of the map lines. They are not more precise narrative facts. The proposed river touches the draft national outline only at its southern exit. Beyond Karthan its course and mouth remain open; no sea is presumed. Tributary names, elevation profile, discharge, further navigability and the connection with the river in the irrigation dispute also remain open. A possible border river reach for the irrigation dispute is described in the provincial draft.
+These values are calculated by summing straight segments of the map lines. They are not more precise narrative facts. The proposed river touches the draft national outline only at its southern exit. Beyond Karthan its course and mouth remain open; no sea is presumed. Elevation profile, discharge, further navigability and the connection with the river in the irrigation dispute also remain open. A possible border river reach for the irrigation dispute is described in the provincial draft.
 
 ## Woodland and farming – draft 01
 
@@ -133,18 +133,18 @@ The established figures for Karthan are about 100 towns and 7,200 villages; Kare
 
 | Province | Seat (draft) | East (km) | North (km) |
 | --- | --- | ---: | ---: |
-| PC-A | H-PC-A | -75 | 39 |
+| PC-A | Feldaris (H-PC-A) | -75 | 39 |
 | PC-B | Kareth | 0 | 0 |
-| PC-C | H-PC-C | -90 | -45 |
-| PN-A | H-PN-A | -33 | 139 |
-| PN-B | H-PN-B | 145 | 128 |
-| PN-C | H-PN-C | -192 | 126 |
-| PO-A | H-PO-A | 150 | -5 |
-| PO-B | H-PO-B | 249 | -10 |
-| PS-A | H-PS-A | -15 | -98 |
-| PS-B | H-PS-B | 110 | -105 |
-| PW-A | H-PW-A | -210 | -5 |
-| PW-B | H-PW-B | -170 | -113 |
+| PC-C | Velmorath (H-PC-C) | -90 | -45 |
+| PN-A | Keldros (H-PN-A) | -33 | 139 |
+| PN-B | Vardek (H-PN-B) | 145 | 128 |
+| PN-C | Marneth (H-PN-C) | -192 | 126 |
+| PO-A | Talmera (H-PO-A) | 150 | -5 |
+| PO-B | Ruskell (H-PO-B) | 249 | -10 |
+| PS-A | Nemrath (H-PS-A) | -15 | -98 |
+| PS-B | Ildesk (H-PS-B) | 110 | -105 |
+| PW-A | Othrek (H-PW-A) | -210 | -5 |
+| PW-B | Brelvik (H-PW-B) | -170 | -113 |
 
 Each proposed location lies within its province. The regional network comprises 15 main road connections and three local links. Routes are schematic polylines, not surveyed or fully constructed roads. Gradients, passes, bridges, fords, flooding and road quality remain to be checked; in particular a river intersection on the map is not yet a documented crossing.
 
@@ -169,7 +169,7 @@ The border routes are of the same order as the earlier non-binding modelling ass
 
 [Open full-size geographic map (SVG)](../images/karthan-avenor-working-draft-en.svg)
 
-The map window expands from 600 to 900 km east–west (−600 to +300 km relative to Kareth). The 50 km grid, coordinate origin, all existing landscape geometry and 15 approved settlement positions are unchanged. The extension adds 14 point positions including G1/G2 and the local river segment AV07. Purple markers identify newly proposed story-setting positions; the crossings remain existing drafts. Elian’s home village and the abduction town are labelled directly. The key identifies the remaining codes.
+The map window expands from 600 to 900 km east–west (−600 to +300 km relative to Kareth). The 50 km grid, coordinate origin, all existing landscape geometry and 15 approved settlement positions are unchanged. The extension adds 14 point positions including G1/G2 and the local river segment AV07. Purple markers identify newly proposed story-setting positions; the crossings remain existing drafts. The settings bear their proper names, including Lunavel (Elian’s home village) and Lysaven (abduction town). The key identifies their roles in the story.
 
 <a href="../images/karthan-avenor-transport-draft-en.svg"><img src="../images/karthan-avenor-transport-draft-en.svg" alt="Avenor and Karthan: transport and province map with Volume I settings" style="display:block;width:100%;height:auto"></a>
 
@@ -184,3 +184,8 @@ Sources: [Gazetteer](places.md#avenor-register) · [Travel chronology](places.md
 The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. The wider water network, additional roads, coasts and unlocated places remain open; provincial borders and routes are proposals only. The plotted river system is a geometric proposal. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.
 
 [Open mapping questions and consistency checks](places.md#mapping)
+
+
+## Naming
+
+Geographical names have been adopted; see the [name register](places.md#geographic-names). Approval of names does not change the draft status of borders, new place positions or roads. Etymology remains open.

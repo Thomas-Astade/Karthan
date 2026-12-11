@@ -6,7 +6,7 @@
 
 Source-based working register for the world map, checked against geographically relevant details in all 47 chapters of Volume I (archive v040) and 40 chapters of Volume II (archive v046) and their associated decisions. Descriptive names are not proper names; unlocated scenes and groups may overlap. Binding world decisions, manuscript evidence, reference models and non-binding drafts are distinguished. The register will be supplemented as further details emerge.
 
-[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Avenorian border region](#avenor-register) · [Avenor travel chronology](#avenor-travel) · [Coordinate draft](#avenor-coordinates) · [Province names](#province-names) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
+[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Avenorian border region](#avenor-register) · [Avenor travel chronology](#avenor-travel) · [Coordinate draft](#avenor-coordinates) · [Name register](#geographic-names) · [Province names](#province-names) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
 
 <a name="letter-a"></a>
 
@@ -14,7 +14,7 @@ Source-based working register for the world map, checked against geographically 
 
 <a name="verwaltungsstadt"></a>
 
-### Administrative town in Karthan
+### Tervosk – Administrative town in Karthan
 
 I, ch. 27: about half a day’s ride southeast of the place where directions were obtained; administration responsible for extending the guest letter. No fixed kilometre distance.
 
@@ -40,39 +40,39 @@ Building near the royal palace in Kareth; Thomas’s residence and workplace (I,
 
 <a name="grenze-nord"></a>
 
-### Border crossing, northern
+### Drevan – Border crossing, northern
 
-**Type:** Border crossing (unnamed)  
+**Type:** Border crossing   
 **Documented:** On the shared border; closed to foreign guests during Elian’s search for Liora. The alternative crossing lies farther south.  
-**Open:** Name and position; ‘northern’ describes only the relation to the other crossing, not the north of the country.
+**Open:** position; ‘northern’ describes only the relation to the other crossing, not the north of the country.
 
 [Source and context](welt/geografie.md#grenze)
 
 <a name="grenze-sued"></a>
 
-### Border crossing, southern
+### Sarneth – Border crossing, southern
 
-**Type:** Border crossing (unnamed)  
+**Type:** Border crossing   
 **Documented:** On the shared border; south of the closed crossing. Elian and Leomar divert there (Volume I, Chapter 25).  
-**Open:** Name, coordinates, distance from the first crossing and road network.
+**Open:** coordinates, distance from the first crossing and road network.
 
 [Source and context](welt/geografie.md#grenze)
 
 <a name="grenzstadt"></a>
 
-### Border town in Avenor
+### Rovelane – Border town in Avenor
 
-**Type:** Town (unnamed)  
+**Type:** Town   
 **Documented:** Near the border with Karthan; relies on trade between the two countries. Elian and Leomar arrive on the eighth day of the abduction chronology (Volume I, Chapter 25).  
-**Open:** Name, coordinates and distance to the crossing used.
+**Open:** coordinates and distance to the crossing used.
 
 [Source and context](welt/geografie.md#grenze)
 
 <a name="avenor-bruecke"></a>
 
-### Fortified river bridge
+### Vaelisar – Fortified river bridge
 
-Across the river shown on the map in Chapter 23, before reaching the national border. (Volume I, Chapter 25). Proper name and exact location unknown.
+Across the river shown on the map in Chapter 23, before reaching the national border. (Volume I, Chapter 25). Name established, exact position unknown.
 
 <a name="letter-c"></a>
 
@@ -80,9 +80,9 @@ Across the river shown on the map in Chapter 23, before reaching the national bo
 
 <a name="lichtung"></a>
 
-### Clearing with Thomas’s wagon
+### Sorelin – Clearing with Thomas’s wagon
 
-**Type:** Scene (unnamed)  
+**Type:** Scene   
 **Documented:** In Avenor; scene of the encounter with Thomas in Volume I. A mobile wagon is not a permanent geographical feature.  
 **Documented:** Elian enters the woodland in the afternoon and leaves the road for the clearing in the evening. The next day he reaches the first entertainers’ village around noon in Thomas’s wagon (Volume I, Chapters 1–2).  
 **Open:** Coordinates and route lengths.
@@ -108,9 +108,9 @@ In Avenor; after crossing the border, Dorena continues by wagon (II, ch. 13). Na
 
 <a name="suchreise-dorf"></a>
 
-### Village visited to help a traveller
+### Mireval – Village visited to help a traveller
 
-Detour to a village with a wheelwright, almost opposite Elian’s desired eastward direction. (Volume I, Chapter 23). Proper name and exact location unknown.
+Detour to a village with a wheelwright, almost opposite Elian’s desired eastward direction. (Volume I, Chapter 23). Name established, exact position unknown.
 
 <a name="letter-e"></a>
 
@@ -129,11 +129,11 @@ Detour to a village with a wheelwright, almost opposite Elian’s desired eastwa
 
 <a name="heimatdorf"></a>
 
-### Elian’s home village
+### Lunavel – Elian’s home village
 
-**Type:** Village (unnamed)  
+**Type:** Village   
 **Documented:** In Avenor; scene of his childhood and schooling (Volume I, Chapter 1).  
-**Open:** Name, principality and position; place of birth is not explicitly identified in the chapter. The clearing is reached on the evening of the same walking day.
+**Open:** principality and position; place of birth is not explicitly identified in the chapter. The clearing is reached on the evening of the same walking day.
 
 [Source and context](welt/geografie.md#laender)
 
@@ -143,7 +143,7 @@ Detour to a village with a wheelwright, almost opposite Elian’s desired eastwa
 
 <a name="jahrmarkt"></a>
 
-### Fair town in Avenor
+### Ceralune – Fair town in Avenor
 
 Larger town the entertainers intended to reach in three days (I, ch. 13). Journey interrupted by the attack; name and distance unknown.
 
@@ -155,15 +155,15 @@ II, ch. 36 identifies four border locations used by six traders. Not necessarily
 
 <a name="erstes-schaustellerdorf"></a>
 
-### First entertainers’ village
+### Tavelle – First entertainers’ village
 
-Reached around noon the following day in Thomas’s wagon; meadow at the village edge. (Volume I, Chapter 2). Proper name and exact location unknown.
+Reached around noon the following day in Thomas’s wagon; meadow at the village edge. (Volume I, Chapter 2). Name established, exact position unknown.
 
 <a name="grenznahe-stadt"></a>
 
-### First town after Elian’s border crossing
+### Grasken – First town after Elian’s border crossing
 
-Reached around noon after the crossing and a small village; another administrative boundary lies along the road. (Volume I, Chapter 27). Proper name and exact location unknown.
+Reached around noon after the crossing and a small village; another administrative boundary lies along the road. (Volume I, Chapter 27). Name established, exact position unknown.
 
 <a name="letter-h"></a>
 
@@ -171,9 +171,9 @@ Reached around noon after the crossing and a small village; another administrati
 
 <a name="verkaufslager"></a>
 
-### Holding camp
+### Varkesh – Holding camp
 
-In Karthan; site of Liora’s and the other women’s captivity (I, ch. 21–26). Name, exact location and distance to the border not established.
+In Karthan; site of Liora’s and the other women’s captivity (I, ch. 21–26). exact location and distance to the border not established.
 
 <a name="letter-i"></a>
 
@@ -235,12 +235,12 @@ Reference village accepted in principle, not documented as a visited story locat
 
 <a name="borin-siedlung"></a>
 
-### Masterless settlement visited with Borin
+### Dornhain – Masterless settlement visited with Borin
 
 **Type:** Settlement (unnamed)  
 **Documented:** In southern Karthan. Elian visits the community in which Borin, Fenna, Jorek and Merovan live (Volume II, Chapter 16). Reached by river and overland travel.  
 **Approved:** S01, 380 inhabitants, 10 km east and 125 km south of Kareth; 20 km overland from the known landing.  
-**Open:** Proper name.
+**Approved:** Name Dornhain.
 
 [Source and context](quellen/kapitel-16.md)
 
@@ -271,9 +271,9 @@ The walled estate of the royal guard is reached a few minutes after leaving the 
 
 <a name="avenor-fluss"></a>
 
-### River on Leomar’s map
+### Vaelis – River on Leomar’s map
 
-East of the travellers in Avenor (I, ch. 23); they cross it on a fortified bridge before reaching the border in ch. 25. Name, course and possible connection to the Karthanian river unknown.
+East of the travellers in Avenor (I, ch. 23); they cross it on a fortified bridge before reaching the border in ch. 25. course and possible connection to the Karthanian river unknown.
 
 <a name="palast"></a>
 
@@ -287,9 +287,9 @@ East of the travellers in Avenor (I, ch. 23); they cross it on a fortified bridg
 
 <a name="ueberfall-wiese"></a>
 
-### Meadow of the raid
+### Beloran – Meadow of the raid
 
-Meadow beyond a small woodland, used as a campsite before; not Liora’s abduction site. (Volume I, Chapter 13). Proper name and exact location unknown.
+Meadow beyond a small woodland, used as a campsite before; not Liora’s abduction site. (Volume I, Chapter 13). Name established, exact position unknown.
 
 <a name="letter-s"></a>
 
@@ -307,7 +307,7 @@ Near the entertainers’ location in Avenor (I, ch. 8). Name and exact position 
 
 **Type:** Group of settlements  
 **Documented:** Six settlements are investigated by Merovan and Thelva in Volume II, Chapter 40. The journey, including visits, takes approximately three weeks.  
-**Open:** S01–S06 are six of the 15 approved settlements, totalling 1,480 inhabitants; S01 is Borin’s settlement. See coordinates below. Proper names and route lengths remain open.
+**Open:** S01–S06 are six of the 15 approved settlements, totalling 1,480 inhabitants; S01 is Borin’s settlement. See coordinates below. Names approved; route lengths remain open.
 
 [Source and context](quellen/kapitel-40.md)
 
@@ -435,6 +435,59 @@ AV07 is a local river segment through bridge AV09, without an established flow d
 
 These straight-line distances show orders of magnitude, not narrated journey lengths. The earlier v036 ranges are non-binding and in part have no defined distance metric. AV06 is 426.1 km from Kareth in a straight line; its distance from G1 does not identify the unknown crossing used by the abductors. Compatibility with travel speeds or continuous road routes has not yet been demonstrated. All proposed Avenorian points lie outside the Karthan outline and the three new Karthanian points inside; G1/G2 remain unchanged. The bridge lies on the proposed river; relative directions agree with documented relationships. Avenor's external borders and principalities remain open.
 
+<a name="geographic-names"></a>
+
+## Supplementary name register
+
+The names were adopted on 11 December 2026. Geographical drafts retain their provisional status. No historical etymologies have been established. Proper names remain unchanged in translations.
+
+### Provincial seats
+
+| Province code | Name | Place code |
+| --- | --- | --- |
+| PC-A | Feldaris | H-PC-A |
+| PC-B | Kareth | Kareth |
+| PC-C | Velmorath | H-PC-C |
+| PN-A | Keldros | H-PN-A |
+| PN-B | Vardek | H-PN-B |
+| PN-C | Marneth | H-PN-C |
+| PO-A | Talmera | H-PO-A |
+| PO-B | Ruskell | H-PO-B |
+| PS-A | Nemrath | H-PS-A |
+| PS-B | Ildesk | H-PS-B |
+| PW-A | Othrek | H-PW-A |
+| PW-B | Brelvik | H-PW-B |
+
+### Rivers and landscapes
+
+| Name | Meaning in the draft map |
+| --- | --- |
+| Kaldreth | Northern tributary near N03 |
+| Seldun | Southern tributary near S03 |
+| Nemoral | Southern woodland region |
+| Veskarn | Western woodland |
+| Talmesh | Eastern wooded hills |
+
+### Volume I settings
+
+| Code | Name | Setting |
+| --- | --- | --- |
+| AV01 | Lunavel | [Elian’s home village](#heimatdorf) |
+| AV02 | Sorelin | [Woodland clearing with Thomas’s wagon](#lichtung) |
+| AV03 | Tavelle | [First entertainers’ village](#erstes-schaustellerdorf) |
+| AV04 | Beloran | [Meadow of the raid](#ueberfall-wiese) |
+| AV05 | Ceralune | [Intended fair town](#jahrmarkt) |
+| AV06 | Lysaven | [Town of Liora’s abduction](#entfuehrungsstadt) |
+| AV07 | Vaelis | [River on Leomar’s map](#avenor-fluss) |
+| AV08 | Mireval | [Village visited to help a traveller](#suchreise-dorf) |
+| AV09 | Vaelisar | [Fortified river bridge](#avenor-bruecke) |
+| AV10 / G1 | Drevan | [More northern border crossing](#grenze-nord) |
+| AV11 | Rovelane | [Border trading town](#grenzstadt) |
+| AV12 / G2 | Sarneth | [More southern border crossing](#grenze-sued) |
+| KA01 | Varkesh | [Holding and sale premises in Karthan](#verkaufslager) |
+| KA02 | Grasken | [First town after Elian’s border crossing](#grenznahe-stadt) |
+| KA03 | Tervosk | [Administrative town](#verwaltungsstadt) |
+
 <a name="province-names"></a>
 
 ## Province names
@@ -443,9 +496,9 @@ PC-A: Eldrunmark · PC-B: Karethis · PC-C: Velmora · PN-A: Drauketh · PN-B: S
 
 <a name="entfuehrungsstadt"></a>
 
-### Town of Liora’s abduction
+### Lysaven – Town of Liora’s abduction
 
-Prosperous small town; entertainers had been there for three days. Liora disappears on her return from the market. Starting point of the search. (Volume I, Chapter 20–21). Proper name and exact location unknown.
+Prosperous small town; entertainers had been there for three days. Liora disappears on her return from the market. Starting point of the search. (Volume I, Chapter 20–21). Name established, exact position unknown.
 
 <a name="settlements"></a>
 
@@ -453,23 +506,23 @@ Prosperous small town; entertainers had been there for three days. Liora disappe
 
 Relative coordinates in kilometres from Kareth (0/0), east and north positive. Rounded, not road distances. Provincial codes refer to eight of the twelve now named provinces; assignments remain unchanged. Source: U004 settlement and travel approval v001; southern journey confirmed in decisions v045 and Volume II, ch. 40.
 
-| ID | Population | E (km) | N (km) | Province | Setting | Access |
-| --- | ---: | ---: | ---: | --- | --- | --- |
-| S01 | 380 | 10 | -125 | PS-A | Woodland south of Kareth; Borin’s settlement | 130 km by river, 20 km overland |
-| S02 | 307 | -30 | -120 | PS-A | Wooded side valley west of S01 | Forest track from S01 |
-| S03 | 263 | 20 | -165 | PS-A | Farther south on a tributary | Riverbank path, final section on foot |
-| S04 | 211 | 60 | -130 | PS-B | Forest clearing east of S01 | Forest track from eastern road |
-| S05 | 176 | -65 | -170 | PS-A | Southwestern wooded valley | Narrow valley track |
-| S06 | 143 | 90 | -175 | PS-B | Southeastern forest edge | Road and footpath |
-| N01 | 207 | 5 | 125 | PN-A | Valley at southern mountain edge | Valley road, branch |
-| N02 | 173 | -75 | 165 | PN-A | Northwestern mountain valley | Valley path |
-| N03 | 139 | 65 | 160 | PN-B | Upper reaches of a mountain river | River valley, final section on foot |
-| N04 | 101 | 110 | 185 | PN-B | High northeastern side valley | Mountain path, weather-dependent |
-| O01 | 288 | 165 | 20 | PO-A | Wooded hills | Side track from road |
-| O02 | 243 | 195 | -30 | PO-A | Valley between two ridges | Valley track |
-| O03 | 179 | 240 | 30 | PO-B | Eastern fringe away from major roads | Side track, final section on foot |
-| W01 | 227 | -235 | 25 | PW-A | Woodland near Avenor | Branch from western road |
-| W02 | 163 | -205 | -100 | PW-B | Southwestern valley within Karthan | Valley track |
+| ID | Name | Population | E (km) | N (km) | Province | Setting | Access |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| S01 | Dornhain | 380 | 10 | -125 | PS-A | Woodland south of Kareth; Borin’s settlement | 130 km by river, 20 km overland |
+| S02 | Erlental | 307 | -30 | -120 | PS-A | Wooded side valley west of S01 | Forest track from S01 |
+| S03 | Seldufer | 263 | 20 | -165 | PS-A | Farther south on a tributary | Riverbank path, final section on foot |
+| S04 | Lichtenried | 211 | 60 | -130 | PS-B | Forest clearing east of S01 | Forest track from eastern road |
+| S05 | Moosgrund | 176 | -65 | -170 | PS-A | Southwestern wooded valley | Narrow valley track |
+| S06 | Waldsaum | 143 | 90 | -175 | PS-B | Southeastern forest edge | Road and footpath |
+| N01 | Steintal | 207 | 5 | 125 | PN-A | Valley at southern mountain edge | Valley road, branch |
+| N02 | Felswinkel | 173 | -75 | 165 | PN-A | Northwestern mountain valley | Valley path |
+| N03 | Kaldtal | 139 | 65 | 160 | PN-B | Upper reaches of a mountain river | River valley, final section on foot |
+| N04 | Hochried | 101 | 110 | 185 | PN-B | High northeastern side valley | Mountain path, weather-dependent |
+| O01 | Hainbuck | 288 | 165 | 20 | PO-A | Wooded hills | Side track from road |
+| O02 | Doppelrain | 243 | 195 | -30 | PO-A | Valley between two ridges | Valley track |
+| O03 | Eschenrain | 179 | 240 | 30 | PO-B | Eastern fringe away from major roads | Side track, final section on foot |
+| W01 | Grenzhain | 227 | -235 | 25 | PW-A | Woodland near Avenor | Branch from western road |
+| W02 | Birkental | 163 | -205 | -100 | PW-B | Southwestern valley within Karthan | Valley track |
 
 South 1,480, north 620, east 710, west 390; total 3,200 people living in actual freedom in 15 settlements. Not all masterless communities are included.
 

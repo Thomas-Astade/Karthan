@@ -6,7 +6,7 @@
 
 Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografisch relevanten Angaben der 47 Kapitel von Band I (Archiv v040) und 40 Kapitel von Band II (Archiv v046) sowie den zugehörigen Festlegungen. Beschreibende Namen sind keine Eigennamen; nicht lokalisierte Schauplätze und Ortsgruppen können sich überschneiden. Verbindliche Weltfestlegungen, Romanbelege, Referenzmodelle und unverbindliche Kartenentwürfe werden unterschieden. Das Register wird mit weiteren Handlungsdetails ergänzt.
 
-[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Avenor-Grenzraum](#avenor-register) · [Reisechronologie Avenor](#avenor-travel) · [Koordinatenentwurf](#avenor-coordinates) · [Provinznamen](#province-names) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
+[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Avenor-Grenzraum](#avenor-register) · [Reisechronologie Avenor](#avenor-travel) · [Koordinatenentwurf](#avenor-coordinates) · [Namensregister](#geographic-names) · [Provinznamen](#province-names) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
 
 <a name="letter-a"></a>
 
@@ -44,9 +44,9 @@ Der betroffene Flussabschnitt bildet die Provinzgrenze; Wasserentnahme auf Gebie
 
 <a name="avenor-bruecke"></a>
 
-### Befestigte Flussbrücke
+### Vaelisar – Befestigte Flussbrücke
 
-Über den in Kapitel 23 auf der Karte gezeigten Fluss, vor Erreichen der Staatsgrenze. (Band I, Kapitel 25). Eigenname und genaue Lage offen.
+Über den in Kapitel 23 auf der Karte gezeigten Fluss, vor Erreichen der Staatsgrenze. (Band I, Kapitel 25). Name festgelegt, genaue Lage offen.
 
 <a name="letter-d"></a>
 
@@ -82,25 +82,25 @@ In Avenor; nach der Grenzüberquerung setzt Dorena ihre Reise mit einem Fuhrwerk
 
 <a name="heimatdorf"></a>
 
-### Elians Heimatdorf
+### Lunavel – Elians Heimatdorf
 
-**Art:** Dorf (unbenannt)  
+**Art:** Dorf   
 **Belegt:** In Avenor; Ort seiner Kindheit und Schulbildung (Band I, Kapitel 1).  
-**Offen:** Name, Fürstentum und Lage; der Geburtsort ist im Kapitel nicht ausdrücklich genannt. Die Lichtung wird am Abend desselben Fußreisetages erreicht.
+**Offen:** Fürstentum und Lage; der Geburtsort ist im Kapitel nicht ausdrücklich genannt. Die Lichtung wird am Abend desselben Fußreisetages erreicht.
 
 [Quelle und Zusammenhang](welt/geografie.md#laender)
 
 <a name="erstes-schaustellerdorf"></a>
 
-### Erstes Schaustellerdorf
+### Tavelle – Erstes Schaustellerdorf
 
-Am nächsten Tag mit Thomas’ Wagen gegen Mittag erreicht; Wiese am Dorfrand. (Band I, Kapitel 2). Eigenname und genaue Lage offen.
+Am nächsten Tag mit Thomas’ Wagen gegen Mittag erreicht; Wiese am Dorfrand. (Band I, Kapitel 2). Name festgelegt, genaue Lage offen.
 
 <a name="entfuehrungsstadt"></a>
 
-### Stadt der Entführung Lioras
+### Lysaven – Stadt der Entführung Lioras
 
-Wohlhabende Kleinstadt; Schausteller seit drei Tagen dort. Liora verschwindet auf dem Rückweg vom Markt. Ausgangsort der Suche nach ihr. (Band I, Kapitel 20–21). Eigenname und genaue Lage offen.
+Wohlhabende Kleinstadt; Schausteller seit drei Tagen dort. Liora verschwindet auf dem Rückweg vom Markt. Ausgangsort der Suche nach ihr. (Band I, Kapitel 20–21). Name festgelegt, genaue Lage offen.
 
 <a name="letter-f"></a>
 
@@ -108,9 +108,9 @@ Wohlhabende Kleinstadt; Schausteller seit drei Tagen dort. Liora verschwindet au
 
 <a name="avenor-fluss"></a>
 
-### Fluss auf Leomars Karte
+### Vaelis – Fluss auf Leomars Karte
 
-Östlich der Reisenden in Avenor (Band I, Kap. 23); in Kap. 25 überqueren sie ihn auf einer befestigten Brücke vor Erreichen der Grenze. Name, Verlauf und mögliche Verbindung zum karthanischen Fluss offen.
+Östlich der Reisenden in Avenor (Band I, Kap. 23); in Kap. 25 überqueren sie ihn auf einer befestigten Brücke vor Erreichen der Grenze. Verlauf und mögliche Verbindung zum karthanischen Fluss offen.
 
 <a name="letter-g"></a>
 
@@ -118,39 +118,39 @@ Wohlhabende Kleinstadt; Schausteller seit drei Tagen dort. Liora verschwindet au
 
 <a name="grenzstadt"></a>
 
-### Grenzstadt in Avenor
+### Rovelane – Grenzstadt in Avenor
 
-**Art:** Stadt (unbenannt)  
+**Art:** Stadt   
 **Belegt:** Nahe der Grenze zu Karthan; lebt vom Handel zwischen beiden Ländern. Ankunft Elians und Leomars am achten Tag der Entführungschronik (Band I, Kapitel 25).  
-**Offen:** Name, Koordinaten und Entfernung zum benutzten Grenzübergang.
+**Offen:** Koordinaten und Entfernung zum benutzten Grenzübergang.
 
 [Quelle und Zusammenhang](welt/geografie.md#grenze)
 
 <a name="grenze-nord"></a>
 
-### Grenzübergang, nördlicher
+### Drevan – Grenzübergang, nördlicher
 
-**Art:** Grenzübergang (unbenannt)  
+**Art:** Grenzübergang   
 **Belegt:** An der gemeinsamen Grenze; bei Elians Suche nach Liora für ausländische Gäste gesperrt. Der alternative Übergang liegt weiter südlich.  
-**Offen:** Name und Lage; 'nördlicher' bezeichnet nur die Relation zum anderen Übergang, nicht den Norden des Landes.
+**Offen:** Lage; 'nördlicher' bezeichnet nur die Relation zum anderen Übergang, nicht den Norden des Landes.
 
 [Quelle und Zusammenhang](welt/geografie.md#grenze)
 
 <a name="grenze-sued"></a>
 
-### Grenzübergang, südlicher
+### Sarneth – Grenzübergang, südlicher
 
-**Art:** Grenzübergang (unbenannt)  
+**Art:** Grenzübergang   
 **Belegt:** An der gemeinsamen Grenze; südlich des gesperrten Übergangs. Elian und Leomar weichen dorthin aus (Band I, Kapitel 25).  
-**Offen:** Name, Koordinaten, Abstand zum ersten Übergang und Straßennetz.
+**Offen:** Koordinaten, Abstand zum ersten Übergang und Straßennetz.
 
 [Quelle und Zusammenhang](welt/geografie.md#grenze)
 
 <a name="grenznahe-stadt"></a>
 
-### Erste Stadt nach Elians Grenzübertritt
+### Grasken – Erste Stadt nach Elians Grenzübertritt
 
-Nach dem Grenzübertritt und einem kleinen Dorf gegen Mittag erreicht; weitere Verwaltungsgrenze auf der Straße. (Band I, Kapitel 27). Eigenname und genaue Lage offen.
+Nach dem Grenzübertritt und einem kleinen Dorf gegen Mittag erreicht; weitere Verwaltungsgrenze auf der Straße. (Band I, Kapitel 27). Name festgelegt, genaue Lage offen.
 
 <a name="letter-j"></a>
 
@@ -158,9 +158,9 @@ Nach dem Grenzübertritt und einem kleinen Dorf gegen Mittag erreicht; weitere V
 
 <a name="jahrmarkt"></a>
 
-### Jahrmarktstadt in Avenor
+### Ceralune – Jahrmarktstadt in Avenor
 
-Größere Stadt, die die Schausteller in drei Tagen erreichen wollten (Band I, Kap. 13). Anreise durch den Überfall unterbrochen; Name und Entfernung offen.
+Größere Stadt, die die Schausteller in drei Tagen erreichen wollten (Band I, Kap. 13). Anreise durch den Überfall unterbrochen; Entfernung offen.
 
 <a name="letter-k"></a>
 
@@ -202,9 +202,9 @@ Größere Stadt, die die Schausteller in drei Tagen erreichen wollten (Band I, K
 
 <a name="lichtung"></a>
 
-### Lichtung mit Thomas’ Wagen
+### Sorelin – Lichtung mit Thomas’ Wagen
 
-**Art:** Schauplatz (unbenannt)  
+**Art:** Schauplatz   
 **Belegt:** In Avenor; Schauplatz des Zusammentreffens mit Thomas im ersten Band. Ein mobiler Wagen ist kein dauerhaftes geografisches Objekt.  
 **Belegt:** Am Nachmittag gelangt Elian in den Wald; am Abend verlässt er den Weg zur Lichtung. Am nächsten Tag erreicht er mit Thomas’ Wagen gegen Mittag das erste Schaustellerdorf (Band I, Kapitel 1–2).  
 **Offen:** Koordinaten und Weglängen.
@@ -254,12 +254,12 @@ Bauwerk nahe dem Königspalast in Kareth; Thomas’ Wohn- und Arbeitsort (Band I
 
 <a name="borin-siedlung"></a>
 
-### Siedlung der Herrenlosen bei Borin
+### Dornhain – Siedlung der Herrenlosen bei Borin
 
 **Art:** Siedlung (unbenannt)  
 **Belegt:** Im Süden Karthans. Elian besucht die Gemeinschaft, in der Borin, Fenna, Jorek und Merovan leben (Band II, Kapitel 16). Zugang über Fluss- und Landreise.  
 **Freigegeben:** S01, 380 Einwohner, 10 km östlich und 125 km südlich von Kareth; 20 km Landweg vom bekannten Anleger.  
-**Offen:** Eigenname.
+**Freigegeben:** Name Dornhain.
 
 [Quelle und Zusammenhang](quellen/kapitel-16.md)
 
@@ -275,21 +275,21 @@ Nahe dem damaligen Aufenthaltsort der Schausteller in Avenor (Band I, Kap. 8). N
 
 **Art:** Ortsgruppe  
 **Belegt:** Sechs Siedlungen werden in Band II, Kapitel 40 von Merovan und Thelva untersucht. Die Reise dauert einschließlich der Besuche etwa drei Wochen.  
-**Offen:** S01–S06 sind sechs der 15 freigegebenen Siedlungen, zusammen 1.480 Einwohner; S01 ist Borins Siedlung. Siehe Koordinatentabelle. Eigennamen und Weglängen offen.
+**Offen:** S01–S06 sind sechs der 15 freigegebenen Siedlungen, zusammen 1.480 Einwohner; S01 ist Borins Siedlung. Siehe Koordinatentabelle. Namen freigegeben; Weglängen offen.
 
 [Quelle und Zusammenhang](quellen/kapitel-40.md)
 
 <a name="ueberfall-wiese"></a>
 
-### Lagerwiese des Überfalls
+### Beloran – Lagerwiese des Überfalls
 
-Wiese hinter einem kleinen Waldstück, bereits früher als Lagerplatz benutzt; nicht Lioras Entführungsort. (Band I, Kapitel 13). Eigenname und genaue Lage offen.
+Wiese hinter einem kleinen Waldstück, bereits früher als Lagerplatz benutzt; nicht Lioras Entführungsort. (Band I, Kapitel 13). Name festgelegt, genaue Lage offen.
 
 <a name="suchreise-dorf"></a>
 
-### Dorf der Hilfeleistung
+### Mireval – Dorf der Hilfeleistung
 
-Abstecher zu einem Dorf mit Stellmacher; liegt beinahe entgegen Elians gewünschter Ostrichtung. (Band I, Kapitel 23). Eigenname und genaue Lage offen.
+Abstecher zu einem Dorf mit Stellmacher; liegt beinahe entgegen Elians gewünschter Ostrichtung. (Band I, Kapitel 23). Name festgelegt, genaue Lage offen.
 
 <a name="letter-v"></a>
 
@@ -297,13 +297,13 @@ Abstecher zu einem Dorf mit Stellmacher; liegt beinahe entgegen Elians gewünsch
 
 <a name="verkaufslager"></a>
 
-### Verkaufslager
+### Varkesh – Verkaufslager
 
-In Karthan; Schauplatz der Gefangenschaft Lioras und der anderen Frauen (Band I, Kap. 21–26). Name, genauer Ort und Entfernung zur Grenze nicht festgelegt.
+In Karthan; Schauplatz der Gefangenschaft Lioras und der anderen Frauen (Band I, Kap. 21–26). genauer Ort und Entfernung zur Grenze nicht festgelegt.
 
 <a name="verwaltungsstadt"></a>
 
-### Verwaltungsstadt in Karthan
+### Tervosk – Verwaltungsstadt in Karthan
 
 Band I, Kap. 27: etwa einen halben Tagesritt südöstlich des Ortes der Nachfrage; zuständige Verwaltung für die Erweiterung des Gastbriefs. Keine feste Kilometerzahl.
 
@@ -437,6 +437,59 @@ AV07 ist nur ein lokaler Flussabschnitt durch die Brücke AV09, ohne festgelegte
 
 Die Luftlinien zeigen Größenordnungen, nicht erzählte Weglängen. Die älteren Richtwerte v036 sind unverbindlich und teilweise ohne definierte Distanzart. Insbesondere liegt AV06 in Luftlinie 426,1 km von Kareth entfernt; aus der Luftlinie zu G1 ergibt sich keine Identität mit dem unbekannten Übergang der Entführer. Eine Anpassung an Reisegeschwindigkeiten oder durchgängige Straßenverläufe wurde noch nicht nachgewiesen. Alle vorgeschlagenen avenorischen Punkte liegen außerhalb des Karthan-Umrisses, die drei neuen karthanischen Punkte innerhalb; G1/G2 bleiben unverändert. Die Brücke liegt auf dem Flussentwurf; die relativen Richtungen entsprechen den belegten Beziehungen. Die äußeren Grenzen und Fürstentümer Avenors bleiben offen.
 
+<a name="geographic-names"></a>
+
+## Ergänzendes Namensregister
+
+Die Namen sind am 11.12.2026 übernommen worden. Die Geometrieentwürfe behalten ihren eigenen vorläufigen Status. Keine historischen Wortherkünfte sind festgelegt. Alle Eigennamen bleiben in Übersetzungen unverändert.
+
+### Provinzhauptorte
+
+| Provinzkennung | Name | Ortskennung |
+| --- | --- | --- |
+| PC-A | Feldaris | H-PC-A |
+| PC-B | Kareth | Kareth |
+| PC-C | Velmorath | H-PC-C |
+| PN-A | Keldros | H-PN-A |
+| PN-B | Vardek | H-PN-B |
+| PN-C | Marneth | H-PN-C |
+| PO-A | Talmera | H-PO-A |
+| PO-B | Ruskell | H-PO-B |
+| PS-A | Nemrath | H-PS-A |
+| PS-B | Ildesk | H-PS-B |
+| PW-A | Othrek | H-PW-A |
+| PW-B | Brelvik | H-PW-B |
+
+### Gewässer und Landschaften
+
+| Name | Bedeutung im Kartenentwurf |
+| --- | --- |
+| Kaldreth | Nördlicher Nebenfluss nahe N03 |
+| Seldun | Südlicher Nebenfluss nahe S03 |
+| Nemoral | Südliche Waldlandschaft |
+| Veskarn | Westliches Waldgebiet |
+| Talmesh | Östliches bewaldetes Hügelland |
+
+### Schauplätze des ersten Romans
+
+| Kennung | Name | Schauplatz |
+| --- | --- | --- |
+| AV01 | Lunavel | [Elians Heimatdorf](#heimatdorf) |
+| AV02 | Sorelin | [Waldlichtung mit Thomas’ Wagen](#lichtung) |
+| AV03 | Tavelle | [Erstes Schaustellerdorf](#erstes-schaustellerdorf) |
+| AV04 | Beloran | [Lagerwiese des Überfalls](#ueberfall-wiese) |
+| AV05 | Ceralune | [Geplante Jahrmarktstadt](#jahrmarkt) |
+| AV06 | Lysaven | [Stadt der Entführung Lioras](#entfuehrungsstadt) |
+| AV07 | Vaelis | [Fluss auf Leomars Karte](#avenor-fluss) |
+| AV08 | Mireval | [Dorf der Hilfeleistung](#suchreise-dorf) |
+| AV09 | Vaelisar | [Befestigte Flussbrücke](#avenor-bruecke) |
+| AV10 / G1 | Drevan | [Nördlicher Grenzübergang](#grenze-nord) |
+| AV11 | Rovelane | [Grenzhandelsstadt](#grenzstadt) |
+| AV12 / G2 | Sarneth | [Südlicher Grenzübergang](#grenze-sued) |
+| KA01 | Varkesh | [Verkaufslager in Karthan](#verkaufslager) |
+| KA02 | Grasken | [Erste Stadt nach Elians Grenzübertritt](#grenznahe-stadt) |
+| KA03 | Tervosk | [Verwaltungsstadt](#verwaltungsstadt) |
+
 <a name="province-names"></a>
 
 ## Provinznamen
@@ -449,23 +502,23 @@ PC-A: Eldrunmark · PC-B: Karethis · PC-C: Velmora · PN-A: Drauketh · PN-B: S
 
 Relative Koordinaten in Kilometern zu Kareth (0/0), Ost und Nord positiv. Gerundet, keine Straßenentfernungen. Die Provinzkennungen verweisen auf acht der zwölf inzwischen benannten Provinzen; die Zuordnungen bleiben erhalten. Grundlage: U004_Siedlungslagen_und_Reisefreigabe_v001; südliche Reise bestätigt in Festlegungen v045 und Band II, Kapitel 40.
 
-| ID | Einwohner | E (km) | N (km) | Provinz | Lage | Zugang |
-| --- | ---: | ---: | ---: | --- | --- | --- |
-| S01 | 380 | 10 | -125 | PS-A | Waldgebiet südlich Kareth; Borins Siedlung | 130 km Fluss, 20 km Landweg |
-| S02 | 307 | -30 | -120 | PS-A | Bewaldetes Seitental westlich S01 | Waldweg aus Richtung S01 |
-| S03 | 263 | 20 | -165 | PS-A | Weiter südlich an Nebenfluss | Uferweg, zuletzt zu Fuß |
-| S04 | 211 | 60 | -130 | PS-B | Waldlichtung östlich S01 | Waldweg von östlicher Landstraße |
-| S05 | 176 | -65 | -170 | PS-A | Südwestliches Waldtal | Schmaler Talweg |
-| S06 | 143 | 90 | -175 | PS-B | Südöstlicher Waldrand | Landweg und Fußpfad |
-| N01 | 207 | 5 | 125 | PN-A | Tal am südlichen Gebirgsrand | Talstraße, Abzweig |
-| N02 | 173 | -75 | 165 | PN-A | Nordwestliches Gebirgstal | Talpfad |
-| N03 | 139 | 65 | 160 | PN-B | Oberlauf eines Gebirgsflusses | Flusstal, zuletzt zu Fuß |
-| N04 | 101 | 110 | 185 | PN-B | Hochgelegenes nordöstliches Seitental | Bergpfad, wetterabhängig |
-| O01 | 288 | 165 | 20 | PO-A | Bewaldetes Hügelland | Nebenweg von Landstraße |
-| O02 | 243 | 195 | -30 | PO-A | Tal zwischen zwei Höhenzügen | Talweg |
-| O03 | 179 | 240 | 30 | PO-B | Östliches Randgebiet abseits großer Wege | Nebenweg, zuletzt zu Fuß |
-| W01 | 227 | -235 | 25 | PW-A | Waldgebiet nahe Avenor | Abzweig vom westlichen Landweg |
-| W02 | 163 | -205 | -100 | PW-B | Südwestliches Tal innerhalb Karthans | Talweg |
+| ID | Name | Einwohner | E (km) | N (km) | Provinz | Lage | Zugang |
+| --- | --- | ---: | ---: | ---: | --- | --- | --- |
+| S01 | Dornhain | 380 | 10 | -125 | PS-A | Waldgebiet südlich Kareth; Borins Siedlung | 130 km Fluss, 20 km Landweg |
+| S02 | Erlental | 307 | -30 | -120 | PS-A | Bewaldetes Seitental westlich S01 | Waldweg aus Richtung S01 |
+| S03 | Seldufer | 263 | 20 | -165 | PS-A | Weiter südlich an Nebenfluss | Uferweg, zuletzt zu Fuß |
+| S04 | Lichtenried | 211 | 60 | -130 | PS-B | Waldlichtung östlich S01 | Waldweg von östlicher Landstraße |
+| S05 | Moosgrund | 176 | -65 | -170 | PS-A | Südwestliches Waldtal | Schmaler Talweg |
+| S06 | Waldsaum | 143 | 90 | -175 | PS-B | Südöstlicher Waldrand | Landweg und Fußpfad |
+| N01 | Steintal | 207 | 5 | 125 | PN-A | Tal am südlichen Gebirgsrand | Talstraße, Abzweig |
+| N02 | Felswinkel | 173 | -75 | 165 | PN-A | Nordwestliches Gebirgstal | Talpfad |
+| N03 | Kaldtal | 139 | 65 | 160 | PN-B | Oberlauf eines Gebirgsflusses | Flusstal, zuletzt zu Fuß |
+| N04 | Hochried | 101 | 110 | 185 | PN-B | Hochgelegenes nordöstliches Seitental | Bergpfad, wetterabhängig |
+| O01 | Hainbuck | 288 | 165 | 20 | PO-A | Bewaldetes Hügelland | Nebenweg von Landstraße |
+| O02 | Doppelrain | 243 | 195 | -30 | PO-A | Tal zwischen zwei Höhenzügen | Talweg |
+| O03 | Eschenrain | 179 | 240 | 30 | PO-B | Östliches Randgebiet abseits großer Wege | Nebenweg, zuletzt zu Fuß |
+| W01 | Grenzhain | 227 | -235 | 25 | PW-A | Waldgebiet nahe Avenor | Abzweig vom westlichen Landweg |
+| W02 | Birkental | 163 | -205 | -100 | PW-B | Südwestliches Tal innerhalb Karthans | Talweg |
 
 Süd 1.480, Nord 620, Ost 710, West 390; insgesamt 3.200 tatsächlich frei lebende Menschen in 15 Siedlungen. Nicht alle Gemeinschaften der Herrenlosen sind darin enthalten.
 

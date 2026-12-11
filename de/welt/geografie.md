@@ -88,7 +88,7 @@ Die vier parallelen Organisationsstrukturen Karthans sind Wirtschaftsorganisatio
 
 ## Was noch nicht kartiert ist
 
-Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die Namen und Grenzen aller Provinzen, die Lage weiterer Städte, Flussnamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Für Avenor fehlen zudem verlässliche Gesamtzahlen. Die bestätigte Größenordnung v004 beträgt ca. 600 km West–Ost und 450 km Nord–Süd. Die 500 × 400 km in v019 sind ein unverbindlicher Entwurf. Die freigegebenen relativen Lagen von 15 Siedlungen stehen im [Ortsverzeichnis](../places.md#settlements). Ein endgültiger Landesumriss ist nicht festgelegt. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
+Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die genauen Grenzen aller Provinzen, die Lage weiterer Städte, weitere Gewässernamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Für Avenor fehlen zudem verlässliche Gesamtzahlen. Die bestätigte Größenordnung v004 beträgt ca. 600 km West–Ost und 450 km Nord–Süd. Die 500 × 400 km in v019 sind ein unverbindlicher Entwurf. Die freigegebenen relativen Lagen von 15 Siedlungen stehen im [Ortsverzeichnis](../places.md#settlements). Ein endgültiger Landesumriss ist nicht festgelegt. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
 
 ## Weiterführende Dokumentation
 
@@ -119,3 +119,6 @@ Festlegungen v004: ca. 600 km West–Ost und 450 km Nord–Süd; v019 (500 × 40
 
 
 Die freigegebenen Namen des Hauptflusses und des nördlichen Gebirges lauten Eldrun und Draukar. Alle Namen stehen im [Ortsverzeichnis](../places.md#province-names); die geografischen Entwürfe sind auf der [Arbeitskarte](../map.md) dargestellt.
+
+
+Die weiteren geografischen Namen einschließlich der Provinzhauptorte, Siedlungen, Nebenflüsse, Waldlandschaften und Schauplätze Avenors stehen im [Namensregister](../places.md#geographic-names). Kartenlagen und Grenzgeometrien bleiben von der Namensfreigabe getrennt.

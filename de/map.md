@@ -59,7 +59,7 @@ Der Eldrun führt bei Kareth flussabwärts nach Süden; sein Name ist freigegebe
 | Kareth–Anleger, auf dem Fluss | ca. 130 km | 129,5 km |
 | Anleger–S01, auf dem Landweg | ca. 20 km | 19,9 km |
 
-Die Werte ergeben sich aus der Summe der geraden Teilstrecken der Kartenlinien. Es handelt sich nicht um genauere Romanangaben. Der entworfene Fluss berührt keine bereits festgelegten Staatsgrenzen außer am vorgeschlagenen südlichen Austritt. Außerhalb Karthans bleiben sein Verlauf und seine Mündung offen; ein Meer wird damit nicht vorausgesetzt. Auch Nebenflussnamen, Höhenprofil, Wasserführung, weitere Schiffbarkeit und die Verbindung mit dem Fluss des Bewässerungsstreits bleiben offen. Ein möglicher Grenzflussabschnitt für den Bewässerungsstreit wird im Provinzentwurf beschrieben.
+Die Werte ergeben sich aus der Summe der geraden Teilstrecken der Kartenlinien. Es handelt sich nicht um genauere Romanangaben. Der entworfene Fluss berührt keine bereits festgelegten Staatsgrenzen außer am vorgeschlagenen südlichen Austritt. Außerhalb Karthans bleiben sein Verlauf und seine Mündung offen; ein Meer wird damit nicht vorausgesetzt. Höhenprofil, Wasserführung, weitere Schiffbarkeit und die Verbindung mit dem Fluss des Bewässerungsstreits bleiben offen. Ein möglicher Grenzflussabschnitt für den Bewässerungsstreit wird im Provinzentwurf beschrieben.
 
 ## Waldgebiete und Landwirtschaft – Entwurf 01
 
@@ -125,7 +125,7 @@ Ein Teil des Flusses nördlich von Kareth bildet im Entwurf die Grenze zwischen 
 
 ## Städte und Verkehrswege – Entwurf 01
 
-Karthan besitzt nach den Festlegungen rund 100 Städte und 7.200 Dörfer; Kareth ist die Hauptstadt mit rund 60.000 Einwohnern. Die Lage der übrigen Städte ist weitgehend offen. Die folgende Verkehrskarte ist ein erster Vorschlag für zwölf Provinzhauptorte, wobei Kareth zugleich als Hauptort von PC-B angenommen wird. Die elf neuen Hauptortlagen sind keine neu bestätigten Handlungsorte. Sie erhalten Arbeitskennungen statt erfundener Eigennamen; Einwohnerzahlen und die Zuordnung zu bereits erwähnten Städten bleiben offen.
+Karthan besitzt nach den Festlegungen rund 100 Städte und 7.200 Dörfer; Kareth ist die Hauptstadt mit rund 60.000 Einwohnern. Die Lage der übrigen Städte ist weitgehend offen. Die folgende Verkehrskarte ist ein erster Vorschlag für zwölf Provinzhauptorte, wobei Kareth zugleich als Hauptort von PC-B angenommen wird. Die elf neuen Hauptortlagen sind keine neu bestätigten Handlungsorte. Ihre Namen sind festgelegt; Einwohnerzahlen und die Zuordnung zu bereits erwähnten Städten bleiben offen.
 
 <a href="../images/karthan-transport-draft-de.svg"><img src="../images/karthan-transport-draft-de.svg" alt="Verkehrskarte Karthans mit vorgeschlagenen Provinzhauptorten und Straßen" style="display:block;width:100%;height:auto"></a>
 
@@ -133,18 +133,18 @@ Karthan besitzt nach den Festlegungen rund 100 Städte und 7.200 Dörfer; Kareth
 
 | Provinz | Hauptort (Entwurf) | Ost (km) | Nord (km) |
 | --- | --- | ---: | ---: |
-| PC-A | H-PC-A | -75 | 39 |
+| PC-A | Feldaris (H-PC-A) | -75 | 39 |
 | PC-B | Kareth | 0 | 0 |
-| PC-C | H-PC-C | -90 | -45 |
-| PN-A | H-PN-A | -33 | 139 |
-| PN-B | H-PN-B | 145 | 128 |
-| PN-C | H-PN-C | -192 | 126 |
-| PO-A | H-PO-A | 150 | -5 |
-| PO-B | H-PO-B | 249 | -10 |
-| PS-A | H-PS-A | -15 | -98 |
-| PS-B | H-PS-B | 110 | -105 |
-| PW-A | H-PW-A | -210 | -5 |
-| PW-B | H-PW-B | -170 | -113 |
+| PC-C | Velmorath (H-PC-C) | -90 | -45 |
+| PN-A | Keldros (H-PN-A) | -33 | 139 |
+| PN-B | Vardek (H-PN-B) | 145 | 128 |
+| PN-C | Marneth (H-PN-C) | -192 | 126 |
+| PO-A | Talmera (H-PO-A) | 150 | -5 |
+| PO-B | Ruskell (H-PO-B) | 249 | -10 |
+| PS-A | Nemrath (H-PS-A) | -15 | -98 |
+| PS-B | Ildesk (H-PS-B) | 110 | -105 |
+| PW-A | Othrek (H-PW-A) | -210 | -5 |
+| PW-B | Brelvik (H-PW-B) | -170 | -113 |
 
 Die Lagevorschläge liegen jeweils innerhalb ihrer Provinz. Das überregionale Netz umfasst 15 Hauptstraßenverbindungen und drei lokale Anschlüsse. Die Trassen sind schematische Polylinien, keine vermessenen oder fertig ausgebauten Straßen. Geländegefälle, Pässe, Brücken, Furten, Hochwasser und Straßenqualität müssen später geprüft werden; insbesondere bedeutet eine Kreuzung mit einem Fluss auf der Karte noch keinen belegten Übergang.
 
@@ -169,7 +169,7 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 
 [Geografische Karte in voller Größe (SVG)](../images/karthan-avenor-working-draft-de.svg)
 
-Der Kartenausschnitt ist von 600 auf 900 km West–Ost erweitert (−600 bis +300 km relativ zu Kareth). Das 50-km-Raster, der Koordinatenursprung und sämtliche bisher eingezeichneten Landschaftsgeometrien und 15 freigegebenen Siedlungslagen sind unverändert. Neu erscheinen 14 Punktlagen einschließlich G1/G2 und ein lokaler Flussabschnitt AV07. Violette Markierungen bezeichnen neu vorgeschlagene Schauplatzlagen; die Grenzübergänge bleiben die bereits vorhandenen Entwürfe. Elians Heimatdorf und die Entführungsstadt sind zusätzlich ausgeschrieben. Die Legende ordnet die übrigen Kennungen den Handlungsorten zu.
+Der Kartenausschnitt ist von 600 auf 900 km West–Ost erweitert (−600 bis +300 km relativ zu Kareth). Das 50-km-Raster, der Koordinatenursprung und sämtliche bisher eingezeichneten Landschaftsgeometrien und 15 freigegebenen Siedlungslagen sind unverändert. Neu erscheinen 14 Punktlagen einschließlich G1/G2 und ein lokaler Flussabschnitt AV07. Violette Markierungen bezeichnen neu vorgeschlagene Schauplatzlagen; die Grenzübergänge bleiben die bereits vorhandenen Entwürfe. Die Schauplätze tragen ihre Eigennamen, darunter Lunavel (Elians Heimatdorf) und Lysaven (Entführungsstadt). Die Legende ordnet sie der Handlung zu.
 
 <a href="../images/karthan-avenor-transport-draft-de.svg"><img src="../images/karthan-avenor-transport-draft-de.svg" alt="Avenor und Karthan: Verkehrs- und Provinzkarte mit Schauplätzen aus Band I" style="display:block;width:100%;height:auto"></a>
 
@@ -184,3 +184,8 @@ Grundlagen: [Ortsregister](places.md#avenor-register) · [Reisechronologie](plac
 Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Das weitere Gewässernetz, zusätzliche Straßen, Küsten und unlokalisierte Orte bleiben offen; Provinzgrenzen und Verkehrstrassen sind bislang nur vorgeschlagen. Das eingezeichnete Flusssystem ist ein geometrischer Vorschlag. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
 
 [Offene Kartenfragen und Konsistenzprüfung](places.md#mapping)
+
+
+## Namensgebung
+
+Die geografischen Namen sind übernommen; siehe [Namensregister](places.md#geographic-names). Die Freigabe der Namen ändert nicht den Entwurfsstatus von Grenzen, neuen Ortslagen und Verkehrswegen. Die Etymologie bleibt offen.
