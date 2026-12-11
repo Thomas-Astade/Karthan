@@ -25,7 +25,7 @@ I, ch. 27: about half a day’s ride southeast of the place where directions wer
 **Type:** Confederation of principalities  
 **Documented:** West of Karthan; independent principalities, homeland of Elian and Liora.  
 **Approved (11 December 2026):** Approximately 250,000 km², 6 million inhabitants, calculated average density of 24 inhabitants/km², nine independent principalities, no common capital.  
-**Open:** Names, seats, areas and boundaries of the individual principalities and external borders.
+**Open:** Names, seats, areas and boundaries of the individual principalities. The [territorial outline](map.md#avenor-outline) is approved.
 
 [Source and context](welt/geografie.md#laender)
 

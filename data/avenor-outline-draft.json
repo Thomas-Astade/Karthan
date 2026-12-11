@@ -1,5 +1,5 @@
 {
-  "status": "draft-not-approved",
+  "status": "approved",
   "revision": 1,
   "source": {
     "approved_geography": "data/avenor-geography.json",
@@ -376,5 +376,6 @@
     "principalities": null,
     "terrain": null
   },
-  "note": "Illustrative first outline; all new external borders are proposed. Existing Karthan geometry, all place coordinates and the Vaelis segment remain unchanged. No travel-time fit or approval is implied."
+  "note": "Author-approved territorial outline and shared border; existing place coordinates, river geometry and Karthan's remaining outline retain their prior status. Coastlines, neighbouring countries and internal boundaries remain open.",
+  "approval_date": "2026-12-11"
 }

@@ -51,7 +51,7 @@ The novels establish Avenor west of Karthan. Two guarded crossings are documente
 
 **Proposal:** The dashed brown line marks a continuous part of the existing outline from (−230, +140) to (−210, −130), following its western bulge. Its geometric length is about 321 km; this is a draft value, not a historically or narratively attested border length. Karthan’s area and outline are unchanged.
 
-The label Avenor indicates only its documented direction. Avenor's approved total area is approximately 250,000 km². Its external boundaries and the boundaries of its nine principalities remain open. The positions of the two crossings, the distance between them and their road connections remain open; no invented crossing points are plotted. The identity of the four later-mentioned border locations with the crossings is also unconfirmed.
+The label Avenor indicates only its documented direction. Avenor's approved total area is approximately 250,000 km². Its external outline is approved; the boundaries of its nine principalities remain open. The positions of the two crossings, the distance between them and their road connections remain open; no invented crossing points are plotted. The identity of the four later-mentioned border locations with the crossings is also unconfirmed.
 
 ## Draukar – mountain draft 01
 
@@ -195,7 +195,7 @@ The border routes are of the same order as the earlier non-binding modelling ass
 
 <a name="avenor-outline"></a>
 
-## Avenor – territorial outline, draft 01
+## Avenor – territorial outline 01 (approved)
 
 <a href="../images/avenor-outline-draft-en.svg"><img src="../images/avenor-outline-draft-en.svg" alt="Scaled proposed territorial outlines of Avenor and Karthan" style="display:block;width:100%;height:auto"></a>
 
@@ -209,7 +209,7 @@ The border routes are of the same order as the earlier non-binding modelling ass
 | Maximum north–south extent | 545 km |
 | Shared border (unchanged) | 321.2 km |
 
-**Not yet approved.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. The nine principalities, coasts, neighbouring countries, terrain and travel-time checks remain open. The existing historical atlas will be extended only after the new outline is approved.
+**Approved on 11 December 2026.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. The nine principalities, coasts, neighbouring countries, terrain and travel-time checks remain open. The historical atlas will be extended using the approved outline.
 
 <a name="avenor"></a>
 

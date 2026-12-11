@@ -51,7 +51,7 @@ Avenor liegt nach den Romanen westlich von Karthan. Zwei bewachte Übergänge si
 
 **Vorschlag:** Die braun gestrichelte Linie bezeichnet einen zusammenhängenden Abschnitt des bestehenden Umrisses vom Punkt (−230, +140) bis (−210, −130), entlang der westlichen Ausbuchtung. Seine geometrische Länge beträgt rund 321 km; das ist ein Entwurfswert, keine historisch oder im Roman belegte Grenzlänge. Fläche und Umriss Karthans bleiben unverändert.
 
-Die Beschriftung Avenors kennzeichnet lediglich seine belegte Richtung. Avenors freigegebene Gesamtfläche beträgt rund 250.000 km². Seine äußeren Grenzen und die Grenzen seiner neun Fürstentümer bleiben offen. Die Lage der beiden Grenzübergänge, ihre Entfernung zueinander und ihre Straßenanbindungen bleiben offen; es werden keine Übergänge als Punkte erfunden. Auch die Identität der vier später genannten Grenzorte mit den Übergängen ist nicht gesichert.
+Die Beschriftung Avenors kennzeichnet lediglich seine belegte Richtung. Avenors freigegebene Gesamtfläche beträgt rund 250.000 km². Sein äußerer Umriss ist freigegeben; die Grenzen seiner neun Fürstentümer bleiben offen. Die Lage der beiden Grenzübergänge, ihre Entfernung zueinander und ihre Straßenanbindungen bleiben offen; es werden keine Übergänge als Punkte erfunden. Auch die Identität der vier später genannten Grenzorte mit den Übergängen ist nicht gesichert.
 
 ## Draukar – Gebirgsentwurf 01
 
@@ -195,7 +195,7 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 
 <a name="avenor-outline"></a>
 
-## Avenor – Landesumriss, Entwurf 01
+## Avenor – Landesumriss 01 (freigegeben)
 
 <a href="../images/avenor-outline-draft-de.svg"><img src="../images/avenor-outline-draft-de.svg" alt="Maßstäblicher Landesumrissentwurf Avenors und Karthans" style="display:block;width:100%;height:auto"></a>
 
@@ -209,7 +209,7 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 | Maximale Ausdehnung Nord–Süd | 545 km |
 | Gemeinsame Grenze (unverändert) | 321,2 km |
 
-**Noch nicht freigegeben.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die neun Fürstentümer, Küsten, Nachbarländer, Gelände und die Reisezeitprüfung bleiben offen. Die bisherige historische Atlaskarte wird erst nach Freigabe des neuen Landesumrisses erweitert.
+**Freigegeben am 11.12.2026.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die neun Fürstentümer, Küsten, Nachbarländer, Gelände und die Reisezeitprüfung bleiben offen. Die historische Atlaskarte wird auf Grundlage des freigegebenen Umrisses erweitert.
 
 <a name="avenor"></a>
 

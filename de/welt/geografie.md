@@ -103,7 +103,7 @@ Die vier parallelen Organisationsstrukturen Karthans sind Wirtschaftsorganisatio
 
 ## Was noch nicht kartiert ist
 
-Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die genauen Grenzen aller Provinzen, die Lage weiterer Städte, weitere Gewässernamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Avenors Gesamtfläche und Einwohnerzahl sind festgelegt; seine geografische Ausdehnung und inneren Grenzen bleiben offen. Die bestätigte Größenordnung v004 beträgt ca. 600 km West–Ost und 450 km Nord–Süd. Die 500 × 400 km in v019 sind ein unverbindlicher Entwurf. Die freigegebenen relativen Lagen von 15 Siedlungen stehen im [Ortsverzeichnis](../places.md#settlements). Ein endgültiger Landesumriss ist nicht festgelegt. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
+Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die genauen Grenzen aller Provinzen, die Lage weiterer Städte, weitere Gewässernamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Avenors Gesamtfläche, Einwohnerzahl und Landesumriss sind festgelegt; seine inneren Grenzen bleiben offen. Die bestätigte Größenordnung v004 beträgt ca. 600 km West–Ost und 450 km Nord–Süd. Die 500 × 400 km in v019 sind ein unverbindlicher Entwurf. Die freigegebenen relativen Lagen von 15 Siedlungen stehen im [Ortsverzeichnis](../places.md#settlements). Ein endgültiger Landesumriss ist nicht festgelegt. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
 
 ## Weiterführende Dokumentation
 
@@ -138,4 +138,4 @@ Die freigegebenen Namen des Hauptflusses und des nördlichen Gebirges lauten Eld
 
 Die weiteren geografischen Namen einschließlich der Provinzhauptorte, Siedlungen, Nebenflüsse, Waldlandschaften und Schauplätze Avenors stehen im [Namensregister](../places.md#geographic-names). Kartenlagen und Grenzgeometrien bleiben von der Namensfreigabe getrennt.
 
-Ein erster unverbindlicher [Landesumrissentwurf Avenors](../map.md#avenor-outline) setzt die freigegebene Gesamtfläche in eine mögliche maßstäbliche Grenzgeometrie um. Die endgültige Grenzführung bleibt offen.
+Der [Landesumriss Avenors](../map.md#avenor-outline) ist seit 11.12.2026 freigegeben: 249.725 km² geometrische Fläche, 605 × 545 km maximale Ausdehnung. Die gemeinsame Grenze mit Karthan ist 321,2 km lang. Küsten, weitere Nachbarländer und innere Grenzen bleiben offen.

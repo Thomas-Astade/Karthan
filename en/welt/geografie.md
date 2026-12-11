@@ -103,7 +103,7 @@ Karthan has four parallel organisational structures: the economic organisation, 
 
 ## What remains unmapped
 
-A complete world map cannot be derived from the established facts. In particular, precise border geometry, the exact boundaries of all provinces, the locations of further towns, river names, distances, information on coasts and mountains, and comprehensive climate data remain open. Avenor's aggregate area and population are established; its geographical extent and internal boundaries remain open. The earlier approximate dimensions of the kingdom and the later differing map proposal have not been finally reconciled. No definitive dimensions are therefore given here. These gaps are not filled with invented locations or distances inferred from travel times.
+A complete world map cannot be derived from the established facts. In particular, precise border geometry, the exact boundaries of all provinces, the locations of further towns, river names, distances, information on coasts and mountains, and comprehensive climate data remain open. Avenor's aggregate area, population and territorial outline are established; internal boundaries remain open. The earlier approximate dimensions of the kingdom and the later differing map proposal have not been finally reconciled. No definitive dimensions are therefore given here. These gaps are not filled with invented locations or distances inferred from travel times.
 
 ## Further documentation
 
@@ -138,4 +138,4 @@ The approved names of the main river and northern mountain range are Eldrun and 
 
 The remaining geographical names, including provincial seats, settlements, tributaries, woodlands and Avenorian settings, are listed in the [name register](../places.md#geographic-names). Map positions and border geometry remain separate from name approval.
 
-A first provisional [territorial outline of Avenor](../map.md#avenor-outline) represents the approved total area in one possible scaled border geometry. The final boundaries remain open.
+The [territorial outline of Avenor](../map.md#avenor-outline) was approved on 11 December 2026: 249,725 km² geometric area, maximum extent 605 × 545 km. The shared border with Karthan is 321.2 km long. Coasts, other neighbours and internal boundaries remain open.

@@ -12,12 +12,15 @@
   "common_capital": null,
   "common_capital_exists": false,
   "open": {
-    "outer_boundary": null,
-    "dimensions": null,
     "principalities": null,
     "principality_capitals": null,
     "regional_population_distribution": null,
     "terrain": null
   },
-  "note": "Approved approximate aggregate figures; no approval of geographic outlines, point coordinates or internal boundaries."
+  "note": "Approved approximate aggregate figures and territorial outline. Point coordinates and internal boundaries remain provisional.",
+  "approved_outline": "data/avenor-outline-draft.json",
+  "extent_km": {
+    "west_east": 605,
+    "north_south": 545
+  }
 }
