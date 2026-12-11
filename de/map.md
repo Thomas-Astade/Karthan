@@ -61,6 +61,35 @@ Der Fluss bei Kareth führt flussabwärts nach Süden. Die königliche Schiffsre
 
 Die Werte ergeben sich aus der Summe der geraden Teilstrecken der Kartenlinien. Es handelt sich nicht um genauere Romanangaben. Der entworfene Fluss berührt keine bereits festgelegten Staatsgrenzen außer am vorgeschlagenen südlichen Austritt. Außerhalb Karthans bleiben sein Verlauf und seine Mündung offen; ein Meer wird damit nicht vorausgesetzt. Auch Namen, Höhenprofil, Wasserführung, weitere Schiffbarkeit und die Verbindung mit dem Fluss des Bewässerungsstreits bleiben offen. Der geplante Bewässerungskanal wird erst zusammen mit den Provinzgrenzen lokalisiert.
 
+## Waldgebiete und Landwirtschaft – Entwurf 01
+
+Die Quellen belegen Waldgebiete im Süden und Westen sowie bewaldetes Hügelland im Osten. Getreideanbau, Viehzucht und regional unterschiedliche wirtschaftliche Schwerpunkte sind ebenfalls belegt. Ein Überschwemmungsschaden im Nordosten betrifft landwirtschaftliche Erträge; die genaue Lage des betroffenen Gebiets und der benachbarten Provinzen bleibt offen (Band I; [Landwirtschaft und Produktion](welt/produktion.md#vorrat)).
+
+Die Arbeitskarte zeigt fünf vorgeschlagene Landschaftsschwerpunkte. Grüne Baumzeichen bezeichnen Wald- und Hügellandschaften, ockerfarbene Schraffuren landwirtschaftlich geprägte Regionen. Die gestrichelten Zonen sind keine scharfen Grenzen: Wälder enthalten Lichtungen, Höfe und Weiden, Agrarlandschaften auch Wald und Siedlungen.
+
+| Region | Grundlage und Entwurf |
+| --- | --- |
+| Südliche Waldregion | S01–S05 im Wald- und Tallandschaftsmosaik; S06 am südöstlichen Waldrand. |
+| Westliche Wälder | W01 im belegten Waldgebiet nahe Avenor. |
+| Östliches Hügelland | O01 im bewaldeten Hügelland, O02 in einem Tal zwischen Höhenzügen. Die konkrete Höhenlage bleibt offen. |
+| Zentrale Agrarregion | Vorschlag für Landwirtschaft und Viehzucht im Umland Kareths und im mittleren Flusstal. Überschwemmungsrisiko ist bei späteren Ortslagen zu berücksichtigen. |
+| Westliche Agrartäler | Vorschlag für einen weiteren Anbauschwerpunkt; W02 liegt in einem südwestlichen Tal, ohne dass seine landwirtschaftliche Nutzung belegt wäre. |
+
+### Flächenrahmen für die Versorgung
+
+Die Dorfakte Lindar v005 enthält ein angenommenes Referenzmodell mit 542 Einwohnern und 2.100 ha Dorfgebiet. Als reine Vergleichsrechnung wird die Flächennutzung eines solchen Dorfes mit 7.200 Dörfern multipliziert; dies ist keine landesweite Festlegung.
+
+| Nutzung | Lindar (ha) | Rechenbeispiel für 7.200 Dörfer (km²) |
+| --- | ---: | ---: |
+| Acker | 950 | 68.400 |
+| Wiesen und Weiden | 440 | 31.680 |
+| Wald | 580 | 41.760 |
+| Dorf, Gärten und Hofstellen | 70 | 5.040 |
+| Wege, Gewässer und Sonstiges | 60 | 4.320 |
+| Summe | 2.100 | 151.200 |
+
+Dieses Rechenbeispiel belegt lediglich, dass ein Dorfgebietsmodell dieser Größenordnung rechnerisch in die Landesfläche von ca. 180.000 km² passt (28.800 km² verbleiben für andere Flächen). Die tatsächliche Verteilung hängt von der unterschiedlichen Dorfgröße, den Städten, Gebirgen, regionalen Böden und dem Klima ab; eine Hochrechnung der Erträge oder der Selbstversorgung ist ohne Angaben zu Ernteerträgen, Fruchtfolgen, Viehhaltung, Saatgut, Verlusten und Vorräten nicht möglich. Die gezeichneten Landschaftszonen sind deshalb keine flächendeckende Landnutzungsbilanz und dürfen nicht mit diesen Rechenwerten gleichgesetzt werden.
+
 ## Was bewusst fehlt
 
 Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Das weitere Gewässernetz, Straßen, Provinzgrenzen, Küsten und unlokalisierte Orte bleiben offen. Das eingezeichnete Flusssystem ist ein geometrischer Vorschlag. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.

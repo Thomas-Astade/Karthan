@@ -61,6 +61,35 @@ The river at Kareth flows downstream towards the south. The royal voyage to the 
 
 These values are calculated by summing straight segments of the map lines. They are not more precise narrative facts. The proposed river touches the draft national outline only at its southern exit. Beyond Karthan its course and mouth remain open; no sea is presumed. Names, elevation profile, discharge, further navigability and the connection with the river in the irrigation dispute also remain open. The planned irrigation canal will be located only in conjunction with provincial boundaries.
 
+## Woodland and farming – draft 01
+
+The sources establish woodland in the south and west and wooded hills in the east. Grain cultivation, livestock farming and differing regional economic priorities are also documented. Flood damage in the northeast affects agricultural yields; the precise location of the affected area and neighbouring provinces remains open (Volume I; [Farming and production](welt/produktion.md#vorrat)).
+
+The working map shows five proposed landscape priorities. Green tree marks indicate woodland and hills, ochre hatching indicates farming regions. The dashed zones are not sharp boundaries: woodland includes clearings, farms and pastures, while farming landscapes also include woods and settlements.
+
+| Region | Evidence and proposal |
+| --- | --- |
+| Southern woodland | S01–S05 in a mosaic of woodland and valleys; S06 at the southeastern forest edge. |
+| Western woodland | W01 in documented woodland near Avenor. |
+| Eastern hills | O01 in wooded hills, O02 in a valley between ridges. Actual elevations remain open. |
+| Central farming region | Proposed farming and livestock priority around Kareth and in the middle river valley. Flood risk must be considered when locating future settlements. |
+| Western farming valleys | Proposed additional farming region; W02 is in a southwestern valley, but its agricultural use is not documented. |
+
+### Land area framework for provision
+
+The Lindar village dossier v005 contains a reference model of 542 inhabitants and 2,100 ha of village territory. As a purely illustrative calculation, the land use of this village is multiplied by 7,200 villages; this is not a nationwide decision.
+
+| Use | Lindar (ha) | Illustration for 7,200 villages (km²) |
+| --- | ---: | ---: |
+| Arable land | 950 | 68,400 |
+| Meadows and pasture | 440 | 31,680 |
+| Woodland | 580 | 41,760 |
+| Village, gardens and farmsteads | 70 | 5,040 |
+| Roads, water and other uses | 60 | 4,320 |
+| Total | 2,100 | 151,200 |
+
+This calculation establishes only that a village territory model of this magnitude fits arithmetically within approximately 180,000 km² (leaving 28,800 km² for other areas). Actual distribution depends on varying village sizes, towns, mountains, regional soils and climate; yields or self-sufficiency cannot be extrapolated without crop yields, rotations, livestock, seed, losses and reserves. The drawn landscape zones are therefore not an exhaustive land-use balance and must not be equated with these illustrative figures.
+
 ## What is intentionally omitted
 
 The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. The wider water network, roads, provincial boundaries, coasts and unlocated places remain open. The plotted river system is a geometric proposal. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.

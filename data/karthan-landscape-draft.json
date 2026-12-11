@@ -1,0 +1,305 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "outline_revision": 1,
+  "mountains_revision": 1,
+  "coordinate_system": {
+    "origin": "Kareth",
+    "unit": "km",
+    "axes": [
+      "east",
+      "north"
+    ]
+  },
+  "zones": [
+    {
+      "id": "south-woodland",
+      "kind": "woodland-mosaic",
+      "vertices": [
+        [
+          -150,
+          -95
+        ],
+        [
+          -120,
+          -78
+        ],
+        [
+          -85,
+          -90
+        ],
+        [
+          -45,
+          -91
+        ],
+        [
+          0,
+          -93
+        ],
+        [
+          45,
+          -105
+        ],
+        [
+          95,
+          -123
+        ],
+        [
+          120,
+          -145
+        ],
+        [
+          105,
+          -158
+        ],
+        [
+          90,
+          -175
+        ],
+        [
+          70,
+          -197
+        ],
+        [
+          20,
+          -185
+        ],
+        [
+          -30,
+          -184
+        ],
+        [
+          -80,
+          -181
+        ],
+        [
+          -110,
+          -161
+        ],
+        [
+          -130,
+          -135
+        ]
+      ],
+      "settlement_constraints": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "west-woodland",
+      "kind": "woodland-mosaic",
+      "vertices": [
+        [
+          -270,
+          30
+        ],
+        [
+          -245,
+          65
+        ],
+        [
+          -190,
+          80
+        ],
+        [
+          -170,
+          50
+        ],
+        [
+          -185,
+          8
+        ],
+        [
+          -205,
+          -15
+        ],
+        [
+          -250,
+          -20
+        ]
+      ],
+      "settlement_constraints": [
+        "W01"
+      ]
+    },
+    {
+      "id": "east-hills",
+      "kind": "wooded-hill-mosaic",
+      "vertices": [
+        [
+          125,
+          70
+        ],
+        [
+          165,
+          90
+        ],
+        [
+          205,
+          65
+        ],
+        [
+          235,
+          45
+        ],
+        [
+          230,
+          10
+        ],
+        [
+          210,
+          -55
+        ],
+        [
+          170,
+          -65
+        ],
+        [
+          130,
+          -35
+        ],
+        [
+          115,
+          15
+        ]
+      ],
+      "settlement_constraints": [
+        "O01",
+        "O02"
+      ]
+    },
+    {
+      "id": "central-agriculture",
+      "kind": "agricultural-priority",
+      "vertices": [
+        [
+          -145,
+          95
+        ],
+        [
+          -100,
+          110
+        ],
+        [
+          -45,
+          100
+        ],
+        [
+          0,
+          105
+        ],
+        [
+          48,
+          105
+        ],
+        [
+          98,
+          90
+        ],
+        [
+          108,
+          45
+        ],
+        [
+          100,
+          0
+        ],
+        [
+          90,
+          -60
+        ],
+        [
+          40,
+          -78
+        ],
+        [
+          -20,
+          -75
+        ],
+        [
+          -70,
+          -65
+        ],
+        [
+          -120,
+          -70
+        ],
+        [
+          -150,
+          -35
+        ],
+        [
+          -150,
+          30
+        ]
+      ],
+      "settlement_constraints": []
+    },
+    {
+      "id": "west-agriculture",
+      "kind": "agricultural-priority",
+      "vertices": [
+        [
+          -240,
+          -35
+        ],
+        [
+          -200,
+          -30
+        ],
+        [
+          -165,
+          -40
+        ],
+        [
+          -155,
+          -75
+        ],
+        [
+          -165,
+          -110
+        ],
+        [
+          -205,
+          -120
+        ],
+        [
+          -235,
+          -95
+        ]
+      ],
+      "settlement_constraints": []
+    }
+  ],
+  "note": "Non-exhaustive landscape priorities; not actual land-use areas. S06 at woodland edge.",
+  "lindar_reference": {
+    "source": "Lindar_v005.md",
+    "population": 542,
+    "land_use_ha": {
+      "arable": 950,
+      "pasture_meadow": 440,
+      "woodland": 580,
+      "settlement_gardens_farmsteads": 70,
+      "roads_water_other": 60
+    }
+  },
+  "illustrative_extrapolation": {
+    "village_count": 7200,
+    "area_km2": {
+      "arable": 68400,
+      "pasture_meadow": 31680,
+      "woodland": 41760,
+      "settlement_gardens_farmsteads": 5040,
+      "roads_water_other": 4320
+    },
+    "total_km2": 151200,
+    "remaining_against_approximate_national_area_km2": 28800,
+    "not_a_land_use_decision": true
+  },
+  "crop_yields": null
+}
