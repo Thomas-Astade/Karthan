@@ -12,8 +12,21 @@ The first scaled working map contains Kareth as the coordinate origin and the 15
 
 The 15 settlements contain 3,200 people living in actual freedom. The capital and relative settlement positions correspond to the approved coordinate table in the gazetteer. Avenor lies west of Karthan; its borders and the exact positions of further places have not yet been established.
 
+## Territorial outline – draft 01
+
+The dashed outline is a geometric proposal, **not yet a binding world decision**. The approved settlement coordinates remain unchanged.
+
+| Feature | Draft | Existing decision |
+| --- | ---: | ---: |
+| Area | 179,800 km² | approx. 180,000 km² |
+| West–east | 600 km | approx. 600 km |
+| North–south | 450 km | approx. 450 km |
+| Known settlements within | 15 of 15 | 15 |
+
+The outline is a simple polygon in the planar relative coordinate system. Its area is calculated from its vertices; the difference from the target is about 0.11%. Kareth remains the coordinate origin. The western edge is not yet identified with a specific border with Avenor. Other neighbouring regions also remain undefined.
+
 ## What is intentionally omitted
 
-The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. Rivers, roads, provincial boundaries, mountains, coasts and unlocated places have not yet been drawn. The S05–S03 route also remains open because of the documented directional discrepancy.
+The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. Rivers, roads, provincial boundaries, mountains, coasts and unlocated places will be drawn only after their geography is established. The S05–S03 route also remains open because of the documented directional discrepancy.
 
 [Open mapping questions and consistency checks](places.md#mapping)

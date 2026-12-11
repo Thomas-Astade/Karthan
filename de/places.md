@@ -310,6 +310,8 @@ Süd 1.480, Nord 620, Ost 710, West 390; insgesamt 3.200 tatsächlich frei leben
 
 ## Offene Kartenfragen
 
+Ein erster geometrischer Landesumriss mit 179.800 km² ist auf der [Arbeitskarte](map.md) als Entwurf gekennzeichnet. Er verändert keine freigegebenen Siedlungskoordinaten und legt noch keine Staatsgrenze verbindlich fest.
+
 Die angenommene Ausdehnung von ca. 600 × 450 km (v004) hat Vorrang vor den nicht verbindlichen 500 × 400 km des Kartenentwurfs v019. Der dort vorgeschlagene 550-km-Fluss, Meer im Süden und östliches Königreich sind keine bestätigten Festlegungen. Gebirge im Norden und Waldregion im Süden sind dagegen durch die spätere Siedlungsfreigabe belegt. Die rund 180.000 km² sind eine Flächenangabe, kein bestimmter Landesumriss. Küsten, Gebirge, Klima, Flussnetz, Provinzgrenzen und Koordinaten bleiben offen. Reisezeiten umfassen gegebenenfalls Aufenthalt, Umwege und Warten; daraus lassen sich ohne weitere Angaben keine exakten Entfernungen berechnen. Die Identität mehrfach erwähnter Orte und Flüsse muss vor der Kartierung geklärt werden.
 
 

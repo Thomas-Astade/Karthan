@@ -1,14 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1030" viewBox="0 0 1120 1030" role="img" aria-labelledby="title description">
 <title id="title">Karthan · Geographic working map</title>
-<desc id="description">Scaled coordinate grid in kilometres. Kareth at the origin. The 15 settlements are plotted according to their rounded approved relative coordinates. No borders or roads.</desc>
+<desc id="description">Scaled coordinate grid in kilometres. Kareth and 15 approved settlement positions; dashed territorial outline is a non-binding draft (179,800 km²). No roads or rivers.</desc>
 <rect width="1120" height="1030" fill="#f3efe3"/>
 <rect x="18" y="18" width="1084" height="994" rx="8" fill="none" stroke="#9e9177"/>
 <g font-family="Georgia, serif" fill="#343a36">
 <text x="50" y="49" font-size="29" font-weight="bold">Karthan · Geographic working map</text>
-<text x="50" y="77" font-size="17">Kareth and 15 approved settlement positions · relative coordinates</text>
+<text x="50" y="77" font-size="17">15 approved settlement positions · territorial outline: draft 01</text>
 </g>
 <rect x="80" y="100" width="960" height="800" fill="#fbf8ef" stroke="#968d79" stroke-width="1"/>
+<polygon id="outline-draft" points="80,444 136,340 192,276 272,252 344,204 456,140 560,188 664,164 760,164 832,244 864,316 936,356 992,396 1040,484 976,548 920,604 888,692 800,740 768,820 664,860 560,820 464,820 376,796 296,732 224,708 168,668 152,596 120,524" fill="#dce4c9" fill-opacity="0.76" stroke="#65794f" stroke-width="2.5" stroke-dasharray="8 5" stroke-linejoin="round"><title>Territorial outline – draft, not approved</title></polygon>
 <g font-family="sans-serif" font-size="13" fill="#6a6d65" text-anchor="middle">
 <line x1="80" y1="100" x2="80" y2="900" stroke="#dad4c4" stroke-width="1" stroke-dasharray="3 5"/>
 <text x="80" y="919">-300</text>
@@ -88,7 +89,8 @@
 <g font-family="sans-serif" fill="#41463e" font-size="14">
 <circle cx="80" cy="967" r="6" fill="#366e67"/><text x="94" y="972">Settlement</text>
 <path d="M240 960 L247 967 L240 974 L233 967 Z" fill="#984e2e"/><text x="255" y="972">Capital</text>
+<rect x="405" y="959" width="29" height="15" rx="2" fill="#dce4c9" stroke="#65794f" stroke-width="2" stroke-dasharray="6 4"/><text x="445" y="972">Territorial outline (draft)</text>
 <g transform="translate(840 956)"><path d="M0 0 V10 H160 V0 M80 0 V10" fill="none" stroke="#41463e" stroke-width="2"/><rect x="0" y="3" width="80" height="7" fill="#41463e"/><text x="0" y="27" text-anchor="middle">0</text><text x="80" y="27" text-anchor="middle">50</text><text x="160" y="27" text-anchor="middle">100 km</text></g>
-<text x="80" y="994" font-size="13">Map extent, not a territorial outline. Rounded coordinates; not travel distances.</text>
+<text x="80" y="994" font-size="13">Draft: 179,800 km² · 600 × 450 km. Borders not yet approved.</text>
 </g>
 </svg>
