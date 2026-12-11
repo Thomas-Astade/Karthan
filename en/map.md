@@ -243,18 +243,18 @@ Approved large-scale model (11 December 2026), not directly derived from the nov
 
 | Code | Region | Approx. elevation range | Character |
 | --- | --- | --- | --- |
-| AV-G01 | Northwestern mountains | 500–2200 m | Proposed upland to mountain range with wooded slopes and headwaters; highest peaks around 2,200 m. |
-| AV-G02 | Central plain | 100–350 m | Fertile basin and valley plain with arable land, meadows, settlements and patches of woodland. Local landscape mosaics remain as finer descriptions. |
-| AV-G03 | Southwestern wooded uplands | 200–650 m | Proposed wooded uplands with pastures and smaller valleys. |
+| AV-G01 | [Arvendal](places.md#arvendal) – Northwestern mountains | 500–2200 m | Proposed upland to mountain range with wooded slopes and headwaters; highest peaks around 2,200 m. |
+| AV-G02 | [Lumeran](places.md#lumeran) – Central plain | 100–350 m | Fertile basin and valley plain with arable land, meadows, settlements and patches of woodland. Local landscape mosaics remain as finer descriptions. |
+| AV-G03 | [Sylvarin](places.md#sylvarin) – Southwestern wooded uplands | 200–650 m | Proposed wooded uplands with pastures and smaller valleys. |
 
 | Code | River | Polyline length (km) | Source and end elevation (model) |
 | --- | --- | ---: | --- |
-| AV-R01 | Central main river | 468.7 | 1350 → 35 m |
+| AV-R01 | [Aelorn](places.md#aelorn) – Central main river | 468.7 | 1350 → 35 m |
 | AV-R02 | Vaelis | 525.4 | 650 → 105 m |
-| AV-R03 | Western tributary | 117 | 960 → 350 m |
-| AV-R04 | Northern tributary | 235 | 520 → 190 m |
+| AV-R03 | [Tharel](places.md#tharel) – Western tributary | 117 | 960 → 350 m |
+| AV-R04 | [Neravil](places.md#neravil) – Northern tributary | 235 | 520 → 190 m |
 
-The main river rises in the northwestern mountains and receives three tributaries, including the Vaelis. All rivers descend in the model's flow direction; confluence elevations match. The existing Vaelis segment and Vaelisar bridge remain unchanged. The main river leaves Avenor at its southern border; its continuation and actual mouth remain open. Navigability, discharge, climate, further names and internal borders are not yet established. The landscape and river model was approved on 11 December 2026 and is included in the historical atlas.
+The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. All rivers descend in the model's flow direction; confluence elevations match. The existing Vaelis segment and Vaelisar bridge remain unchanged. The main river leaves Avenor at its southern border; its continuation and actual mouth remain open. Navigability, discharge, climate and internal borders are not yet established. The landscape and river model was approved on 11 December 2026 and is included in the historical atlas.
 
 <a name="avenor-principalities"></a>
 

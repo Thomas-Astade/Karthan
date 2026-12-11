@@ -558,3 +558,58 @@ The accepted extent of approx. 600 × 450 km (v004) takes precedence over the no
 **S05 → S03:** Chapter 40 describes the onward journey south. The approved relative coordinates instead give 85 km east and 5 km north (straight-line distance approx. 85 km). A southern detour is possible but not documented; resolve before mapping the route. S01 → S02 (40 km west, 5 km north) and S02 → S05 (35 km west, 50 km south) agree with the narrated directions. The return from S06 to Kareth uses overland roads, not the ship (v045).
 
 **Further map checks:** The earlier 20 km canal drawing was rejected. Eichenau/Reichenau and Hochland in the drafts are not binding place or province names. The proposed shorter canal (0.5–1.5 km) remains a model value. Volume I distance ranges (abduction–border 100–180 km, border–holding camp 20–50 km, border–capital 300–450 km, abduction–capital 400–630 km by road, capital–entertainers 300–450 km straight line) are explicitly non-binding internal modelling assumptions (decisions v036), not surveyed distances.
+
+<a name="avenor-geographic-names"></a>
+
+## Landscapes and rivers of Avenor
+
+The following names were approved on 11 December 2026. Their etymology remains open.
+
+<a name="arvendal"></a>
+
+### Arvendal
+
+Northwestern mountains. Elevation range approximately 500–2200 m. upland to mountain range with wooded slopes and headwaters; highest peaks around 2,200 m.
+
+[Landscape and river map](map.md#avenor-regional-geography)
+
+<a name="lumeran"></a>
+
+### Lumeran
+
+Central plain. Elevation range approximately 100–350 m. Fertile basin and valley plain with arable land, meadows, settlements and patches of woodland. Local landscape mosaics remain as finer descriptions.
+
+[Landscape and river map](map.md#avenor-regional-geography)
+
+<a name="sylvarin"></a>
+
+### Sylvarin
+
+Southwestern wooded uplands. Elevation range approximately 200–650 m. wooded uplands with pastures and smaller valleys.
+
+[Landscape and river map](map.md#avenor-regional-geography)
+
+<a name="aelorn"></a>
+
+### Aelorn
+
+Central main river. Modelled length 468.7 km. Rises in the Arvendal, receives the Vaelis, Tharel and Neravil, and exits Avenor to the south.
+
+[Landscape and river map](map.md#avenor-regional-geography)
+
+<a name="tharel"></a>
+
+### Tharel
+
+Western tributary. Modelled length 117 km. Tributary of the Aelorn.
+
+[Landscape and river map](map.md#avenor-regional-geography)
+
+<a name="neravil"></a>
+
+### Neravil
+
+Northern tributary. Modelled length 235 km. Tributary of the Aelorn.
+
+[Landscape and river map](map.md#avenor-regional-geography)
+

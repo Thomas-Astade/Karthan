@@ -554,3 +554,58 @@ Die angenommene Ausdehnung von ca. 600 × 450 km (v004) hat Vorrang vor den nich
 **S05 → S03:** Kapitel 40 schildert die Weiterreise in Richtung Süden. Die freigegebenen relativen Koordinaten ergeben jedoch 85 km nach Osten und 5 km nach Norden (Luftlinie ca. 85 km). Ein südlicher Umweg ist möglich, aber nicht belegt; vor Kartierung der Route klären. S01 → S02 (40 km westlich, 5 km nördlich) und S02 → S05 (35 km westlich, 50 km südlich) entsprechen den erzählten Richtungen. Die Rückreise von S06 nach Kareth erfolgt über Landstraßen, nicht per Schiff (v045).
 
 **Weitere Kartenprüfung:** Die frühere 20-km-Kanalzeichnung ist verworfen. Eichenau/Reichenau und Hochland aus den Entwürfen sind keine verbindlichen Orts- oder Provinznamen. Der vorgeschlagene kürzere Kanal (0,5–1,5 km) bleibt ein Modellwert. Die Band-I-Richtwerte (Entführung–Grenze 100–180 km, Grenze–Verkaufslager 20–50 km, Grenze–Hauptstadt 300–450 km, Entführung–Hauptstadt 400–630 km Straße, Hauptstadt–Schausteller 300–450 km Luftlinie) sind ausdrücklich unverbindliche interne Modellannahmen (Festlegungen v036), nicht vermessene Entfernungen.
+
+<a name="avenor-geographic-names"></a>
+
+## Landschaften und Gewässer Avenors
+
+Die folgenden Namen sind seit dem 11.12.2026 freigegeben. Die Etymologie bleibt offen.
+
+<a name="arvendal"></a>
+
+### Arvendal
+
+Nordwestliches Gebirge. Höhenbereich etwa 500–2200 m. Mittel- bis Hochgebirge mit bewaldeten Flanken und Quellgebieten; höchste Gipfel etwa 2.200 m.
+
+[Landschafts- und Gewässerkarte](map.md#avenor-regional-geography)
+
+<a name="lumeran"></a>
+
+### Lumeran
+
+Zentrale Ebene. Höhenbereich etwa 100–350 m. Fruchtbare Becken- und Talebene mit Ackerland, Wiesen, Siedlungen und Waldinseln. Die lokalen Landschaftsmosaike bleiben als feinere Beschreibung erhalten.
+
+[Landschafts- und Gewässerkarte](map.md#avenor-regional-geography)
+
+<a name="sylvarin"></a>
+
+### Sylvarin
+
+Südwestliches Waldhügelland. Höhenbereich etwa 200–650 m. waldreiches Hügelland mit Weiden und kleineren Tälern.
+
+[Landschafts- und Gewässerkarte](map.md#avenor-regional-geography)
+
+<a name="aelorn"></a>
+
+### Aelorn
+
+Zentraler Hauptfluss. Modelllänge 468,7 km. Entspringt im Arvendal, nimmt den Vaelis, Tharel und Neravil auf und verlässt Avenor im Süden.
+
+[Landschafts- und Gewässerkarte](map.md#avenor-regional-geography)
+
+<a name="tharel"></a>
+
+### Tharel
+
+Westlicher Nebenfluss. Modelllänge 117 km. Nebenfluss des Aelorn.
+
+[Landschafts- und Gewässerkarte](map.md#avenor-regional-geography)
+
+<a name="neravil"></a>
+
+### Neravil
+
+Nördlicher Nebenfluss. Modelllänge 235 km. Nebenfluss des Aelorn.
+
+[Landschafts- und Gewässerkarte](map.md#avenor-regional-geography)
+

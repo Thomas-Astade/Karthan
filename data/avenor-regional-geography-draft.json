@@ -63,7 +63,10 @@
         2200
       ],
       "note_de": "Vorgeschlagenes Mittel- bis Hochgebirge mit bewaldeten Flanken und Quellgebieten; höchste Gipfel etwa 2.200 m.",
-      "note_en": "Proposed upland to mountain range with wooded slopes and headwaters; highest peaks around 2,200 m."
+      "note_en": "Proposed upland to mountain range with wooded slopes and headwaters; highest peaks around 2,200 m.",
+      "name": "Arvendal",
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-G02",
@@ -149,7 +152,10 @@
         350
       ],
       "note_de": "Fruchtbare Becken- und Talebene mit Ackerland, Wiesen, Siedlungen und Waldinseln. Die lokalen Landschaftsmosaike bleiben als feinere Beschreibung erhalten.",
-      "note_en": "Fertile basin and valley plain with arable land, meadows, settlements and patches of woodland. Local landscape mosaics remain as finer descriptions."
+      "note_en": "Fertile basin and valley plain with arable land, meadows, settlements and patches of woodland. Local landscape mosaics remain as finer descriptions.",
+      "name": "Lumeran",
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-G03",
@@ -195,13 +201,16 @@
         650
       ],
       "note_de": "Vorgeschlagenes waldreiches Hügelland mit Weiden und kleineren Tälern.",
-      "note_en": "Proposed wooded uplands with pastures and smaller valleys."
+      "note_en": "Proposed wooded uplands with pastures and smaller valleys.",
+      "name": "Sylvarin",
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     }
   ],
   "rivers": [
     {
       "id": "AV-R01",
-      "name": null,
+      "name": "Aelorn",
       "de": "Zentraler Hauptfluss",
       "en": "Central main river",
       "vertices": [
@@ -259,7 +268,9 @@
         "AV-R04"
       ],
       "outlet_status": "continues beyond southern boundary; downstream geography unknown",
-      "polyline_length_km": 468.7
+      "polyline_length_km": 468.7,
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-R02",
@@ -337,7 +348,7 @@
     },
     {
       "id": "AV-R03",
-      "name": null,
+      "name": "Tharel",
       "de": "Westlicher Nebenfluss",
       "en": "Western tributary",
       "vertices": [
@@ -371,11 +382,13 @@
           100
         ]
       },
-      "polyline_length_km": 117
+      "polyline_length_km": 117,
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-R04",
-      "name": null,
+      "name": "Neravil",
       "de": "Nördlicher Nebenfluss",
       "en": "Northern tributary",
       "vertices": [
@@ -419,7 +432,9 @@
           -20
         ]
       },
-      "polyline_length_km": 235
+      "polyline_length_km": 235,
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     }
   ],
   "checks": {
@@ -441,6 +456,7 @@
     "land_use_statistics": null,
     "internal_boundaries_unchanged": true
   },
-  "note": "Author-approved regional landscape and river model, including the five local landscape mosaics. Elevations and lengths are approximate modelling values, not a continuous terrain survey. Political boundaries, place positions, river names except Vaelis and unspecified geography remain open.",
-  "approval_date": "2026-12-11"
+  "note": "Author-approved regional landscape and river model, including the five local landscape mosaics. Elevations and lengths are approximate modelling values, not a continuous terrain survey. Political boundaries, place positions, unspecified geography remain open.",
+  "approval_date": "2026-12-11",
+  "names_approval_date": "2026-12-11"
 }

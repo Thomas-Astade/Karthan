@@ -243,18 +243,18 @@ Freigegebenes großräumiges Modell (11.12.2026), nicht unmittelbar aus dem Roma
 
 | Kennung | Region | Höhenbereich ca. | Charakter |
 | --- | --- | --- | --- |
-| AV-G01 | Nordwestliches Gebirge | 500–2200 m | Vorgeschlagenes Mittel- bis Hochgebirge mit bewaldeten Flanken und Quellgebieten; höchste Gipfel etwa 2.200 m. |
-| AV-G02 | Zentrale Ebene | 100–350 m | Fruchtbare Becken- und Talebene mit Ackerland, Wiesen, Siedlungen und Waldinseln. Die lokalen Landschaftsmosaike bleiben als feinere Beschreibung erhalten. |
-| AV-G03 | Südwestliches Waldhügelland | 200–650 m | Vorgeschlagenes waldreiches Hügelland mit Weiden und kleineren Tälern. |
+| AV-G01 | [Arvendal](places.md#arvendal) – Nordwestliches Gebirge | 500–2200 m | Vorgeschlagenes Mittel- bis Hochgebirge mit bewaldeten Flanken und Quellgebieten; höchste Gipfel etwa 2.200 m. |
+| AV-G02 | [Lumeran](places.md#lumeran) – Zentrale Ebene | 100–350 m | Fruchtbare Becken- und Talebene mit Ackerland, Wiesen, Siedlungen und Waldinseln. Die lokalen Landschaftsmosaike bleiben als feinere Beschreibung erhalten. |
+| AV-G03 | [Sylvarin](places.md#sylvarin) – Südwestliches Waldhügelland | 200–650 m | Vorgeschlagenes waldreiches Hügelland mit Weiden und kleineren Tälern. |
 
 | Kennung | Gewässer | Polygonzuglänge (km) | Quell- und Endhöhe (Modell) |
 | --- | --- | ---: | --- |
-| AV-R01 | Zentraler Hauptfluss | 468,7 | 1350 → 35 m |
+| AV-R01 | [Aelorn](places.md#aelorn) – Zentraler Hauptfluss | 468,7 | 1350 → 35 m |
 | AV-R02 | Vaelis | 525,4 | 650 → 105 m |
-| AV-R03 | Westlicher Nebenfluss | 117 | 960 → 350 m |
-| AV-R04 | Nördlicher Nebenfluss | 235 | 520 → 190 m |
+| AV-R03 | [Tharel](places.md#tharel) – Westlicher Nebenfluss | 117 | 960 → 350 m |
+| AV-R04 | [Neravil](places.md#neravil) – Nördlicher Nebenfluss | 235 | 520 → 190 m |
 
-Der Hauptfluss entspringt im nordwestlichen Gebirge und nimmt drei Nebenflüsse auf, darunter den Vaelis. Alle Flüsse fallen im Modell in Fließrichtung ab; die Höhen an den Zusammenflüssen stimmen überein. Der bisherige Vaelis-Abschnitt und die Brücke Vaelisar bleiben unverändert. Der Hauptfluss verlässt Avenor an der Südgrenze; sein weiterer Verlauf und seine tatsächliche Mündung bleiben offen. Schiffbarkeit, Wasserführung, Klima, weitere Namen und innere Grenzen werden noch nicht festgelegt. Das Landschafts- und Gewässermodell ist seit 11.12.2026 freigegeben und in die historische Atlaskarte übernommen.
+Der Aelorn entspringt im Arvendal und nimmt Vaelis, Tharel und Neravil auf. Alle Flüsse fallen im Modell in Fließrichtung ab; die Höhen an den Zusammenflüssen stimmen überein. Der bisherige Vaelis-Abschnitt und die Brücke Vaelisar bleiben unverändert. Der Hauptfluss verlässt Avenor an der Südgrenze; sein weiterer Verlauf und seine tatsächliche Mündung bleiben offen. Schiffbarkeit, Wasserführung, Klima und innere Grenzen werden noch nicht festgelegt. Das Landschafts- und Gewässermodell ist seit 11.12.2026 freigegeben und in die historische Atlaskarte übernommen.
 
 <a name="avenor-principalities"></a>
 
