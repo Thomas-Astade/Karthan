@@ -1,10 +1,8 @@
+<a name="atlas"></a>
+
 # Map of Avenor and Karthan
 
 [← World overview](world.md) · [Gazetteer](places.md)
-
-<a name="atlas"></a>
-
-## The world of the novels
 
 <div class="atlas-zoom-control"><label for="atlas-zoom"><input type="checkbox" id="atlas-zoom"/> Enlarge and pan the map</label></div>
 
@@ -16,15 +14,13 @@ Explore the settings of the novels. Select a place name or symbol to continue re
 
 <details><summary>All map locations and landscapes as text links</summary><p><a href="places.md#avenor">Avenor</a> · <a href="places.md#ueberfall-wiese">Beloran</a> · <a href="places.md#settlement-w02">Birkental</a> · <a href="places.md#seat-pw-b">Brelvik</a> · <a href="places.md#jahrmarkt">Ceralune</a> · <a href="places.md#settlement-o02">Doppelrain</a> · <a href="places.md#borin-siedlung">Dornhain</a> · <a href="places.md#draukar">Draukar</a> · <a href="places.md#grenze-nord">Drevan</a> · <a href="places.md#fluss">Eldrun</a> · <a href="places.md#settlement-s02">Erlental</a> · <a href="places.md#settlement-o03">Eschenrain</a> · <a href="places.md#seat-pc-a">Feldaris</a> · <a href="places.md#settlement-n02">Felswinkel</a> · <a href="places.md#grenznahe-stadt">Grasken</a> · <a href="places.md#settlement-w01">Grenzhain</a> · <a href="places.md#settlement-o01">Hainbuck</a> · <a href="places.md#settlement-n04">Hochried</a> · <a href="places.md#seat-ps-b">Ildesk</a> · <a href="places.md#river-kaldreth">Kaldreth</a> · <a href="places.md#settlement-n03">Kaldtal</a> · <a href="places.md#kareth">Kareth</a> · <a href="places.md#karthan">Karthan</a> · <a href="places.md#seat-pn-a">Keldros</a> · <a href="places.md#anleger">Landing</a> · <a href="places.md#settlement-s04">Lichtenried</a> · <a href="places.md#heimatdorf">Lunavel</a> · <a href="places.md#entfuehrungsstadt">Lysaven</a> · <a href="places.md#seat-pn-c">Marneth</a> · <a href="places.md#suchreise-dorf">Mireval</a> · <a href="places.md#settlement-s05">Moosgrund</a> · <a href="places.md#landscape-nemoral">Nemoral</a> · <a href="places.md#seat-ps-a">Nemrath</a> · <a href="places.md#seat-pw-a">Othrek</a> · <a href="places.md#grenzstadt">Rovelane</a> · <a href="places.md#seat-po-b">Ruskell</a> · <a href="places.md#grenze-sued">Sarneth</a> · <a href="places.md#settlement-s03">Seldufer</a> · <a href="places.md#river-seldun">Seldun</a> · <a href="places.md#lichtung">Sorelin</a> · <a href="places.md#settlement-n01">Steintal</a> · <a href="places.md#seat-po-a">Talmera</a> · <a href="places.md#landscape-talmesh">Talmesh</a> · <a href="places.md#erstes-schaustellerdorf">Tavelle</a> · <a href="places.md#verwaltungsstadt">Tervosk</a> · <a href="places.md#avenor-fluss">Vaelis</a> · <a href="places.md#avenor-bruecke">Vaelisar</a> · <a href="places.md#seat-pn-b">Vardek</a> · <a href="places.md#verkaufslager">Varkesh</a> · <a href="places.md#seat-pc-c">Velmorath</a> · <a href="places.md#landscape-veskarn">Veskarn</a> · <a href="places.md#settlement-s06">Waldsaum</a></p></details>
 
-
-
-An artistic view of the existing geography in historical cartographic style. The scale remains uniform (900 × 500 km map window, 1.8 SVG units per km). The draft retains the national outline, shared border, four rivers, landscape zones, existing roads and the 41 named point positions plus the landing from previous data. Soft landscape transitions, pen-style drawings and smoothed river lines are illustrative. All control points, locations and exact working-map geometries remain unchanged. Provincial boundaries and names remain in the separate [political map](#provinces) for legibility. No external boundaries of Avenor, additional roads or unknown landscapes are invented. Some places and roads remain provisional; the technical working maps remain available.
-
 ## Geographical documentation
 
 The following working maps and notes document the development of the fictional world.
 
 <details class="atlas-technical"><summary>Geographical foundations, mountains, rivers and landscapes</summary>
+
+An artistic view of the existing geography in historical cartographic style. The scale remains uniform (900 × 500 km map window, 1.8 SVG units per km). The draft retains the national outline, shared border, four rivers, landscape zones, existing roads and the 41 named point positions plus the landing from previous data. Soft landscape transitions, pen-style drawings and smoothed river lines are illustrative. All control points, locations and exact working-map geometries remain unchanged. Provincial boundaries and names remain in the separate [political map](#provinces) for legibility. No external boundaries of Avenor, additional roads or unknown landscapes are invented. Some places and roads remain provisional; the technical working maps remain available.
 
 The first scaled working map contains Kareth as the coordinate origin and the 15 approved settlement positions. Each grid interval represents 50 km. Coordinates are rounded positions, not exact survey measurements.
 
