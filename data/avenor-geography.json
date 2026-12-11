@@ -1,6 +1,6 @@
 {
   "status": "approved",
-  "revision": 1,
+  "revision": 2,
   "approval_date": "2026-12-11",
   "approval_source": "Author approval of proposed geographic and demographic figures",
   "country": "Avenor",
@@ -12,11 +12,10 @@
   "common_capital": null,
   "common_capital_exists": false,
   "open": {
-    "principalities": null,
     "principality_capitals": null,
     "regional_population_distribution": null
   },
-  "note": "Approved approximate aggregate figures and territorial outline. Point coordinates and internal boundaries remain provisional.",
+  "note": "Approved approximate aggregate figures, territorial outline, names and internal boundary geometry. Point coordinates, princely seats and population distribution remain provisional.",
   "approved_outline": "data/avenor-outline-draft.json",
   "extent_km": {
     "west_east": 605,
@@ -24,5 +23,7 @@
   },
   "approved_regional_geography": "data/avenor-regional-geography-draft.json",
   "approved_local_landscapes": "data/avenor-landscape-draft.json",
-  "approved_principality_names": "data/avenor-principalities-draft.json"
+  "approved_principality_names": "data/avenor-principalities-draft.json",
+  "approved_principality_boundaries": "data/avenor-principalities-draft.json",
+  "approved_principality_boundary_revision": 3
 }

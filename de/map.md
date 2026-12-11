@@ -51,7 +51,7 @@ Avenor liegt nach den Romanen westlich von Karthan. Zwei bewachte Übergänge si
 
 **Vorschlag:** Die braun gestrichelte Linie bezeichnet einen zusammenhängenden Abschnitt des bestehenden Umrisses vom Punkt (−230, +140) bis (−210, −130), entlang der westlichen Ausbuchtung. Seine geometrische Länge beträgt rund 321 km; das ist ein Entwurfswert, keine historisch oder im Roman belegte Grenzlänge. Fläche und Umriss Karthans bleiben unverändert.
 
-Die Beschriftung Avenors kennzeichnet lediglich seine belegte Richtung. Avenors freigegebene Gesamtfläche beträgt rund 250.000 km². Sein äußerer Umriss ist freigegeben; die Grenzen seiner neun Fürstentümer bleiben offen. Die Lage der beiden Grenzübergänge, ihre Entfernung zueinander und ihre Straßenanbindungen bleiben offen; es werden keine Übergänge als Punkte erfunden. Auch die Identität der vier später genannten Grenzorte mit den Übergängen ist nicht gesichert.
+Die Beschriftung Avenors kennzeichnet lediglich seine belegte Richtung. Avenors freigegebene Gesamtfläche beträgt rund 250.000 km². Sein äußerer Umriss und die Grenzen seiner neun Fürstentümer sind freigegeben. Die Lage der beiden Grenzübergänge, ihre Entfernung zueinander und ihre Straßenanbindungen bleiben offen; es werden keine Übergänge als Punkte erfunden. Auch die Identität der vier später genannten Grenzorte mit den Übergängen ist nicht gesichert.
 
 ## Draukar – Gebirgsentwurf 01
 
@@ -211,7 +211,7 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 | Maximale Ausdehnung Nord–Süd | 545 km |
 | Gemeinsame Grenze (unverändert) | 321,2 km |
 
-**Freigegeben am 11.12.2026.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die neun Fürstentümer, Küsten, Nachbarländer, Gelände und die Reisezeitprüfung bleiben offen. Die historische Atlaskarte zeigt jetzt beide Länder vollständig.
+**Freigegeben am 11.12.2026.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die inneren Grenzen wurden später separat freigegeben; Küsten, Nachbarländer und die Reisezeitprüfung bleiben offen. Die historische Atlaskarte zeigt jetzt beide Länder vollständig.
 
 <a name="avenor-landscape"></a>
 
@@ -260,13 +260,13 @@ Der Aelorn entspringt im Arvendal und nimmt Vaelis, Tharel und Neravil auf. Alle
 
 <a name="avenor-principalities"></a>
 
-## Avenor – Fürstentümer, Entwurf 03
+## Avenor – Fürstentümer, freigegebene Fassung 03
 
-<a href="../images/avenor-principalities-draft-de.svg"><img src="../images/avenor-principalities-draft-de.svg" alt="Avenor – neun Fürstentümer, Entwurf 03" style="display:block;width:100%;height:auto"></a>
+<a href="../images/avenor-principalities-draft-de.svg"><img src="../images/avenor-principalities-draft-de.svg" alt="Avenor – neun Fürstentümer, freigegebene Fassung 03" style="display:block;width:100%;height:auto"></a>
 
 [Fürstentumskarte in voller Größe öffnen (SVG)](../images/avenor-principalities-draft-de.svg)
 
-Entwurf 03 erhält die drei bereits landschaftsbezogenen Grenzabschnitte (Gebirgssüdrand, Aelorn und Vaelis) und verfeinert die übrigen gemeinsamen Grenzen durch unregelmäßige, maßstäbliche Verläufe. Der äußere Umriss und die Grenzknoten bleiben unverändert. Alle bisherigen Schauplätze und vorgeschlagenen Fürstensitze verbleiben in ihren jeweiligen Fürstentümern. Die neuen Verläufe sind kartografische Vorschläge, keine Festlegung zusätzlicher Gewässer oder historischer Grenzverträge.
+**Freigegeben am 11.12.2026.** Fassung 03 erhält die drei bereits landschaftsbezogenen Grenzabschnitte (Gebirgssüdrand, Aelorn und Vaelis) und verfeinert die übrigen gemeinsamen Grenzen durch unregelmäßige, maßstäbliche Verläufe. Der äußere Umriss und die Grenzknoten bleiben unverändert. Alle bisherigen Schauplätze und vorgeschlagenen Fürstensitze verbleiben in ihren jeweiligen Fürstentümern. Die freigegebenen Grenzverläufe legen keine zusätzlichen Gewässer oder historischen Grenzverträge fest.
 
 | Kennung | Fürstentum | Fläche (km²) | Bisherige Schauplätze und Grenzübergänge |
 | --- | --- | ---: | --- |
@@ -280,7 +280,7 @@ Entwurf 03 erhält die drei bereits landschaftsbezogenen Grenzabschnitte (Gebirg
 | AV-P08 | [Aelorin](places.md#principality-av-p08) | 29.284 | – |
 | AV-P09 | [Rovenal](places.md#principality-av-p09) | 25.544 | Rovelane, Sarneth |
 
-Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die neun Fürstentumsnamen sind seit 11.12.2026 freigegeben. Fürstensitze, Einwohnerzahlen und innere Grenzen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
+Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die neun Fürstentumsnamen sind seit 11.12.2026 freigegeben. Die inneren Grenzen sind ebenfalls freigegeben. Fürstensitze und Einwohnerzahlen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
 
 <a name="avenor-seats"></a>
 

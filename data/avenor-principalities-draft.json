@@ -1,5 +1,5 @@
 {
-  "status": "draft-not-approved",
+  "status": "approved",
   "revision": 3,
   "source": {
     "outline": "data/avenor-outline-draft.json",
@@ -124,7 +124,9 @@
         "AV-P05"
       ],
       "name_status": "approved",
-      "name_approval_date": "2026-12-11"
+      "name_approval_date": "2026-12-11",
+      "boundary_status": "approved",
+      "boundary_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P02",
@@ -337,7 +339,9 @@
         "AV-P06"
       ],
       "name_status": "approved",
-      "name_approval_date": "2026-12-11"
+      "name_approval_date": "2026-12-11",
+      "boundary_status": "approved",
+      "boundary_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P03",
@@ -477,7 +481,9 @@
         "AV-P06"
       ],
       "name_status": "approved",
-      "name_approval_date": "2026-12-11"
+      "name_approval_date": "2026-12-11",
+      "boundary_status": "approved",
+      "boundary_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P04",
@@ -590,7 +596,9 @@
         "AV-P07"
       ],
       "name_status": "approved",
-      "name_approval_date": "2026-12-11"
+      "name_approval_date": "2026-12-11",
+      "boundary_status": "approved",
+      "boundary_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P05",
@@ -809,7 +817,9 @@
         "AV-P08"
       ],
       "name_status": "approved",
-      "name_approval_date": "2026-12-11"
+      "name_approval_date": "2026-12-11",
+      "boundary_status": "approved",
+      "boundary_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P06",
@@ -999,7 +1009,9 @@
         "AV-P09"
       ],
       "name_status": "approved",
-      "name_approval_date": "2026-12-11"
+      "name_approval_date": "2026-12-11",
+      "boundary_status": "approved",
+      "boundary_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P07",
@@ -1156,7 +1168,9 @@
         "AV-P08"
       ],
       "name_status": "approved",
-      "name_approval_date": "2026-12-11"
+      "name_approval_date": "2026-12-11",
+      "boundary_status": "approved",
+      "boundary_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P08",
@@ -1342,7 +1356,9 @@
         "AV-P09"
       ],
       "name_status": "approved",
-      "name_approval_date": "2026-12-11"
+      "name_approval_date": "2026-12-11",
+      "boundary_status": "approved",
+      "boundary_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P09",
@@ -1459,7 +1475,9 @@
         "AV-P08"
       ],
       "name_status": "approved",
-      "name_approval_date": "2026-12-11"
+      "name_approval_date": "2026-12-11",
+      "boundary_status": "approved",
+      "boundary_approval_date": "2026-12-11"
     }
   ],
   "checks": {
@@ -1480,7 +1498,7 @@
     "history": null,
     "terrain_based_boundaries": null
   },
-  "note": "Draft revision 3; more natural-looking shared boundaries. Existing terrain-aligned sections preserved. Other curves are cartographic proposals, not evidence of rivers or historical treaties. All nine names approved; seats, populations and history remain open.",
+  "note": "Boundary revision 3 approved on 2026-12-11; all nine names and boundary geometries are established. Curves do not establish additional rivers or historical treaties. Seats, populations, history and provisional story location coordinates remain open.",
   "natural_boundary_changes": [
     {
       "pair": [
@@ -2379,5 +2397,7 @@
         ]
       ]
     }
-  ]
+  ],
+  "approval_date": "2026-12-11",
+  "approval_source": "Author approval of boundary draft 03"
 }

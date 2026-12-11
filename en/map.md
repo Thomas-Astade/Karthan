@@ -51,7 +51,7 @@ The novels establish Avenor west of Karthan. Two guarded crossings are documente
 
 **Proposal:** The dashed brown line marks a continuous part of the existing outline from (−230, +140) to (−210, −130), following its western bulge. Its geometric length is about 321 km; this is a draft value, not a historically or narratively attested border length. Karthan’s area and outline are unchanged.
 
-The label Avenor indicates only its documented direction. Avenor's approved total area is approximately 250,000 km². Its external outline is approved; the boundaries of its nine principalities remain open. The positions of the two crossings, the distance between them and their road connections remain open; no invented crossing points are plotted. The identity of the four later-mentioned border locations with the crossings is also unconfirmed.
+The label Avenor indicates only its documented direction. Avenor's approved total area is approximately 250,000 km². Its external outline and the boundaries of its nine principalities are approved. The positions of the two crossings, the distance between them and their road connections remain open; no invented crossing points are plotted. The identity of the four later-mentioned border locations with the crossings is also unconfirmed.
 
 ## Draukar – mountain draft 01
 
@@ -211,7 +211,7 @@ The border routes are of the same order as the earlier non-binding modelling ass
 | Maximum north–south extent | 545 km |
 | Shared border (unchanged) | 321.2 km |
 
-**Approved on 11 December 2026.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. The nine principalities, coasts, neighbouring countries, terrain and travel-time checks remain open. The historical atlas now shows both countries in full.
+**Approved on 11 December 2026.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. Internal boundaries were approved separately later; coasts, neighbouring countries and travel-time checks remain open. The historical atlas now shows both countries in full.
 
 <a name="avenor-landscape"></a>
 
@@ -256,17 +256,17 @@ Approved large-scale model (11 December 2026), not directly derived from the nov
 | AV-R03 | [Tharel](places.md#tharel) – Western tributary | 117 | 960 → 350 m |
 | AV-R04 | [Neravil](places.md#neravil) – Northern tributary | 235 | 520 → 190 m |
 
-The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. All rivers descend in the model's flow direction; confluence elevations match. The existing Vaelis segment and Vaelisar bridge remain unchanged. The main river leaves Avenor at its southern border; its continuation and actual mouth remain open. Navigability, discharge, climate and internal borders are not yet established. The landscape and river model was approved on 11 December 2026 and is included in the historical atlas.
+The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. All rivers descend in the model's flow direction; confluence elevations match. The existing Vaelis segment and Vaelisar bridge remain unchanged. The main river leaves Avenor at its southern border; its continuation and actual mouth remain open. Navigability, discharge and climate are not yet established. The landscape and river model was approved on 11 December 2026 and is included in the historical atlas.
 
 <a name="avenor-principalities"></a>
 
-## Avenor – principalities, draft 03
+## Avenor – principalities, approved revision 03
 
-<a href="../images/avenor-principalities-draft-en.svg"><img src="../images/avenor-principalities-draft-en.svg" alt="Avenor – nine principalities, draft 03" style="display:block;width:100%;height:auto"></a>
+<a href="../images/avenor-principalities-draft-en.svg"><img src="../images/avenor-principalities-draft-en.svg" alt="Avenor – nine principalities, approved revision 03" style="display:block;width:100%;height:auto"></a>
 
 [Open full-size principality map (SVG)](../images/avenor-principalities-draft-en.svg)
 
-Draft 03 preserves the three existing terrain-related sections (southern mountain margin, Aelorn and Vaelis) and refines the remaining shared borders with irregular, scaled lines. The external outline and border junctions are unchanged. Existing settings and proposed seats remain in their respective principalities. The new lines are cartographic proposals, not new rivers or historical treaties.
+**Approved on 11 December 2026.** Revision 03 preserves the three existing terrain-related sections (southern mountain margin, Aelorn and Vaelis) and refines the remaining shared borders with irregular, scaled lines. The external outline and border junctions are unchanged. Existing settings and proposed seats remain in their respective principalities. The approved boundaries do not establish new rivers or historical treaties.
 
 | Code | Principality | Area (km²) | Existing settings and crossings |
 | --- | --- | ---: | --- |
@@ -280,7 +280,7 @@ Draft 03 preserves the three existing terrain-related sections (southern mountai
 | AV-P08 | [Aelorin](places.md#principality-av-p08) | 29,284 | – |
 | AV-P09 | [Rovenal](places.md#principality-av-p09) | 25,544 | Rovelane, Sarneth |
 
-Total area: 249,725 km² (sum of unrounded areas). The nine principality names were approved on 11 December 2026. Seats, populations and internal borders remain open. The allocation of story locations depends on their still-provisional coordinates.
+Total area: 249,725 km² (sum of unrounded areas). The nine principality names were approved on 11 December 2026. Internal borders are also approved. Seats and populations remain open. The allocation of story locations depends on their still-provisional coordinates.
 
 <a name="avenor-seats"></a>
 

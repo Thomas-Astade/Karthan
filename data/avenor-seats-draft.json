@@ -5,7 +5,8 @@
     "principalities": "data/avenor-principalities-draft.json",
     "geography": "data/avenor-regional-geography-draft.json",
     "locations": "data/avenor-coordinates-draft.json",
-    "principalities_revision": 3
+    "principalities_revision": 3,
+    "principalities_status": "approved"
   },
   "coordinate_system": {
     "origin": "Kareth",
@@ -185,5 +186,5 @@
     "distinct_from_existing_story_locations": true,
     "exact_name_scan_german_gazetteer": true
   },
-  "note": "All nine are new proposed towns, not identified with existing story settings. Defensive locations, markets and crossing opportunities are hypotheses; no roads, crossings, navigability, town populations or borders approved. Full manuscript name collision check pending."
+  "note": "All nine are new proposed towns, not identified with existing story settings. Defensive locations, markets and crossing opportunities are hypotheses; no new roads, crossings, navigability or town populations approved; principality boundaries approved separately in revision 3. Full manuscript name collision check pending."
 }

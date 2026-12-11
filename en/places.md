@@ -26,7 +26,7 @@ I, ch. 27: about half a day’s ride southeast of the place where directions wer
 **Documented:** West of Karthan; independent principalities, homeland of Elian and Liora.  
 **Approved (11 December 2026):** Approximately 250,000 km², 6 million inhabitants, calculated average density of 24 inhabitants/km², nine independent principalities, no common capital.  
 **Approved:** [Names of the nine principalities](#avenor-principality-names).  
-**Open:** Seats, areas and boundaries of the individual principalities. The [territorial outline](map.md#avenor-outline) is approved.
+**Approved:** [Boundaries and areas of the nine principalities, revision 03](map.md#avenor-principalities). The [territorial outline](map.md#avenor-outline) is approved. Seats and population distribution remain open.
 
 [Source and context](welt/geografie.md#laender)
 
@@ -339,7 +339,7 @@ Source: direct comparison with the manuscript of *What a God Cannot Do*, archive
 | KA02 | [First town after Elian’s border crossing](#grenznahe-stadt) | Karthan | 27 | Reached around noon after the crossing and a small village; another administrative boundary lies along the road. |
 | KA03 | [Administrative town](#verwaltungsstadt) | Karthan | 27 | About half a day’s ride southeast of KA02; responsible for extending the guest letter. |
 
-For later coordinate development, the travel chronology and earlier non-binding distance models will be assessed separately. The manuscript does not identify the crossing used by the abductors with G1 or G2; no specific abduction route is plotted. Avenor’s external borders and principalities remain open.
+For later coordinate development, the travel chronology and earlier non-binding distance models will be assessed separately. The manuscript does not identify the crossing used by the abductors with G1 or G2; no specific abduction route is plotted. Avenor’s external and internal boundaries were approved separately later.
 
 <a name="avenor-travel"></a>
 
@@ -435,7 +435,7 @@ AV07 is a local river segment through bridge AV09, without an established flow d
 | KA02 – KA03 | 26.9 |
 | AV06 – Kareth | 426.1 |
 
-These straight-line distances show orders of magnitude, not narrated journey lengths. The earlier v036 ranges are non-binding and in part have no defined distance metric. AV06 is 426.1 km from Kareth in a straight line; its distance from G1 does not identify the unknown crossing used by the abductors. Compatibility with travel speeds or continuous road routes has not yet been demonstrated. All proposed Avenorian points lie outside the Karthan outline and the three new Karthanian points inside; G1/G2 remain unchanged. The bridge lies on the proposed river; relative directions agree with documented relationships. Avenor's external borders and principalities remain open.
+These straight-line distances show orders of magnitude, not narrated journey lengths. The earlier v036 ranges are non-binding and in part have no defined distance metric. AV06 is 426.1 km from Kareth in a straight line; its distance from G1 does not identify the unknown crossing used by the abductors. Compatibility with travel speeds or continuous road routes has not yet been demonstrated. All proposed Avenorian points lie outside the Karthan outline and the three new Karthanian points inside; G1/G2 remain unchanged. The bridge lies on the proposed river; relative directions agree with documented relationships. Avenor's external and internal boundaries were approved separately later.
 
 <a name="geographic-names"></a>
 
@@ -624,53 +624,53 @@ All nine names were approved on 11 December 2026. Individual areas, boundaries a
 
 ### Arvelon
 
-Independent principality of Avenor. Working code AV-P01. Area according to boundary draft 03: 27,364 km². Name approved; borders, seat and population still open.
+Independent principality of Avenor. Working code AV-P01. Area according to approved boundary revision 03: 27,364 km². Name and boundaries approved; seat and population still open.
 
 <a name="principality-av-p02"></a>
 
 ### Lunareth
 
-Independent principality of Avenor. Working code AV-P02. Area according to boundary draft 03: 32,134 km². Provisionally assigned settings: Lunavel, Sorelin, Tavelle. Name approved; borders, seat and population still open.
+Independent principality of Avenor. Working code AV-P02. Area according to approved boundary revision 03: 32,134 km². Provisionally assigned settings: Lunavel, Sorelin, Tavelle. Name and boundaries approved; seat and population still open.
 
 <a name="principality-av-p03"></a>
 
 ### Caelvor
 
-Independent principality of Avenor. Working code AV-P03. Area according to boundary draft 03: 24,436 km². Name approved; borders, seat and population still open.
+Independent principality of Avenor. Working code AV-P03. Area according to approved boundary revision 03: 24,436 km². Name and boundaries approved; seat and population still open.
 
 <a name="principality-av-p04"></a>
 
 ### Thalorin
 
-Independent principality of Avenor. Working code AV-P04. Area according to boundary draft 03: 29,695 km². Name approved; borders, seat and population still open.
+Independent principality of Avenor. Working code AV-P04. Area according to approved boundary revision 03: 29,695 km². Name and boundaries approved; seat and population still open.
 
 <a name="principality-av-p05"></a>
 
 ### Meralen
 
-Independent principality of Avenor. Working code AV-P05. Area according to boundary draft 03: 29,040 km². Provisionally assigned settings: Beloran. Name approved; borders, seat and population still open.
+Independent principality of Avenor. Working code AV-P05. Area according to approved boundary revision 03: 29,040 km². Provisionally assigned settings: Beloran. Name and boundaries approved; seat and population still open.
 
 <a name="principality-av-p06"></a>
 
 ### Varelune
 
-Independent principality of Avenor. Working code AV-P06. Area according to boundary draft 03: 25,778 km². Provisionally assigned settings: Ceralune, Lysaven, Mireval, Vaelisar, Drevan. Name approved; borders, seat and population still open.
+Independent principality of Avenor. Working code AV-P06. Area according to approved boundary revision 03: 25,778 km². Provisionally assigned settings: Ceralune, Lysaven, Mireval, Vaelisar, Drevan. Name and boundaries approved; seat and population still open.
 
 <a name="principality-av-p07"></a>
 
 ### Sylvaren
 
-Independent principality of Avenor. Working code AV-P07. Area according to boundary draft 03: 26,449 km². Name approved; borders, seat and population still open.
+Independent principality of Avenor. Working code AV-P07. Area according to approved boundary revision 03: 26,449 km². Name and boundaries approved; seat and population still open.
 
 <a name="principality-av-p08"></a>
 
 ### Aelorin
 
-Independent principality of Avenor. Working code AV-P08. Area according to boundary draft 03: 29,284 km². Name approved; borders, seat and population still open.
+Independent principality of Avenor. Working code AV-P08. Area according to approved boundary revision 03: 29,284 km². Name and boundaries approved; seat and population still open.
 
 <a name="principality-av-p09"></a>
 
 ### Rovenal
 
-Independent principality of Avenor. Working code AV-P09. Area according to boundary draft 03: 25,544 km². Provisionally assigned settings: Rovelane, Sarneth. Name approved; borders, seat and population still open.
+Independent principality of Avenor. Working code AV-P09. Area according to approved boundary revision 03: 25,544 km². Provisionally assigned settings: Rovelane, Sarneth. Name and boundaries approved; seat and population still open.
 
