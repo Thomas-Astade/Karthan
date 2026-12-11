@@ -116,7 +116,7 @@ This calculation establishes only that a village territory model of this magnitu
 
 <a name="provinces"></a>
 
-## The twelve provinces – draft 02
+## The twelve provinces – draft 03
 
 The political working map supplements the landscape map as a separate view. The eight existing working codes from the settlement register are retained; PN-C, PC-A, PC-B and PC-C are four new provisional codes. The twelve province names are approved. All boundaries and the assignment of Kareth to Karethis (PC-B) remain proposals. The twelve regions differ in size and cover the draft national outline of 179,800 km² without gaps or overlapping areas.
 
@@ -126,18 +126,18 @@ The political working map supplements the landscape map as a separate view. The 
 
 | Code | Approved name | Proposed location | Approx. area (km²) | Known settlements |
 | --- | --- | --- | ---: | --- |
-| PC-A | Eldrunmark | Western central region | 17,400 | — |
+| PC-A | Eldrunmark | Western central region | 17,000 | — |
 | PC-B | Karethis | Kareth and eastern central region | 28,300 | — · Kareth |
-| PC-C | Velmora | Southwestern central region | 9,600 | — |
-| PN-A | Drauketh | Western mountains | 15,000 | N01, N02 |
-| PN-B | Skaldrin | Eastern mountains | 14,200 | N03, N04 |
-| PN-C | Theskor | Northwestern fringe | 4,900 | — |
+| PC-C | Velmora | Southwestern central region | 9,900 | — |
+| PN-A | Drauketh | Western mountains | 15,400 | N01, N02 |
+| PN-B | Skaldrin | Eastern mountains | 14,300 | N03, N04 |
+| PN-C | Theskor | Northwestern fringe | 4,300 | — |
 | PO-A | Talmek | Eastern hills | 19,800 | O01, O02 |
 | PO-B | Ruskath | Eastern fringe | 8,300 | O03 |
-| PS-A | Nemor | Southern woodland | 19,100 | S01, S02, S03, S05 |
-| PS-B | Silveth | Southeastern woodland | 14,700 | S04, S06 |
-| PW-A | Veskara | Western border region | 23,000 | W01 |
-| PW-B | Brelund | Southwestern valleys | 5,700 | W02 |
+| PS-A | Nemor | Southern woodland | 19,200 | S01, S02, S03, S05 |
+| PS-B | Silveth | Southeastern woodland | 14,200 | S04, S06 |
+| PW-A | Veskara | Western border region | 23,100 | W01 |
+| PW-B | Brelund | Southwestern valleys | 6,000 | W02 |
 
 Individual values are rounded to 100 km²; the exact geometric total is 179,800 km². Population figures and district boundaries remain undefined; proposed provincial seats follow in the transport map. The 144 districts are not automatically distributed equally among the provinces.
 
@@ -149,7 +149,7 @@ A reach of the river north of Kareth forms the proposed boundary between PC-A an
 
 <details class="atlas-technical"><summary>Towns and routes</summary>
 
-**Boundary draft 02:** Formerly straight east–west boundaries now follow gentle, varied bends. All boundary junctions, the national outline, each province's area and the allocation of all 15 settlements and twelve seats are preserved mathematically. The shared river reach is unchanged. The bends are a cartographic boundary proposal, not established natural or historical boundaries.
+**Boundary draft 03:** Two broad waves along the northern and southern boundaries and a broad S-bend in the middle replace the many small waves. Some internal junctions have been shifted slightly. All twelve provinces, their neighbours, the 15 settlements and twelve seats, the national outline and the shared river reach are preserved. Individual province areas have been recalculated. Boundaries remain proposals.
 
 <a name="transport"></a>
 

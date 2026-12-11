@@ -116,7 +116,7 @@ Dieses Rechenbeispiel belegt lediglich, dass ein Dorfgebietsmodell dieser Größ
 
 <a name="provinces"></a>
 
-## Die zwölf Provinzen – Entwurf 02
+## Die zwölf Provinzen – Entwurf 03
 
 Die politische Arbeitskarte ergänzt die Landschaftskarte als separate Ansicht. Die acht bestehenden Arbeitskennungen aus dem Siedlungsregister werden beibehalten; PN-C sowie PC-A, PC-B und PC-C sind vier neue, vorläufige Kennungen. Die zwölf Provinznamen sind freigegeben. Sämtliche Grenzen und die Zuordnung Kareths zu Karethis (PC-B) bleiben Vorschläge. Die zwölf Gebiete sind unterschiedlich groß und bedecken zusammen den entworfenen Landesumriss von 179.800 km² ohne Lücken oder Flächenüberschneidungen.
 
@@ -126,20 +126,20 @@ Die politische Arbeitskarte ergänzt die Landschaftskarte als separate Ansicht. 
 
 | Kennung | Freigegebener Name | Vorgeschlagene Lage | Fläche ca. (km²) | Bekannte Siedlungen |
 | --- | --- | --- | ---: | --- |
-| PC-A | Eldrunmark | Westliches Mittelland | 17.400 | — |
+| PC-A | Eldrunmark | Westliches Mittelland | 17.000 | — |
 | PC-B | Karethis | Kareth und östliches Mittelland | 28.300 | — · Kareth |
-| PC-C | Velmora | Südwestliches Mittelland | 9.600 | — |
-| PN-A | Drauketh | Westliches Gebirge | 15.000 | N01, N02 |
-| PN-B | Skaldrin | Östliches Gebirge | 14.200 | N03, N04 |
-| PN-C | Theskor | Nordwestlicher Rand | 4.900 | — |
+| PC-C | Velmora | Südwestliches Mittelland | 9.900 | — |
+| PN-A | Drauketh | Westliches Gebirge | 15.400 | N01, N02 |
+| PN-B | Skaldrin | Östliches Gebirge | 14.300 | N03, N04 |
+| PN-C | Theskor | Nordwestlicher Rand | 4.300 | — |
 | PO-A | Talmek | Östliches Hügelland | 19.800 | O01, O02 |
 | PO-B | Ruskath | Östlicher Rand | 8.300 | O03 |
-| PS-A | Nemor | Südliche Waldregion | 19.100 | S01, S02, S03, S05 |
-| PS-B | Silveth | Südöstliche Waldregion | 14.700 | S04, S06 |
-| PW-A | Veskara | Westliche Grenzregion | 23.000 | W01 |
-| PW-B | Brelund | Südwestliche Täler | 5.700 | W02 |
+| PS-A | Nemor | Südliche Waldregion | 19.200 | S01, S02, S03, S05 |
+| PS-B | Silveth | Südöstliche Waldregion | 14.200 | S04, S06 |
+| PW-A | Veskara | Westliche Grenzregion | 23.100 | W01 |
+| PW-B | Brelund | Südwestliche Täler | 6.000 | W02 |
 
-**Grenzentwurf 02:** Die vormals durchgehend geraden Ost-West-Grenzen verlaufen nun in sanften, unterschiedlich ausgeprägten Bögen. Alle Grenzknoten, der Landesumriss, die Flächen jeder Provinz und die Zuordnung aller 15 Siedlungen sowie zwölf Hauptorte bleiben rechnerisch unverändert. Der Grenzflussabschnitt bleibt erhalten. Die Bögen sind ein gestalterischer Grenzvorschlag, keine Festlegung natürlicher oder historischer Grenzen.
+**Grenzentwurf 03:** Zwei breite Wellen an der nördlichen und südlichen Provinzgrenze sowie ein breiter S-Bogen in der Mitte ersetzen die vielen kleinen Wellen. Einzelne innere Grenzknoten wurden dafür leicht verschoben. Alle zwölf Provinzen, ihre Nachbarschaften, die 15 Siedlungen und zwölf Hauptorte sowie der Landesumriss und der Grenzflussabschnitt bleiben erhalten. Die Einzelprovinzflächen sind neu berechnet. Die Grenzen bleiben Vorschläge.
 
 Die Einzelwerte sind auf 100 km² gerundet; die genaue geometrische Summe beträgt 179.800 km². Einwohnerzahlen und Bezirksgrenzen bleiben offen; Vorschläge zu Provinzhauptorten folgen in der Verkehrskarte. Die insgesamt 144 Bezirke werden nicht automatisch gleichmäßig auf die Provinzen verteilt.
 
