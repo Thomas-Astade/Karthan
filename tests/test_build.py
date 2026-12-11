@@ -157,6 +157,19 @@ class BuildTests(unittest.TestCase):
             architecture=BeautifulSoup((out/'technik/architektur.html').read_text(),'html.parser')
             self.assertIsNotNone(architecture.select_one('img[src="downloads/komponentendiagramm.svg"]'))
             self.assertGreater(manifest['anchors_checked'],0)
+            glossaries = []
+            for lang in build.LANGS:
+                glossary = BeautifulSoup((out/lang/'glossary.html').read_text(), 'html.parser')
+                terms = glossary.select('main h3[id]')
+                self.assertGreaterEqual(len(terms), 24)
+                glossaries.append({term['id'] for term in terms})
+                self.assertEqual(len(glossaries[-1]), len(terms))
+                overview = BeautifulSoup((out/lang/'world.html').read_text(), 'html.parser')
+                self.assertIsNotNone(overview.select_one('main a[href="glossary.html"]'))
+                self.assertIn(build.BASE+lang+'/glossary.html',urls)
+                raw = (out/f'search-{lang}.js').read_text()
+                self.assertIn('"url":"glossary.html"',raw)
+            self.assertEqual(*glossaries)
             for lang in build.LANGS:
                 raw = (out/f'search-{lang}.js').read_text()
                 records = json.loads(raw[len('window.karthanSearchIndex = '):].rstrip().rstrip(';'))

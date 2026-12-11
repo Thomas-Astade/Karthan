@@ -2,6 +2,8 @@
 
 # Eine Welt jenseits unserer eigenen
 
+[Zum alphabetischen Begriffslexikon](glossary.md)
+
 ## Avenor
 
 Elians Heimat und der Ausgangspunkt seiner Reise.

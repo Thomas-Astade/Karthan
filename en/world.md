@@ -2,6 +2,8 @@
 
 # A world beyond our own
 
+[Browse the alphabetical glossary](glossary.md)
+
 ## Avenor
 
 Elian's homeland and the starting point of his journey.
