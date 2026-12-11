@@ -92,9 +92,9 @@
 <g font-family="Georgia, serif" fill="#79533e"><text x="115" y="215" font-size="24" font-style="italic">Avenor</text><text x="115" y="237" font-family="sans-serif" font-size="12">Extent unknown</text><text x="560" y="410" font-size="31" letter-spacing="4" text-anchor="middle" fill="#65794f" opacity=".8">KARTHAN</text></g>
 <text x="310" y="337" font-family="Georgia, serif" font-size="17" font-style="italic" fill="#6d6151">Draukar (mountain zone: draft)</text>
 <g font-family="sans-serif" font-size="13" fill="#28667c" paint-order="stroke" stroke="#fbf8ef" stroke-width="3"><text x="537.2" y="709.4" text-anchor="end">Landing (draft)</text><text x="600" y="607">Eldrun · navigated reach</text></g>
-<g font-family="Georgia, serif" font-style="italic" font-size="15" fill="#435b3f" text-anchor="middle" paint-order="stroke" stroke="#fbf8ef" stroke-width="3"><text x="390" y="665">Southern woodland</text>
-<text x="222" y="405">Western woodland</text>
-<text x="855" y="419">Eastern hills</text>
+<g font-family="Georgia, serif" font-style="italic" font-size="15" fill="#435b3f" text-anchor="middle" paint-order="stroke" stroke="#fbf8ef" stroke-width="3"><text x="390" y="665">Nemoral</text>
+<text x="222" y="405">Veskarn</text>
+<text x="855" y="419">Talmesh</text>
 <text x="403" y="566" fill="#80652d">Central farming region</text>
 <text x="247" y="605" fill="#80652d">Western farming valleys</text></g>
 <g transform="translate(976 165)" fill="#5b594b" stroke="#5b594b" font-family="Georgia, serif" font-size="15" text-anchor="middle">
@@ -104,21 +104,21 @@
 <g stroke="none"><text y="-39">N</text><text x="36" y="5">E</text><text y="46">S</text><text x="-36" y="5">W</text></g>
 </g>
 <g font-family="sans-serif" font-size="15" font-weight="600" fill="#263e3a" stroke="#fbf8ef" stroke-width="4" paint-order="stroke">
-<g id="S01" data-east-km="10" data-north-km="-125"><title>S01 · 380 inhabitants · 10, -125 km</title><circle cx="576" cy="700" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="588" y="690" text-anchor="start">S01</text></g>
-<g id="S02" data-east-km="-30" data-north-km="-120"><title>S02 · 307 inhabitants · -30, -120 km</title><circle cx="512" cy="692" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="524" y="682" text-anchor="start">S02</text></g>
-<g id="S03" data-east-km="20" data-north-km="-165"><title>S03 · 263 inhabitants · 20, -165 km</title><circle cx="592" cy="764" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="604" y="754" text-anchor="start">S03</text></g>
-<g id="S04" data-east-km="60" data-north-km="-130"><title>S04 · 211 inhabitants · 60, -130 km</title><circle cx="656" cy="708" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="668" y="698" text-anchor="start">S04</text></g>
-<g id="S05" data-east-km="-65" data-north-km="-170"><title>S05 · 176 inhabitants · -65, -170 km</title><circle cx="456" cy="772" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="468" y="762" text-anchor="start">S05</text></g>
-<g id="S06" data-east-km="90" data-north-km="-175"><title>S06 · 143 inhabitants · 90, -175 km</title><circle cx="704" cy="780" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="716" y="770" text-anchor="start">S06</text></g>
-<g id="N01" data-east-km="5" data-north-km="125"><title>N01 · 207 inhabitants · 5, 125 km</title><circle cx="568" cy="300" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="580" y="290" text-anchor="start">N01</text></g>
-<g id="N02" data-east-km="-75" data-north-km="165"><title>N02 · 173 inhabitants · -75, 165 km</title><circle cx="440" cy="236" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="452" y="226" text-anchor="start">N02</text></g>
-<g id="N03" data-east-km="65" data-north-km="160"><title>N03 · 139 inhabitants · 65, 160 km</title><circle cx="664" cy="244" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="676" y="234" text-anchor="start">N03</text></g>
-<g id="N04" data-east-km="110" data-north-km="185"><title>N04 · 101 inhabitants · 110, 185 km</title><circle cx="736" cy="204" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="748" y="194" text-anchor="start">N04</text></g>
-<g id="O01" data-east-km="165" data-north-km="20"><title>O01 · 288 inhabitants · 165, 20 km</title><circle cx="824" cy="468" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="836" y="458" text-anchor="start">O01</text></g>
-<g id="O02" data-east-km="195" data-north-km="-30"><title>O02 · 243 inhabitants · 195, -30 km</title><circle cx="872" cy="548" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="884" y="538" text-anchor="start">O02</text></g>
-<g id="O03" data-east-km="240" data-north-km="30"><title>O03 · 179 inhabitants · 240, 30 km</title><circle cx="944" cy="452" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="932" y="442" text-anchor="end">O03</text></g>
-<g id="W01" data-east-km="-235" data-north-km="25"><title>W01 · 227 inhabitants · -235, 25 km</title><circle cx="184" cy="460" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="196" y="450" text-anchor="start">W01</text></g>
-<g id="W02" data-east-km="-205" data-north-km="-100"><title>W02 · 163 inhabitants · -205, -100 km</title><circle cx="232" cy="660" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="244" y="650" text-anchor="start">W02</text></g>
+<g id="S01" data-east-km="10" data-north-km="-125"><title>Dornhain · S01 · 380 inhabitants · 10, -125 km</title><circle cx="576" cy="700" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="588" y="690" text-anchor="start">Dornhain</text></g>
+<g id="S02" data-east-km="-30" data-north-km="-120"><title>Erlental · S02 · 307 inhabitants · -30, -120 km</title><circle cx="512" cy="692" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="524" y="682" text-anchor="start">Erlental</text></g>
+<g id="S03" data-east-km="20" data-north-km="-165"><title>Seldufer · S03 · 263 inhabitants · 20, -165 km</title><circle cx="592" cy="764" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="604" y="754" text-anchor="start">Seldufer</text></g>
+<g id="S04" data-east-km="60" data-north-km="-130"><title>Lichtenried · S04 · 211 inhabitants · 60, -130 km</title><circle cx="656" cy="708" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="668" y="698" text-anchor="start">Lichtenried</text></g>
+<g id="S05" data-east-km="-65" data-north-km="-170"><title>Moosgrund · S05 · 176 inhabitants · -65, -170 km</title><circle cx="456" cy="772" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="468" y="762" text-anchor="start">Moosgrund</text></g>
+<g id="S06" data-east-km="90" data-north-km="-175"><title>Waldsaum · S06 · 143 inhabitants · 90, -175 km</title><circle cx="704" cy="780" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="716" y="770" text-anchor="start">Waldsaum</text></g>
+<g id="N01" data-east-km="5" data-north-km="125"><title>Steintal · N01 · 207 inhabitants · 5, 125 km</title><circle cx="568" cy="300" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="580" y="290" text-anchor="start">Steintal</text></g>
+<g id="N02" data-east-km="-75" data-north-km="165"><title>Felswinkel · N02 · 173 inhabitants · -75, 165 km</title><circle cx="440" cy="236" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="452" y="226" text-anchor="start">Felswinkel</text></g>
+<g id="N03" data-east-km="65" data-north-km="160"><title>Kaldtal · N03 · 139 inhabitants · 65, 160 km</title><circle cx="664" cy="244" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="676" y="234" text-anchor="start">Kaldtal</text></g>
+<g id="N04" data-east-km="110" data-north-km="185"><title>Hochried · N04 · 101 inhabitants · 110, 185 km</title><circle cx="736" cy="204" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="748" y="194" text-anchor="start">Hochried</text></g>
+<g id="O01" data-east-km="165" data-north-km="20"><title>Hainbuck · O01 · 288 inhabitants · 165, 20 km</title><circle cx="824" cy="468" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="836" y="458" text-anchor="start">Hainbuck</text></g>
+<g id="O02" data-east-km="195" data-north-km="-30"><title>Doppelrain · O02 · 243 inhabitants · 195, -30 km</title><circle cx="872" cy="548" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="884" y="538" text-anchor="start">Doppelrain</text></g>
+<g id="O03" data-east-km="240" data-north-km="30"><title>Eschenrain · O03 · 179 inhabitants · 240, 30 km</title><circle cx="944" cy="452" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="932" y="442" text-anchor="end">Eschenrain</text></g>
+<g id="W01" data-east-km="-235" data-north-km="25"><title>Grenzhain · W01 · 227 inhabitants · -235, 25 km</title><circle cx="184" cy="460" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="196" y="450" text-anchor="start">Grenzhain</text></g>
+<g id="W02" data-east-km="-205" data-north-km="-100"><title>Birkental · W02 · 163 inhabitants · -205, -100 km</title><circle cx="232" cy="660" r="5.8" fill="#366e67" stroke="#fffdf5" stroke-width="2"/><text x="244" y="650" text-anchor="start">Birkental</text></g>
 <g id="kareth"><title>Kareth (0, 0)</title><path d="M560 489 L571 500 L560 511 L549 500 Z" fill="#984e2e" stroke="#fffdf5" stroke-width="2"/><text x="578" y="488" font-size="20" fill="#803e23">Kareth</text><text x="578" y="508" font-size="13" font-weight="normal">(0, 0)</text></g>
 </g>
 <g font-family="sans-serif" fill="#41463e" font-size="14">
@@ -129,4 +129,4 @@
 <g transform="translate(840 956)"><path d="M0 0 V10 H160 V0 M80 0 V10" fill="none" stroke="#41463e" stroke-width="2"/><rect x="0" y="3" width="80" height="7" fill="#41463e"/><text x="0" y="27" text-anchor="middle">0</text><text x="80" y="27" text-anchor="middle">50</text><text x="160" y="27" text-anchor="middle">100 km</text></g>
 <text x="80" y="994" font-size="13">Draft: 179,800 km² · 600 × 450 km · dashed brown: proposed Avenor border.</text>
 </g>
-</svg>
+<g font-family="Georgia, serif" font-style="italic" font-size="12" fill="#426d72" stroke="#fbf8ef" stroke-width="2.5" paint-order="stroke"><text x="652" y="275" text-anchor="middle">Kaldreth</text><text x="686" y="755" text-anchor="middle">Seldun</text></g></svg>
