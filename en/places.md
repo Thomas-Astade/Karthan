@@ -314,6 +314,8 @@ South 1,480, north 620, east 710, west 390; total 3,200 people living in actual 
 
 ## Open mapping questions
 
+The [political working map](map.md#provinces) shows a provisional proposal for twelve provinces, retaining all eight existing codes and 15 settlement assignments.
+
 An initial geometric territorial outline of 179,800 km² is marked as a draft on the [working map](map.md). It changes no approved settlement coordinates and does not establish a binding national border.
 
 The accepted extent of approx. 600 × 450 km (v004) takes precedence over the non-binding 500 × 400 km map proposal v019. Its proposed 550 km river, southern sea and eastern kingdom are not confirmed. Northern mountains and southern woodland are documented in the later settlement approval. The approximately 180,000 km² are an area, not a particular outline. Coasts, mountains, climate, river network, provincial borders and coordinates remain open. Travel durations may include stays, diversions and waiting; exact distances cannot be calculated without further data. The identity of repeatedly mentioned places and rivers must be established before mapping.

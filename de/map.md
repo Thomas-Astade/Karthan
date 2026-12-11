@@ -59,7 +59,7 @@ Der Fluss bei Kareth führt flussabwärts nach Süden. Die königliche Schiffsre
 | Kareth–Anleger, auf dem Fluss | ca. 130 km | 129,5 km |
 | Anleger–S01, auf dem Landweg | ca. 20 km | 19,9 km |
 
-Die Werte ergeben sich aus der Summe der geraden Teilstrecken der Kartenlinien. Es handelt sich nicht um genauere Romanangaben. Der entworfene Fluss berührt keine bereits festgelegten Staatsgrenzen außer am vorgeschlagenen südlichen Austritt. Außerhalb Karthans bleiben sein Verlauf und seine Mündung offen; ein Meer wird damit nicht vorausgesetzt. Auch Namen, Höhenprofil, Wasserführung, weitere Schiffbarkeit und die Verbindung mit dem Fluss des Bewässerungsstreits bleiben offen. Der geplante Bewässerungskanal wird erst zusammen mit den Provinzgrenzen lokalisiert.
+Die Werte ergeben sich aus der Summe der geraden Teilstrecken der Kartenlinien. Es handelt sich nicht um genauere Romanangaben. Der entworfene Fluss berührt keine bereits festgelegten Staatsgrenzen außer am vorgeschlagenen südlichen Austritt. Außerhalb Karthans bleiben sein Verlauf und seine Mündung offen; ein Meer wird damit nicht vorausgesetzt. Auch Namen, Höhenprofil, Wasserführung, weitere Schiffbarkeit und die Verbindung mit dem Fluss des Bewässerungsstreits bleiben offen. Ein möglicher Grenzflussabschnitt für den Bewässerungsstreit wird im Provinzentwurf beschrieben.
 
 ## Waldgebiete und Landwirtschaft – Entwurf 01
 
@@ -90,8 +90,39 @@ Die Dorfakte Lindar v005 enthält ein angenommenes Referenzmodell mit 542 Einwoh
 
 Dieses Rechenbeispiel belegt lediglich, dass ein Dorfgebietsmodell dieser Größenordnung rechnerisch in die Landesfläche von ca. 180.000 km² passt (28.800 km² verbleiben für andere Flächen). Die tatsächliche Verteilung hängt von der unterschiedlichen Dorfgröße, den Städten, Gebirgen, regionalen Böden und dem Klima ab; eine Hochrechnung der Erträge oder der Selbstversorgung ist ohne Angaben zu Ernteerträgen, Fruchtfolgen, Viehhaltung, Saatgut, Verlusten und Vorräten nicht möglich. Die gezeichneten Landschaftszonen sind deshalb keine flächendeckende Landnutzungsbilanz und dürfen nicht mit diesen Rechenwerten gleichgesetzt werden.
 
+<a name="provinces"></a>
+
+## Die zwölf Provinzen – Entwurf 01
+
+Die politische Arbeitskarte ergänzt die Landschaftskarte als separate Ansicht. Die acht bestehenden Arbeitskennungen aus dem Siedlungsregister werden beibehalten; PN-C sowie PC-A, PC-B und PC-C sind vier neue, vorläufige Kennungen. Sämtliche Grenzen und die Zuordnung Kareths zu PC-B sind Vorschläge, keine neuen Weltfestlegungen. Die zwölf Gebiete sind unterschiedlich groß und bedecken zusammen den entworfenen Landesumriss von 179.800 km² ohne Lücken oder Flächenüberschneidungen.
+
+<a href="../images/karthan-provinces-draft-de.svg"><img src="../images/karthan-provinces-draft-de.svg" alt="Politische Arbeitskarte mit zwölf Provinzen" style="display:block;width:100%;height:auto"></a>
+
+[Politische Karte in voller Größe öffnen (SVG)](../images/karthan-provinces-draft-de.svg)
+
+| Kennung | Vorgeschlagene Lage | Fläche ca. (km²) | Bekannte Siedlungen |
+| --- | --- | ---: | --- |
+| PC-A | Westliches Mittelland | 17.400 | — |
+| PC-B | Kareth und östliches Mittelland | 28.300 | — · Kareth |
+| PC-C | Südwestliches Mittelland | 9.600 | — |
+| PN-A | Westliches Gebirge | 15.000 | N01, N02 |
+| PN-B | Östliches Gebirge | 14.200 | N03, N04 |
+| PN-C | Nordwestlicher Rand | 4.900 | — |
+| PO-A | Östliches Hügelland | 19.800 | O01, O02 |
+| PO-B | Östlicher Rand | 8.300 | O03 |
+| PS-A | Südliche Waldregion | 19.100 | S01, S02, S03, S05 |
+| PS-B | Südöstliche Waldregion | 14.700 | S04, S06 |
+| PW-A | Westliche Grenzregion | 23.000 | W01 |
+| PW-B | Südwestliche Täler | 5.700 | W02 |
+
+Die Einzelwerte sind auf 100 km² gerundet; die genaue geometrische Summe beträgt 179.800 km². Einwohnerzahlen, Provinzhauptorte und Bezirksgrenzen werden noch nicht festgelegt. Die insgesamt 144 Bezirke werden nicht automatisch gleichmäßig auf die Provinzen verteilt.
+
+### Bewässerungsstreit
+
+Ein Teil des Flusses nördlich von Kareth bildet im Entwurf die Grenze zwischen PC-A und PC-B. Dieser Abschnitt ist ein möglicher Ansatzpunkt für die Handlung um den Bewässerungskanal (Band II, Kapitel 6 und 8; Ortsverzeichnis). Er legt weder den tatsächlichen Schauplatz noch die beteiligten Provinzen oder die Kanaltrasse verbindlich fest. Dazu müssen unter anderem Gefälle, Wasserentnahme und landwirtschaftliche Nutzung noch konkretisiert werden. Die übrigen Grenzverläufe orientieren sich im Groben an der Lage der Gebirgs-, Wald- und Agrarregionen; genaue Wasserscheiden und historische Grenzverträge sind nicht belegt.
+
 ## Was bewusst fehlt
 
-Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Das weitere Gewässernetz, Straßen, Provinzgrenzen, Küsten und unlokalisierte Orte bleiben offen. Das eingezeichnete Flusssystem ist ein geometrischer Vorschlag. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
+Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Das weitere Gewässernetz, Straßen, Küsten und unlokalisierte Orte bleiben offen; Provinzgrenzen sind bislang nur vorgeschlagen. Das eingezeichnete Flusssystem ist ein geometrischer Vorschlag. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
 
 [Offene Kartenfragen und Konsistenzprüfung](places.md#mapping)

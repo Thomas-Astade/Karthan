@@ -59,7 +59,7 @@ The river at Kareth flows downstream towards the south. The royal voyage to the 
 | Kareth–landing, by river | approx. 130 km | 129.5 km |
 | Landing–S01, overland | approx. 20 km | 19.9 km |
 
-These values are calculated by summing straight segments of the map lines. They are not more precise narrative facts. The proposed river touches the draft national outline only at its southern exit. Beyond Karthan its course and mouth remain open; no sea is presumed. Names, elevation profile, discharge, further navigability and the connection with the river in the irrigation dispute also remain open. The planned irrigation canal will be located only in conjunction with provincial boundaries.
+These values are calculated by summing straight segments of the map lines. They are not more precise narrative facts. The proposed river touches the draft national outline only at its southern exit. Beyond Karthan its course and mouth remain open; no sea is presumed. Names, elevation profile, discharge, further navigability and the connection with the river in the irrigation dispute also remain open. A possible border river reach for the irrigation dispute is described in the provincial draft.
 
 ## Woodland and farming – draft 01
 
@@ -90,8 +90,39 @@ The Lindar village dossier v005 contains a reference model of 542 inhabitants an
 
 This calculation establishes only that a village territory model of this magnitude fits arithmetically within approximately 180,000 km² (leaving 28,800 km² for other areas). Actual distribution depends on varying village sizes, towns, mountains, regional soils and climate; yields or self-sufficiency cannot be extrapolated without crop yields, rotations, livestock, seed, losses and reserves. The drawn landscape zones are therefore not an exhaustive land-use balance and must not be equated with these illustrative figures.
 
+<a name="provinces"></a>
+
+## The twelve provinces – draft 01
+
+The political working map supplements the landscape map as a separate view. The eight existing working codes from the settlement register are retained; PN-C, PC-A, PC-B and PC-C are four new provisional codes. All boundaries and the assignment of Kareth to PC-B are proposals, not new binding decisions. The twelve regions differ in size and cover the draft national outline of 179,800 km² without gaps or overlapping areas.
+
+<a href="../images/karthan-provinces-draft-en.svg"><img src="../images/karthan-provinces-draft-en.svg" alt="Political working map with twelve provinces" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size political map (SVG)](../images/karthan-provinces-draft-en.svg)
+
+| Code | Proposed location | Approx. area (km²) | Known settlements |
+| --- | --- | ---: | --- |
+| PC-A | Western central region | 17,400 | — |
+| PC-B | Kareth and eastern central region | 28,300 | — · Kareth |
+| PC-C | Southwestern central region | 9,600 | — |
+| PN-A | Western mountains | 15,000 | N01, N02 |
+| PN-B | Eastern mountains | 14,200 | N03, N04 |
+| PN-C | Northwestern fringe | 4,900 | — |
+| PO-A | Eastern hills | 19,800 | O01, O02 |
+| PO-B | Eastern fringe | 8,300 | O03 |
+| PS-A | Southern woodland | 19,100 | S01, S02, S03, S05 |
+| PS-B | Southeastern woodland | 14,700 | S04, S06 |
+| PW-A | Western border region | 23,000 | W01 |
+| PW-B | Southwestern valleys | 5,700 | W02 |
+
+Individual values are rounded to 100 km²; the exact geometric total is 179,800 km². Population figures, provincial seats and district boundaries remain undefined. The 144 districts are not automatically distributed equally among the provinces.
+
+### Irrigation dispute
+
+A reach of the river north of Kareth forms the proposed boundary between PC-A and PC-B. It is a possible setting for the irrigation canal dispute (Volume II, Chapters 6 and 8; gazetteer). It does not establish the actual location, the provinces involved or the canal route. Elevation, water abstraction and agricultural use must still be specified. Other boundaries broadly follow the arrangement of mountain, woodland and farming regions; exact watersheds and historical border treaties are not documented.
+
 ## What is intentionally omitted
 
-The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. The wider water network, roads, provincial boundaries, coasts and unlocated places remain open. The plotted river system is a geometric proposal. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.
+The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. The wider water network, roads, coasts and unlocated places remain open; provincial borders are proposals only. The plotted river system is a geometric proposal. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.
 
 [Open mapping questions and consistency checks](places.md#mapping)
