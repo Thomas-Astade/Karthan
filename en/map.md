@@ -266,19 +266,19 @@ The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. Al
 
 Draft 02 retains the nine territories of draft 01 and adapts three shared boundaries to the approved terrain model: AV-P01/AV-P04 along the southern mountain margin, AV-P04/AV-P05 along the main river and AV-P06/AV-P09 along the Vaelis. Other boundaries remain geometric proposals. Reference points are not capitals; historical reasons for the borders remain open.
 
-| Code | Area (km²) | Existing settings and crossings |
-| --- | ---: | --- |
-| AV-P01 | 27,433 | – |
-| AV-P02 | 31,770 | Lunavel, Sorelin, Tavelle |
-| AV-P03 | 25,050 | – |
-| AV-P04 | 29,894 | – |
-| AV-P05 | 28,980 | Beloran |
-| AV-P06 | 25,386 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
-| AV-P07 | 26,343 | – |
-| AV-P08 | 29,204 | – |
-| AV-P09 | 25,665 | Rovelane, Sarneth |
+| Code | Principality | Area (km²) | Existing settings and crossings |
+| --- | --- | ---: | --- |
+| AV-P01 | [Arvelon](places.md#principality-av-p01) | 27,433 | – |
+| AV-P02 | [Lunareth](places.md#principality-av-p02) | 31,770 | Lunavel, Sorelin, Tavelle |
+| AV-P03 | [Caelvor](places.md#principality-av-p03) | 25,050 | – |
+| AV-P04 | [Thalorin](places.md#principality-av-p04) | 29,894 | – |
+| AV-P05 | [Meralen](places.md#principality-av-p05) | 28,980 | Beloran |
+| AV-P06 | [Varelune](places.md#principality-av-p06) | 25,386 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
+| AV-P07 | [Sylvaren](places.md#principality-av-p07) | 26,343 | – |
+| AV-P08 | [Aelorin](places.md#principality-av-p08) | 29,204 | – |
+| AV-P09 | [Rovenal](places.md#principality-av-p09) | 25,665 | Rovelane, Sarneth |
 
-Total area: 249,725 km² (sum of unrounded areas). Names, seats, populations and internal borders remain open until separately approved. The allocation of story locations depends on their still-provisional coordinates.
+Total area: 249,725 km² (sum of unrounded areas). The nine principality names were approved on 11 December 2026. Seats, populations and internal borders remain open. The allocation of story locations depends on their still-provisional coordinates.
 
 <a name="avenor"></a>
 

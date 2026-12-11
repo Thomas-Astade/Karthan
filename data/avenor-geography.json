@@ -23,5 +23,6 @@
     "north_south": 545
   },
   "approved_regional_geography": "data/avenor-regional-geography-draft.json",
-  "approved_local_landscapes": "data/avenor-landscape-draft.json"
+  "approved_local_landscapes": "data/avenor-landscape-draft.json",
+  "approved_principality_names": "data/avenor-principalities-draft.json"
 }

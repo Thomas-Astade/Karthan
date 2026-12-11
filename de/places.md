@@ -29,7 +29,8 @@ Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografis
 **Art:** Landesverbund  
 **Belegt:** Westlich von Karthan; unabhängige Fürstentümer, Heimat Elians und Lioras.  
 **Freigegeben (11.12.2026):** Rund 250.000 km², 6 Millionen Einwohner, rechnerisch 24 Einwohner/km², neun unabhängige Fürstentümer, keine gemeinsame Hauptstadt.  
-**Offen:** Namen, Hauptorte, Flächen und Grenzen der einzelnen Fürstentümer. Der [Landesumriss](map.md#avenor-outline) ist freigegeben.
+**Freigegeben:** [Namen der neun Fürstentümer](#avenor-principality-names).  
+**Offen:** Hauptorte, Flächen und Grenzen der einzelnen Fürstentümer. Der [Landesumriss](map.md#avenor-outline) ist freigegeben.
 
 [Quelle und Zusammenhang](welt/geografie.md#laender)
 
@@ -608,4 +609,64 @@ Westlicher Nebenfluss. Modelllänge 117 km. Nebenfluss des Aelorn.
 Nördlicher Nebenfluss. Modelllänge 235 km. Nebenfluss des Aelorn.
 
 [Landschafts- und Gewässerkarte](map.md#avenor-regional-geography)
+
+<a name="avenor-principality-names"></a>
+
+## Fürstentümer Avenors
+
+Alle neun Namen sind am 11.12.2026 freigegeben worden. Die jeweiligen Flächen, Grenzen und Zuordnungen von Schauplätzen sind weiterhin Vorschläge. Fürstensitze und Einwohnerzahlen sind offen.
+
+<a name="principality-av-p01"></a>
+
+### Arvelon
+
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P01. Fläche gemäß Grenzentwurf 02: 27.433 km². Name freigegeben; Grenzen, Fürstensitz und Einwohnerzahl noch offen.
+
+<a name="principality-av-p02"></a>
+
+### Lunareth
+
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P02. Fläche gemäß Grenzentwurf 02: 31.770 km². Vorläufig zugeordnete Schauplätze: Lunavel, Sorelin, Tavelle. Name freigegeben; Grenzen, Fürstensitz und Einwohnerzahl noch offen.
+
+<a name="principality-av-p03"></a>
+
+### Caelvor
+
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P03. Fläche gemäß Grenzentwurf 02: 25.050 km². Name freigegeben; Grenzen, Fürstensitz und Einwohnerzahl noch offen.
+
+<a name="principality-av-p04"></a>
+
+### Thalorin
+
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P04. Fläche gemäß Grenzentwurf 02: 29.894 km². Name freigegeben; Grenzen, Fürstensitz und Einwohnerzahl noch offen.
+
+<a name="principality-av-p05"></a>
+
+### Meralen
+
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P05. Fläche gemäß Grenzentwurf 02: 28.980 km². Vorläufig zugeordnete Schauplätze: Beloran. Name freigegeben; Grenzen, Fürstensitz und Einwohnerzahl noch offen.
+
+<a name="principality-av-p06"></a>
+
+### Varelune
+
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P06. Fläche gemäß Grenzentwurf 02: 25.386 km². Vorläufig zugeordnete Schauplätze: Ceralune, Lysaven, Mireval, Vaelisar, Drevan. Name freigegeben; Grenzen, Fürstensitz und Einwohnerzahl noch offen.
+
+<a name="principality-av-p07"></a>
+
+### Sylvaren
+
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P07. Fläche gemäß Grenzentwurf 02: 26.343 km². Name freigegeben; Grenzen, Fürstensitz und Einwohnerzahl noch offen.
+
+<a name="principality-av-p08"></a>
+
+### Aelorin
+
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P08. Fläche gemäß Grenzentwurf 02: 29.204 km². Name freigegeben; Grenzen, Fürstensitz und Einwohnerzahl noch offen.
+
+<a name="principality-av-p09"></a>
+
+### Rovenal
+
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P09. Fläche gemäß Grenzentwurf 02: 25.665 km². Vorläufig zugeordnete Schauplätze: Rovelane, Sarneth. Name freigegeben; Grenzen, Fürstensitz und Einwohnerzahl noch offen.
 

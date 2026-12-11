@@ -50,7 +50,7 @@
         ]
       ],
       "area_km2": 27432.604,
-      "name": null,
+      "name": "Arvelon",
       "seat": null,
       "population": null,
       "locations": [],
@@ -58,7 +58,9 @@
         "AV-P02",
         "AV-P04",
         "AV-P05"
-      ]
+      ],
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P02",
@@ -97,7 +99,7 @@
         ]
       ],
       "area_km2": 31770.452,
-      "name": null,
+      "name": "Lunareth",
       "seat": null,
       "population": null,
       "locations": [
@@ -125,7 +127,9 @@
         "AV-P03",
         "AV-P05",
         "AV-P06"
-      ]
+      ],
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P03",
@@ -164,14 +168,16 @@
         ]
       ],
       "area_km2": 25049.78,
-      "name": null,
+      "name": "Caelvor",
       "seat": null,
       "population": null,
       "locations": [],
       "neighbors": [
         "AV-P02",
         "AV-P06"
-      ]
+      ],
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P04",
@@ -226,7 +232,7 @@
         ]
       ],
       "area_km2": 29894.043,
-      "name": null,
+      "name": "Thalorin",
       "seat": null,
       "population": null,
       "locations": [],
@@ -234,7 +240,9 @@
         "AV-P01",
         "AV-P05",
         "AV-P07"
-      ]
+      ],
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P05",
@@ -277,7 +285,7 @@
         ]
       ],
       "area_km2": 28979.507,
-      "name": null,
+      "name": "Meralen",
       "seat": null,
       "population": null,
       "locations": [
@@ -295,7 +303,9 @@
         "AV-P06",
         "AV-P07",
         "AV-P08"
-      ]
+      ],
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P06",
@@ -346,7 +356,7 @@
         ]
       ],
       "area_km2": 25386.114,
-      "name": null,
+      "name": "Varelune",
       "seat": null,
       "population": null,
       "locations": [
@@ -387,7 +397,9 @@
         "AV-P05",
         "AV-P08",
         "AV-P09"
-      ]
+      ],
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P07",
@@ -426,7 +438,7 @@
         ]
       ],
       "area_km2": 26343.045,
-      "name": null,
+      "name": "Sylvaren",
       "seat": null,
       "population": null,
       "locations": [],
@@ -434,7 +446,9 @@
         "AV-P04",
         "AV-P05",
         "AV-P08"
-      ]
+      ],
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P08",
@@ -473,7 +487,7 @@
         ]
       ],
       "area_km2": 29204.492,
-      "name": null,
+      "name": "Aelorin",
       "seat": null,
       "population": null,
       "locations": [],
@@ -482,7 +496,9 @@
         "AV-P06",
         "AV-P07",
         "AV-P09"
-      ]
+      ],
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     },
     {
       "id": "AV-P09",
@@ -533,7 +549,7 @@
         ]
       ],
       "area_km2": 25664.963,
-      "name": null,
+      "name": "Rovenal",
       "seat": null,
       "population": null,
       "locations": [
@@ -553,7 +569,9 @@
       "neighbors": [
         "AV-P06",
         "AV-P08"
-      ]
+      ],
+      "name_status": "approved",
+      "name_approval_date": "2026-12-11"
     }
   ],
   "checks": {
@@ -573,7 +591,7 @@
     "history": null,
     "terrain_based_boundaries": null
   },
-  "note": "Draft revision 2; natural boundary sections are proposed, not historical treaties. Names, capitals, populations and history remain open.",
+  "note": "Draft revision 2; natural boundary sections are proposed, not historical treaties. All nine names approved on 2026-12-11. Capitals, populations and history remain open.",
   "natural_boundary_changes": [
     {
       "pair": [
@@ -713,5 +731,6 @@
         ]
       ]
     }
-  ]
+  ],
+  "names_approval_date": "2026-12-11"
 }

@@ -26,7 +26,7 @@ Grundlage: verbindliche Weltfestlegungen vom 2. Dezember 2026; Landesgeschichte 
 
 ## Avenor und Karthan
 
-Avenor liegt westlich von Karthan und besteht aus unabhängigen Fürstentümern. Es ist Elians und Lioras Heimat. In Avenor ziehen Schaustellergruppen mit ihren Wagen von Ort zu Ort. Der erste Roman beschreibt unter anderem Elians Heimatdorf, die Schule, die Lichtung mit Thomas’ Wagen und die Reise der Schausteller. Seit der Freigabe vom 11. Dezember 2026 sind die Gesamtfläche, Einwohnerzahl und Anzahl der Fürstentümer verbindlich als Größenordnungen festgelegt. Avenor hat keine gemeinsame Hauptstadt. Die Namen, Hauptorte und Grenzen der einzelnen Fürstentümer bleiben offen. Karthan ist dagegen ein einheitliches Königreich mit einer gemeinsamen Herrschafts- und Eigentumsordnung.
+Avenor liegt westlich von Karthan und besteht aus unabhängigen Fürstentümern. Es ist Elians und Lioras Heimat. In Avenor ziehen Schaustellergruppen mit ihren Wagen von Ort zu Ort. Der erste Roman beschreibt unter anderem Elians Heimatdorf, die Schule, die Lichtung mit Thomas’ Wagen und die Reise der Schausteller. Seit der Freigabe vom 11. Dezember 2026 sind die Gesamtfläche, Einwohnerzahl und Anzahl der Fürstentümer verbindlich als Größenordnungen festgelegt. Avenor hat keine gemeinsame Hauptstadt. Die [Namen der neun Fürstentümer](../places.md#avenor-principality-names) sind freigegeben; Hauptorte und Grenzen bleiben offen. Karthan ist dagegen ein einheitliches Königreich mit einer gemeinsamen Herrschafts- und Eigentumsordnung.
 
 <a name="avenor-zahlen"></a>
 

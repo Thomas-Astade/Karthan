@@ -266,19 +266,19 @@ Der Aelorn entspringt im Arvendal und nimmt Vaelis, Tharel und Neravil auf. Alle
 
 Entwurf 02 übernimmt die neun Gebiete aus Entwurf 01 und passt drei gemeinsame Grenzabschnitte an das freigegebene Landschaftsmodell an: AV-P01/AV-P04 an den südlichen Gebirgsrand, AV-P04/AV-P05 an den Hauptfluss und AV-P06/AV-P09 an den Vaelis. Die übrigen Grenzen bleiben zunächst geometrische Vorschläge. Bezugspunkte sind keine Hauptorte; die historischen Gründe der Grenzziehung bleiben offen.
 
-| Kennung | Fläche (km²) | Bisherige Schauplätze und Grenzübergänge |
-| --- | ---: | --- |
-| AV-P01 | 27.433 | – |
-| AV-P02 | 31.770 | Lunavel, Sorelin, Tavelle |
-| AV-P03 | 25.050 | – |
-| AV-P04 | 29.894 | – |
-| AV-P05 | 28.980 | Beloran |
-| AV-P06 | 25.386 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
-| AV-P07 | 26.343 | – |
-| AV-P08 | 29.204 | – |
-| AV-P09 | 25.665 | Rovelane, Sarneth |
+| Kennung | Fürstentum | Fläche (km²) | Bisherige Schauplätze und Grenzübergänge |
+| --- | --- | ---: | --- |
+| AV-P01 | [Arvelon](places.md#principality-av-p01) | 27.433 | – |
+| AV-P02 | [Lunareth](places.md#principality-av-p02) | 31.770 | Lunavel, Sorelin, Tavelle |
+| AV-P03 | [Caelvor](places.md#principality-av-p03) | 25.050 | – |
+| AV-P04 | [Thalorin](places.md#principality-av-p04) | 29.894 | – |
+| AV-P05 | [Meralen](places.md#principality-av-p05) | 28.980 | Beloran |
+| AV-P06 | [Varelune](places.md#principality-av-p06) | 25.386 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
+| AV-P07 | [Sylvaren](places.md#principality-av-p07) | 26.343 | – |
+| AV-P08 | [Aelorin](places.md#principality-av-p08) | 29.204 | – |
+| AV-P09 | [Rovenal](places.md#principality-av-p09) | 25.665 | Rovelane, Sarneth |
 
-Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Namen, Fürstensitze, Einwohnerzahlen und innere Grenzen bleiben bis zur gesonderten Freigabe offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
+Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die neun Fürstentumsnamen sind seit 11.12.2026 freigegeben. Fürstensitze, Einwohnerzahlen und innere Grenzen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
 
 <a name="avenor"></a>
 
