@@ -6,7 +6,7 @@
 
 Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografisch relevanten Angaben der 47 Kapitel von Band I (Archiv v040) und 40 Kapitel von Band II (Archiv v046) sowie den zugehörigen Festlegungen. Beschreibende Namen sind keine Eigennamen; nicht lokalisierte Schauplätze und Ortsgruppen können sich überschneiden. Verbindliche Weltfestlegungen, Romanbelege, Referenzmodelle und unverbindliche Kartenentwürfe werden unterschieden. Das Register wird mit weiteren Handlungsdetails ergänzt.
 
-[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Avenor-Grenzraum](#avenor-register) · [Provinznamen](#province-names) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
+[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Avenor-Grenzraum](#avenor-register) · [Reisechronologie Avenor](#avenor-travel) · [Provinznamen](#province-names) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
 
 <a name="letter-a"></a>
 
@@ -340,6 +340,57 @@ Grundlage: direkter Abgleich mit dem Manuskript von *Was ein Gott nicht kann*, A
 | KA03 | [Verwaltungsstadt](#verwaltungsstadt) | Karthan | 27 | Etwa ein halber Tagesritt südöstlich von KA02; zuständig für Erweiterung des Gastbriefs. |
 
 Für die spätere Koordinatenentwicklung werden die Reisechronologie und die früheren unverbindlichen Entfernungsmodelle getrennt ausgewertet. Das Manuskript belegt keine Identität des von den Entführern benutzten Grenzübergangs mit G1 oder G2; eine konkrete Verschleppungsroute wird nicht eingezeichnet. Äußere Grenzen Avenors und Fürstentümer bleiben offen.
+
+<a name="avenor-travel"></a>
+
+## Avenor – Reisechronologie und Lagebeziehungen
+
+Quelle: Band I, Archiv v040, Kapiteldateien 001, 002, 013, 016, 020, 021, 023, 025, 027 und 031; internes Entfernungsmodell aus Festlegungen v036. Die Zählung R1 beginnt mit Elians Abritt zur Suche nach Liora (zwei Kalendertage nach der Entführung), nicht mit der Entführung selbst. Lioras Reise und Elians Suche werden getrennt betrachtet.
+
+| Kapitel | Zeitbezug | Schauplatzbezug | Romanbeleg und Einordnung |
+| --- | --- | --- | --- |
+| 1 | Erster Fußreisetag | AV01 → AV02 | Morgens Aufbruch, nachmittags Wald, abends Lichtung abseits des Weges. |
+| 2 | Folgetag bis Mittag | AV02 → AV03 | Fahrt mit Thomas’ Wagen zum nächsten Dorf. |
+| 13 | Drei Tage geplant | ? → AV05 | Am ersten Tag nachmittags Lagerwiese AV04; Überfall unterbricht Reise. |
+| 16 | Fast sechs Wochen später | AV04 → ? | Jahrmarkt; Identität mit AV05 nicht gesichert, keine kontinuierliche Reisezeit. |
+| 20–21 | Entführungstag | AV06 | Drei Tage Aufenthalt der Schausteller vor Lioras Verschwinden; Rückweg vom Markt. |
+| 21 | Vierter Tag der Wagenreise | AV06 → KA01 | Ankunft in einem ummauerten Hof; Stadtdächer in der Ferne. Grenzübergang unbekannt. |
+| 20 | Tag nach der Entführung | AV06 | Reisevorbereitung; am Abend zeigt Lorianum nach Osten. |
+| 20, 23 | Reisetag 1 (R1) | AV06 → ? | Morgens Abritt, überwiegend ostwärts; abends Lichtung an einem Bach. Leomar trifft dort ein; siehe Textwiderspruch. |
+| 23 | R2 | ? → AV08 → ? | Vor Mittag Unfall; Dorf beinahe entgegen der Ostrichtung, laut Auskunft etwa zwei Stunden entfernt. Hilfeleistung kostet beinahe den ganzen Tag. |
+| 25 | Wahrscheinlich R3, mittags | AV09 | Flussüberquerung; Landschaft mit lichteren Wäldern, sanften Hügeln und Feldern. Datierung aus der Abfolge erschlossen. |
+| 25 | R5, nachmittags | AV10 / G1 | Nördlicher Übergang für ausländische Gäste gesperrt. |
+| 25 | R6, spät nachmittags | AV11 | Stadt auf Avenors Seite; südlicher Übergang nur eine kurze Wegstrecke entfernt. |
+| 25 | Nach Ankunft in AV11 | AV11 ↔ AV12 | Antrag am nächsten Morgen; fünfter Abend nach Ankunft Richtungsänderung. Am folgenden Morgen Gastbrief und Einreise. Keine reine Reisezeit. |
+| 27 | Einreisetag | AV12 → KA02 → KA03 | Mittags erste Stadt, anschließend etwa halber Tagesritt südöstlich; abends Verwaltungsstadt. |
+| 31 | Vierter Tag ab neuem Reiseziel | ? → Kareth | Ankunft nach neuer Zielentscheidung; nicht vier Tage ab Staatsgrenze. |
+
+### Konsequenzen für das Koordinatenmodell
+
+- AV01, AV02 und AV03 bilden eine kurze, zusammenhängende Reisegruppe; keine Himmelsrichtung ist genannt. Das erste Ziel des Kindes ist eine Hauptstadt, deren Lage er nicht kennt. Es ist nicht belegt, dass damit Kareth gemeint ist.
+- Zwischen der ersten Begegnung mit den Schaustellern und Lioras Entführung liegen Jahre des Reisens. Aus dieser Zeit ergibt sich keine Entfernung zwischen Heimatdorf und Entführungsstadt. Die Jahrmarktstadt in Kapitel 16 muss nicht AV05 sein.
+- AV06 liegt auf der avenorischen Seite. Elians Suchrichtung ist zunächst Osten, später etwas südlicher; Straßenumwege und Lioras wechselnder Aufenthaltsort verhindern eine exakte Peilung. Lorianum gibt keine Entfernung an.
+- AV07 liegt bei der ersten Übernachtung östlich der Reisenden. AV09 liegt auf diesem Fluss und wird vor AV10 erreicht. AV08 ist ein Rückweg in Richtung des Herkunftsgebiets, keine zwingend auf der direkten Route nach Osten liegende Station.
+- AV10/G1 liegt nördlich von AV12/G2. AV11 liegt in Avenor nahe AV12. KA02 wird nach der Einreise mittags erreicht; KA03 liegt von dort südöstlich. Der von den Entführern benutzte Übergang und die Lage von KA01 sind nicht belegt; aus ihrer Wagenreise folgt keine konkrete Route.
+- Reisezeiten einschließlich Rast, Versorgung, Hilfeleistung und Verwaltungsaufenthalt sind keine reinen Fahrzeiten. Es werden keine festen Tagesleistungen aus diesen Abschnitten abgeleitet.
+
+### Offener Textbefund
+
+Kapitel 23 beginnt am Tag von Elians Abreise; Leomar holt ihn bei Sonnenuntergang ein. Sein anschließender Bericht datiert jedoch das Gespräch mit Brenan auf den Morgen **nach** Elians Abreise. Beides passt bei durchgehend gleicher Tageszählung nicht zusammen. Die frühere Datierung des Zusammentreffens bleibt vorläufig; keine Manuskriptänderung. Die Brücke am mutmaßlichen dritten Reisetag ist ebenfalls eine aus dem Ablauf erschlossene Zuordnung; der fünfte Reisetag an der Grenze ist ausdrücklich genannt.
+
+### Frühere Entfernungsannahmen (nicht freigegeben)
+
+Festlegungen v036 bezeichnet diese Werte ausdrücklich als interne Modellannahmen und nicht als verbindliche Karte:
+
+| Beziehung | Richtwert |
+| --- | ---: |
+| Entführungsort–Grenze | 100–180 km |
+| Grenze–Verkaufslager | 20–50 km |
+| Grenze–Hauptstadt | 300–450 km |
+| Entführungsort–Hauptstadt (Straße) | 400–630 km |
+| Hauptstadt–Schausteller (Luftlinie) | 300–450 km |
+
+Die Richtwerte dürfen zur Plausibilitätskontrolle eines späteren Entwurfs dienen, nicht als vermessene Kilometerangaben. Insbesondere wird der unbekannte Übergang der Entführer nicht mit G1 oder G2 gleichgesetzt. Das bisherige Koordinatennetz Karthans und die 15 freigegebenen Siedlungslagen bleiben unverändert.
 
 <a name="province-names"></a>
 

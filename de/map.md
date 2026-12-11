@@ -163,7 +163,7 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 
 ## Erweiterung nach Avenor – Vorbereitung
 
-Das [Ortsregister des Avenor-Grenzraums](places.md#avenor-register) umfasst die wichtigsten Schauplätze aus Band I einschließlich Elians Heimatdorf, Thomas’ Lichtung, der Lagerwiese des Überfalls und der Stadt von Lioras Entführung. Der nächste Kartenentwurf soll den Ausschnitt nach Westen erweitern, ohne Maßstab und bisherige Koordinaten Karthans zu ändern. Zunächst werden die Reisechronologie und Lagebeziehungen geprüft. Noch keine neuen Koordinaten, Grenzen oder Namen für Avenor.
+Das [Ortsregister des Avenor-Grenzraums](places.md#avenor-register) umfasst die wichtigsten Schauplätze aus Band I einschließlich Elians Heimatdorf, Thomas’ Lichtung, der Lagerwiese des Überfalls und der Stadt von Lioras Entführung. Der nächste Kartenentwurf soll den Ausschnitt nach Westen erweitern, ohne Maßstab und bisherige Koordinaten Karthans zu ändern. Die [Reisechronologie und Lagebeziehungen](places.md#avenor-travel) sind ausgewertet; die offenen Textbefunde sind dokumentiert. Darauf aufbauend folgt ein Koordinatenmodell. Noch keine neuen Koordinaten, Grenzen oder Namen für Avenor.
 
 ## Was bewusst fehlt
 

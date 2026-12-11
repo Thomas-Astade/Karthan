@@ -1,0 +1,243 @@
+{
+  "status": "source-based-analysis",
+  "revision": 1,
+  "source": {
+    "archive": "Was_ein_Gott_nicht_kann_Archiv_v040_2026-12-08.zip",
+    "sha256": "1e85de3909245611f5130b31e770d8f3d36824218921e70cc0265d2c3dc6bc43",
+    "internal_model": "Festlegungen_v036_Intern.md"
+  },
+  "relative_day_system": "R1 = Elian's search departure; abduction calendar day +2",
+  "events": [
+    {
+      "id": "origin-1",
+      "chapters": "1",
+      "time_de": "Erster Fußreisetag",
+      "time_en": "First walking day",
+      "places": "AV01 → AV02",
+      "evidence_de": "Morgens Aufbruch, nachmittags Wald, abends Lichtung abseits des Weges.",
+      "evidence_en": "Morning departure, woodland in the afternoon, clearing off the road in the evening.",
+      "mode": "foot",
+      "status": "documented"
+    },
+    {
+      "id": "origin-2",
+      "chapters": "2",
+      "time_de": "Folgetag bis Mittag",
+      "time_en": "Following day until noon",
+      "places": "AV02 → AV03",
+      "evidence_de": "Fahrt mit Thomas’ Wagen zum nächsten Dorf.",
+      "evidence_en": "Journey in Thomas’s wagon to the next village.",
+      "mode": "wagon",
+      "status": "documented"
+    },
+    {
+      "id": "fair-plan",
+      "chapters": "13",
+      "time_de": "Drei Tage geplant",
+      "time_en": "Three days planned",
+      "places": "? → AV05",
+      "evidence_de": "Am ersten Tag nachmittags Lagerwiese AV04; Überfall unterbricht Reise.",
+      "evidence_en": "On the first day, campsite AV04 in the afternoon; raid interrupts journey.",
+      "mode": "wagon",
+      "status": "planned-not-completed"
+    },
+    {
+      "id": "fair-later",
+      "chapters": "16",
+      "time_de": "Fast sechs Wochen später",
+      "time_en": "Almost six weeks later",
+      "places": "AV04 → ?",
+      "evidence_de": "Jahrmarkt; Identität mit AV05 nicht gesichert, keine kontinuierliche Reisezeit.",
+      "evidence_en": "Fair; identity with AV05 unknown, not continuous travel time.",
+      "mode": "unknown",
+      "status": "documented"
+    },
+    {
+      "id": "abduction",
+      "chapters": "20–21",
+      "time_de": "Entführungstag",
+      "time_en": "Day of abduction",
+      "places": "AV06",
+      "evidence_de": "Drei Tage Aufenthalt der Schausteller vor Lioras Verschwinden; Rückweg vom Markt.",
+      "evidence_en": "Entertainers have been in town for three days before Liora disappears on her return from the market.",
+      "mode": "none",
+      "status": "documented"
+    },
+    {
+      "id": "captivity",
+      "chapters": "21",
+      "time_de": "Vierter Tag der Wagenreise",
+      "time_en": "Fourth day of wagon journey",
+      "places": "AV06 → KA01",
+      "evidence_de": "Ankunft in einem ummauerten Hof; Stadtdächer in der Ferne. Grenzübergang unbekannt.",
+      "evidence_en": "Arrival in a walled courtyard; town roofs visible in the distance. Border crossing unknown.",
+      "mode": "wagon",
+      "status": "documented"
+    },
+    {
+      "id": "search-preparation",
+      "chapters": "20",
+      "time_de": "Tag nach der Entführung",
+      "time_en": "Day after abduction",
+      "places": "AV06",
+      "evidence_de": "Reisevorbereitung; am Abend zeigt Lorianum nach Osten.",
+      "evidence_en": "Preparations; in the evening Lorianum points east.",
+      "mode": "none",
+      "status": "documented"
+    },
+    {
+      "id": "search-1",
+      "chapters": "20, 23",
+      "time_de": "Reisetag 1 (R1)",
+      "time_en": "Travel day 1 (R1)",
+      "places": "AV06 → ?",
+      "evidence_de": "Morgens Abritt, überwiegend ostwärts; abends Lichtung an einem Bach. Leomar trifft dort ein; siehe Textwiderspruch.",
+      "evidence_en": "Morning departure, broadly eastward; evening clearing near a stream. Leomar arrives there; see textual discrepancy.",
+      "mode": "horseback",
+      "status": "documented-with-discrepancy"
+    },
+    {
+      "id": "search-2",
+      "chapters": "23",
+      "time_de": "R2",
+      "time_en": "R2",
+      "places": "? → AV08 → ?",
+      "evidence_de": "Vor Mittag Unfall; Dorf beinahe entgegen der Ostrichtung, laut Auskunft etwa zwei Stunden entfernt. Hilfeleistung kostet beinahe den ganzen Tag.",
+      "evidence_en": "Accident before noon; village almost opposite the eastward direction, said to be about two hours away. Assistance takes almost the entire day.",
+      "mode": "mixed",
+      "status": "documented"
+    },
+    {
+      "id": "search-bridge",
+      "chapters": "25",
+      "time_de": "Wahrscheinlich R3, mittags",
+      "time_en": "Probably R3, noon",
+      "places": "AV09",
+      "evidence_de": "Flussüberquerung; Landschaft mit lichteren Wäldern, sanften Hügeln und Feldern. Datierung aus der Abfolge erschlossen.",
+      "evidence_en": "River crossing; landscape with thinner woodland, gentle hills and fields. Day inferred from sequence.",
+      "mode": "horseback",
+      "status": "inferred-day"
+    },
+    {
+      "id": "search-north-gate",
+      "chapters": "25",
+      "time_de": "R5, nachmittags",
+      "time_en": "R5, afternoon",
+      "places": "AV10 / G1",
+      "evidence_de": "Nördlicher Übergang für ausländische Gäste gesperrt.",
+      "evidence_en": "More northern crossing closed to foreign guests.",
+      "mode": "horseback",
+      "status": "documented"
+    },
+    {
+      "id": "search-border-town",
+      "chapters": "25",
+      "time_de": "R6, spät nachmittags",
+      "time_en": "R6, late afternoon",
+      "places": "AV11",
+      "evidence_de": "Stadt auf Avenors Seite; südlicher Übergang nur eine kurze Wegstrecke entfernt.",
+      "evidence_en": "Town on the Avenorian side; more southern crossing only a short distance away.",
+      "mode": "horseback",
+      "status": "documented"
+    },
+    {
+      "id": "waiting",
+      "chapters": "25",
+      "time_de": "Nach Ankunft in AV11",
+      "time_en": "After arrival in AV11",
+      "places": "AV11 ↔ AV12",
+      "evidence_de": "Antrag am nächsten Morgen; fünfter Abend nach Ankunft Richtungsänderung. Am folgenden Morgen Gastbrief und Einreise. Keine reine Reisezeit.",
+      "evidence_en": "Application next morning; direction changes on fifth evening after arrival. Next morning guest letter and entry. Not continuous travel time.",
+      "mode": "mixed",
+      "status": "documented"
+    },
+    {
+      "id": "entered",
+      "chapters": "27",
+      "time_de": "Einreisetag",
+      "time_en": "Day of entry",
+      "places": "AV12 → KA02 → KA03",
+      "evidence_de": "Mittags erste Stadt, anschließend etwa halber Tagesritt südöstlich; abends Verwaltungsstadt.",
+      "evidence_en": "First town at noon, then about half a day’s ride southeast; administrative town reached in the evening.",
+      "mode": "horseback",
+      "status": "documented"
+    },
+    {
+      "id": "capital",
+      "chapters": "31",
+      "time_de": "Vierter Tag ab neuem Reiseziel",
+      "time_en": "Fourth day towards new destination",
+      "places": "? → Kareth",
+      "evidence_de": "Ankunft nach neuer Zielentscheidung; nicht vier Tage ab Staatsgrenze.",
+      "evidence_en": "Arrival after new destination decision; not four days from national border.",
+      "mode": "horseback",
+      "status": "documented"
+    }
+  ],
+  "distance_model": {
+    "status": "non-binding-internal-assumptions",
+    "ranges_km": [
+      {
+        "relation_de": "Entführungsort–Grenze",
+        "relation_en": "Abduction town–border",
+        "min": 100,
+        "max": 180,
+        "metric": "road-distance-not-defined-in-source"
+      },
+      {
+        "relation_de": "Grenze–Verkaufslager",
+        "relation_en": "Border–holding premises",
+        "min": 20,
+        "max": 50,
+        "metric": "road-distance-not-defined-in-source"
+      },
+      {
+        "relation_de": "Grenze–Hauptstadt",
+        "relation_en": "Border–capital",
+        "min": 300,
+        "max": 450,
+        "metric": "road-distance-not-defined-in-source"
+      },
+      {
+        "relation_de": "Entführungsort–Hauptstadt (Straße)",
+        "relation_en": "Abduction town–capital (road)",
+        "min": 400,
+        "max": 630,
+        "metric": "road"
+      },
+      {
+        "relation_de": "Hauptstadt–Schausteller (Luftlinie)",
+        "relation_en": "Capital–entertainers (straight line)",
+        "min": 300,
+        "max": 450,
+        "metric": "straight-line"
+      }
+    ]
+  },
+  "open_issues": [
+    {
+      "id": "leomar-departure",
+      "chapter": 23,
+      "description": "First evening meeting conflicts with account of conversation on morning after departure."
+    },
+    {
+      "id": "bridge-day",
+      "chapter": 25,
+      "description": "Day 3 inferred, not explicit."
+    },
+    {
+      "id": "fair-identity",
+      "chapters": [
+        13,
+        16
+      ],
+      "description": "Fair town identity unresolved."
+    },
+    {
+      "id": "abductor-crossing",
+      "description": "Unknown; do not identify with G1 or G2."
+    }
+  ],
+  "coordinates": null,
+  "travel_speed_assumptions": null
+}

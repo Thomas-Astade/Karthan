@@ -6,7 +6,7 @@
 
 Source-based working register for the world map, checked against geographically relevant details in all 47 chapters of Volume I (archive v040) and 40 chapters of Volume II (archive v046) and their associated decisions. Descriptive names are not proper names; unlocated scenes and groups may overlap. Binding world decisions, manuscript evidence, reference models and non-binding drafts are distinguished. The register will be supplemented as further details emerge.
 
-[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Avenorian border region](#avenor-register) · [Province names](#province-names) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
+[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Avenorian border region](#avenor-register) · [Avenor travel chronology](#avenor-travel) · [Province names](#province-names) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
 
 <a name="letter-a"></a>
 
@@ -338,6 +338,57 @@ Source: direct comparison with the manuscript of *What a God Cannot Do*, archive
 | KA03 | [Administrative town](#verwaltungsstadt) | Karthan | 27 | About half a day’s ride southeast of KA02; responsible for extending the guest letter. |
 
 For later coordinate development, the travel chronology and earlier non-binding distance models will be assessed separately. The manuscript does not identify the crossing used by the abductors with G1 or G2; no specific abduction route is plotted. Avenor’s external borders and principalities remain open.
+
+<a name="avenor-travel"></a>
+
+## Avenor – travel chronology and spatial relationships
+
+Source: Volume I, archive v040, chapter files 001, 002, 013, 016, 020, 021, 023, 025, 027 and 031; internal distance model from decisions v036. R1 begins with Elian’s departure on horseback to search for Liora (two calendar days after the abduction), not with the abduction itself. Liora’s journey and Elian’s search are treated separately.
+
+| Chapter | Time reference | Setting | Manuscript evidence and interpretation |
+| --- | --- | --- | --- |
+| 1 | First walking day | AV01 → AV02 | Morning departure, woodland in the afternoon, clearing off the road in the evening. |
+| 2 | Following day until noon | AV02 → AV03 | Journey in Thomas’s wagon to the next village. |
+| 13 | Three days planned | ? → AV05 | On the first day, campsite AV04 in the afternoon; raid interrupts journey. |
+| 16 | Almost six weeks later | AV04 → ? | Fair; identity with AV05 unknown, not continuous travel time. |
+| 20–21 | Day of abduction | AV06 | Entertainers have been in town for three days before Liora disappears on her return from the market. |
+| 21 | Fourth day of wagon journey | AV06 → KA01 | Arrival in a walled courtyard; town roofs visible in the distance. Border crossing unknown. |
+| 20 | Day after abduction | AV06 | Preparations; in the evening Lorianum points east. |
+| 20, 23 | Travel day 1 (R1) | AV06 → ? | Morning departure, broadly eastward; evening clearing near a stream. Leomar arrives there; see textual discrepancy. |
+| 23 | R2 | ? → AV08 → ? | Accident before noon; village almost opposite the eastward direction, said to be about two hours away. Assistance takes almost the entire day. |
+| 25 | Probably R3, noon | AV09 | River crossing; landscape with thinner woodland, gentle hills and fields. Day inferred from sequence. |
+| 25 | R5, afternoon | AV10 / G1 | More northern crossing closed to foreign guests. |
+| 25 | R6, late afternoon | AV11 | Town on the Avenorian side; more southern crossing only a short distance away. |
+| 25 | After arrival in AV11 | AV11 ↔ AV12 | Application next morning; direction changes on fifth evening after arrival. Next morning guest letter and entry. Not continuous travel time. |
+| 27 | Day of entry | AV12 → KA02 → KA03 | First town at noon, then about half a day’s ride southeast; administrative town reached in the evening. |
+| 31 | Fourth day towards new destination | ? → Kareth | Arrival after new destination decision; not four days from national border. |
+
+### Implications for the coordinate model
+
+- AV01, AV02 and AV03 form a compact travel group; no compass direction is given. The child's first intended destination is a capital whose location he does not know. It is not established that this means Kareth.
+- Years of travelling pass between the first meeting with the entertainers and Liora’s abduction. This does not establish a distance between the home village and the abduction town. The fair in Chapter 16 need not be AV05.
+- AV06 lies on the Avenorian side. Elian’s initial search direction is east, later somewhat farther south; road detours and Liora’s changing position prevent an exact bearing. Lorianum supplies no distance.
+- AV07 lies east of the travellers at their first overnight stop. AV09 is on this river and is reached before AV10. AV08 involves backtracking towards the area they came from; it is not necessarily a stop on the direct eastward route.
+- AV10/G1 lies north of AV12/G2. AV11 is in Avenor near AV12. KA02 is reached at noon after entry; KA03 is southeast of it. Neither the crossing used by the abductors nor the position of KA01 is documented; their wagon journey establishes no specific route.
+- Travel times include rest, supplies, assistance and administrative delays and are not pure movement times. No fixed daily travel rates are derived from these passages.
+
+### Open textual issue
+
+Chapter 23 starts on Elian’s departure day; Leomar catches up at sunset. However, his subsequent account dates his conversation with Brenan to the morning **after** Elian’s departure. These do not fit a consistent day count. The earlier dating of the meeting remains provisional; no manuscript change is made. The bridge on probable travel day three is also inferred from the sequence; the fifth travel day at the border is explicit.
+
+### Earlier distance assumptions (not approved)
+
+Decisions v036 explicitly describes these as internal modelling assumptions, not a binding map:
+
+| Relationship | Indicative distance |
+| --- | ---: |
+| Abduction town–border | 100–180 km |
+| Border–holding premises | 20–50 km |
+| Border–capital | 300–450 km |
+| Abduction town–capital (road) | 400–630 km |
+| Capital–entertainers (straight line) | 300–450 km |
+
+These ranges can be used to check the plausibility of a later draft, not as measured distances. In particular, the unknown crossing used by the abductors is not equated with G1 or G2. Karthan’s existing coordinate grid and the 15 approved settlement positions remain unchanged.
 
 <a name="province-names"></a>
 
