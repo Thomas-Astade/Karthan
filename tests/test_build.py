@@ -184,7 +184,8 @@ class BuildTests(unittest.TestCase):
                 for anchor in ('atlas', 'provinces', 'transport', 'avenor'):
                     self.assertIsNotNone(page.find(id=anchor))
                 self.assertIsNotNone(page.select_one('.atlas-viewport iframe'))
-                fallback = page.select('details a[href^="places.html#"]')
+                self.assertEqual(len(page.select('details.atlas-text-links')), 1)
+                fallback = page.select('details.atlas-text-links a[href^="places.html#"]')
                 self.assertEqual({a['href'] for a in fallback},
                                  {link.attrib['href'].removeprefix(f'../{lang}/') for link in links})
             glossaries = []
