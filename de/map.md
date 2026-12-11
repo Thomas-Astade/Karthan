@@ -280,6 +280,30 @@ Entwurf 02 übernimmt die neun Gebiete aus Entwurf 01 und passt drei gemeinsame 
 
 Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die neun Fürstentumsnamen sind seit 11.12.2026 freigegeben. Fürstensitze, Einwohnerzahlen und innere Grenzen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
 
+<a name="avenor-seats"></a>
+
+## Avenor – Fürstensitze, Entwurf 01
+
+<a href="../images/avenor-seats-draft-de.svg"><img src="../images/avenor-seats-draft-de.svg" alt="Avenor – Fürstensitze, Entwurf 01" style="display:block;width:100%;height:auto"></a>
+
+[Fürstensitzkarte in voller Größe öffnen (SVG)](../images/avenor-seats-draft-de.svg)
+
+Neun neue Stadtvorschläge, je einer pro Fürstentum. Die roten Rauten unterscheiden sie von den bisherigen Schauplätzen. Alle Namen und Lagen sind noch nicht freigegeben.
+
+| Fürstentum | Fürstensitz | Ost (km) | Nord (km) | Lagebegründung |
+| --- | --- | ---: | ---: | --- |
+| Arvelon | Tarenis | -727 | 120 | Talstandort am Tharel; geschützte Lage zwischen Gebirgshängen. |
+| Lunareth | Ilarven | -560 | 153 | Nördlicher Rand der Lumeran-Ebene, nahe dem Neravil; möglicher Agrar- und Handelsplatz. |
+| Caelvor | Orvessa | -374 | 150 | Oberes Vaelis-Tal; möglicher Übergang und regionaler Handelsplatz. |
+| Thalorin | Thalven | -634 | 10 | Westlich des Aelorn; möglicher Flussübergang und Marktort. |
+| Meralen | Meralis | -594 | 12 | Zentrale Agrarregion nahe dem Neravil; möglicher Sammelmarkt für landwirtschaftliche Erzeugnisse. |
+| Varelune | Evaren | -349 | 48 | Östlich des Vaelis, nördlich von Vaelisar; möglicher Handelsplatz im östlichen Fürstentum. |
+| Sylvaren | Sylmora | -680 | -174 | Im Sylvarin-Hügelland; möglicher befestigter Herrschaftssitz mit Wald- und Weidewirtschaft. |
+| Aelorin | Aelvar | -591 | -185 | Östlich des unteren Aelorn; möglicher Markt- und Umschlagplatz, sofern der Fluss schiffbar ist. |
+| Rovenal | Roventh | -333 | -123 | Im südöstlichen Landesinneren; möglicher regionaler Verwaltungssitz mit Zugang zum Grenzhandel. |
+
+Alle neun Punkte liegen eindeutig innerhalb des jeweiligen Grenzentwurfs. Die wirtschaftlichen und strategischen Vorteile sind plausible Annahmen, keine belegten Eigenschaften. Straßen, tatsächliche Brücken, Höhenlagen, Einwohnerzahlen und Schiffbarkeit bleiben offen.
+
 <a name="avenor"></a>
 
 ## Avenor und Karthan – gemeinsame Arbeitskarte, Entwurf 01

@@ -280,6 +280,30 @@ Draft 02 retains the nine territories of draft 01 and adapts three shared bounda
 
 Total area: 249,725 km² (sum of unrounded areas). The nine principality names were approved on 11 December 2026. Seats, populations and internal borders remain open. The allocation of story locations depends on their still-provisional coordinates.
 
+<a name="avenor-seats"></a>
+
+## Avenor – princely seats, draft 01
+
+<a href="../images/avenor-seats-draft-en.svg"><img src="../images/avenor-seats-draft-en.svg" alt="Avenor – princely seats, draft 01" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size seat map (SVG)](../images/avenor-seats-draft-en.svg)
+
+Nine new proposed towns, one in each principality. Red diamonds distinguish them from existing story locations. All names and positions await approval.
+
+| Principality | Seat | East (km) | North (km) | Site rationale |
+| --- | --- | ---: | ---: | --- |
+| Arvelon | Tarenis | -727 | 120 | Valley site near the Tharel; sheltered between mountain slopes. |
+| Lunareth | Ilarven | -560 | 153 | Northern edge of the Lumeran plain, near the Neravil; potential agricultural and trading centre. |
+| Caelvor | Orvessa | -374 | 150 | Upper Vaelis valley; potential crossing and regional trading centre. |
+| Thalorin | Thalven | -634 | 10 | West of the Aelorn; potential river crossing and market town. |
+| Meralen | Meralis | -594 | 12 | Central agricultural region near the Neravil; potential collecting market for produce. |
+| Varelune | Evaren | -349 | 48 | East of the Vaelis, north of Vaelisar; potential trading centre in the eastern principality. |
+| Sylvaren | Sylmora | -680 | -174 | In the Sylvarin uplands; potential fortified seat with woodland and pasture economy. |
+| Aelorin | Aelvar | -591 | -185 | East of the lower Aelorn; potential market and transshipment centre if the river is navigable. |
+| Rovenal | Roventh | -333 | -123 | In the southeastern interior; potential regional administrative seat with access to frontier trade. |
+
+All nine points lie unambiguously within their respective draft territory. Economic and strategic advantages are plausible assumptions, not established characteristics. Roads, actual bridges, elevations, populations and navigability remain open.
+
 <a name="avenor"></a>
 
 ## Avenor and Karthan – combined working map, draft 01
