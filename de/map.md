@@ -211,6 +211,30 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 
 **Freigegeben am 11.12.2026.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die neun Fürstentümer, Küsten, Nachbarländer, Gelände und die Reisezeitprüfung bleiben offen. Die historische Atlaskarte zeigt jetzt beide Länder vollständig.
 
+<a name="avenor-principalities"></a>
+
+## Avenor – Fürstentümer, Entwurf 01
+
+<a href="../images/avenor-principalities-draft-de.svg"><img src="../images/avenor-principalities-draft-de.svg" alt="Avenor – neun Fürstentümer, Entwurf 01" style="display:block;width:100%;height:auto"></a>
+
+[Fürstentumskarte in voller Größe öffnen (SVG)](../images/avenor-principalities-draft-de.svg)
+
+Die neun verschieden großen Flächen bilden einen ersten geometrischen Vorschlag auf Grundlage des freigegebenen Landesumrisses. Die Aufteilung wurde durch neun geometrische Bezugspunkte und eine Nächster-Punkt-Zuordnung erzeugt. Bezugspunkte sind keine Hauptorte. Historische Entwicklung und natürliche Grenzverläufe sind noch nicht berücksichtigt.
+
+| Kennung | Fläche (km²) | Bisherige Schauplätze und Grenzübergänge |
+| --- | ---: | --- |
+| AV-P01 | 28.727 | – |
+| AV-P02 | 31.770 | Lunavel, Sorelin, Tavelle |
+| AV-P03 | 25.050 | – |
+| AV-P04 | 27.080 | – |
+| AV-P05 | 30.499 | Beloran |
+| AV-P06 | 25.954 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
+| AV-P07 | 26.343 | – |
+| AV-P08 | 29.204 | – |
+| AV-P09 | 25.097 | Rovelane, Sarneth |
+
+Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Namen, Fürstensitze, Einwohnerzahlen und innere Grenzen bleiben bis zur gesonderten Freigabe offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
+
 <a name="avenor"></a>
 
 ## Avenor und Karthan – gemeinsame Arbeitskarte, Entwurf 01

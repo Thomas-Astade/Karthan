@@ -211,6 +211,30 @@ The border routes are of the same order as the earlier non-binding modelling ass
 
 **Approved on 11 December 2026.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. The nine principalities, coasts, neighbouring countries, terrain and travel-time checks remain open. The historical atlas now shows both countries in full.
 
+<a name="avenor-principalities"></a>
+
+## Avenor – principalities, draft 01
+
+<a href="../images/avenor-principalities-draft-en.svg"><img src="../images/avenor-principalities-draft-en.svg" alt="Avenor – nine principalities, draft 01" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size principality map (SVG)](../images/avenor-principalities-draft-en.svg)
+
+The nine differently sized areas form a first geometric proposal based on the approved territorial outline. The partition uses nine geometric reference points and nearest-point allocation. Reference points are not capitals. Historical development and natural boundaries have not yet been considered.
+
+| Code | Area (km²) | Existing settings and crossings |
+| --- | ---: | --- |
+| AV-P01 | 28,727 | – |
+| AV-P02 | 31,770 | Lunavel, Sorelin, Tavelle |
+| AV-P03 | 25,050 | – |
+| AV-P04 | 27,080 | – |
+| AV-P05 | 30,499 | Beloran |
+| AV-P06 | 25,954 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
+| AV-P07 | 26,343 | – |
+| AV-P08 | 29,204 | – |
+| AV-P09 | 25,097 | Rovelane, Sarneth |
+
+Total area: 249,725 km² (sum of unrounded areas). Names, seats, populations and internal borders remain open until separately approved. The allocation of story locations depends on their still-provisional coordinates.
+
 <a name="avenor"></a>
 
 ## Avenor and Karthan – combined working map, draft 01

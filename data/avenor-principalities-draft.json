@@ -1,0 +1,522 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "source": "data/avenor-outline-draft.json",
+  "method": "Clipped nearest-site (Voronoi) cells. Reference points are geometric seeds, not settlements or capitals.",
+  "total_area_km2": 249725,
+  "principalities": [
+    {
+      "id": "AV-P01",
+      "reference_point": [
+        -695,
+        145
+      ],
+      "vertices": [
+        [
+          -611.8950617,
+          241.904321
+        ],
+        [
+          -680,
+          245
+        ],
+        [
+          -770,
+          180
+        ],
+        [
+          -810.0934579,
+          95.3582555
+        ],
+        [
+          -635.5998249,
+          48.82662
+        ],
+        [
+          -594.7852984,
+          83.6390102
+        ]
+      ],
+      "area_km2": 28727.379,
+      "name": null,
+      "seat": null,
+      "population": null,
+      "locations": [],
+      "neighbors": [
+        "AV-P02",
+        "AV-P04",
+        "AV-P05"
+      ]
+    },
+    {
+      "id": "AV-P02",
+      "reference_point": [
+        -510,
+        165
+      ],
+      "vertices": [
+        [
+          -424.1516245,
+          253.5740072
+        ],
+        [
+          -480,
+          270
+        ],
+        [
+          -570,
+          240
+        ],
+        [
+          -611.8950617,
+          241.904321
+        ],
+        [
+          -594.7852984,
+          83.6390102
+        ],
+        [
+          -468.3689249,
+          57.0250368
+        ],
+        [
+          -434.5186335,
+          87.7018634
+        ]
+      ],
+      "area_km2": 31770.452,
+      "name": null,
+      "seat": null,
+      "population": null,
+      "locations": [
+        {
+          "id": "AV01",
+          "name": "Lunavel",
+          "position_status": "draft-not-approved",
+          "border_crossing": false
+        },
+        {
+          "id": "AV02",
+          "name": "Sorelin",
+          "position_status": "draft-not-approved",
+          "border_crossing": false
+        },
+        {
+          "id": "AV03",
+          "name": "Tavelle",
+          "position_status": "draft-not-approved",
+          "border_crossing": false
+        }
+      ],
+      "neighbors": [
+        "AV-P01",
+        "AV-P03",
+        "AV-P05",
+        "AV-P06"
+      ]
+    },
+    {
+      "id": "AV-P03",
+      "reference_point": [
+        -350,
+        155
+      ],
+      "vertices": [
+        [
+          -279.9452555,
+          72.2445255
+        ],
+        [
+          -265,
+          100
+        ],
+        [
+          -230,
+          140
+        ],
+        [
+          -300,
+          210
+        ],
+        [
+          -395,
+          245
+        ],
+        [
+          -424.1516245,
+          253.5740072
+        ],
+        [
+          -434.5186335,
+          87.7018634
+        ]
+      ],
+      "area_km2": 25049.78,
+      "name": null,
+      "seat": null,
+      "population": null,
+      "locations": [],
+      "neighbors": [
+        "AV-P02",
+        "AV-P06"
+      ]
+    },
+    {
+      "id": "AV-P04",
+      "reference_point": [
+        -735,
+        -5
+      ],
+      "vertices": [
+        [
+          -635.5998249,
+          48.82662
+        ],
+        [
+          -810.0934579,
+          95.3582555
+        ],
+        [
+          -815,
+          85
+        ],
+        [
+          -795,
+          -30
+        ],
+        [
+          -815,
+          -100
+        ],
+        [
+          -807.4350649,
+          -115.1298701
+        ],
+        [
+          -648.7847791,
+          -73.1342062
+        ]
+      ],
+      "area_km2": 27080.183,
+      "name": null,
+      "seat": null,
+      "population": null,
+      "locations": [],
+      "neighbors": [
+        "AV-P01",
+        "AV-P05",
+        "AV-P07"
+      ]
+    },
+    {
+      "id": "AV-P05",
+      "reference_point": [
+        -550,
+        -25
+      ],
+      "vertices": [
+        [
+          -468.3689249,
+          57.0250368
+        ],
+        [
+          -594.7852984,
+          83.6390102
+        ],
+        [
+          -635.5998249,
+          48.82662
+        ],
+        [
+          -648.7847791,
+          -73.1342062
+        ],
+        [
+          -604.148728,
+          -114.7945205
+        ],
+        [
+          -446.6704036,
+          -76.7825112
+        ]
+      ],
+      "area_km2": 30498.592,
+      "name": null,
+      "seat": null,
+      "population": null,
+      "locations": [
+        {
+          "id": "AV04",
+          "name": "Beloran",
+          "position_status": "draft-not-approved",
+          "border_crossing": false
+        }
+      ],
+      "neighbors": [
+        "AV-P01",
+        "AV-P02",
+        "AV-P04",
+        "AV-P06",
+        "AV-P07",
+        "AV-P08"
+      ]
+    },
+    {
+      "id": "AV-P06",
+      "reference_point": [
+        -365,
+        5
+      ],
+      "vertices": [
+        [
+          -261.2318841,
+          -45.9782609
+        ],
+        [
+          -275,
+          -15
+        ],
+        [
+          -300,
+          35
+        ],
+        [
+          -279.9452555,
+          72.2445255
+        ],
+        [
+          -434.5186335,
+          87.7018634
+        ],
+        [
+          -468.3689249,
+          57.0250368
+        ],
+        [
+          -446.6704036,
+          -76.7825112
+        ],
+        [
+          -438.3333333,
+          -83.9285714
+        ]
+      ],
+      "area_km2": 25953.72,
+      "name": null,
+      "seat": null,
+      "population": null,
+      "locations": [
+        {
+          "id": "AV05",
+          "name": "Ceralune",
+          "position_status": "draft-not-approved",
+          "border_crossing": false
+        },
+        {
+          "id": "AV06",
+          "name": "Lysaven",
+          "position_status": "draft-not-approved",
+          "border_crossing": false
+        },
+        {
+          "id": "AV08",
+          "name": "Mireval",
+          "position_status": "draft-not-approved",
+          "border_crossing": false
+        },
+        {
+          "id": "AV09",
+          "name": "Vaelisar",
+          "position_status": "draft-not-approved",
+          "border_crossing": false
+        },
+        {
+          "id": "AV10",
+          "name": "Drevan",
+          "position_status": "existing-draft-unchanged",
+          "border_crossing": true
+        }
+      ],
+      "neighbors": [
+        "AV-P02",
+        "AV-P03",
+        "AV-P05",
+        "AV-P08",
+        "AV-P09"
+      ]
+    },
+    {
+      "id": "AV-P07",
+      "reference_point": [
+        -690,
+        -175
+      ],
+      "vertices": [
+        [
+          -807.4350649,
+          -115.1298701
+        ],
+        [
+          -770,
+          -190
+        ],
+        [
+          -715,
+          -240
+        ],
+        [
+          -625,
+          -255
+        ],
+        [
+          -600,
+          -260
+        ],
+        [
+          -604.148728,
+          -114.7945205
+        ],
+        [
+          -648.7847791,
+          -73.1342062
+        ]
+      ],
+      "area_km2": 26343.045,
+      "name": null,
+      "seat": null,
+      "population": null,
+      "locations": [],
+      "neighbors": [
+        "AV-P04",
+        "AV-P05",
+        "AV-P08"
+      ]
+    },
+    {
+      "id": "AV-P08",
+      "reference_point": [
+        -515,
+        -170
+      ],
+      "vertices": [
+        [
+          -446.6704036,
+          -76.7825112
+        ],
+        [
+          -604.148728,
+          -114.7945205
+        ],
+        [
+          -600,
+          -260
+        ],
+        [
+          -525,
+          -275
+        ],
+        [
+          -430,
+          -230
+        ],
+        [
+          -410.4377256,
+          -227.3916968
+        ],
+        [
+          -438.3333333,
+          -83.9285714
+        ]
+      ],
+      "area_km2": 29204.492,
+      "name": null,
+      "seat": null,
+      "population": null,
+      "locations": [],
+      "neighbors": [
+        "AV-P05",
+        "AV-P06",
+        "AV-P07",
+        "AV-P09"
+      ]
+    },
+    {
+      "id": "AV-P09",
+      "reference_point": [
+        -335,
+        -135
+      ],
+      "vertices": [
+        [
+          -210,
+          -130
+        ],
+        [
+          -245,
+          -105
+        ],
+        [
+          -255,
+          -60
+        ],
+        [
+          -261.2318841,
+          -45.9782609
+        ],
+        [
+          -438.3333333,
+          -83.9285714
+        ],
+        [
+          -410.4377256,
+          -227.3916968
+        ],
+        [
+          -355,
+          -220
+        ],
+        [
+          -280,
+          -170
+        ]
+      ],
+      "area_km2": 25097.357,
+      "name": null,
+      "seat": null,
+      "population": null,
+      "locations": [
+        {
+          "id": "AV11",
+          "name": "Rovelane",
+          "position_status": "draft-not-approved",
+          "border_crossing": false
+        },
+        {
+          "id": "AV12",
+          "name": "Sarneth",
+          "position_status": "existing-draft-unchanged",
+          "border_crossing": true
+        }
+      ],
+      "neighbors": [
+        "AV-P06",
+        "AV-P08"
+      ]
+    }
+  ],
+  "checks": {
+    "count": 9,
+    "area_sum_matches_approved_outline": true,
+    "cell_seeds_inside": true,
+    "no_proper_self_crossing": true,
+    "all_11_avenorian_places_assigned": true
+  },
+  "constraints": {
+    "names": null,
+    "seats": null,
+    "population_distribution": null,
+    "history": null,
+    "terrain_based_boundaries": null
+  },
+  "note": "First geometric partition only. No historical explanation, political relationships or exact border survey implied."
+}
