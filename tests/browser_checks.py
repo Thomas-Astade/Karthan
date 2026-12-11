@@ -134,7 +134,7 @@ def search_checks(page, lang, inline):
 def atlas_checks(page, base, lang):
     name = f'karthan-avenor-atlas-draft-{lang}.svg'
     url = base + f'{lang}/map.html#atlas'
-    for width in (1280, 390):
+    for width in (1640, 1280, 390):
         page.set_viewport_size({'width': width, 'height': 844})
         response = page.goto(url)
         assert response and response.ok
@@ -144,7 +144,7 @@ def atlas_checks(page, base, lang):
         assert container.evaluate('(el) => el.scrollWidth <= el.clientWidth + 2')
         assert page.evaluate('document.documentElement.scrollWidth <= document.documentElement.clientWidth + 2')
         box = container.bounding_box()
-        assert box and box['width'] >= width * 0.88, (width, box)
+        assert box and box['width'] >= width * 0.90, (width, box)
         assert abs(box['width'] / box['height'] - 1800 / 1160) < .02, box
         dimensions = frame.locator('svg').evaluate('el => ({width: el.clientWidth, height: el.clientHeight, viewport: innerWidth})')
         assert abs(dimensions['width'] - dimensions['viewport']) <= 2, dimensions

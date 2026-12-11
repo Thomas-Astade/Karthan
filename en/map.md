@@ -18,7 +18,7 @@ Explore the settings of the novels. Select a place name or symbol to continue re
 
 
 
-An artistic view of the existing geography in historical cartographic style. The scale remains uniform (900 × 500 km map window, 1.8 SVG units per km). The draft retains the national outline, shared border, four rivers, landscape zones, existing roads and the 41 named point positions plus the landing from previous data. Relief symbols, woodland and field patterns and typography are illustrative, not new geographical decisions. Provincial boundaries and names remain in the separate [political map](#provinces) for legibility. No external boundaries of Avenor, additional roads or unknown landscapes are invented. Some places and roads remain provisional; the technical working maps remain available.
+An artistic view of the existing geography in historical cartographic style. The scale remains uniform (900 × 500 km map window, 1.8 SVG units per km). The draft retains the national outline, shared border, four rivers, landscape zones, existing roads and the 41 named point positions plus the landing from previous data. Soft landscape transitions, pen-style drawings and smoothed river lines are illustrative. All control points, locations and exact working-map geometries remain unchanged. Provincial boundaries and names remain in the separate [political map](#provinces) for legibility. No external boundaries of Avenor, additional roads or unknown landscapes are invented. Some places and roads remain provisional; the technical working maps remain available.
 
 ## Geographical documentation
 

@@ -73,7 +73,9 @@ nav a[aria-current=page]{color:var(--gold);text-decoration:underline;text-underl
 @media(max-width:550px){#site-search{grid-template-columns:1fr}#site-search .btn{width:100%}}
 
 /* Atlas: show the whole map before the narrower scientific documentation. */
-.page .reading:has(.atlas-viewport){max-width:1800px!important;width:100%;padding:12px 0 30px}
+main.wrap.page:has(.atlas-viewport){width:94%;max-width:2200px;padding-left:0;padding-right:0}
+@media(max-width:550px){main.wrap.page:has(.atlas-viewport){width:94%}}
+.page .reading:has(.atlas-viewport){max-width:none!important;width:100%;padding:12px 0 30px}
 .reading:has(.atlas-viewport)>h1,.reading:has(.atlas-viewport)>h2{text-align:center}
 .reading:has(.atlas-viewport)>p,.reading:has(.atlas-viewport)>details,.reading:has(.atlas-viewport)>.atlas-actions{max-width:1000px;margin-left:auto;margin-right:auto}
 .atlas-viewport{width:100%;aspect-ratio:1800/1160;border:1px solid #b69a61;background:#f2e3bf;box-shadow:0 12px 40px #0007;overflow:hidden}
