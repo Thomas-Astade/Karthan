@@ -33,8 +33,23 @@ Avenor liegt nach den Romanen westlich von Karthan. Zwei bewachte Übergänge si
 
 Die Beschriftung Avenors kennzeichnet lediglich seine belegte Richtung. Weder seine Fläche noch seine äußeren Grenzen oder die Grenzen seiner Fürstentümer werden festgelegt. Die Lage der beiden Grenzübergänge, ihre Entfernung zueinander und ihre Straßenanbindungen bleiben offen; es werden keine Übergänge als Punkte erfunden. Auch die Identität der vier später genannten Grenzorte mit den Übergängen ist nicht gesichert.
 
+## Nördliches Gebirge – Entwurf 01
+
+Das Vorhandensein einer Gebirgslandschaft im Norden ist durch die freigegebenen Siedlungsbeschreibungen belegt. Ihre genaue Ausdehnung, die Höhen und die Gebirgsnamen sind dagegen nicht festgelegt.
+
+| Siedlung | Festgelegte Lage |
+| --- | --- |
+| N01 | Tal am südlichen Gebirgsrand |
+| N02 | Nordwestliches Gebirgstal |
+| N03 | Oberlauf eines Gebirgsflusses |
+| N04 | Hochgelegenes nordöstliches Seitental |
+
+**Vorschlag:** Die graubraune, gestrichelt umrandete Zone stellt ein zusammenhängendes Gebirgsgebiet im Norden dar. N01 liegt an dessen südlichem Rand; N02, N03 und N04 liegen innerhalb der Zone. Die Bergsymbole sind stilisierte Landschaftszeichen, keine vermessenen oder benannten Gipfel. Die Täler bleiben als spätere Ansatzpunkte für Gewässer und Verkehrswege offen. Die Zone stellt nur den in Karthan gezeigten Teil des Gebirges dar; eine Fortsetzung außerhalb des Königreichs ist möglich.
+
+Der vorgeschlagene Gebirgsumriss ändert weder Landesfläche noch Siedlungslagen. Ein Höhenmodell, Wasserscheiden, Flussquellen und Gebirgspässe sind noch nicht festgelegt. Insbesondere ist der bei N03 belegte Gebirgsfluss nicht automatisch der Hauptfluss bei Kareth.
+
 ## Was bewusst fehlt
 
-Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Flüsse, Straßen, Provinzgrenzen, Gebirge, Küsten und unlokalisierte Orte werden erst nach geografischer Festlegung eingezeichnet. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
+Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Flüsse, Straßen, Provinzgrenzen, Küsten und unlokalisierte Orte bleiben offen. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
 
 [Offene Kartenfragen und Konsistenzprüfung](places.md#mapping)

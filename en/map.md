@@ -33,8 +33,23 @@ The novels establish Avenor west of Karthan. Two guarded crossings are documente
 
 The label Avenor indicates only its documented direction. Neither its area nor its outer borders or internal principality boundaries are established. The positions of the two crossings, the distance between them and their road connections remain open; no invented crossing points are plotted. The identity of the four later-mentioned border locations with the crossings is also unconfirmed.
 
+## Northern mountains – draft 01
+
+Mountainous terrain in the north is documented in the approved settlement descriptions. Its exact extent, elevations and names have not been established.
+
+| Settlement | Established setting |
+| --- | --- |
+| N01 | Valley at southern mountain edge |
+| N02 | Northwestern mountain valley |
+| N03 | Upper reaches of a mountain river |
+| N04 | High northeastern side valley |
+
+**Proposal:** The grey-brown zone with a dashed outline represents a continuous mountainous region in the north. N01 lies at its southern edge; N02, N03 and N04 lie within the zone. Mountain symbols are stylised terrain signs, not surveyed or named summits. Valleys remain open as starting points for future waterways and routes. The zone shows only the portion of the mountains represented within Karthan; continuation beyond the kingdom is possible.
+
+The proposed mountain outline changes neither territorial area nor settlement positions. An elevation model, watersheds, river sources and passes remain undefined. In particular, the mountain river documented at N03 is not automatically the main river at Kareth.
+
 ## What is intentionally omitted
 
-The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. Rivers, roads, provincial boundaries, mountains, coasts and unlocated places will be drawn only after their geography is established. The S05–S03 route also remains open because of the documented directional discrepancy.
+The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. Rivers, roads, provincial boundaries, coasts and unlocated places remain open. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.
 
 [Open mapping questions and consistency checks](places.md#mapping)
