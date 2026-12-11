@@ -2,9 +2,9 @@
 
 [← Zur Weltübersicht](world.md) · [Geografie und Demografie](welt/geografie.md) · [Chronik und Kalender](kalender.md)
 
-Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grundlage sind die veröffentlichte Weltdokumentation und Chronik bis Band II, Kapitel 40. Ein vollständiger Abgleich mit den Romanmanuskripten und älteren Kartenentwürfen steht aus. Beschreibende Namen sind keine neuen Eigennamen. Ortsgruppen können sich überschneiden; die Einträge sind daher keine Zählung verschiedener Siedlungen. Keine Koordinaten oder Landschaftsformen werden aus unbekannten Angaben abgeleitet.
+Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografisch relevanten Angaben der 47 Kapitel von Band I (Archiv v040) und 40 Kapitel von Band II (Archiv v046) sowie den zugehörigen Festlegungen. Beschreibende Namen sind keine Eigennamen; nicht lokalisierte Schauplätze und Ortsgruppen können sich überschneiden. Verbindliche Weltfestlegungen, Romanbelege, Referenzmodelle und unverbindliche Kartenentwürfe werden unterschieden. Das Register wird mit weiteren Handlungsdetails ergänzt.
 
-[A](#letter-a) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [S](#letter-s) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
+[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [S](#letter-s) · [V](#letter-v) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
 
 <a name="letter-a"></a>
 
@@ -16,7 +16,7 @@ Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grun
 
 **Art:** Anleger (unbenannt)  
 **Belegt:** Merovan und Thelva erreichen ihn am Abend des zweiten Reisetages nach etwa 130 km Flussfahrt; am nächsten Morgen reisen sie zu Pferd weiter (Band II, Kapitel 40; Chronik).  
-**Offen:** Koordinaten, Uferseite und Identität mit dem Anleger von Elians früherer Reise. Die 130 km sind Flussstrecke, nicht Luftlinie.
+**Offen:** Der bekannte Anleger der früheren Reise ist laut Reisefreigabe derselbe Zugang zu S01; Koordinaten und Uferseite offen. Die 130 km sind Flussstrecke, nicht Luftlinie.
 
 [Quelle und Zusammenhang](welt/geografie.md#verkehr)
 
@@ -29,6 +29,26 @@ Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grun
 **Offen:** Fläche, Einwohnerzahl, Namen und Grenzen der Fürstentümer, äußere Landesgrenzen.
 
 [Quelle und Zusammenhang](welt/geografie.md#laender)
+
+<a name="letter-b"></a>
+
+## B
+
+<a name="kanal"></a>
+
+### Bewässerungskanal (geplant)
+
+Der betroffene Flussabschnitt bildet die Provinzgrenze; Wasserentnahme auf Gebiet der Nachbarprovinz (Festlegungen v019; Band II, Kap. 8 und 15). Kein verbindlicher Name, keine Länge oder fertige Bauanlage.
+
+<a name="letter-d"></a>
+
+## D
+
+<a name="dorena-heimat"></a>
+
+### Dorenas Heimatort
+
+In Avenor; nach der Grenzüberquerung setzt Dorena ihre Reise mit einem Fuhrwerk fort (Band II, Kap. 13). Name und Entfernung unbekannt.
 
 <a name="letter-e"></a>
 
@@ -47,6 +67,12 @@ Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grun
 <a name="letter-f"></a>
 
 ## F
+
+<a name="avenor-fluss"></a>
+
+### Fluss auf Leomars Karte
+
+Östlich der Reisenden in Avenor (Band I, Kap. 23); in Kap. 25 überqueren sie ihn auf einer befestigten Brücke vor Erreichen der Grenze. Name, Verlauf und mögliche Verbindung zum karthanischen Fluss offen.
 
 <a name="fluss"></a>
 
@@ -92,6 +118,16 @@ Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grun
 
 [Quelle und Zusammenhang](welt/geografie.md#grenze)
 
+<a name="letter-j"></a>
+
+## J
+
+<a name="jahrmarkt"></a>
+
+### Jahrmarktstadt in Avenor
+
+Größere Stadt, die die Schausteller in drei Tagen erreichen wollten (Band I, Kap. 13). Anreise durch den Überfall unterbrochen; Name und Entfernung offen.
+
 <a name="letter-k"></a>
 
 ## K
@@ -112,9 +148,15 @@ Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grun
 
 **Art:** Königreich  
 **Belegt:** Östlich von Avenor; rund 180.000 km², 4,5 Millionen Einwohner, zwölf Provinzen und 144 Bezirke. Hauptstadt Kareth.  
-**Offen:** Landesumriss, genaue Ausdehnung und sämtliche Provinzgrenzen.
+**Offen:** Festlegungen v004: ca. 600 km West–Ost, 450 km Nord–Süd; abweichender Entwurf v019 nicht freigegeben. Landesumriss und Provinzgrenzen offen.
 
 [Quelle und Zusammenhang](welt/geografie.md#zahlen)
+
+<a name="schatzkammer"></a>
+
+### Königliche Münzstätte / Anwesen
+
+Das ummauerte Anwesen wird wenige Minuten nach Verlassen der Hauptstadt erreicht (Band II, Kap. 3). Himmelsrichtung und Entfernung offen.
 
 <a name="palast"></a>
 
@@ -140,6 +182,12 @@ Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grun
 
 [Quelle und Zusammenhang](welt/geografie.md#laender)
 
+<a name="lindar"></a>
+
+### Lindar
+
+Grundsätzlich angenommenes Referenzdorf, nicht als besuchter Handlungsort belegt. Dorfakte v004/v005: 542 Einwohner, 21 km² Dorfgebiet, Bezirksstadt 18 km, Nachbardorf 5 km entfernt; nicht schiffbarer Bach von Nord nach Süd. Einzelheiten Arbeitsmodell, Lage im Königreich offen.
+
 <a name="letter-p"></a>
 
 ## P
@@ -158,15 +206,27 @@ Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grun
 
 ## S
 
+<a name="schwarzer-turm"></a>
+
+### Schwarzer Turm
+
+Bauwerk nahe dem Königspalast in Kareth; Thomas’ Wohn- und Arbeitsort (Band I, Kap. 34–36; Band II, Kap. 1). Lage innerhalb der Stadt nicht genau bestimmt.
+
 <a name="borin-siedlung"></a>
 
 ### Siedlung der Herrenlosen bei Borin
 
 **Art:** Siedlung (unbenannt)  
 **Belegt:** Im Süden Karthans. Elian besucht die Gemeinschaft, in der Borin, Fenna, Jorek und Merovan leben (Band II, Kapitel 16). Zugang über Fluss- und Landreise.  
-**Offen:** Name, Lage, Einwohnerzahl, Landstrecke vom Anleger sowie Zuordnung zu den sechs später untersuchten Siedlungen.
+**Offen:** S01, 380 Einwohner, 10 km östlich und 125 km südlich von Kareth; 20 km Landweg vom bekannten Anleger. Eigenname offen.
 
 [Quelle und Zusammenhang](quellen/kapitel-16.md)
+
+<a name="heilkunst-stadt"></a>
+
+### Städtchen mit Heilkünstler
+
+Nahe dem damaligen Aufenthaltsort der Schausteller in Avenor (Band I, Kap. 8). Name und genaue Lage offen.
 
 <a name="sued-siedlungen"></a>
 
@@ -174,9 +234,57 @@ Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grun
 
 **Art:** Ortsgruppe  
 **Belegt:** Sechs Siedlungen werden in Band II, Kapitel 40 von Merovan und Thelva untersucht. Die Reise dauert einschließlich der Besuche etwa drei Wochen.  
-**Offen:** Einzelnamen, Lagebeziehungen, Entfernungen, Größe und mögliche Überschneidung mit bereits beschriebenen Orten. Die sechs dürfen nicht als sechs zusätzliche Siedlungen gezählt werden.
+**Offen:** S01–S06 sind sechs der 15 freigegebenen Siedlungen, zusammen 1.480 Einwohner; S01 ist Borins Siedlung. Siehe Koordinatentabelle. Eigennamen und Weglängen offen.
 
 [Quelle und Zusammenhang](quellen/kapitel-40.md)
+
+<a name="letter-v"></a>
+
+## V
+
+<a name="verkaufslager"></a>
+
+### Verkaufslager
+
+In Karthan; Schauplatz der Gefangenschaft Lioras und der anderen Frauen (Band I, Kap. 21–26). Name, genauer Ort und Entfernung zur Grenze nicht festgelegt.
+
+<a name="verwaltungsstadt"></a>
+
+### Verwaltungsstadt in Karthan
+
+Band I, Kap. 27: etwa einen halben Tagesritt südöstlich des Ortes der Nachfrage; zuständige Verwaltung für die Erweiterung des Gastbriefs. Keine feste Kilometerzahl.
+
+<a name="grenzorte-handel"></a>
+
+### Vier Grenzorte des Frauenhandels
+
+Band II, Kap. 36 nennt vier Grenzorte, an denen sechs Händler tätig waren. Nicht automatisch vier Grenzübergänge; Namen und Identität mit anderen Grenzorten offen.
+
+<a name="settlements"></a>
+
+## Freigegebene Lage der 15 Siedlungen
+
+Relative Koordinaten in Kilometern zu Kareth (0/0), Ost und Nord positiv. Gerundet, keine Straßenentfernungen. Provinzkennungen sind Arbeitskennungen für acht bestehende Provinzen, keine neuen Namen oder Grenzen. Grundlage: U004_Siedlungslagen_und_Reisefreigabe_v001; südliche Reise bestätigt in Festlegungen v045 und Band II, Kapitel 40.
+
+| ID | Einwohner | E (km) | N (km) | Provinz | Lage | Zugang |
+| --- | ---: | ---: | ---: | --- | --- | --- |
+| S01 | 380 | 10 | -125 | PS-A | Waldgebiet südlich Kareth; Borins Siedlung | 130 km Fluss, 20 km Landweg |
+| S02 | 307 | -30 | -120 | PS-A | Bewaldetes Seitental westlich S01 | Waldweg aus Richtung S01 |
+| S03 | 263 | 20 | -165 | PS-A | Weiter südlich an Nebenfluss | Uferweg, zuletzt zu Fuß |
+| S04 | 211 | 60 | -130 | PS-B | Waldlichtung östlich S01 | Waldweg von östlicher Landstraße |
+| S05 | 176 | -65 | -170 | PS-A | Südwestliches Waldtal | Schmaler Talweg |
+| S06 | 143 | 90 | -175 | PS-B | Südöstlicher Waldrand | Landweg und Fußpfad |
+| N01 | 207 | 5 | 125 | PN-A | Tal am südlichen Gebirgsrand | Talstraße, Abzweig |
+| N02 | 173 | -75 | 165 | PN-A | Nordwestliches Gebirgstal | Talpfad |
+| N03 | 139 | 65 | 160 | PN-B | Oberlauf eines Gebirgsflusses | Flusstal, zuletzt zu Fuß |
+| N04 | 101 | 110 | 185 | PN-B | Hochgelegenes nordöstliches Seitental | Bergpfad, wetterabhängig |
+| O01 | 288 | 165 | 20 | PO-A | Bewaldetes Hügelland | Nebenweg von Landstraße |
+| O02 | 243 | 195 | -30 | PO-A | Tal zwischen zwei Höhenzügen | Talweg |
+| O03 | 179 | 240 | 30 | PO-B | Östliches Randgebiet abseits großer Wege | Nebenweg, zuletzt zu Fuß |
+| W01 | 227 | -235 | 25 | PW-A | Waldgebiet nahe Avenor | Abzweig vom westlichen Landweg |
+| W02 | 163 | -205 | -100 | PW-B | Südwestliches Tal innerhalb Karthans | Talweg |
+
+Süd 1.480, Nord 620, Ost 710, West 390; insgesamt 3.200 tatsächlich frei lebende Menschen in 15 Siedlungen. Nicht alle Gemeinschaften der Herrenlosen sind darin enthalten.
 
 <a name="relations"></a>
 
@@ -195,4 +303,11 @@ Erster, noch nicht vollständiger Arbeitsstand für die spätere Weltkarte. Grun
 
 ## Offene Kartenfragen
 
-Vor einer verbindlichen Karte müssen insbesondere die älteren Angaben zur Landesausdehnung mit dem späteren Kartenentwurf abgeglichen werden. Die rund 180.000 km² sind eine Flächenangabe, kein bestimmter Landesumriss. Küsten, Gebirge, Klima, Flussnetz, Provinzgrenzen und Koordinaten bleiben offen. Reisezeiten umfassen gegebenenfalls Aufenthalt, Umwege und Warten; daraus lassen sich ohne weitere Angaben keine exakten Entfernungen berechnen. Die Identität mehrfach erwähnter Orte und Flüsse muss vor der Kartierung geklärt werden.
+Die angenommene Ausdehnung von ca. 600 × 450 km (v004) hat Vorrang vor den nicht verbindlichen 500 × 400 km des Kartenentwurfs v019. Der dort vorgeschlagene 550-km-Fluss, Meer im Süden und östliches Königreich sind keine bestätigten Festlegungen. Gebirge im Norden und Waldregion im Süden sind dagegen durch die spätere Siedlungsfreigabe belegt. Die rund 180.000 km² sind eine Flächenangabe, kein bestimmter Landesumriss. Küsten, Gebirge, Klima, Flussnetz, Provinzgrenzen und Koordinaten bleiben offen. Reisezeiten umfassen gegebenenfalls Aufenthalt, Umwege und Warten; daraus lassen sich ohne weitere Angaben keine exakten Entfernungen berechnen. Die Identität mehrfach erwähnter Orte und Flüsse muss vor der Kartierung geklärt werden.
+
+
+### Konkrete Konsistenzprüfung
+
+**S05 → S03:** Kapitel 40 schildert die Weiterreise in Richtung Süden. Die freigegebenen relativen Koordinaten ergeben jedoch 85 km nach Osten und 5 km nach Norden (Luftlinie ca. 85 km). Ein südlicher Umweg ist möglich, aber nicht belegt; vor Kartierung der Route klären. S01 → S02 (40 km westlich, 5 km nördlich) und S02 → S05 (35 km westlich, 50 km südlich) entsprechen den erzählten Richtungen. Die Rückreise von S06 nach Kareth erfolgt über Landstraßen, nicht per Schiff (v045).
+
+**Weitere Kartenprüfung:** Die frühere 20-km-Kanalzeichnung ist verworfen. Eichenau/Reichenau und Hochland aus den Entwürfen sind keine verbindlichen Orts- oder Provinznamen. Der vorgeschlagene kürzere Kanal (0,5–1,5 km) bleibt ein Modellwert. Die Band-I-Richtwerte (Entführung–Grenze 100–180 km, Grenze–Verkaufslager 20–50 km, Grenze–Hauptstadt 300–450 km, Entführung–Hauptstadt 400–630 km Straße, Hauptstadt–Schausteller 300–450 km Luftlinie) sind ausdrücklich unverbindliche interne Modellannahmen (Festlegungen v036), nicht vermessene Entfernungen.

@@ -88,7 +88,7 @@ Die vier parallelen Organisationsstrukturen Karthans sind Wirtschaftsorganisatio
 
 ## Was noch nicht kartiert ist
 
-Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die Namen und Grenzen aller Provinzen, die Lage weiterer Städte, Flussnamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Für Avenor fehlen zudem verlässliche Gesamtzahlen. Die früher festgelegten ungefähren Landesausdehnungen und der spätere abweichende Kartenentwurf sind noch nicht abschließend miteinander abgeglichen. Deshalb wird hier keine endgültige Ausdehnung angegeben. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
+Eine vollständige Weltkarte ist nicht aus den vorhandenen Eckdaten ableitbar. Insbesondere fehlen eine genaue Grenzgeometrie, die Namen und Grenzen aller Provinzen, die Lage weiterer Städte, Flussnamen, Entfernungen, Angaben zu Küsten und Gebirgen sowie umfassende Klimadaten. Für Avenor fehlen zudem verlässliche Gesamtzahlen. Die bestätigte Größenordnung v004 beträgt ca. 600 km West–Ost und 450 km Nord–Süd. Die 500 × 400 km in v019 sind ein unverbindlicher Entwurf. Die freigegebenen relativen Lagen von 15 Siedlungen stehen im [Ortsverzeichnis](../places.md#settlements). Ein endgültiger Landesumriss ist nicht festgelegt. Diese Lücken werden nicht durch erfundene Orte oder aus Reisezeiten errechnete Entfernungen geschlossen.
 
 ## Weiterführende Dokumentation
 
@@ -111,3 +111,8 @@ Lexikon: [Landwirtschaft, Handwerk und Produktion](produktion.md)
 ---
 
 Quelle der Erstübernahme: [Website v146](https://astade.de/romane/de/welt/geografie.html).
+
+
+## Ergänzung nach Archivabgleich
+
+Festlegungen v004: ca. 600 km West–Ost und 450 km Nord–Süd; v019 (500 × 400 km) ist ausdrücklich Kartenentwurf. Die spätere freigegebene Siedlungsliste umfasst 15 Siedlungen mit 3.200 tatsächlich frei lebenden Menschen und relativen Koordinaten zu Kareth. Einzelheiten, Reisebeziehungen und offene Widersprüche: [Ortsverzeichnis](../places.md#settlements).
