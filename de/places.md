@@ -310,6 +310,8 @@ Süd 1.480, Nord 620, Ost 710, West 390; insgesamt 3.200 tatsächlich frei leben
 
 ## Offene Kartenfragen
 
+Die [Verkehrskarte](map.md#transport) enthält Vorschläge für zwölf Provinzhauptorte einschließlich Kareth, zwei Grenzübergänge und Hauptstraßen. Neue Hauptortkennungen sind noch keine bestätigten Handlungsorte.
+
 Die [politische Arbeitskarte](map.md#provinces) zeigt einen unverbindlichen Vorschlag für zwölf Provinzen; alle acht bisherigen Kennungen und die 15 Siedlungszuordnungen bleiben erhalten.
 
 Ein erster geometrischer Landesumriss mit 179.800 km² ist auf der [Arbeitskarte](map.md) als Entwurf gekennzeichnet. Er verändert keine freigegebenen Siedlungskoordinaten und legt noch keine Staatsgrenze verbindlich fest.

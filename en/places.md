@@ -314,6 +314,8 @@ South 1,480, north 620, east 710, west 390; total 3,200 people living in actual 
 
 ## Open mapping questions
 
+The [transport map](map.md#transport) proposes twelve provincial seats including Kareth, two border crossings and main roads. New seat codes are not confirmed story locations.
+
 The [political working map](map.md#provinces) shows a provisional proposal for twelve provinces, retaining all eight existing codes and 15 settlement assignments.
 
 An initial geometric territorial outline of 179,800 km² is marked as a draft on the [working map](map.md). It changes no approved settlement coordinates and does not establish a binding national border.

@@ -115,14 +115,54 @@ Die politische Arbeitskarte ergänzt die Landschaftskarte als separate Ansicht. 
 | PW-A | Westliche Grenzregion | 23.000 | W01 |
 | PW-B | Südwestliche Täler | 5.700 | W02 |
 
-Die Einzelwerte sind auf 100 km² gerundet; die genaue geometrische Summe beträgt 179.800 km². Einwohnerzahlen, Provinzhauptorte und Bezirksgrenzen werden noch nicht festgelegt. Die insgesamt 144 Bezirke werden nicht automatisch gleichmäßig auf die Provinzen verteilt.
+Die Einzelwerte sind auf 100 km² gerundet; die genaue geometrische Summe beträgt 179.800 km². Einwohnerzahlen und Bezirksgrenzen bleiben offen; Vorschläge zu Provinzhauptorten folgen in der Verkehrskarte. Die insgesamt 144 Bezirke werden nicht automatisch gleichmäßig auf die Provinzen verteilt.
 
 ### Bewässerungsstreit
 
 Ein Teil des Flusses nördlich von Kareth bildet im Entwurf die Grenze zwischen PC-A und PC-B. Dieser Abschnitt ist ein möglicher Ansatzpunkt für die Handlung um den Bewässerungskanal (Band II, Kapitel 6 und 8; Ortsverzeichnis). Er legt weder den tatsächlichen Schauplatz noch die beteiligten Provinzen oder die Kanaltrasse verbindlich fest. Dazu müssen unter anderem Gefälle, Wasserentnahme und landwirtschaftliche Nutzung noch konkretisiert werden. Die übrigen Grenzverläufe orientieren sich im Groben an der Lage der Gebirgs-, Wald- und Agrarregionen; genaue Wasserscheiden und historische Grenzverträge sind nicht belegt.
 
+<a name="transport"></a>
+
+## Städte und Verkehrswege – Entwurf 01
+
+Karthan besitzt nach den Festlegungen rund 100 Städte und 7.200 Dörfer; Kareth ist die Hauptstadt mit rund 60.000 Einwohnern. Die Lage der übrigen Städte ist weitgehend offen. Die folgende Verkehrskarte ist ein erster Vorschlag für zwölf Provinzhauptorte, wobei Kareth zugleich als Hauptort von PC-B angenommen wird. Die elf neuen Hauptortlagen sind keine neu bestätigten Handlungsorte. Sie erhalten Arbeitskennungen statt erfundener Eigennamen; Einwohnerzahlen und die Zuordnung zu bereits erwähnten Städten bleiben offen.
+
+<a href="../images/karthan-transport-draft-de.svg"><img src="../images/karthan-transport-draft-de.svg" alt="Verkehrskarte Karthans mit vorgeschlagenen Provinzhauptorten und Straßen" style="display:block;width:100%;height:auto"></a>
+
+[Verkehrskarte in voller Größe öffnen (SVG)](../images/karthan-transport-draft-de.svg)
+
+| Provinz | Hauptort (Entwurf) | Ost (km) | Nord (km) |
+| --- | --- | ---: | ---: |
+| PC-A | H-PC-A | -75 | 39 |
+| PC-B | Kareth | 0 | 0 |
+| PC-C | H-PC-C | -90 | -45 |
+| PN-A | H-PN-A | -33 | 139 |
+| PN-B | H-PN-B | 145 | 128 |
+| PN-C | H-PN-C | -192 | 126 |
+| PO-A | H-PO-A | 150 | -5 |
+| PO-B | H-PO-B | 249 | -10 |
+| PS-A | H-PS-A | -15 | -98 |
+| PS-B | H-PS-B | 110 | -105 |
+| PW-A | H-PW-A | -210 | -5 |
+| PW-B | H-PW-B | -170 | -113 |
+
+Die Lagevorschläge liegen jeweils innerhalb ihrer Provinz. Das überregionale Netz umfasst 15 Hauptstraßenverbindungen und drei lokale Anschlüsse. Die Trassen sind schematische Polylinien, keine vermessenen oder fertig ausgebauten Straßen. Geländegefälle, Pässe, Brücken, Furten, Hochwasser und Straßenqualität müssen später geprüft werden; insbesondere bedeutet eine Kreuzung mit einem Fluss auf der Karte noch keinen belegten Übergang.
+
+### Grenzverkehr und Reisen
+
+Die beiden vorgeschlagenen Grenzübergänge G1 (−287,5 / +10 km) und G2 (−255 / −60 km) liegen auf dem vorgeschlagenen Grenzabschnitt zu Avenor; G2 liegt südlich von G1. Der Roman belegt diese Reihenfolge, nicht die Koordinaten.
+
+| Modellstrecke | Länge ca. |
+| --- | ---: |
+| G1–Kareth über PW-A und PC-A | 306,1 km |
+| G2–Kareth über PW-A und PC-A | 298,2 km |
+| S06–Kareth über PS-B | 235,8 km |
+| Anleger–S01 (bestehender Entwurf) | 19,9 km |
+
+Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Modellannahme von etwa 300–450 km. Die Landverbindung von S06 nach Kareth ermöglicht eine Rückreise ohne Schiff, wie in den Festlegungen zu Kapitel 40 vorgesehen. Der Widerspruch S05–S03 bleibt ungelöst; dafür wird keine konkrete Route erfunden. Die Straßenausbaugrade, Reisezeiten, übrigen Städte, Bezirksorte und der tatsächliche Verlauf von Wegen der Herrenlosen bleiben offen. Die Grenzstadt in Avenor und die Verwaltungsstadt aus Band I werden noch keinem neuen Hauptort gleichgesetzt.
+
 ## Was bewusst fehlt
 
-Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Das weitere Gewässernetz, Straßen, Küsten und unlokalisierte Orte bleiben offen; Provinzgrenzen sind bislang nur vorgeschlagen. Das eingezeichnete Flusssystem ist ein geometrischer Vorschlag. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
+Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Das weitere Gewässernetz, zusätzliche Straßen, Küsten und unlokalisierte Orte bleiben offen; Provinzgrenzen und Verkehrstrassen sind bislang nur vorgeschlagen. Das eingezeichnete Flusssystem ist ein geometrischer Vorschlag. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.
 
 [Offene Kartenfragen und Konsistenzprüfung](places.md#mapping)

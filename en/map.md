@@ -115,14 +115,54 @@ The political working map supplements the landscape map as a separate view. The 
 | PW-A | Western border region | 23,000 | W01 |
 | PW-B | Southwestern valleys | 5,700 | W02 |
 
-Individual values are rounded to 100 km²; the exact geometric total is 179,800 km². Population figures, provincial seats and district boundaries remain undefined. The 144 districts are not automatically distributed equally among the provinces.
+Individual values are rounded to 100 km²; the exact geometric total is 179,800 km². Population figures and district boundaries remain undefined; proposed provincial seats follow in the transport map. The 144 districts are not automatically distributed equally among the provinces.
 
 ### Irrigation dispute
 
 A reach of the river north of Kareth forms the proposed boundary between PC-A and PC-B. It is a possible setting for the irrigation canal dispute (Volume II, Chapters 6 and 8; gazetteer). It does not establish the actual location, the provinces involved or the canal route. Elevation, water abstraction and agricultural use must still be specified. Other boundaries broadly follow the arrangement of mountain, woodland and farming regions; exact watersheds and historical border treaties are not documented.
 
+<a name="transport"></a>
+
+## Towns and routes – draft 01
+
+The established figures for Karthan are about 100 towns and 7,200 villages; Kareth is the capital with around 60,000 inhabitants. Most other town locations remain unknown. The following transport map proposes twelve provincial seats, assuming Kareth is also the seat of PC-B. The eleven new seat locations are not confirmed story settings. They receive working codes rather than invented proper names; their populations and identities among previously mentioned towns remain open.
+
+<a href="../images/karthan-transport-draft-en.svg"><img src="../images/karthan-transport-draft-en.svg" alt="Transport map of Karthan with proposed provincial seats and roads" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size transport map (SVG)](../images/karthan-transport-draft-en.svg)
+
+| Province | Seat (draft) | East (km) | North (km) |
+| --- | --- | ---: | ---: |
+| PC-A | H-PC-A | -75 | 39 |
+| PC-B | Kareth | 0 | 0 |
+| PC-C | H-PC-C | -90 | -45 |
+| PN-A | H-PN-A | -33 | 139 |
+| PN-B | H-PN-B | 145 | 128 |
+| PN-C | H-PN-C | -192 | 126 |
+| PO-A | H-PO-A | 150 | -5 |
+| PO-B | H-PO-B | 249 | -10 |
+| PS-A | H-PS-A | -15 | -98 |
+| PS-B | H-PS-B | 110 | -105 |
+| PW-A | H-PW-A | -210 | -5 |
+| PW-B | H-PW-B | -170 | -113 |
+
+Each proposed location lies within its province. The regional network comprises 15 main road connections and three local links. Routes are schematic polylines, not surveyed or fully constructed roads. Gradients, passes, bridges, fords, flooding and road quality remain to be checked; in particular a river intersection on the map is not yet a documented crossing.
+
+### Border traffic and journeys
+
+The proposed crossings G1 (−287.5 / +10 km) and G2 (−255 / −60 km) lie on the proposed border with Avenor; G2 is south of G1. The novel establishes this order, not the coordinates.
+
+| Modelled journey | Approx. length |
+| --- | ---: |
+| G1–Kareth via PW-A and PC-A | 306.1 km |
+| G2–Kareth via PW-A and PC-A | 298.2 km |
+| S06–Kareth via PS-B | 235.8 km |
+| Landing–S01 (existing draft) | 19.9 km |
+
+The border routes are of the same order as the earlier non-binding modelling assumption of about 300–450 km. The overland connection from S06 to Kareth allows the return without a ship, as envisaged in the decisions for Chapter 40. The S05–S03 discrepancy remains unresolved; no specific route is invented for it. Road quality, travel times, remaining towns, district centres and the actual paths of masterless communities remain undefined. Neither the Avenorian border town nor the administrative town in Volume I is equated with a new provincial seat.
+
 ## What is intentionally omitted
 
-The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. The wider water network, roads, coasts and unlocated places remain open; provincial borders are proposals only. The plotted river system is a geometric proposal. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.
+The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. The wider water network, additional roads, coasts and unlocated places remain open; provincial borders and routes are proposals only. The plotted river system is a geometric proposal. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.
 
 [Open mapping questions and consistency checks](places.md#mapping)

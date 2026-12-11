@@ -1,0 +1,600 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "provinces_revision": 1,
+  "river_revision": 1,
+  "avenor_border_revision": 1,
+  "coordinate_system": {
+    "origin": "Kareth",
+    "unit": "km",
+    "axes": [
+      "east",
+      "north"
+    ]
+  },
+  "provincial_seats": [
+    {
+      "province": "PN-C",
+      "id": "H-PN-C",
+      "coordinates": [
+        -192,
+        126
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PN-A",
+      "id": "H-PN-A",
+      "coordinates": [
+        -33,
+        139
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PN-B",
+      "id": "H-PN-B",
+      "coordinates": [
+        145,
+        128
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PW-A",
+      "id": "H-PW-A",
+      "coordinates": [
+        -210,
+        -5
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PO-B",
+      "id": "H-PO-B",
+      "coordinates": [
+        249,
+        -10
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PO-A",
+      "id": "H-PO-A",
+      "coordinates": [
+        150,
+        -5
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PC-A",
+      "id": "H-PC-A",
+      "coordinates": [
+        -75,
+        39
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PC-B",
+      "id": "Kareth",
+      "coordinates": [
+        0,
+        0
+      ],
+      "name": "Kareth",
+      "population": 60000,
+      "status": "capital-established-provincial-seat-proposed"
+    },
+    {
+      "province": "PC-C",
+      "id": "H-PC-C",
+      "coordinates": [
+        -90,
+        -45
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PW-B",
+      "id": "H-PW-B",
+      "coordinates": [
+        -170,
+        -113
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PS-A",
+      "id": "H-PS-A",
+      "coordinates": [
+        -15,
+        -98
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PS-B",
+      "id": "H-PS-B",
+      "coordinates": [
+        110,
+        -105
+      ],
+      "name": null,
+      "population": null,
+      "status": "draft-not-approved"
+    }
+  ],
+  "crossings": [
+    {
+      "id": "G1",
+      "coordinates": [
+        -287.5,
+        10
+      ],
+      "status": "draft-not-approved"
+    },
+    {
+      "id": "G2",
+      "coordinates": [
+        -255,
+        -60
+      ],
+      "status": "draft-not-approved"
+    }
+  ],
+  "routes": [
+    {
+      "id": "R01",
+      "from": "PC-B",
+      "to": "PC-A",
+      "kind": "main-road",
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          -37,
+          18
+        ],
+        [
+          -75,
+          39
+        ]
+      ],
+      "length_km": 84.6
+    },
+    {
+      "id": "R02",
+      "from": "PC-A",
+      "to": "PW-A",
+      "kind": "main-road",
+      "vertices": [
+        [
+          -75,
+          39
+        ],
+        [
+          -115,
+          25
+        ],
+        [
+          -165,
+          15
+        ],
+        [
+          -210,
+          -5
+        ]
+      ],
+      "length_km": 142.6
+    },
+    {
+      "id": "R03",
+      "from": "PW-A",
+      "to": "G1",
+      "kind": "main-road",
+      "vertices": [
+        [
+          -210,
+          -5
+        ],
+        [
+          -249,
+          2
+        ],
+        [
+          -287.5,
+          10
+        ]
+      ],
+      "length_km": 78.9
+    },
+    {
+      "id": "R04",
+      "from": "PW-A",
+      "to": "G2",
+      "kind": "main-road",
+      "vertices": [
+        [
+          -210,
+          -5
+        ],
+        [
+          -230,
+          -30
+        ],
+        [
+          -255,
+          -60
+        ]
+      ],
+      "length_km": 71.1
+    },
+    {
+      "id": "R05",
+      "from": "PW-A",
+      "to": "PN-C",
+      "kind": "main-road",
+      "vertices": [
+        [
+          -210,
+          -5
+        ],
+        [
+          -205,
+          55
+        ],
+        [
+          -210,
+          102
+        ],
+        [
+          -192,
+          126
+        ]
+      ],
+      "length_km": 137.5
+    },
+    {
+      "id": "R06",
+      "from": "PC-A",
+      "to": "PN-A",
+      "kind": "main-road",
+      "vertices": [
+        [
+          -75,
+          39
+        ],
+        [
+          -62,
+          80
+        ],
+        [
+          -40,
+          113
+        ],
+        [
+          -33,
+          139
+        ]
+      ],
+      "length_km": 109.6
+    },
+    {
+      "id": "R07",
+      "from": "PN-A",
+      "to": "PN-B",
+      "kind": "main-road",
+      "vertices": [
+        [
+          -33,
+          139
+        ],
+        [
+          15,
+          120
+        ],
+        [
+          78,
+          116
+        ],
+        [
+          110,
+          114
+        ],
+        [
+          145,
+          128
+        ]
+      ],
+      "length_km": 184.5
+    },
+    {
+      "id": "R08",
+      "from": "PC-B",
+      "to": "PO-A",
+      "kind": "main-road",
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          42,
+          10
+        ],
+        [
+          95,
+          12
+        ],
+        [
+          150,
+          -5
+        ]
+      ],
+      "length_km": 153.8
+    },
+    {
+      "id": "R09",
+      "from": "PO-A",
+      "to": "PO-B",
+      "kind": "main-road",
+      "vertices": [
+        [
+          150,
+          -5
+        ],
+        [
+          196,
+          -8
+        ],
+        [
+          249,
+          -10
+        ]
+      ],
+      "length_km": 99.1
+    },
+    {
+      "id": "R10",
+      "from": "PO-A",
+      "to": "PN-B",
+      "kind": "main-road",
+      "vertices": [
+        [
+          150,
+          -5
+        ],
+        [
+          158,
+          49
+        ],
+        [
+          165,
+          91
+        ],
+        [
+          145,
+          128
+        ]
+      ],
+      "length_km": 139.2
+    },
+    {
+      "id": "R11",
+      "from": "PC-B",
+      "to": "PC-C",
+      "kind": "main-road",
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          -38,
+          -19
+        ],
+        [
+          -90,
+          -45
+        ]
+      ],
+      "length_km": 100.6
+    },
+    {
+      "id": "R12",
+      "from": "PC-C",
+      "to": "PW-B",
+      "kind": "main-road",
+      "vertices": [
+        [
+          -90,
+          -45
+        ],
+        [
+          -124,
+          -71
+        ],
+        [
+          -170,
+          -113
+        ]
+      ],
+      "length_km": 105.1
+    },
+    {
+      "id": "R13",
+      "from": "PC-B",
+      "to": "PS-A",
+      "kind": "main-road",
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          15,
+          -38
+        ],
+        [
+          16,
+          -72
+        ],
+        [
+          0,
+          -92
+        ],
+        [
+          -15,
+          -98
+        ]
+      ],
+      "length_km": 116.6
+    },
+    {
+      "id": "R14",
+      "from": "PC-B",
+      "to": "PS-B",
+      "kind": "main-road",
+      "vertices": [
+        [
+          0,
+          0
+        ],
+        [
+          50,
+          -36
+        ],
+        [
+          83,
+          -72
+        ],
+        [
+          110,
+          -105
+        ]
+      ],
+      "length_km": 153.1
+    },
+    {
+      "id": "R15",
+      "from": "PS-B",
+      "to": "S06",
+      "kind": "local-link",
+      "vertices": [
+        [
+          110,
+          -105
+        ],
+        [
+          119,
+          -145
+        ],
+        [
+          102,
+          -163
+        ],
+        [
+          90,
+          -175
+        ]
+      ],
+      "length_km": 82.7
+    },
+    {
+      "id": "R16",
+      "from": "PC-C",
+      "to": "PS-A",
+      "kind": "main-road",
+      "vertices": [
+        [
+          -90,
+          -45
+        ],
+        [
+          -59,
+          -80
+        ],
+        [
+          -15,
+          -98
+        ]
+      ],
+      "length_km": 94.3
+    },
+    {
+      "id": "R17",
+      "from": "PS-A",
+      "to": "landing",
+      "kind": "local-link",
+      "vertices": [
+        [
+          -15,
+          -98
+        ],
+        [
+          -19,
+          -110
+        ],
+        [
+          -8,
+          -119
+        ]
+      ],
+      "length_km": 26.9
+    },
+    {
+      "id": "R18",
+      "from": "landing",
+      "to": "S01",
+      "kind": "local-link",
+      "vertices": [
+        [
+          -8,
+          -119
+        ],
+        [
+          -2,
+          -124
+        ],
+        [
+          10,
+          -125
+        ]
+      ],
+      "length_km": 19.9
+    }
+  ],
+  "modelled_journey_lengths_km": {
+    "G1_to_Kareth": 306.1,
+    "G2_to_Kareth": 298.2,
+    "S06_to_Kareth": 235.8,
+    "landing_to_S01": 19.9
+  },
+  "network_length_km": 1900.1,
+  "bridges_and_fords": null,
+  "district_centres": null
+}
