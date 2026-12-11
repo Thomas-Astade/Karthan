@@ -6,7 +6,7 @@
 
 Source-based working register for the world map, checked against geographically relevant details in all 47 chapters of Volume I (archive v040) and 40 chapters of Volume II (archive v046) and their associated decisions. Descriptive names are not proper names; unlocated scenes and groups may overlap. Binding world decisions, manuscript evidence, reference models and non-binding drafts are distinguished. The register will be supplemented as further details emerge.
 
-[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Province names](#province-names) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
+[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Avenorian border region](#avenor-register) · [Province names](#province-names) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
 
 <a name="letter-a"></a>
 
@@ -68,6 +68,12 @@ Building near the royal palace in Kareth; Thomas’s residence and workplace (I,
 
 [Source and context](welt/geografie.md#grenze)
 
+<a name="avenor-bruecke"></a>
+
+### Fortified river bridge
+
+Across the river shown on the map in Chapter 23, before reaching the national border. (Volume I, Chapter 25). Proper name and exact location unknown.
+
 <a name="letter-c"></a>
 
 ## C
@@ -78,7 +84,8 @@ Building near the royal palace in Kareth; Thomas’s residence and workplace (I,
 
 **Type:** Scene (unnamed)  
 **Documented:** In Avenor; scene of the encounter with Thomas in Volume I. A mobile wagon is not a permanent geographical feature.  
-**Open:** Position, distance to the home village and surrounding terrain.
+**Documented:** Elian enters the woodland in the afternoon and leaves the road for the clearing in the evening. The next day he reaches the first entertainers’ village around noon in Thomas’s wagon (Volume I, Chapters 1–2).  
+**Open:** Coordinates and route lengths.
 
 [Source and context](welt/geografie.md#laender)
 
@@ -98,6 +105,12 @@ In Avenor; after crossing the border, Dorena continues by wagon (II, ch. 13). Na
 
 **Type:** Mountain range in northern Karthan.  
 **Approved:** Name Draukar. The northern settlement descriptions document mountain valleys and high terrain. Exact extent and elevations remain open. [Working map](map.md).
+
+<a name="suchreise-dorf"></a>
+
+### Village visited to help a traveller
+
+Detour to a village with a wheelwright, almost opposite Elian’s desired eastward direction. (Volume I, Chapter 23). Proper name and exact location unknown.
 
 <a name="letter-e"></a>
 
@@ -120,7 +133,7 @@ In Avenor; after crossing the border, Dorena continues by wagon (II, ch. 13). Na
 
 **Type:** Village (unnamed)  
 **Documented:** In Avenor; scene of his childhood and schooling (Volume I, Chapter 1).  
-**Open:** Name, principality, position and distance to the clearing.
+**Open:** Name, principality and position; place of birth is not explicitly identified in the chapter. The clearing is reached on the evening of the same walking day.
 
 [Source and context](welt/geografie.md#laender)
 
@@ -139,6 +152,18 @@ Larger town the entertainers intended to reach in three days (I, ch. 13). Journe
 ### Four border trade locations
 
 II, ch. 36 identifies four border locations used by six traders. Not necessarily four border crossings; names and identity with other border locations unknown.
+
+<a name="erstes-schaustellerdorf"></a>
+
+### First entertainers’ village
+
+Reached around noon the following day in Thomas’s wagon; meadow at the village edge. (Volume I, Chapter 2). Proper name and exact location unknown.
+
+<a name="grenznahe-stadt"></a>
+
+### First town after Elian’s border crossing
+
+Reached around noon after the crossing and a small village; another administrative boundary lies along the road. (Volume I, Chapter 27). Proper name and exact location unknown.
 
 <a name="letter-h"></a>
 
@@ -260,6 +285,12 @@ East of the travellers in Avenor (I, ch. 23); they cross it on a fortified bridg
 
 [Source and context](welt/geografie.md#kareth)
 
+<a name="ueberfall-wiese"></a>
+
+### Meadow of the raid
+
+Meadow beyond a small woodland, used as a campsite before; not Liora’s abduction site. (Volume I, Chapter 13). Proper name and exact location unknown.
+
 <a name="letter-s"></a>
 
 ## S
@@ -280,11 +311,45 @@ Near the entertainers’ location in Avenor (I, ch. 8). Name and exact position 
 
 [Source and context](quellen/kapitel-40.md)
 
+<a name="avenor-register"></a>
+
+## Avenorian border region – gazetteer for the map extension
+
+Source: direct comparison with the manuscript of *What a God Cannot Do*, archive v040 dated 8 December 2026, particularly Chapters 1–2, 13, 16, 20–21, 23 and 25–27. Working codes identify settings, not new proper names. No coordinates are assigned beyond the existing proposed crossings G1/G2.
+
+**Important:** The raid at the meadow in Chapter 13 and Liora’s abduction in Chapter 20 are separate events. Almost six weeks pass between the raid and the fair in Chapter 16. The abduction takes place later in a small town, not on the woodland meadow. The different fair and stopping locations must not automatically be equated.
+
+| Code | Setting | Country | Volume I, chapters | Geographical evidence |
+| --- | --- | --- | --- | --- |
+| AV01 | [Elian’s home village](#heimatdorf) | Avenor | 1 | Childhood home; departure on foot in the morning. Birth in the village is plausible but not explicitly located. |
+| AV02 | [Woodland clearing with Thomas’s wagon](#lichtung) | Avenor | 1–2 | Reached on the evening of the same walking day, off the woodland road; no distance given. |
+| AV03 | [First entertainers’ village](#erstes-schaustellerdorf) | Avenor | 2 | Reached around noon the following day in Thomas’s wagon; meadow at the village edge. |
+| AV04 | [Meadow of the raid](#ueberfall-wiese) | Avenor | 13 | Meadow beyond a small woodland, used as a campsite before; not Liora’s abduction site. |
+| AV05 | [Intended fair town](#jahrmarkt) | Avenor | 13, 16 | Reachable in three days from the intended departure point; raid interrupts journey. Identity with the fair in Chapter 16 is not established. |
+| AV06 | [Town of Liora’s abduction](#entfuehrungsstadt) | Avenor | 20–21 | Prosperous small town; entertainers had been there for three days. Liora disappears on her return from the market. Starting point of the search. |
+| AV07 | [River on Leomar’s map](#avenor-fluss) | Avenor | 23, 25 | East of the travellers in Chapter 23; crossed later. |
+| AV08 | [Village visited to help a traveller](#suchreise-dorf) | Avenor | 23 | Detour to a village with a wheelwright, almost opposite Elian’s desired eastward direction. |
+| AV09 | [Fortified river bridge](#avenor-bruecke) | Avenor | 25 | Across the river shown on the map in Chapter 23, before reaching the national border. |
+| AV10 | [More northern border crossing](#grenze-nord) | Avenor/Karthan | 25 | Reached on the fifth travel day; closed to foreign guests. Existing map proposal G1. |
+| AV11 | [Border trading town](#grenzstadt) | Avenor | 25 | Reached late the next travel day; a short distance from the more southern crossing. |
+| AV12 | [More southern border crossing](#grenze-sued) | Avenor/Karthan | 25, 27 | South of the first; entry after application for the guest letter. Existing map proposal G2. |
+| KA01 | [Holding and sale premises in Karthan](#verkaufslager) | Karthan | 21–26 | Liora’s wagon journey provisionally ends on day four in a walled courtyard of a larger building; town roofs visible in the distance. Crossing and town unknown. |
+| KA02 | [First town after Elian’s border crossing](#grenznahe-stadt) | Karthan | 27 | Reached around noon after the crossing and a small village; another administrative boundary lies along the road. |
+| KA03 | [Administrative town](#verwaltungsstadt) | Karthan | 27 | About half a day’s ride southeast of KA02; responsible for extending the guest letter. |
+
+For later coordinate development, the travel chronology and earlier non-binding distance models will be assessed separately. The manuscript does not identify the crossing used by the abductors with G1 or G2; no specific abduction route is plotted. Avenor’s external borders and principalities remain open.
+
 <a name="province-names"></a>
 
 ## Province names
 
 PC-A: Eldrunmark · PC-B: Karethis · PC-C: Velmora · PN-A: Drauketh · PN-B: Skaldrin · PN-C: Theskor · PO-A: Talmek · PO-B: Ruskath · PS-A: Nemor · PS-B: Silveth · PW-A: Veskara · PW-B: Brelund
+
+<a name="entfuehrungsstadt"></a>
+
+### Town of Liora’s abduction
+
+Prosperous small town; entertainers had been there for three days. Liora disappears on her return from the market. Starting point of the search. (Volume I, Chapter 20–21). Proper name and exact location unknown.
 
 <a name="settlements"></a>
 

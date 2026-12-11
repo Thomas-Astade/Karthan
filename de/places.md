@@ -6,7 +6,7 @@
 
 Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografisch relevanten Angaben der 47 Kapitel von Band I (Archiv v040) und 40 Kapitel von Band II (Archiv v046) sowie den zugehörigen Festlegungen. Beschreibende Namen sind keine Eigennamen; nicht lokalisierte Schauplätze und Ortsgruppen können sich überschneiden. Verbindliche Weltfestlegungen, Romanbelege, Referenzmodelle und unverbindliche Kartenentwürfe werden unterschieden. Das Register wird mit weiteren Handlungsdetails ergänzt.
 
-[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Provinznamen](#province-names) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
+[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Avenor-Grenzraum](#avenor-register) · [Provinznamen](#province-names) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
 
 <a name="letter-a"></a>
 
@@ -41,6 +41,12 @@ Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografis
 ### Bewässerungskanal (geplant)
 
 Der betroffene Flussabschnitt bildet die Provinzgrenze; Wasserentnahme auf Gebiet der Nachbarprovinz (Festlegungen v019; Band II, Kap. 8 und 15). Kein verbindlicher Name, keine Länge oder fertige Bauanlage.
+
+<a name="avenor-bruecke"></a>
+
+### Befestigte Flussbrücke
+
+Über den in Kapitel 23 auf der Karte gezeigten Fluss, vor Erreichen der Staatsgrenze. (Band I, Kapitel 25). Eigenname und genaue Lage offen.
 
 <a name="letter-d"></a>
 
@@ -80,9 +86,21 @@ In Avenor; nach der Grenzüberquerung setzt Dorena ihre Reise mit einem Fuhrwerk
 
 **Art:** Dorf (unbenannt)  
 **Belegt:** In Avenor; Ort seiner Kindheit und Schulbildung (Band I, Kapitel 1).  
-**Offen:** Name, Fürstentum, Lage und Entfernung zur Lichtung.
+**Offen:** Name, Fürstentum und Lage; der Geburtsort ist im Kapitel nicht ausdrücklich genannt. Die Lichtung wird am Abend desselben Fußreisetages erreicht.
 
 [Quelle und Zusammenhang](welt/geografie.md#laender)
+
+<a name="erstes-schaustellerdorf"></a>
+
+### Erstes Schaustellerdorf
+
+Am nächsten Tag mit Thomas’ Wagen gegen Mittag erreicht; Wiese am Dorfrand. (Band I, Kapitel 2). Eigenname und genaue Lage offen.
+
+<a name="entfuehrungsstadt"></a>
+
+### Stadt der Entführung Lioras
+
+Wohlhabende Kleinstadt; Schausteller seit drei Tagen dort. Liora verschwindet auf dem Rückweg vom Markt. Ausgangsort der Suche nach ihr. (Band I, Kapitel 20–21). Eigenname und genaue Lage offen.
 
 <a name="letter-f"></a>
 
@@ -127,6 +145,12 @@ In Avenor; nach der Grenzüberquerung setzt Dorena ihre Reise mit einem Fuhrwerk
 **Offen:** Name, Koordinaten, Abstand zum ersten Übergang und Straßennetz.
 
 [Quelle und Zusammenhang](welt/geografie.md#grenze)
+
+<a name="grenznahe-stadt"></a>
+
+### Erste Stadt nach Elians Grenzübertritt
+
+Nach dem Grenzübertritt und einem kleinen Dorf gegen Mittag erreicht; weitere Verwaltungsgrenze auf der Straße. (Band I, Kapitel 27). Eigenname und genaue Lage offen.
 
 <a name="letter-j"></a>
 
@@ -182,7 +206,8 @@ Größere Stadt, die die Schausteller in drei Tagen erreichen wollten (Band I, K
 
 **Art:** Schauplatz (unbenannt)  
 **Belegt:** In Avenor; Schauplatz des Zusammentreffens mit Thomas im ersten Band. Ein mobiler Wagen ist kein dauerhaftes geografisches Objekt.  
-**Offen:** Lage, Entfernung zum Heimatdorf und genaue Landschaft.
+**Belegt:** Am Nachmittag gelangt Elian in den Wald; am Abend verlässt er den Weg zur Lichtung. Am nächsten Tag erreicht er mit Thomas’ Wagen gegen Mittag das erste Schaustellerdorf (Band I, Kapitel 1–2).  
+**Offen:** Koordinaten und Weglängen.
 
 [Quelle und Zusammenhang](welt/geografie.md#laender)
 
@@ -254,6 +279,18 @@ Nahe dem damaligen Aufenthaltsort der Schausteller in Avenor (Band I, Kap. 8). N
 
 [Quelle und Zusammenhang](quellen/kapitel-40.md)
 
+<a name="ueberfall-wiese"></a>
+
+### Lagerwiese des Überfalls
+
+Wiese hinter einem kleinen Waldstück, bereits früher als Lagerplatz benutzt; nicht Lioras Entführungsort. (Band I, Kapitel 13). Eigenname und genaue Lage offen.
+
+<a name="suchreise-dorf"></a>
+
+### Dorf der Hilfeleistung
+
+Abstecher zu einem Dorf mit Stellmacher; liegt beinahe entgegen Elians gewünschter Ostrichtung. (Band I, Kapitel 23). Eigenname und genaue Lage offen.
+
 <a name="letter-v"></a>
 
 ## V
@@ -275,6 +312,34 @@ Band I, Kap. 27: etwa einen halben Tagesritt südöstlich des Ortes der Nachfrag
 ### Vier Grenzorte des Frauenhandels
 
 Band II, Kap. 36 nennt vier Grenzorte, an denen sechs Händler tätig waren. Nicht automatisch vier Grenzübergänge; Namen und Identität mit anderen Grenzorten offen.
+
+<a name="avenor-register"></a>
+
+## Avenor-Grenzraum – Ortsregister für die Kartenerweiterung
+
+Grundlage: direkter Abgleich mit dem Manuskript von *Was ein Gott nicht kann*, Archiv v040 vom 8. Dezember 2026, insbesondere Kapitel 1–2, 13, 16, 20–21, 23 und 25–27. Die Arbeitskennungen identifizieren Schauplätze, keine neuen Eigennamen. Außer den bereits vorgeschlagenen Grenzübergängen G1/G2 werden noch keine Koordinaten vergeben.
+
+**Wichtig:** Der Überfall auf der Lagerwiese in Kapitel 13 und Lioras Entführung in Kapitel 20 sind verschiedene Ereignisse. Zwischen dem Überfall und dem Jahrmarkt in Kapitel 16 liegen beinahe sechs Wochen. Die Entführung erfolgt später in einer Kleinstadt, nicht auf der Waldwiese. Die Identität der verschiedenen Jahrmarkt- und Aufenthaltsorte ist nicht automatisch gegeben.
+
+| Kennung | Schauplatz | Land | Band I, Kapitel | Geografischer Beleg |
+| --- | --- | --- | --- | --- |
+| AV01 | [Elians Heimatdorf](#heimatdorf) | Avenor | 1 | Ort der Kindheit; morgens Aufbruch zu Fuß. Die Geburt im Dorf ist naheliegend, aber nicht ausdrücklich lokalisiert. |
+| AV02 | [Waldlichtung mit Thomas’ Wagen](#lichtung) | Avenor | 1–2 | Am Abend desselben Fußreisetages, abseits des Weges im Wald; keine Kilometerangabe. |
+| AV03 | [Erstes Schaustellerdorf](#erstes-schaustellerdorf) | Avenor | 2 | Am nächsten Tag mit Thomas’ Wagen gegen Mittag erreicht; Wiese am Dorfrand. |
+| AV04 | [Lagerwiese des Überfalls](#ueberfall-wiese) | Avenor | 13 | Wiese hinter einem kleinen Waldstück, bereits früher als Lagerplatz benutzt; nicht Lioras Entführungsort. |
+| AV05 | [Geplante Jahrmarktstadt](#jahrmarkt) | Avenor | 13, 16 | Vor dem Aufbruch in drei Tagen erreichbar; Überfall unterbricht Reise. Identität mit Jahrmarkt aus Kapitel 16 nicht belegt. |
+| AV06 | [Stadt der Entführung Lioras](#entfuehrungsstadt) | Avenor | 20–21 | Wohlhabende Kleinstadt; Schausteller seit drei Tagen dort. Liora verschwindet auf dem Rückweg vom Markt. Ausgangsort der Suche nach ihr. |
+| AV07 | [Fluss auf Leomars Karte](#avenor-fluss) | Avenor | 23, 25 | Östlich der Reisenden in Kapitel 23; später überquert. |
+| AV08 | [Dorf der Hilfeleistung](#suchreise-dorf) | Avenor | 23 | Abstecher zu einem Dorf mit Stellmacher; liegt beinahe entgegen Elians gewünschter Ostrichtung. |
+| AV09 | [Befestigte Flussbrücke](#avenor-bruecke) | Avenor | 25 | Über den in Kapitel 23 auf der Karte gezeigten Fluss, vor Erreichen der Staatsgrenze. |
+| AV10 | [Nördlicher Grenzübergang](#grenze-nord) | Avenor/Karthan | 25 | Am fünften Reisetag erreicht; gesperrt für ausländische Gäste. Bestehender Kartenentwurf G1. |
+| AV11 | [Grenzhandelsstadt](#grenzstadt) | Avenor | 25 | Am späten Nachmittag des folgenden Reisetages erreicht; kurze Wegstrecke zum südlicheren Übergang. |
+| AV12 | [Südlicher Grenzübergang](#grenze-sued) | Avenor/Karthan | 25, 27 | Südlich des ersten; Einreise nach Beantragung des Gastbriefs. Bestehender Kartenentwurf G2. |
+| KA01 | [Verkaufslager in Karthan](#verkaufslager) | Karthan | 21–26 | Lioras Wagenreise endet vorläufig am vierten Tag an einem ummauerten Hof eines größeren Gebäudes; Stadtdächer in der Ferne. Grenzübergang und konkrete Stadt unbekannt. |
+| KA02 | [Erste Stadt nach Elians Grenzübertritt](#grenznahe-stadt) | Karthan | 27 | Nach dem Grenzübertritt und einem kleinen Dorf gegen Mittag erreicht; weitere Verwaltungsgrenze auf der Straße. |
+| KA03 | [Verwaltungsstadt](#verwaltungsstadt) | Karthan | 27 | Etwa ein halber Tagesritt südöstlich von KA02; zuständig für Erweiterung des Gastbriefs. |
+
+Für die spätere Koordinatenentwicklung werden die Reisechronologie und die früheren unverbindlichen Entfernungsmodelle getrennt ausgewertet. Das Manuskript belegt keine Identität des von den Entführern benutzten Grenzübergangs mit G1 oder G2; eine konkrete Verschleppungsroute wird nicht eingezeichnet. Äußere Grenzen Avenors und Fürstentümer bleiben offen.
 
 <a name="province-names"></a>
 

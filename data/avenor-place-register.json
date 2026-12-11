@@ -1,0 +1,197 @@
+{
+  "status": "source-based-register",
+  "revision": 1,
+  "source": {
+    "archive": "Was_ein_Gott_nicht_kann_Archiv_v040_2026-12-08.zip",
+    "sha256": "1e85de3909245611f5130b31e770d8f3d36824218921e70cc0265d2c3dc6bc43",
+    "volume": 1
+  },
+  "places": [
+    {
+      "id": "AV01",
+      "anchor": "heimatdorf",
+      "label_de": "Elians Heimatdorf",
+      "label_en": "Elian’s home village",
+      "country": "Avenor",
+      "chapters": "1",
+      "evidence_de": "Ort der Kindheit; morgens Aufbruch zu Fuß. Die Geburt im Dorf ist naheliegend, aber nicht ausdrücklich lokalisiert.",
+      "evidence_en": "Childhood home; departure on foot in the morning. Birth in the village is plausible but not explicitly located.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV02",
+      "anchor": "lichtung",
+      "label_de": "Waldlichtung mit Thomas’ Wagen",
+      "label_en": "Woodland clearing with Thomas’s wagon",
+      "country": "Avenor",
+      "chapters": "1–2",
+      "evidence_de": "Am Abend desselben Fußreisetages, abseits des Weges im Wald; keine Kilometerangabe.",
+      "evidence_en": "Reached on the evening of the same walking day, off the woodland road; no distance given.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV03",
+      "anchor": "erstes-schaustellerdorf",
+      "label_de": "Erstes Schaustellerdorf",
+      "label_en": "First entertainers’ village",
+      "country": "Avenor",
+      "chapters": "2",
+      "evidence_de": "Am nächsten Tag mit Thomas’ Wagen gegen Mittag erreicht; Wiese am Dorfrand.",
+      "evidence_en": "Reached around noon the following day in Thomas’s wagon; meadow at the village edge.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV04",
+      "anchor": "ueberfall-wiese",
+      "label_de": "Lagerwiese des Überfalls",
+      "label_en": "Meadow of the raid",
+      "country": "Avenor",
+      "chapters": "13",
+      "evidence_de": "Wiese hinter einem kleinen Waldstück, bereits früher als Lagerplatz benutzt; nicht Lioras Entführungsort.",
+      "evidence_en": "Meadow beyond a small woodland, used as a campsite before; not Liora’s abduction site.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV05",
+      "anchor": "jahrmarkt",
+      "label_de": "Geplante Jahrmarktstadt",
+      "label_en": "Intended fair town",
+      "country": "Avenor",
+      "chapters": "13, 16",
+      "evidence_de": "Vor dem Aufbruch in drei Tagen erreichbar; Überfall unterbricht Reise. Identität mit Jahrmarkt aus Kapitel 16 nicht belegt.",
+      "evidence_en": "Reachable in three days from the intended departure point; raid interrupts journey. Identity with the fair in Chapter 16 is not established.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV06",
+      "anchor": "entfuehrungsstadt",
+      "label_de": "Stadt der Entführung Lioras",
+      "label_en": "Town of Liora’s abduction",
+      "country": "Avenor",
+      "chapters": "20–21",
+      "evidence_de": "Wohlhabende Kleinstadt; Schausteller seit drei Tagen dort. Liora verschwindet auf dem Rückweg vom Markt. Ausgangsort der Suche nach ihr.",
+      "evidence_en": "Prosperous small town; entertainers had been there for three days. Liora disappears on her return from the market. Starting point of the search.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV07",
+      "anchor": "avenor-fluss",
+      "label_de": "Fluss auf Leomars Karte",
+      "label_en": "River on Leomar’s map",
+      "country": "Avenor",
+      "chapters": "23, 25",
+      "evidence_de": "Östlich der Reisenden in Kapitel 23; später überquert.",
+      "evidence_en": "East of the travellers in Chapter 23; crossed later.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV08",
+      "anchor": "suchreise-dorf",
+      "label_de": "Dorf der Hilfeleistung",
+      "label_en": "Village visited to help a traveller",
+      "country": "Avenor",
+      "chapters": "23",
+      "evidence_de": "Abstecher zu einem Dorf mit Stellmacher; liegt beinahe entgegen Elians gewünschter Ostrichtung.",
+      "evidence_en": "Detour to a village with a wheelwright, almost opposite Elian’s desired eastward direction.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV09",
+      "anchor": "avenor-bruecke",
+      "label_de": "Befestigte Flussbrücke",
+      "label_en": "Fortified river bridge",
+      "country": "Avenor",
+      "chapters": "25",
+      "evidence_de": "Über den in Kapitel 23 auf der Karte gezeigten Fluss, vor Erreichen der Staatsgrenze.",
+      "evidence_en": "Across the river shown on the map in Chapter 23, before reaching the national border.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV10",
+      "anchor": "grenze-nord",
+      "label_de": "Nördlicher Grenzübergang",
+      "label_en": "More northern border crossing",
+      "country": "Avenor/Karthan",
+      "chapters": "25",
+      "evidence_de": "Am fünften Reisetag erreicht; gesperrt für ausländische Gäste. Bestehender Kartenentwurf G1.",
+      "evidence_en": "Reached on the fifth travel day; closed to foreign guests. Existing map proposal G1.",
+      "coordinates": null,
+      "existing_crossing_proposal": "G1"
+    },
+    {
+      "id": "AV11",
+      "anchor": "grenzstadt",
+      "label_de": "Grenzhandelsstadt",
+      "label_en": "Border trading town",
+      "country": "Avenor",
+      "chapters": "25",
+      "evidence_de": "Am späten Nachmittag des folgenden Reisetages erreicht; kurze Wegstrecke zum südlicheren Übergang.",
+      "evidence_en": "Reached late the next travel day; a short distance from the more southern crossing.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "AV12",
+      "anchor": "grenze-sued",
+      "label_de": "Südlicher Grenzübergang",
+      "label_en": "More southern border crossing",
+      "country": "Avenor/Karthan",
+      "chapters": "25, 27",
+      "evidence_de": "Südlich des ersten; Einreise nach Beantragung des Gastbriefs. Bestehender Kartenentwurf G2.",
+      "evidence_en": "South of the first; entry after application for the guest letter. Existing map proposal G2.",
+      "coordinates": null,
+      "existing_crossing_proposal": "G2"
+    },
+    {
+      "id": "KA01",
+      "anchor": "verkaufslager",
+      "label_de": "Verkaufslager in Karthan",
+      "label_en": "Holding and sale premises in Karthan",
+      "country": "Karthan",
+      "chapters": "21–26",
+      "evidence_de": "Lioras Wagenreise endet vorläufig am vierten Tag an einem ummauerten Hof eines größeren Gebäudes; Stadtdächer in der Ferne. Grenzübergang und konkrete Stadt unbekannt.",
+      "evidence_en": "Liora’s wagon journey provisionally ends on day four in a walled courtyard of a larger building; town roofs visible in the distance. Crossing and town unknown.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "KA02",
+      "anchor": "grenznahe-stadt",
+      "label_de": "Erste Stadt nach Elians Grenzübertritt",
+      "label_en": "First town after Elian’s border crossing",
+      "country": "Karthan",
+      "chapters": "27",
+      "evidence_de": "Nach dem Grenzübertritt und einem kleinen Dorf gegen Mittag erreicht; weitere Verwaltungsgrenze auf der Straße.",
+      "evidence_en": "Reached around noon after the crossing and a small village; another administrative boundary lies along the road.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    },
+    {
+      "id": "KA03",
+      "anchor": "verwaltungsstadt",
+      "label_de": "Verwaltungsstadt",
+      "label_en": "Administrative town",
+      "country": "Karthan",
+      "chapters": "27",
+      "evidence_de": "Etwa ein halber Tagesritt südöstlich von KA02; zuständig für Erweiterung des Gastbriefs.",
+      "evidence_en": "About half a day’s ride southeast of KA02; responsible for extending the guest letter.",
+      "coordinates": null,
+      "existing_crossing_proposal": null
+    }
+  ],
+  "constraints": {
+    "raid_and_abduction_distinct": true,
+    "abductors_crossing_unknown": true,
+    "avenor_outer_boundary": null,
+    "principalities": null
+  }
+}

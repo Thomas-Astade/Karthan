@@ -161,6 +161,10 @@ Die beiden vorgeschlagenen Grenzübergänge G1 (−287,5 / +10 km) und G2 (−25
 
 Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Modellannahme von etwa 300–450 km. Die Landverbindung von S06 nach Kareth ermöglicht eine Rückreise ohne Schiff, wie in den Festlegungen zu Kapitel 40 vorgesehen. Der Widerspruch S05–S03 bleibt ungelöst; dafür wird keine konkrete Route erfunden. Die Straßenausbaugrade, Reisezeiten, übrigen Städte, Bezirksorte und der tatsächliche Verlauf von Wegen der Herrenlosen bleiben offen. Die Grenzstadt in Avenor und die Verwaltungsstadt aus Band I werden noch keinem neuen Hauptort gleichgesetzt.
 
+## Erweiterung nach Avenor – Vorbereitung
+
+Das [Ortsregister des Avenor-Grenzraums](places.md#avenor-register) umfasst die wichtigsten Schauplätze aus Band I einschließlich Elians Heimatdorf, Thomas’ Lichtung, der Lagerwiese des Überfalls und der Stadt von Lioras Entführung. Der nächste Kartenentwurf soll den Ausschnitt nach Westen erweitern, ohne Maßstab und bisherige Koordinaten Karthans zu ändern. Zunächst werden die Reisechronologie und Lagebeziehungen geprüft. Noch keine neuen Koordinaten, Grenzen oder Namen für Avenor.
+
 ## Was bewusst fehlt
 
 Der rechteckige Kartenausschnitt ist keine Landesgrenze und bedeutet nicht, dass Kareth in der geografischen Mitte des Landes liegt. Das weitere Gewässernetz, zusätzliche Straßen, Küsten und unlokalisierte Orte bleiben offen; Provinzgrenzen und Verkehrstrassen sind bislang nur vorgeschlagen. Das eingezeichnete Flusssystem ist ein geometrischer Vorschlag. Die nördliche Gebirgszone ist ein Entwurf, kein verbindliches Höhenmodell. Auch die Reiseroute S05–S03 bleibt wegen des dokumentierten Richtungswiderspruchs offen.

@@ -161,6 +161,10 @@ The proposed crossings G1 (−287.5 / +10 km) and G2 (−255 / −60 km) lie on 
 
 The border routes are of the same order as the earlier non-binding modelling assumption of about 300–450 km. The overland connection from S06 to Kareth allows the return without a ship, as envisaged in the decisions for Chapter 40. The S05–S03 discrepancy remains unresolved; no specific route is invented for it. Road quality, travel times, remaining towns, district centres and the actual paths of masterless communities remain undefined. Neither the Avenorian border town nor the administrative town in Volume I is equated with a new provincial seat.
 
+## Extension towards Avenor – preparation
+
+The [Avenorian border-region gazetteer](places.md#avenor-register) covers key settings from Volume I including Elian’s home village, Thomas’s clearing, the meadow of the raid and the town of Liora’s abduction. The next draft will extend the map westward without changing the scale or existing coordinates of Karthan. Travel chronology and spatial relationships must first be reviewed. No new coordinates, borders or names are established for Avenor.
+
 ## What is intentionally omitted
 
 The rectangular map extent is not a national border and does not imply that Kareth lies at the geographical centre of the country. The wider water network, additional roads, coasts and unlocated places remain open; provincial borders and routes are proposals only. The plotted river system is a geometric proposal. The northern mountain zone is a draft, not an established elevation model. The S05–S03 route also remains open because of the documented directional discrepancy.
