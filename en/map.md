@@ -193,6 +193,24 @@ The border routes are of the same order as the earlier non-binding modelling ass
 
 <details class="atlas-technical"><summary>Combined working maps and open questions</summary>
 
+<a name="avenor-outline"></a>
+
+## Avenor – territorial outline, draft 01
+
+<a href="../images/avenor-outline-draft-en.svg"><img src="../images/avenor-outline-draft-en.svg" alt="Scaled proposed territorial outlines of Avenor and Karthan" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size territorial outline (SVG)](../images/avenor-outline-draft-en.svg)
+
+| Feature | Draft |
+| --- | ---: |
+| Area | 249,725 km² |
+| Deviation from target of 250,000 km² | -0.11% |
+| Maximum west–east extent | 605 km |
+| Maximum north–south extent | 545 km |
+| Shared border (unchanged) | 321.2 km |
+
+**Not yet approved.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. The nine principalities, coasts, neighbouring countries, terrain and travel-time checks remain open. The existing historical atlas will be extended only after the new outline is approved.
+
 <a name="avenor"></a>
 
 ## Avenor and Karthan – combined working map, draft 01

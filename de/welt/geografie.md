@@ -137,3 +137,5 @@ Die freigegebenen Namen des Hauptflusses und des nördlichen Gebirges lauten Eld
 
 
 Die weiteren geografischen Namen einschließlich der Provinzhauptorte, Siedlungen, Nebenflüsse, Waldlandschaften und Schauplätze Avenors stehen im [Namensregister](../places.md#geographic-names). Kartenlagen und Grenzgeometrien bleiben von der Namensfreigabe getrennt.
+
+Ein erster unverbindlicher [Landesumrissentwurf Avenors](../map.md#avenor-outline) setzt die freigegebene Gesamtfläche in eine mögliche maßstäbliche Grenzgeometrie um. Die endgültige Grenzführung bleibt offen.

@@ -1,0 +1,380 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "source": {
+    "approved_geography": "data/avenor-geography.json",
+    "existing_border": "data/karthan-avenor-border-draft.json",
+    "karthan_outline": "data/karthan-outline-draft.json",
+    "locations": "data/avenor-coordinates-draft.json"
+  },
+  "coordinate_system": {
+    "origin": "Kareth",
+    "unit": "km",
+    "axes": [
+      "east",
+      "north"
+    ]
+  },
+  "area_km2": 249725,
+  "target_area_km2": 250000,
+  "relative_area_deviation_percent": -0.11,
+  "extent_km": {
+    "west_east": 605,
+    "north_south": 545
+  },
+  "vertices": [
+    [
+      -210,
+      -130
+    ],
+    [
+      -245,
+      -105
+    ],
+    [
+      -255,
+      -60
+    ],
+    [
+      -275,
+      -15
+    ],
+    [
+      -300,
+      35
+    ],
+    [
+      -265,
+      100
+    ],
+    [
+      -230,
+      140
+    ],
+    [
+      -300,
+      210
+    ],
+    [
+      -395,
+      245
+    ],
+    [
+      -480,
+      270
+    ],
+    [
+      -570,
+      240
+    ],
+    [
+      -680,
+      245
+    ],
+    [
+      -770,
+      180
+    ],
+    [
+      -815,
+      85
+    ],
+    [
+      -795,
+      -30
+    ],
+    [
+      -815,
+      -100
+    ],
+    [
+      -770,
+      -190
+    ],
+    [
+      -715,
+      -240
+    ],
+    [
+      -625,
+      -255
+    ],
+    [
+      -525,
+      -275
+    ],
+    [
+      -430,
+      -230
+    ],
+    [
+      -355,
+      -220
+    ],
+    [
+      -280,
+      -170
+    ]
+  ],
+  "shared_border_vertices": [
+    [
+      -210,
+      -130
+    ],
+    [
+      -245,
+      -105
+    ],
+    [
+      -255,
+      -60
+    ],
+    [
+      -275,
+      -15
+    ],
+    [
+      -300,
+      35
+    ],
+    [
+      -265,
+      100
+    ],
+    [
+      -230,
+      140
+    ]
+  ],
+  "shared_border_length_km": 321.2,
+  "outer_border_vertices": [
+    [
+      -300,
+      210
+    ],
+    [
+      -395,
+      245
+    ],
+    [
+      -480,
+      270
+    ],
+    [
+      -570,
+      240
+    ],
+    [
+      -680,
+      245
+    ],
+    [
+      -770,
+      180
+    ],
+    [
+      -815,
+      85
+    ],
+    [
+      -795,
+      -30
+    ],
+    [
+      -815,
+      -100
+    ],
+    [
+      -770,
+      -190
+    ],
+    [
+      -715,
+      -240
+    ],
+    [
+      -625,
+      -255
+    ],
+    [
+      -525,
+      -275
+    ],
+    [
+      -430,
+      -230
+    ],
+    [
+      -355,
+      -220
+    ],
+    [
+      -280,
+      -170
+    ]
+  ],
+  "display_extent": {
+    "east_min": -850,
+    "east_max": 350,
+    "north_min": -300,
+    "north_max": 300
+  },
+  "location_checks": [
+    {
+      "id": "AV01",
+      "name": "Lunavel",
+      "coordinates": [
+        -530,
+        90
+      ],
+      "classification": "inside",
+      "expected": "inside"
+    },
+    {
+      "id": "AV02",
+      "name": "Sorelin",
+      "coordinates": [
+        -509,
+        80
+      ],
+      "classification": "inside",
+      "expected": "inside"
+    },
+    {
+      "id": "AV03",
+      "name": "Tavelle",
+      "coordinates": [
+        -495,
+        70
+      ],
+      "classification": "inside",
+      "expected": "inside"
+    },
+    {
+      "id": "AV04",
+      "name": "Beloran",
+      "coordinates": [
+        -490,
+        -55
+      ],
+      "classification": "inside",
+      "expected": "inside"
+    },
+    {
+      "id": "AV05",
+      "name": "Ceralune",
+      "coordinates": [
+        -439,
+        -75
+      ],
+      "classification": "inside",
+      "expected": "inside"
+    },
+    {
+      "id": "AV06",
+      "name": "Lysaven",
+      "coordinates": [
+        -425,
+        30
+      ],
+      "classification": "inside",
+      "expected": "inside"
+    },
+    {
+      "id": "AV08",
+      "name": "Mireval",
+      "coordinates": [
+        -410,
+        15
+      ],
+      "classification": "inside",
+      "expected": "inside"
+    },
+    {
+      "id": "AV09",
+      "name": "Vaelisar",
+      "coordinates": [
+        -355,
+        25
+      ],
+      "classification": "inside",
+      "expected": "inside"
+    },
+    {
+      "id": "AV10",
+      "name": "Drevan",
+      "coordinates": [
+        -287.5,
+        10
+      ],
+      "classification": "boundary",
+      "expected": "boundary"
+    },
+    {
+      "id": "AV11",
+      "name": "Rovelane",
+      "coordinates": [
+        -265,
+        -65
+      ],
+      "classification": "inside",
+      "expected": "inside"
+    },
+    {
+      "id": "AV12",
+      "name": "Sarneth",
+      "coordinates": [
+        -255,
+        -60
+      ],
+      "classification": "boundary",
+      "expected": "boundary"
+    },
+    {
+      "id": "KA01",
+      "name": "Varkesh",
+      "coordinates": [
+        -248,
+        0
+      ],
+      "classification": "outside",
+      "expected": "outside"
+    },
+    {
+      "id": "KA02",
+      "name": "Grasken",
+      "coordinates": [
+        -230,
+        -30
+      ],
+      "classification": "outside",
+      "expected": "outside"
+    },
+    {
+      "id": "KA03",
+      "name": "Tervosk",
+      "coordinates": [
+        -211,
+        -49
+      ],
+      "classification": "outside",
+      "expected": "outside"
+    }
+  ],
+  "checks": {
+    "simple_polygon": true,
+    "no_interior_overlap_with_karthan": true,
+    "shared_border_identical": true,
+    "all_avenor_places_inside": true,
+    "crossings_on_shared_border": true,
+    "all_new_karthan_places_outside": true,
+    "vaelis_segment_inside": true
+  },
+  "constraints": {
+    "coastlines": null,
+    "other_neighbors": null,
+    "principalities": null,
+    "terrain": null
+  },
+  "note": "Illustrative first outline; all new external borders are proposed. Existing Karthan geometry, all place coordinates and the Vaelis segment remain unchanged. No travel-time fit or approval is implied."
+}

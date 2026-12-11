@@ -137,3 +137,5 @@ The approved names of the main river and northern mountain range are Eldrun and 
 
 
 The remaining geographical names, including provincial seats, settlements, tributaries, woodlands and Avenorian settings, are listed in the [name register](../places.md#geographic-names). Map positions and border geometry remain separate from name approval.
+
+A first provisional [territorial outline of Avenor](../map.md#avenor-outline) represents the approved total area in one possible scaled border geometry. The final boundaries remain open.

@@ -193,6 +193,24 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 
 <details class="atlas-technical"><summary>Gemeinsame Arbeitskarten und offene Fragen</summary>
 
+<a name="avenor-outline"></a>
+
+## Avenor – Landesumriss, Entwurf 01
+
+<a href="../images/avenor-outline-draft-de.svg"><img src="../images/avenor-outline-draft-de.svg" alt="Maßstäblicher Landesumrissentwurf Avenors und Karthans" style="display:block;width:100%;height:auto"></a>
+
+[Landesumrissentwurf in voller Größe öffnen (SVG)](../images/avenor-outline-draft-de.svg)
+
+| Merkmal | Entwurf |
+| --- | ---: |
+| Fläche | 249.725 km² |
+| Abweichung vom Richtwert 250.000 km² | -0,11 % |
+| Maximale Ausdehnung West–Ost | 605 km |
+| Maximale Ausdehnung Nord–Süd | 545 km |
+| Gemeinsame Grenze (unverändert) | 321,2 km |
+
+**Noch nicht freigegeben.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die neun Fürstentümer, Küsten, Nachbarländer, Gelände und die Reisezeitprüfung bleiben offen. Die bisherige historische Atlaskarte wird erst nach Freigabe des neuen Landesumrisses erweitert.
+
 <a name="avenor"></a>
 
 ## Avenor und Karthan – gemeinsame Arbeitskarte, Entwurf 01
