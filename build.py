@@ -12,11 +12,11 @@ import tempfile
 from xml.etree import ElementTree as ET
 from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, unquote
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, NavigableString, Tag
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.11.0'
+VERSION = '0.11.1'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -345,6 +345,43 @@ def documentation_pages(area, lang):
     return pages
 
 
+def search_record(page, path, dest):
+    """Keep original anchors; add deterministic heading anchors for search."""
+    used = {value for node in page.select('[id], a[name]')
+            for value in (node.get('id'), node.get('name')) if value}
+    counter = 0
+    for heading in page.main.select('h1,h2,h3,h4,h5,h6'):
+        if heading.get('id'):
+            continue
+        counter += 1
+        anchor = f'search-section-{counter}'
+        while anchor in used:
+            counter += 1
+            anchor = f'search-section-{counter}'
+        heading['id'] = anchor
+        used.add(anchor)
+    main = soup(str(page.main))
+    for node in main.select('script, style, noscript, nav, [hidden]'):
+        node.decompose()
+    chunks = []
+    sections = []
+    # Offsets use UTF-16 code units, as used by JavaScript string slicing.
+    offset = 0
+    for node in main.descendants:
+        if isinstance(node, Tag) and node.name in ('h1','h2','h3','h4','h5','h6'):
+            sections.append({'offset': offset + bool(chunks), 'id': node['id']})
+        elif type(node) is NavigableString and node.strip():
+            value = node.strip()
+            offset += bool(chunks) + len(value.encode('utf-16-le')) // 2
+            chunks.append(value)
+    return {
+        'url': relative(path, dest),
+        'title': page.title.get_text(strip=True).split(' | ')[0],
+        'text': ' '.join(chunks),
+        'sections': sections,
+    }
+
+
 def search_pages(pages, out):
     """Build language-specific indexes from rendered reader-facing content."""
     for lang in LANGS:
@@ -356,19 +393,12 @@ def search_pages(pages, out):
         for path, page in sorted(pages.items()):
             if not path.startswith(lang + '/') or not page.main:
                 continue
-            main = soup(str(page.main))
-            for node in main.select('script, style, noscript, nav, [hidden]'):
-                node.decompose()
-            records.append({
-                'url': relative(path, dest),
-                'title': page.title.get_text(strip=True).split(' | ')[0],
-                'text': ' '.join(main.stripped_strings),
-            })
+            records.append(search_record(page, path, dest))
         index = json.dumps(records, ensure_ascii=False, separators=(',', ':'))
         (out / f'search-{lang}.js').write_text(
             'window.karthanSearchIndex = ' + index + ';\n', encoding='utf-8')
         page = shell(lang, dest, title)
-        section = tag(page, 'section', 'reading')
+        section = tag(page, 'section', 'reading search-page')
         heading = page.new_tag('h1')
         heading.string = title
         section.append(heading)

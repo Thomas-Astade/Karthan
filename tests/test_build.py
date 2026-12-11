@@ -51,7 +51,8 @@ class BuildTests(unittest.TestCase):
                 'en/world.html': build.shell('en', 'en/world.html', 'World'),
                 'technik/index.html': build.soup('<html><head><title>Tech</title></head><body><main>Internal</main></body></html>'),
             }
-            pages['de/world.html'].main.append('Karth und Auron')
+            pages['de/world.html'].main.clear()
+            build.append_html(pages['de/world.html'].main, build.soup('<p>😀 Einleitung</p><h2 id="known">Währung</h2><p>Karth und Auron</p><h2>Weitere Angaben</h2><p>Ende</p>'))
             build.search_pages(pages, out)
             for lang in build.LANGS:
                 raw = (out / f'search-{lang}.js').read_text()
@@ -61,6 +62,12 @@ class BuildTests(unittest.TestCase):
                 self.assertNotIn('Internal', raw)
                 self.assertIsNotNone(pages[f'{lang}/search.html'].select_one('#search-query'))
             self.assertIn('Karth und Auron', (out/'search-de.js').read_text())
+            raw = (out/'search-de.js').read_text()
+            record = json.loads(raw[len('window.karthanSearchIndex = '):].rstrip().rstrip(';'))[0]
+            self.assertEqual(record['sections'][0]['id'], 'known')
+            self.assertEqual(record['sections'][0]['offset'], len('😀 Einleitung '.encode('utf-16-le')) // 2)
+            for section in record['sections']:
+                self.assertIsNotNone(pages['de/world.html'].find(id=section['id']))
 
     def test_site(self):
         with tempfile.TemporaryDirectory() as t:
@@ -111,6 +118,15 @@ class BuildTests(unittest.TestCase):
             architecture=BeautifulSoup((out/'technik/architektur.html').read_text(),'html.parser')
             self.assertIsNotNone(architecture.select_one('img[src="downloads/komponentendiagramm.svg"]'))
             self.assertGreater(manifest['anchors_checked'],0)
+            for lang in build.LANGS:
+                raw = (out/f'search-{lang}.js').read_text()
+                records = json.loads(raw[len('window.karthanSearchIndex = '):].rstrip().rstrip(';'))
+                for record in records:
+                    target = out/lang/record['url']
+                    self.assertTrue(target.is_file())
+                    page = BeautifulSoup(target.read_text(), 'html.parser')
+                    for section in record['sections']:
+                        self.assertIsNotNone(page.find(id=section['id']), (target, section))
             for lang in ('de','en'):
                 if (ROOT/lang/'welt/aussenhandel.md').is_file():
                     self.assertIn(build.BASE+lang+'/welt/aussenhandel.html',urls)

@@ -57,3 +57,17 @@ nav a[aria-current=page]{color:var(--gold);text-decoration:underline;text-underl
 @media(max-width:550px){
     header .brand{white-space:normal;overflow-wrap:anywhere;max-width:100%}
 }
+
+/* Site-wide search: use the existing gold and card palette. */
+.search-page{max-width:900px!important}
+#site-search{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 14px;align-items:end;margin:28px 0}
+#site-search label{grid-column:1/-1;color:var(--gold);font:15px system-ui}
+#search-query{min-width:0;width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:6px;background:#111927;color:var(--ink);font:18px/1.4 system-ui}
+#site-search .btn{margin:0;padding:14px 24px;border-radius:6px;font:16px/1.4 system-ui}
+#search-status{font:15px/1.5 system-ui;color:var(--muted)}
+.search-page #search-results{display:grid;gap:14px;list-style:none;padding:0;margin:20px 0}
+#search-results .source-card{border-radius:6px}
+#search-results a{display:inline-block;font-size:21px;line-height:1.35;margin-bottom:8px}
+#search-results p{margin:0;color:var(--muted);font-size:16px}
+#search-results mark{background:var(--gold);color:#141822;border-radius:2px}
+@media(max-width:550px){#site-search{grid-template-columns:1fr}#site-search .btn{width:100%}}

@@ -24,3 +24,5 @@ Die bisherige Schnittstelle mit --require-production und Manifest-Schema 1 entf�
 ## Volltextsuche / Full-text search (0.11.0)
 
 Der Generator erzeugt je Sprache einen lokalen Suchindex aus den aufbereiteten HTML-Hauptinhalten. Die technische Dokumentation bleibt ausgeschlossen. Die Suche läuft ohne Serverdienst, externe Bibliothek oder Übermittlung der Suchbegriffe im Browser. Dynamisch dargestellte Chronikereignisse sind weiterhin über die eigene Chronik-Suche zugänglich.
+
+Version 0.11.1: responsive search form and result cards, accent-insensitive highlighting with original text offsets, excerpts at whitespace boundaries, and links to the nearest preceding heading. Existing heading IDs are retained; missing IDs are generated. Search index targets are checked by the build tests and search interaction by browser tests.

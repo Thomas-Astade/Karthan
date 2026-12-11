@@ -108,6 +108,29 @@ def character_checks(page):
     page.locator('#char-search').fill('');page.locator('#char-country').select_option('');expect(shown).to_have_count(total)
 
 
+def search_checks(page, lang, inline):
+    query = page.locator('#search-query')
+    query.fill('Vigor')
+    query.press('Enter')
+    results = page.locator('#search-results li')
+    assert results.count() > 0
+    assert results.locator('mark').count() > 0
+    if not inline:
+        link = results.locator('a[href*="#"]').first
+        href = link.get_attribute('href')
+        assert href
+        link.click()
+        fragment = urlsplit(page.url).fragment
+        assert fragment
+        assert page.evaluate('(id) => !!document.getElementById(decodeURIComponent(id))', fragment)
+        page.go_back()
+        query = page.locator('#search-query')
+    query.fill('xyzzy_no_matching_page')
+    query.press('Enter')
+    expect(page.locator('#search-results li')).to_have_count(0)
+    expect(page.locator('#search-status')).to_have_text('0 Treffer' if lang == 'de' else '0 results')
+
+
 def run(inline=False):
     events=json.loads((DIST/'data/chronicle.json').read_text(encoding='utf-8'))
     handler=functools.partial(http.server.SimpleHTTPRequestHandler,directory=str(DIST))
@@ -135,6 +158,8 @@ def run(inline=False):
                 print(f'{lang}: calendar, arithmetic, events and filters OK')
                 load(f'{lang}/characters.html');character_checks(page)
                 print(f'{lang}: character search and filters OK')
+                load(f'{lang}/search.html');search_checks(page,lang,inline)
+                print(f'{lang}: full-text search, highlighting and result links OK')
             if not inline:
                 load('de/kalender.html');page.locator('header a.language[hreflang=en]').click();page.wait_for_url(base+'en/kalender.html')
                 expect(page.locator('html')).to_have_attribute('lang','en')
@@ -147,7 +172,7 @@ def run(inline=False):
             samples = ('index.html', 'world.html', 'quellen/index.html', 'rat/index.html',
                        'rat/003-phase-2-nivara.html', 'welt/magie.html',
                        'welt/wirtschaft.html', 'characters.html', 'kalender.html',
-                       'frag-aurelia.html')
+                       'frag-aurelia.html', 'search.html')
             count = 0
             for width, height in ((1440, 900), (768, 1024), (390, 844), (320, 700)):
                 for lang in ('de', 'en'):
