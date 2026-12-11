@@ -116,7 +116,7 @@ Dieses Rechenbeispiel belegt lediglich, dass ein Dorfgebietsmodell dieser Größ
 
 <a name="provinces"></a>
 
-## Die zwölf Provinzen – Entwurf 01
+## Die zwölf Provinzen – Entwurf 02
 
 Die politische Arbeitskarte ergänzt die Landschaftskarte als separate Ansicht. Die acht bestehenden Arbeitskennungen aus dem Siedlungsregister werden beibehalten; PN-C sowie PC-A, PC-B und PC-C sind vier neue, vorläufige Kennungen. Die zwölf Provinznamen sind freigegeben. Sämtliche Grenzen und die Zuordnung Kareths zu Karethis (PC-B) bleiben Vorschläge. Die zwölf Gebiete sind unterschiedlich groß und bedecken zusammen den entworfenen Landesumriss von 179.800 km² ohne Lücken oder Flächenüberschneidungen.
 
@@ -138,6 +138,8 @@ Die politische Arbeitskarte ergänzt die Landschaftskarte als separate Ansicht. 
 | PS-B | Silveth | Südöstliche Waldregion | 14.700 | S04, S06 |
 | PW-A | Veskara | Westliche Grenzregion | 23.000 | W01 |
 | PW-B | Brelund | Südwestliche Täler | 5.700 | W02 |
+
+**Grenzentwurf 02:** Die vormals durchgehend geraden Ost-West-Grenzen verlaufen nun in sanften, unterschiedlich ausgeprägten Bögen. Alle Grenzknoten, der Landesumriss, die Flächen jeder Provinz und die Zuordnung aller 15 Siedlungen sowie zwölf Hauptorte bleiben rechnerisch unverändert. Der Grenzflussabschnitt bleibt erhalten. Die Bögen sind ein gestalterischer Grenzvorschlag, keine Festlegung natürlicher oder historischer Grenzen.
 
 Die Einzelwerte sind auf 100 km² gerundet; die genaue geometrische Summe beträgt 179.800 km². Einwohnerzahlen und Bezirksgrenzen bleiben offen; Vorschläge zu Provinzhauptorten folgen in der Verkehrskarte. Die insgesamt 144 Bezirke werden nicht automatisch gleichmäßig auf die Provinzen verteilt.
 

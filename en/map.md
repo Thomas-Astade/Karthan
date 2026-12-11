@@ -116,7 +116,7 @@ This calculation establishes only that a village territory model of this magnitu
 
 <a name="provinces"></a>
 
-## The twelve provinces – draft 01
+## The twelve provinces – draft 02
 
 The political working map supplements the landscape map as a separate view. The eight existing working codes from the settlement register are retained; PN-C, PC-A, PC-B and PC-C are four new provisional codes. The twelve province names are approved. All boundaries and the assignment of Kareth to Karethis (PC-B) remain proposals. The twelve regions differ in size and cover the draft national outline of 179,800 km² without gaps or overlapping areas.
 
@@ -148,6 +148,8 @@ A reach of the river north of Kareth forms the proposed boundary between PC-A an
 </details>
 
 <details class="atlas-technical"><summary>Towns and routes</summary>
+
+**Boundary draft 02:** Formerly straight east–west boundaries now follow gentle, varied bends. All boundary junctions, the national outline, each province's area and the allocation of all 15 settlements and twelve seats are preserved mathematically. The shared river reach is unchanged. The bends are a cartographic boundary proposal, not established natural or historical boundaries.
 
 <a name="transport"></a>
 
