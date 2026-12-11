@@ -4,7 +4,7 @@
 
 Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografisch relevanten Angaben der 47 Kapitel von Band I (Archiv v040) und 40 Kapitel von Band II (Archiv v046) sowie den zugehörigen Festlegungen. Beschreibende Namen sind keine Eigennamen; nicht lokalisierte Schauplätze und Ortsgruppen können sich überschneiden. Verbindliche Weltfestlegungen, Romanbelege, Referenzmodelle und unverbindliche Kartenentwürfe werden unterschieden. Das Register wird mit weiteren Handlungsdetails ergänzt.
 
-[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [S](#letter-s) · [V](#letter-v) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
+[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
 
 <a name="letter-a"></a>
 
@@ -152,12 +152,6 @@ Größere Stadt, die die Schausteller in drei Tagen erreichen wollten (Band I, K
 
 [Quelle und Zusammenhang](welt/geografie.md#zahlen)
 
-<a name="schatzkammer"></a>
-
-### Königliche Münzstätte / Anwesen
-
-Das ummauerte Anwesen wird wenige Minuten nach Verlassen der Hauptstadt erreicht (Band II, Kap. 3). Himmelsrichtung und Entfernung offen.
-
 <a name="palast"></a>
 
 ### Königspalast
@@ -202,6 +196,16 @@ Grundsätzlich angenommenes Referenzdorf, nicht als besuchter Handlungsort beleg
 
 [Quelle und Zusammenhang](welt/geografie.md#provinzen)
 
+<a name="letter-r"></a>
+
+## R
+
+<a name="garde-anwesen"></a>
+
+### Ravendirs Anwesen
+
+Das ummauerte Anwesen der königlichen Garde wird wenige Minuten nach Verlassen der Hauptstadt erreicht (Band II, Kap. 3). Himmelsrichtung und Entfernung offen.
+
 <a name="letter-s"></a>
 
 ## S
@@ -218,7 +222,8 @@ Bauwerk nahe dem Königspalast in Kareth; Thomas’ Wohn- und Arbeitsort (Band I
 
 **Art:** Siedlung (unbenannt)  
 **Belegt:** Im Süden Karthans. Elian besucht die Gemeinschaft, in der Borin, Fenna, Jorek und Merovan leben (Band II, Kapitel 16). Zugang über Fluss- und Landreise.  
-**Offen:** S01, 380 Einwohner, 10 km östlich und 125 km südlich von Kareth; 20 km Landweg vom bekannten Anleger. Eigenname offen.
+**Freigegeben:** S01, 380 Einwohner, 10 km östlich und 125 km südlich von Kareth; 20 km Landweg vom bekannten Anleger.  
+**Offen:** Eigenname.
 
 [Quelle und Zusammenhang](quellen/kapitel-16.md)
 

@@ -194,7 +194,8 @@ Reference village accepted in principle, not documented as a visited story locat
 
 **Type:** Settlement (unnamed)  
 **Documented:** In southern Karthan. Elian visits the community in which Borin, Fenna, Jorek and Merovan live (Volume II, Chapter 16). Reached by river and overland travel.  
-**Open:** S01, 380 inhabitants, 10 km east and 125 km south of Kareth; 20 km overland from the known landing. Proper name unknown.
+**Approved:** S01, 380 inhabitants, 10 km east and 125 km south of Kareth; 20 km overland from the known landing.  
+**Open:** Proper name.
 
 [Source and context](quellen/kapitel-16.md)
 
@@ -216,6 +217,12 @@ Reference village accepted in principle, not documented as a visited story locat
 
 ## R
 
+<a name="garde-anwesen"></a>
+
+### Ravendir’s estate
+
+The walled estate of the royal guard is reached a few minutes after leaving the capital (II, ch. 3). Direction and distance unknown.
+
 <a name="fluss"></a>
 
 ### River of the royal journeys south
@@ -231,12 +238,6 @@ Reference village accepted in principle, not documented as a visited story locat
 ### River on Leomar’s map
 
 East of the travellers in Avenor (I, ch. 23); they cross it on a fortified bridge before reaching the border in ch. 25. Name, course and possible connection to the Karthanian river unknown.
-
-<a name="schatzkammer"></a>
-
-### Royal mint / estate
-
-The walled estate is reached a few minutes after leaving the capital (II, ch. 3). Direction and distance unknown.
 
 <a name="palast"></a>
 
