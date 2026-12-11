@@ -258,25 +258,25 @@ The main river rises in the northwestern mountains and receives three tributarie
 
 <a name="avenor-principalities"></a>
 
-## Avenor – principalities, draft 01
+## Avenor – principalities, draft 02
 
-<a href="../images/avenor-principalities-draft-en.svg"><img src="../images/avenor-principalities-draft-en.svg" alt="Avenor – nine principalities, draft 01" style="display:block;width:100%;height:auto"></a>
+<a href="../images/avenor-principalities-draft-en.svg"><img src="../images/avenor-principalities-draft-en.svg" alt="Avenor – nine principalities, draft 02" style="display:block;width:100%;height:auto"></a>
 
 [Open full-size principality map (SVG)](../images/avenor-principalities-draft-en.svg)
 
-The nine differently sized areas form a first geometric proposal based on the approved territorial outline. The partition uses nine geometric reference points and nearest-point allocation. Reference points are not capitals. Historical development and natural boundaries have not yet been considered.
+Draft 02 retains the nine territories of draft 01 and adapts three shared boundaries to the approved terrain model: AV-P01/AV-P04 along the southern mountain margin, AV-P04/AV-P05 along the main river and AV-P06/AV-P09 along the Vaelis. Other boundaries remain geometric proposals. Reference points are not capitals; historical reasons for the borders remain open.
 
 | Code | Area (km²) | Existing settings and crossings |
 | --- | ---: | --- |
-| AV-P01 | 28,727 | – |
+| AV-P01 | 27,433 | – |
 | AV-P02 | 31,770 | Lunavel, Sorelin, Tavelle |
 | AV-P03 | 25,050 | – |
-| AV-P04 | 27,080 | – |
-| AV-P05 | 30,499 | Beloran |
-| AV-P06 | 25,954 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
+| AV-P04 | 29,894 | – |
+| AV-P05 | 28,980 | Beloran |
+| AV-P06 | 25,386 | Ceralune, Lysaven, Mireval, Vaelisar, Drevan |
 | AV-P07 | 26,343 | – |
 | AV-P08 | 29,204 | – |
-| AV-P09 | 25,097 | Rovelane, Sarneth |
+| AV-P09 | 25,665 | Rovelane, Sarneth |
 
 Total area: 249,725 km² (sum of unrounded areas). Names, seats, populations and internal borders remain open until separately approved. The allocation of story locations depends on their still-provisional coordinates.
 

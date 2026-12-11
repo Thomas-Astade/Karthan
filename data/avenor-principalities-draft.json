@@ -1,8 +1,12 @@
 {
   "status": "draft-not-approved",
-  "revision": 1,
-  "source": "data/avenor-outline-draft.json",
-  "method": "Clipped nearest-site (Voronoi) cells. Reference points are geometric seeds, not settlements or capitals.",
+  "revision": 2,
+  "source": {
+    "outline": "data/avenor-outline-draft.json",
+    "terrain": "data/avenor-regional-geography-draft.json",
+    "previous_revision": 1
+  },
+  "method": "Revision 1 geometric partition, with shared edges adapted along southern mountain margin and selected reaches of the central river and Vaelis.",
   "total_area_km2": 249725,
   "principalities": [
     {
@@ -29,6 +33,14 @@
           95.3582555
         ],
         [
+          -760,
+          100
+        ],
+        [
+          -710,
+          75
+        ],
+        [
           -635.5998249,
           48.82662
         ],
@@ -37,7 +49,7 @@
           83.6390102
         ]
       ],
-      "area_km2": 28727.379,
+      "area_km2": 27432.604,
       "name": null,
       "seat": null,
       "population": null,
@@ -173,6 +185,14 @@
           48.82662
         ],
         [
+          -710,
+          75
+        ],
+        [
+          -760,
+          100
+        ],
+        [
           -810.0934579,
           95.3582555
         ],
@@ -195,9 +215,17 @@
         [
           -648.7847791,
           -73.1342062
+        ],
+        [
+          -615,
+          -20
+        ],
+        [
+          -640,
+          45
         ]
       ],
-      "area_km2": 27080.183,
+      "area_km2": 29894.043,
       "name": null,
       "seat": null,
       "population": null,
@@ -228,6 +256,14 @@
           48.82662
         ],
         [
+          -640,
+          45
+        ],
+        [
+          -615,
+          -20
+        ],
+        [
           -648.7847791,
           -73.1342062
         ],
@@ -240,7 +276,7 @@
           -76.7825112
         ]
       ],
-      "area_km2": 30498.592,
+      "area_km2": 28979.507,
       "name": null,
       "seat": null,
       "population": null,
@@ -299,9 +335,17 @@
         [
           -438.3333333,
           -83.9285714
+        ],
+        [
+          -380,
+          -90
+        ],
+        [
+          -351,
+          -42
         ]
       ],
-      "area_km2": 25953.72,
+      "area_km2": 25386.114,
       "name": null,
       "seat": null,
       "population": null,
@@ -464,6 +508,14 @@
           -45.9782609
         ],
         [
+          -351,
+          -42
+        ],
+        [
+          -380,
+          -90
+        ],
+        [
           -438.3333333,
           -83.9285714
         ],
@@ -480,7 +532,7 @@
           -170
         ]
       ],
-      "area_km2": 25097.357,
+      "area_km2": 25664.963,
       "name": null,
       "seat": null,
       "population": null,
@@ -509,7 +561,10 @@
     "area_sum_matches_approved_outline": true,
     "cell_seeds_inside": true,
     "no_proper_self_crossing": true,
-    "all_11_avenorian_places_assigned": true
+    "no_proper_partition_edge_crossings": true,
+    "no_edge_midpoints_inside_other_cells": true,
+    "all_previous_location_assignments_retained": true,
+    "coordinate_tolerance_km": 0.00001
   },
   "constraints": {
     "names": null,
@@ -518,5 +573,145 @@
     "history": null,
     "terrain_based_boundaries": null
   },
-  "note": "First geometric partition only. No historical explanation, political relationships or exact border survey implied."
+  "note": "Draft revision 2; natural boundary sections are proposed, not historical treaties. Names, capitals, populations and history remain open.",
+  "natural_boundary_changes": [
+    {
+      "pair": [
+        "AV-P01",
+        "AV-P04"
+      ],
+      "via": [
+        [
+          -760,
+          100
+        ],
+        [
+          -710,
+          75
+        ]
+      ],
+      "de": "Gebirgssüdrand",
+      "en": "southern mountain margin",
+      "old_edge": [
+        [
+          -810.0934579,
+          95.3582555
+        ],
+        [
+          -635.5998249,
+          48.82662
+        ]
+      ],
+      "new_edge": [
+        [
+          -810.0934579,
+          95.3582555
+        ],
+        [
+          -760,
+          100
+        ],
+        [
+          -710,
+          75
+        ],
+        [
+          -635.5998249,
+          48.82662
+        ]
+      ]
+    },
+    {
+      "pair": [
+        "AV-P04",
+        "AV-P05"
+      ],
+      "via": [
+        [
+          -640,
+          45
+        ],
+        [
+          -615,
+          -20
+        ]
+      ],
+      "de": "Hauptfluss",
+      "en": "main river",
+      "old_edge": [
+        [
+          -635.5998249,
+          48.82662
+        ],
+        [
+          -648.7847791,
+          -73.1342062
+        ]
+      ],
+      "new_edge": [
+        [
+          -635.5998249,
+          48.82662
+        ],
+        [
+          -640,
+          45
+        ],
+        [
+          -615,
+          -20
+        ],
+        [
+          -648.7847791,
+          -73.1342062
+        ]
+      ]
+    },
+    {
+      "pair": [
+        "AV-P06",
+        "AV-P09"
+      ],
+      "via": [
+        [
+          -351,
+          -42
+        ],
+        [
+          -380,
+          -90
+        ]
+      ],
+      "de": "Vaelis",
+      "en": "Vaelis",
+      "old_edge": [
+        [
+          -261.2318841,
+          -45.9782609
+        ],
+        [
+          -438.3333333,
+          -83.9285714
+        ]
+      ],
+      "new_edge": [
+        [
+          -261.2318841,
+          -45.9782609
+        ],
+        [
+          -351,
+          -42
+        ],
+        [
+          -380,
+          -90
+        ],
+        [
+          -438.3333333,
+          -83.9285714
+        ]
+      ]
+    }
+  ]
 }
