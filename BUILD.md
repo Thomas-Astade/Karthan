@@ -26,3 +26,7 @@ Die bisherige Schnittstelle mit --require-production und Manifest-Schema 1 entf�
 Der Generator erzeugt je Sprache einen lokalen Suchindex aus den aufbereiteten HTML-Hauptinhalten. Die technische Dokumentation bleibt ausgeschlossen. Die Suche läuft ohne Serverdienst, externe Bibliothek oder Übermittlung der Suchbegriffe im Browser. Dynamisch dargestellte Chronikereignisse sind weiterhin über die eigene Chronik-Suche zugänglich.
 
 Version 0.11.1: responsive search form and result cards, accent-insensitive highlighting with original text offsets, excerpts at whitespace boundaries, and links to the nearest preceding heading. Existing heading IDs are retained; missing IDs are generated. Search index targets are checked by the build tests and search interaction by browser tests.
+
+## Git-Kennung / Git revision (0.11.2)
+
+Jede erzeugte HTML-Seite zeigt in der Fußzeile die ersten zehn Zeichen des tatsächlich ausgecheckten Git-Commits, mit Link zum vollständigen Commit auf GitHub. Das Manifest enthält zusätzlich `git_commit` (vollständige ID) und `git_dirty` (lokale Änderungen in den Eingabebereichen). Nicht versionierte Eingaben werden bei der Prüfung berücksichtigt; ignorierte Dateien bleiben ausgenommen. Bei fehlender Git-Information wird die Kennung ausdrücklich als unbekannt angezeigt (`null` im Manifest). Ein Build ohne Git bleibt möglich. Die Kennung bezeichnet den Quellstand, nicht den Veröffentlichungszeitpunkt. Die Upload-Schnittstelle bleibt unverändert.

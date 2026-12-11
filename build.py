@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.11.1'
+VERSION = '0.11.2'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -433,7 +433,49 @@ def search_pages(pages, out):
         page.select_one('header nav').append(link)
 
 
+def git_revision():
+    """Identify the actual source checkout, never the build or upload time."""
+    def git(*args):
+        return subprocess.check_output(['git', '-C', str(ROOT), *args],
+                                       stderr=subprocess.DEVNULL, text=True).strip()
+    try:
+        if Path(git('rev-parse', '--show-toplevel')).resolve() != ROOT.resolve():
+            return None, None
+        commit = git('rev-parse', '--verify', 'HEAD')
+        if not re.fullmatch(r'[0-9a-f]{40}', commit):
+            return None, None
+        # Include untracked input files, but not runtime locks or build output.
+        dirty = bool(git('status', '--porcelain', '--untracked-files=normal', '--',
+                         'build.py', 'de', 'en', 'templates', 'assets', 'data', 'technik', 'tests'))
+        return commit, dirty
+    except (OSError, subprocess.CalledProcessError):
+        return None, None
+
+
+def revision_footer(page, commit, dirty):
+    footer = page.footer
+    if footer is None:
+        footer = page.new_tag('footer')
+        page.body.append(footer)
+    german = page.html.get('lang') != 'en'
+    label = page.new_tag('span', attrs={'class': 'git-revision'})
+    if footer.get_text(strip=True):
+        label.append(' · ')
+    label.append('Git: ')
+    if commit:
+        link = page.new_tag('a', href='https://github.com/Thomas-Astade/Karthan/commit/' + commit,
+                            title=commit)
+        link.string = commit[:10]
+        label.append(link)
+        if dirty:
+            label.append(' (lokal geändert)' if german else ' (local changes)')
+    else:
+        label.append('unbekannt' if german else 'unknown')
+    footer.append(label)
+
+
 def build(out):
+    commit, dirty = git_revision()
     pages={}
     for lang in LANGS:
         for p in (ROOT/lang).rglob('*.md'):
@@ -454,6 +496,7 @@ def build(out):
     for dest,s in pages.items():
         if dest.split('/')[0] not in DOCUMENTATION_AREAS:
             normalize_navigation(s)
+        revision_footer(s, commit, dirty)
         rewrite(s);normalize_metadata(s,dest);robots_metadata(s,dest);p=out/dest;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(str(s),encoding='utf-8')
     for category in ('css','js'):
         for p in (ROOT/'assets'/category).iterdir():shutil.copyfile(p,out/p.name)
@@ -507,7 +550,7 @@ def build(out):
     sitemap(out, pages)
     legacy=validate_legacy_paths(out)
     (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://astade.de/romane/sitemap.xml\n',encoding='utf-8')
-    (out/'build-info.json').write_text(json.dumps({'schema_version':2,'generator':'Karthan','generator_version':VERSION,'pages':len(pages),'local_links_checked':count,'anchors_checked':anchors,'legacy_paths_checked':legacy,'events':len(events)},indent=2)+'\n')
+    (out/'build-info.json').write_text(json.dumps({'schema_version':2,'generator':'Karthan','generator_version':VERSION,'git_commit':commit,'git_dirty':dirty,'pages':len(pages),'local_links_checked':count,'anchors_checked':anchors,'legacy_paths_checked':legacy,'events':len(events)},indent=2)+'\n')
     print(f'Generated: {len(pages)} HTML pages, {count} local links, {anchors} fragment links, {len(events)} events.')
 
 
