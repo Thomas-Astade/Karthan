@@ -45,7 +45,9 @@
       "existing_code": false,
       "settlements": [],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Theskor",
+      "name_status": "approved"
     },
     {
       "id": "PN-A",
@@ -90,7 +92,9 @@
         "N02"
       ],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Drauketh",
+      "name_status": "approved"
     },
     {
       "id": "PN-B",
@@ -139,7 +143,9 @@
         "N04"
       ],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Skaldrin",
+      "name_status": "approved"
     },
     {
       "id": "PW-A",
@@ -195,7 +201,9 @@
         "W01"
       ],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Veskara",
+      "name_status": "approved"
     },
     {
       "id": "PO-B",
@@ -247,7 +255,9 @@
         "O03"
       ],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Ruskath",
+      "name_status": "approved"
     },
     {
       "id": "PO-A",
@@ -308,7 +318,9 @@
         "O02"
       ],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Talmek",
+      "name_status": "approved"
     },
     {
       "id": "PC-A",
@@ -362,7 +374,9 @@
       "existing_code": false,
       "settlements": [],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Eldrunmark",
+      "name_status": "approved"
     },
     {
       "id": "PC-B",
@@ -432,7 +446,9 @@
       "existing_code": false,
       "settlements": [],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Karethis",
+      "name_status": "approved"
     },
     {
       "id": "PC-C",
@@ -470,7 +486,9 @@
       "existing_code": false,
       "settlements": [],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Velmora",
+      "name_status": "approved"
     },
     {
       "id": "PW-B",
@@ -514,7 +532,9 @@
         "W02"
       ],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Brelund",
+      "name_status": "approved"
     },
     {
       "id": "PS-A",
@@ -569,7 +589,9 @@
         "S05"
       ],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Nemor",
+      "name_status": "approved"
     },
     {
       "id": "PS-B",
@@ -614,7 +636,9 @@
         "S06"
       ],
       "population": null,
-      "capital": null
+      "capital": null,
+      "name": "Silveth",
+      "name_status": "approved"
     }
   ],
   "capital_assignment_proposal": "PC-B",

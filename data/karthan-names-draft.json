@@ -1,5 +1,5 @@
 {
-  "status": "draft-not-approved",
+  "status": "approved",
   "revision": 1,
   "proper_names_in_all_languages": true,
   "landscape_names": [
@@ -88,5 +88,6 @@
       "de/places.md"
     ]
   },
-  "note": "Naming proposals only. No canonical name changes, no map label changes, no invented etymologies."
+  "note": "Names approved by the author; all proposed geographical geometry remains provisional.",
+  "approval_date": "2026-12-11"
 }

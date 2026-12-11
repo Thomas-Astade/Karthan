@@ -6,7 +6,7 @@
 
 Source-based working register for the world map, checked against geographically relevant details in all 47 chapters of Volume I (archive v040) and 40 chapters of Volume II (archive v046) and their associated decisions. Descriptive names are not proper names; unlocated scenes and groups may overlap. Binding world decisions, manuscript evidence, reference models and non-binding drafts are distinguished. The register will be supplemented as further details emerge.
 
-[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
+[A](#letter-a) · [B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [H](#letter-h) · [I](#letter-i) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [Province names](#province-names) · [Settlement coordinates](#settlements) · [Spatial relationships](#relations) · [Open mapping questions](#mapping)
 
 <a name="letter-a"></a>
 
@@ -92,9 +92,27 @@ Building near the royal palace in Kareth; Thomas’s residence and workplace (I,
 
 In Avenor; after crossing the border, Dorena continues by wagon (II, ch. 13). Name and distance unknown.
 
+<a name="draukar"></a>
+
+### Draukar
+
+**Type:** Mountain range in northern Karthan.  
+**Approved:** Name Draukar. The northern settlement descriptions document mountain valleys and high terrain. Exact extent and elevations remain open. [Working map](map.md).
+
 <a name="letter-e"></a>
 
 ## E
+
+<a name="fluss"></a>
+
+### Eldrun
+
+**Type:** Main river  
+**Documented:** Navigable connection from Kareth towards the south. The outward journey is downstream, the return upstream (Volume II, Chapters 15–19).  
+**Approved:** Name Eldrun.  
+**Open:** Source, mouth, precise course, tributaries and identity with the river involved in the irrigation dispute.
+
+[Source and context](welt/verkehr.md#wasser)
 
 <a name="heimatdorf"></a>
 
@@ -211,7 +229,8 @@ Reference village accepted in principle, not documented as a visited story locat
 
 **Type:** Administrative areas (group)  
 **Documented:** Twelve historically developed provinces of unequal size; a river links several provinces economically (Volume II, Chapters 6 and 8).  
-**Open:** Names, boundaries, areas, chief towns and adjacency. Equal areas have not been established.
+**Approved:** Brelund, Drauketh, Eldrunmark, Karethis, Nemor, Ruskath, Silveth, Skaldrin, Talmek, Theskor, Velmora, Veskara.  
+**Open:** Boundaries, areas, chief towns and adjacency. [Political working map](map.md#provinces).
 
 [Source and context](welt/geografie.md#provinzen)
 
@@ -224,16 +243,6 @@ Reference village accepted in principle, not documented as a visited story locat
 ### Ravendir’s estate
 
 The walled estate of the royal guard is reached a few minutes after leaving the capital (II, ch. 3). Direction and distance unknown.
-
-<a name="fluss"></a>
-
-### River of the royal journeys south
-
-**Type:** Waterway (unnamed)  
-**Documented:** Navigable connection from Kareth towards the south. The outward journey is downstream, the return upstream (Volume II, Chapters 15–19).  
-**Open:** Name, source, mouth, course, tributaries and whether it is the river involved in the irrigation dispute.
-
-[Source and context](welt/verkehr.md#wasser)
 
 <a name="avenor-fluss"></a>
 
@@ -271,11 +280,17 @@ Near the entertainers’ location in Avenor (I, ch. 8). Name and exact position 
 
 [Source and context](quellen/kapitel-40.md)
 
+<a name="province-names"></a>
+
+## Province names
+
+PC-A: Eldrunmark · PC-B: Karethis · PC-C: Velmora · PN-A: Drauketh · PN-B: Skaldrin · PN-C: Theskor · PO-A: Talmek · PO-B: Ruskath · PS-A: Nemor · PS-B: Silveth · PW-A: Veskara · PW-B: Brelund
+
 <a name="settlements"></a>
 
 ## Approved positions of the 15 settlements
 
-Relative coordinates in kilometres from Kareth (0/0), east and north positive. Rounded, not road distances. Provincial identifiers are working codes for eight existing provinces, not new names or borders. Source: U004 settlement and travel approval v001; southern journey confirmed in decisions v045 and Volume II, ch. 40.
+Relative coordinates in kilometres from Kareth (0/0), east and north positive. Rounded, not road distances. Provincial codes refer to eight of the twelve now named provinces; assignments remain unchanged. Source: U004 settlement and travel approval v001; southern journey confirmed in decisions v045 and Volume II, ch. 40.
 
 | ID | Population | E (km) | N (km) | Province | Setting | Access |
 | --- | ---: | ---: | ---: | --- | --- | --- |

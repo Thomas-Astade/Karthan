@@ -1,0 +1,86 @@
+{
+  "status": "draft-not-approved",
+  "revision": 1,
+  "proposals": [
+    {
+      "province": "PC-A",
+      "name": "Feldaris",
+      "seat_id": "H-PC-A",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PC-B",
+      "name": "Kareth",
+      "seat_id": "Kareth",
+      "status": "established-name"
+    },
+    {
+      "province": "PC-C",
+      "name": "Velmorath",
+      "seat_id": "H-PC-C",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PN-A",
+      "name": "Keldros",
+      "seat_id": "H-PN-A",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PN-B",
+      "name": "Vardek",
+      "seat_id": "H-PN-B",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PN-C",
+      "name": "Marneth",
+      "seat_id": "H-PN-C",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PO-A",
+      "name": "Talmera",
+      "seat_id": "H-PO-A",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PO-B",
+      "name": "Ruskell",
+      "seat_id": "H-PO-B",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PS-A",
+      "name": "Nemrath",
+      "seat_id": "H-PS-A",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PS-B",
+      "name": "Ildesk",
+      "seat_id": "H-PS-B",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PW-A",
+      "name": "Othrek",
+      "seat_id": "H-PW-A",
+      "status": "draft-not-approved"
+    },
+    {
+      "province": "PW-B",
+      "name": "Brelvik",
+      "seat_id": "H-PW-B",
+      "status": "draft-not-approved"
+    }
+  ],
+  "checks": {
+    "archive_text_files": 430,
+    "exact_matches_for_new_names": 0,
+    "repository_registers": [
+      "de/characters.md",
+      "de/places.md"
+    ]
+  }
+}

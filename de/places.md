@@ -6,7 +6,7 @@
 
 Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografisch relevanten Angaben der 47 Kapitel von Band I (Archiv v040) und 40 Kapitel von Band II (Archiv v046) sowie den zugehörigen Festlegungen. Beschreibende Namen sind keine Eigennamen; nicht lokalisierte Schauplätze und Ortsgruppen können sich überschneiden. Verbindliche Weltfestlegungen, Romanbelege, Referenzmodelle und unverbindliche Kartenentwürfe werden unterschieden. Das Register wird mit weiteren Handlungsdetails ergänzt.
 
-[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
+[A](#letter-a) · [B](#letter-b) · [D](#letter-d) · [E](#letter-e) · [F](#letter-f) · [G](#letter-g) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [P](#letter-p) · [R](#letter-r) · [S](#letter-s) · [V](#letter-v) · [Provinznamen](#province-names) · [Siedlungskoordinaten](#settlements) · [Lagebeziehungen](#relations) · [Offene Kartenfragen](#mapping)
 
 <a name="letter-a"></a>
 
@@ -52,9 +52,27 @@ Der betroffene Flussabschnitt bildet die Provinzgrenze; Wasserentnahme auf Gebie
 
 In Avenor; nach der Grenzüberquerung setzt Dorena ihre Reise mit einem Fuhrwerk fort (Band II, Kap. 13). Name und Entfernung unbekannt.
 
+<a name="draukar"></a>
+
+### Draukar
+
+**Art:** Gebirge im Norden Karthans.  
+**Freigegeben:** Name Draukar. Die nördlichen Siedlungsbeschreibungen belegen Gebirgstäler und Hochlagen. Die genaue Ausdehnung und Höhen bleiben offen. [Arbeitskarte](map.md).
+
 <a name="letter-e"></a>
 
 ## E
+
+<a name="fluss"></a>
+
+### Eldrun
+
+**Art:** Hauptfluss  
+**Belegt:** Schiffbare Verbindung von Kareth in Richtung Süden. Die Hinfahrt erfolgt flussabwärts, die Rückfahrt gegen die Strömung (Band II, Kapitel 15–19).  
+**Freigegeben:** Name Eldrun.  
+**Offen:** Quelle, Mündung, genauer Verlauf, Nebenflüsse und Identität mit dem Fluss des Bewässerungsstreits.
+
+[Quelle und Zusammenhang](welt/verkehr.md#wasser)
 
 <a name="heimatdorf"></a>
 
@@ -75,16 +93,6 @@ In Avenor; nach der Grenzüberquerung setzt Dorena ihre Reise mit einem Fuhrwerk
 ### Fluss auf Leomars Karte
 
 Östlich der Reisenden in Avenor (Band I, Kap. 23); in Kap. 25 überqueren sie ihn auf einer befestigten Brücke vor Erreichen der Grenze. Name, Verlauf und mögliche Verbindung zum karthanischen Fluss offen.
-
-<a name="fluss"></a>
-
-### Fluss der königlichen Südreisen
-
-**Art:** Gewässer (unbenannt)  
-**Belegt:** Schiffbare Verbindung von Kareth in Richtung Süden. Die Hinfahrt erfolgt flussabwärts, die Rückfahrt gegen die Strömung (Band II, Kapitel 15–19).  
-**Offen:** Name, Quelle, Mündung, Verlauf, Nebenflüsse und Identität mit dem Fluss des Bewässerungsstreits.
-
-[Quelle und Zusammenhang](welt/verkehr.md#wasser)
 
 <a name="letter-g"></a>
 
@@ -194,7 +202,8 @@ Grundsätzlich angenommenes Referenzdorf, nicht als besuchter Handlungsort beleg
 
 **Art:** Verwaltungsgebiete (Ortsgruppe)  
 **Belegt:** Zwölf historisch gewachsene, unterschiedlich große Provinzen; ein Fluss verbindet mehrere Provinzen wirtschaftlich (Band II, Kapitel 6 und 8).  
-**Offen:** Namen, Grenzen, Flächen, Hauptorte und Nachbarschaften. Keine Gleichverteilung der Fläche festgelegt.
+**Freigegeben:** Brelund, Drauketh, Eldrunmark, Karethis, Nemor, Ruskath, Silveth, Skaldrin, Talmek, Theskor, Velmora, Veskara.  
+**Offen:** Grenzen, Flächen, Hauptorte und Nachbarschaften. [Politische Arbeitskarte](map.md#provinces).
 
 [Quelle und Zusammenhang](welt/geografie.md#provinzen)
 
@@ -267,11 +276,17 @@ Band I, Kap. 27: etwa einen halben Tagesritt südöstlich des Ortes der Nachfrag
 
 Band II, Kap. 36 nennt vier Grenzorte, an denen sechs Händler tätig waren. Nicht automatisch vier Grenzübergänge; Namen und Identität mit anderen Grenzorten offen.
 
+<a name="province-names"></a>
+
+## Provinznamen
+
+PC-A: Eldrunmark · PC-B: Karethis · PC-C: Velmora · PN-A: Drauketh · PN-B: Skaldrin · PN-C: Theskor · PO-A: Talmek · PO-B: Ruskath · PS-A: Nemor · PS-B: Silveth · PW-A: Veskara · PW-B: Brelund
+
 <a name="settlements"></a>
 
 ## Freigegebene Lage der 15 Siedlungen
 
-Relative Koordinaten in Kilometern zu Kareth (0/0), Ost und Nord positiv. Gerundet, keine Straßenentfernungen. Provinzkennungen sind Arbeitskennungen für acht bestehende Provinzen, keine neuen Namen oder Grenzen. Grundlage: U004_Siedlungslagen_und_Reisefreigabe_v001; südliche Reise bestätigt in Festlegungen v045 und Band II, Kapitel 40.
+Relative Koordinaten in Kilometern zu Kareth (0/0), Ost und Nord positiv. Gerundet, keine Straßenentfernungen. Die Provinzkennungen verweisen auf acht der zwölf inzwischen benannten Provinzen; die Zuordnungen bleiben erhalten. Grundlage: U004_Siedlungslagen_und_Reisefreigabe_v001; südliche Reise bestätigt in Festlegungen v045 und Band II, Kapitel 40.
 
 | ID | Einwohner | E (km) | N (km) | Provinz | Lage | Zugang |
 | --- | ---: | ---: | ---: | --- | --- | --- |

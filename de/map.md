@@ -33,9 +33,9 @@ Avenor liegt nach den Romanen westlich von Karthan. Zwei bewachte Übergänge si
 
 Die Beschriftung Avenors kennzeichnet lediglich seine belegte Richtung. Weder seine Fläche noch seine äußeren Grenzen oder die Grenzen seiner Fürstentümer werden festgelegt. Die Lage der beiden Grenzübergänge, ihre Entfernung zueinander und ihre Straßenanbindungen bleiben offen; es werden keine Übergänge als Punkte erfunden. Auch die Identität der vier später genannten Grenzorte mit den Übergängen ist nicht gesichert.
 
-## Nördliches Gebirge – Entwurf 01
+## Draukar – Gebirgsentwurf 01
 
-Das Vorhandensein einer Gebirgslandschaft im Norden ist durch die freigegebenen Siedlungsbeschreibungen belegt. Ihre genaue Ausdehnung, die Höhen und die Gebirgsnamen sind dagegen nicht festgelegt.
+Das Vorhandensein einer Gebirgslandschaft im Norden ist durch die freigegebenen Siedlungsbeschreibungen belegt. Der Name Draukar ist freigegeben; genaue Ausdehnung und Höhen bleiben offen.
 
 | Siedlung | Festgelegte Lage |
 | --- | --- |
@@ -48,9 +48,9 @@ Das Vorhandensein einer Gebirgslandschaft im Norden ist durch die freigegebenen 
 
 Der vorgeschlagene Gebirgsumriss ändert weder Landesfläche noch Siedlungslagen. Ein Höhenmodell, Wasserscheiden, Flussquellen und Gebirgspässe sind noch nicht festgelegt. Insbesondere ist der bei N03 belegte Gebirgsfluss nicht automatisch der Hauptfluss bei Kareth.
 
-## Flusssystem – Entwurf 01
+## Eldrun – Flusssystementwurf 01
 
-Der Fluss bei Kareth führt flussabwärts nach Süden. Die königliche Schiffsreise zum Anleger dauert zwei Reisetage und umfasst ungefähr 130 km (Band II, Kapitel 40); von dort beträgt der Landweg nach S01 rund 20 km (freigegebene Siedlungslagen). Diese Entfernungen sind Wegstrecken, keine Luftlinien. Bei N03 ist ein Gebirgsfluss und bei S03 ein Nebenfluss belegt; ihre Verbindung mit dem Fluss bei Kareth ist nicht festgelegt.
+Der Eldrun führt bei Kareth flussabwärts nach Süden; sein Name ist freigegeben. Die königliche Schiffsreise zum Anleger dauert zwei Reisetage und umfasst ungefähr 130 km (Band II, Kapitel 40); von dort beträgt der Landweg nach S01 rund 20 km (freigegebene Siedlungslagen). Diese Entfernungen sind Wegstrecken, keine Luftlinien. Bei N03 ist ein Gebirgsfluss und bei S03 ein Nebenfluss belegt; ihre Verbindung mit dem Fluss bei Kareth ist nicht festgelegt.
 
 **Vorschlag:** Ein Fluss entspringt im nördlichen Gebirge, führt durch Kareth und verlässt den entworfenen Landesumriss im Süden. Der vorgeschlagene Anleger liegt bei (−8, −119) km; ein kurzer Landweg verbindet ihn mit S01. Zwei kleinere Zuflüsse verlaufen in der Nähe von N03 und S03. Alle blauen gestrichelten Linien sind Entwürfe; der kräftigere Abschnitt kennzeichnet die modellierte Strecke der belegten Schiffsreise. Die braun gepunktete Linie am Anleger ist nur der vorgeschlagene kurze Landweg nach S01, kein vermessener Straßenverlauf.
 
@@ -59,7 +59,7 @@ Der Fluss bei Kareth führt flussabwärts nach Süden. Die königliche Schiffsre
 | Kareth–Anleger, auf dem Fluss | ca. 130 km | 129,5 km |
 | Anleger–S01, auf dem Landweg | ca. 20 km | 19,9 km |
 
-Die Werte ergeben sich aus der Summe der geraden Teilstrecken der Kartenlinien. Es handelt sich nicht um genauere Romanangaben. Der entworfene Fluss berührt keine bereits festgelegten Staatsgrenzen außer am vorgeschlagenen südlichen Austritt. Außerhalb Karthans bleiben sein Verlauf und seine Mündung offen; ein Meer wird damit nicht vorausgesetzt. Auch Namen, Höhenprofil, Wasserführung, weitere Schiffbarkeit und die Verbindung mit dem Fluss des Bewässerungsstreits bleiben offen. Ein möglicher Grenzflussabschnitt für den Bewässerungsstreit wird im Provinzentwurf beschrieben.
+Die Werte ergeben sich aus der Summe der geraden Teilstrecken der Kartenlinien. Es handelt sich nicht um genauere Romanangaben. Der entworfene Fluss berührt keine bereits festgelegten Staatsgrenzen außer am vorgeschlagenen südlichen Austritt. Außerhalb Karthans bleiben sein Verlauf und seine Mündung offen; ein Meer wird damit nicht vorausgesetzt. Auch Nebenflussnamen, Höhenprofil, Wasserführung, weitere Schiffbarkeit und die Verbindung mit dem Fluss des Bewässerungsstreits bleiben offen. Ein möglicher Grenzflussabschnitt für den Bewässerungsstreit wird im Provinzentwurf beschrieben.
 
 ## Waldgebiete und Landwirtschaft – Entwurf 01
 
@@ -94,26 +94,26 @@ Dieses Rechenbeispiel belegt lediglich, dass ein Dorfgebietsmodell dieser Größ
 
 ## Die zwölf Provinzen – Entwurf 01
 
-Die politische Arbeitskarte ergänzt die Landschaftskarte als separate Ansicht. Die acht bestehenden Arbeitskennungen aus dem Siedlungsregister werden beibehalten; PN-C sowie PC-A, PC-B und PC-C sind vier neue, vorläufige Kennungen. Sämtliche Grenzen und die Zuordnung Kareths zu PC-B sind Vorschläge, keine neuen Weltfestlegungen. Die zwölf Gebiete sind unterschiedlich groß und bedecken zusammen den entworfenen Landesumriss von 179.800 km² ohne Lücken oder Flächenüberschneidungen.
+Die politische Arbeitskarte ergänzt die Landschaftskarte als separate Ansicht. Die acht bestehenden Arbeitskennungen aus dem Siedlungsregister werden beibehalten; PN-C sowie PC-A, PC-B und PC-C sind vier neue, vorläufige Kennungen. Die zwölf Provinznamen sind freigegeben. Sämtliche Grenzen und die Zuordnung Kareths zu Karethis (PC-B) bleiben Vorschläge. Die zwölf Gebiete sind unterschiedlich groß und bedecken zusammen den entworfenen Landesumriss von 179.800 km² ohne Lücken oder Flächenüberschneidungen.
 
 <a href="../images/karthan-provinces-draft-de.svg"><img src="../images/karthan-provinces-draft-de.svg" alt="Politische Arbeitskarte mit zwölf Provinzen" style="display:block;width:100%;height:auto"></a>
 
 [Politische Karte in voller Größe öffnen (SVG)](../images/karthan-provinces-draft-de.svg)
 
-| Kennung | Vorgeschlagene Lage | Fläche ca. (km²) | Bekannte Siedlungen |
-| --- | --- | ---: | --- |
-| PC-A | Westliches Mittelland | 17.400 | — |
-| PC-B | Kareth und östliches Mittelland | 28.300 | — · Kareth |
-| PC-C | Südwestliches Mittelland | 9.600 | — |
-| PN-A | Westliches Gebirge | 15.000 | N01, N02 |
-| PN-B | Östliches Gebirge | 14.200 | N03, N04 |
-| PN-C | Nordwestlicher Rand | 4.900 | — |
-| PO-A | Östliches Hügelland | 19.800 | O01, O02 |
-| PO-B | Östlicher Rand | 8.300 | O03 |
-| PS-A | Südliche Waldregion | 19.100 | S01, S02, S03, S05 |
-| PS-B | Südöstliche Waldregion | 14.700 | S04, S06 |
-| PW-A | Westliche Grenzregion | 23.000 | W01 |
-| PW-B | Südwestliche Täler | 5.700 | W02 |
+| Kennung | Freigegebener Name | Vorgeschlagene Lage | Fläche ca. (km²) | Bekannte Siedlungen |
+| --- | --- | --- | ---: | --- |
+| PC-A | Eldrunmark | Westliches Mittelland | 17.400 | — |
+| PC-B | Karethis | Kareth und östliches Mittelland | 28.300 | — · Kareth |
+| PC-C | Velmora | Südwestliches Mittelland | 9.600 | — |
+| PN-A | Drauketh | Westliches Gebirge | 15.000 | N01, N02 |
+| PN-B | Skaldrin | Östliches Gebirge | 14.200 | N03, N04 |
+| PN-C | Theskor | Nordwestlicher Rand | 4.900 | — |
+| PO-A | Talmek | Östliches Hügelland | 19.800 | O01, O02 |
+| PO-B | Ruskath | Östlicher Rand | 8.300 | O03 |
+| PS-A | Nemor | Südliche Waldregion | 19.100 | S01, S02, S03, S05 |
+| PS-B | Silveth | Südöstliche Waldregion | 14.700 | S04, S06 |
+| PW-A | Veskara | Westliche Grenzregion | 23.000 | W01 |
+| PW-B | Brelund | Südwestliche Täler | 5.700 | W02 |
 
 Die Einzelwerte sind auf 100 km² gerundet; die genaue geometrische Summe beträgt 179.800 km². Einwohnerzahlen und Bezirksgrenzen bleiben offen; Vorschläge zu Provinzhauptorten folgen in der Verkehrskarte. Die insgesamt 144 Bezirke werden nicht automatisch gleichmäßig auf die Provinzen verteilt.
 

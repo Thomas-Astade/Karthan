@@ -158,5 +158,7 @@
   ],
   "elevations": null,
   "watersheds": null,
-  "passes": null
+  "passes": null,
+  "name": "Draukar",
+  "name_status": "approved"
 }

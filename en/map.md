@@ -33,9 +33,9 @@ The novels establish Avenor west of Karthan. Two guarded crossings are documente
 
 The label Avenor indicates only its documented direction. Neither its area nor its outer borders or internal principality boundaries are established. The positions of the two crossings, the distance between them and their road connections remain open; no invented crossing points are plotted. The identity of the four later-mentioned border locations with the crossings is also unconfirmed.
 
-## Northern mountains – draft 01
+## Draukar – mountain draft 01
 
-Mountainous terrain in the north is documented in the approved settlement descriptions. Its exact extent, elevations and names have not been established.
+Mountainous terrain in the north is documented in the approved settlement descriptions. The name Draukar is approved; exact extent and elevations remain open.
 
 | Settlement | Established setting |
 | --- | --- |
@@ -48,9 +48,9 @@ Mountainous terrain in the north is documented in the approved settlement descri
 
 The proposed mountain outline changes neither territorial area nor settlement positions. An elevation model, watersheds, river sources and passes remain undefined. In particular, the mountain river documented at N03 is not automatically the main river at Kareth.
 
-## River system – draft 01
+## Eldrun – river system draft 01
 
-The river at Kareth flows downstream towards the south. The royal voyage to the landing takes two travel days and covers approximately 130 km (Volume II, Chapter 40); the overland journey from there to S01 is about 20 km (approved settlement positions). These are travel distances, not straight-line distances. A mountain river at N03 and a tributary at S03 are documented; their connection with the river at Kareth is not established.
+The Eldrun flows downstream towards the south at Kareth; its name is approved. The royal voyage to the landing takes two travel days and covers approximately 130 km (Volume II, Chapter 40); the overland journey from there to S01 is about 20 km (approved settlement positions). These are travel distances, not straight-line distances. A mountain river at N03 and a tributary at S03 are documented; their connection with the river at Kareth is not established.
 
 **Proposal:** A river rises in the northern mountains, passes through Kareth and leaves the proposed national outline in the south. The proposed landing is at (−8, −119) km; a short overland route connects it to S01. Two smaller tributaries pass near N03 and S03. All dashed blue lines are drafts; the heavier segment represents the modelled reach of the documented voyage. The dotted brown line at the landing is only a proposed short overland route to S01, not a surveyed road.
 
@@ -59,7 +59,7 @@ The river at Kareth flows downstream towards the south. The royal voyage to the 
 | Kareth–landing, by river | approx. 130 km | 129.5 km |
 | Landing–S01, overland | approx. 20 km | 19.9 km |
 
-These values are calculated by summing straight segments of the map lines. They are not more precise narrative facts. The proposed river touches the draft national outline only at its southern exit. Beyond Karthan its course and mouth remain open; no sea is presumed. Names, elevation profile, discharge, further navigability and the connection with the river in the irrigation dispute also remain open. A possible border river reach for the irrigation dispute is described in the provincial draft.
+These values are calculated by summing straight segments of the map lines. They are not more precise narrative facts. The proposed river touches the draft national outline only at its southern exit. Beyond Karthan its course and mouth remain open; no sea is presumed. Tributary names, elevation profile, discharge, further navigability and the connection with the river in the irrigation dispute also remain open. A possible border river reach for the irrigation dispute is described in the provincial draft.
 
 ## Woodland and farming – draft 01
 
@@ -94,26 +94,26 @@ This calculation establishes only that a village territory model of this magnitu
 
 ## The twelve provinces – draft 01
 
-The political working map supplements the landscape map as a separate view. The eight existing working codes from the settlement register are retained; PN-C, PC-A, PC-B and PC-C are four new provisional codes. All boundaries and the assignment of Kareth to PC-B are proposals, not new binding decisions. The twelve regions differ in size and cover the draft national outline of 179,800 km² without gaps or overlapping areas.
+The political working map supplements the landscape map as a separate view. The eight existing working codes from the settlement register are retained; PN-C, PC-A, PC-B and PC-C are four new provisional codes. The twelve province names are approved. All boundaries and the assignment of Kareth to Karethis (PC-B) remain proposals. The twelve regions differ in size and cover the draft national outline of 179,800 km² without gaps or overlapping areas.
 
 <a href="../images/karthan-provinces-draft-en.svg"><img src="../images/karthan-provinces-draft-en.svg" alt="Political working map with twelve provinces" style="display:block;width:100%;height:auto"></a>
 
 [Open full-size political map (SVG)](../images/karthan-provinces-draft-en.svg)
 
-| Code | Proposed location | Approx. area (km²) | Known settlements |
-| --- | --- | ---: | --- |
-| PC-A | Western central region | 17,400 | — |
-| PC-B | Kareth and eastern central region | 28,300 | — · Kareth |
-| PC-C | Southwestern central region | 9,600 | — |
-| PN-A | Western mountains | 15,000 | N01, N02 |
-| PN-B | Eastern mountains | 14,200 | N03, N04 |
-| PN-C | Northwestern fringe | 4,900 | — |
-| PO-A | Eastern hills | 19,800 | O01, O02 |
-| PO-B | Eastern fringe | 8,300 | O03 |
-| PS-A | Southern woodland | 19,100 | S01, S02, S03, S05 |
-| PS-B | Southeastern woodland | 14,700 | S04, S06 |
-| PW-A | Western border region | 23,000 | W01 |
-| PW-B | Southwestern valleys | 5,700 | W02 |
+| Code | Approved name | Proposed location | Approx. area (km²) | Known settlements |
+| --- | --- | --- | ---: | --- |
+| PC-A | Eldrunmark | Western central region | 17,400 | — |
+| PC-B | Karethis | Kareth and eastern central region | 28,300 | — · Kareth |
+| PC-C | Velmora | Southwestern central region | 9,600 | — |
+| PN-A | Drauketh | Western mountains | 15,000 | N01, N02 |
+| PN-B | Skaldrin | Eastern mountains | 14,200 | N03, N04 |
+| PN-C | Theskor | Northwestern fringe | 4,900 | — |
+| PO-A | Talmek | Eastern hills | 19,800 | O01, O02 |
+| PO-B | Ruskath | Eastern fringe | 8,300 | O03 |
+| PS-A | Nemor | Southern woodland | 19,100 | S01, S02, S03, S05 |
+| PS-B | Silveth | Southeastern woodland | 14,700 | S04, S06 |
+| PW-A | Veskara | Western border region | 23,000 | W01 |
+| PW-B | Brelund | Southwestern valleys | 5,700 | W02 |
 
 Individual values are rounded to 100 km²; the exact geometric total is 179,800 km². Population figures and district boundaries remain undefined; proposed provincial seats follow in the transport map. The 144 districts are not automatically distributed equally among the provinces.
 
