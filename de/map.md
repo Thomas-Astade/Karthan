@@ -1,6 +1,6 @@
 # Geografische Arbeitskarte Karthans
 
-[← Zur Weltübersicht](world.md) · [Ortsverzeichnis](places.md) · [Siedlungskoordinaten](places.md#settlements)
+[← Zur Weltübersicht](world.md) · [Ortsverzeichnis](places.md) · [Siedlungskoordinaten](places.md#settlements) · [Gemeinsame Karte Avenor/Karthan](#avenor)
 
 Die erste maßstäbliche Arbeitskarte enthält Kareth als Koordinatenursprung und die 15 freigegebenen Siedlungslagen. Jede Rastereinheit entspricht 50 km. Die Koordinaten sind gerundete Lageangaben, keine exakten Vermessungen.
 
@@ -161,9 +161,23 @@ Die beiden vorgeschlagenen Grenzübergänge G1 (−287,5 / +10 km) und G2 (−25
 
 Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Modellannahme von etwa 300–450 km. Die Landverbindung von S06 nach Kareth ermöglicht eine Rückreise ohne Schiff, wie in den Festlegungen zu Kapitel 40 vorgesehen. Der Widerspruch S05–S03 bleibt ungelöst; dafür wird keine konkrete Route erfunden. Die Straßenausbaugrade, Reisezeiten, übrigen Städte, Bezirksorte und der tatsächliche Verlauf von Wegen der Herrenlosen bleiben offen. Die Grenzstadt in Avenor und die Verwaltungsstadt aus Band I werden noch keinem neuen Hauptort gleichgesetzt.
 
-## Erweiterung nach Avenor – Vorbereitung
+<a name="avenor"></a>
 
-Das [Ortsregister des Avenor-Grenzraums](places.md#avenor-register) umfasst die wichtigsten Schauplätze aus Band I einschließlich Elians Heimatdorf, Thomas’ Lichtung, der Lagerwiese des Überfalls und der Stadt von Lioras Entführung. Der nächste Kartenentwurf soll den Ausschnitt nach Westen erweitern, ohne Maßstab und bisherige Koordinaten Karthans zu ändern. Die [Reisechronologie und Lagebeziehungen](places.md#avenor-travel) sind ausgewertet; der Zeitwiderspruch in Kapitel 23 ist seit Manuskript v041 behoben; übrige Unsicherheiten bleiben dokumentiert. Ein [Koordinatenentwurf 01](places.md#avenor-coordinates) liegt vor. Der nächste Schritt ist die zeichnerische Erweiterung; keine neuen Grenzen oder Namen sind festgelegt.
+## Avenor und Karthan – gemeinsame Arbeitskarte, Entwurf 01
+
+<a href="../images/karthan-avenor-working-draft-de.svg"><img src="../images/karthan-avenor-working-draft-de.svg" alt="Avenor und Karthan: maßstäbliche geografische Arbeitskarte mit Schauplätzen aus Band I" style="display:block;width:100%;height:auto"></a>
+
+[Geografische Karte in voller Größe (SVG)](../images/karthan-avenor-working-draft-de.svg)
+
+Der Kartenausschnitt ist von 600 auf 900 km West–Ost erweitert (−600 bis +300 km relativ zu Kareth). Das 50-km-Raster, der Koordinatenursprung und sämtliche bisher eingezeichneten Landschaftsgeometrien und 15 freigegebenen Siedlungslagen sind unverändert. Neu erscheinen 14 Punktlagen einschließlich G1/G2 und ein lokaler Flussabschnitt AV07. Violette Markierungen bezeichnen neu vorgeschlagene Schauplatzlagen; die Grenzübergänge bleiben die bereits vorhandenen Entwürfe. Elians Heimatdorf und die Entführungsstadt sind zusätzlich ausgeschrieben. Die Legende ordnet die übrigen Kennungen den Handlungsorten zu.
+
+<a href="../images/karthan-avenor-transport-draft-de.svg"><img src="../images/karthan-avenor-transport-draft-de.svg" alt="Avenor und Karthan: Verkehrs- und Provinzkarte mit Schauplätzen aus Band I" style="display:block;width:100%;height:auto"></a>
+
+[Verkehrs- und Provinzkarte in voller Größe (SVG)](../images/karthan-avenor-transport-draft-de.svg)
+
+Die zweite Karte übernimmt die bestehenden Provinzflächen, Hauptorte, Straßen und Flüsse Karthans unverändert. Die freigegebenen Provinznamen bleiben sichtbar. Die neuen Avenor-Schauplätze sind in beiden Ansichten identisch positioniert. Keine neuen Straßentrassen, keine Entführungsroute, keine äußeren Grenzen oder Fürstentümer Avenors werden festgelegt. Die Reisezeitprüfung und die Freigabe der neuen Koordinaten stehen noch aus.
+
+Grundlagen: [Ortsregister](places.md#avenor-register) · [Reisechronologie](places.md#avenor-travel) · [Koordinatenentwurf 01](places.md#avenor-coordinates).
 
 ## Was bewusst fehlt
 

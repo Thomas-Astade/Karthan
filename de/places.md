@@ -396,6 +396,8 @@ Die Richtwerte dürfen zur Plausibilitätskontrolle eines späteren Entwurfs die
 
 ## Avenor – Koordinatenentwurf 01
 
+[Zur gemeinsamen Arbeitskarte von Avenor und Karthan](map.md#avenor)
+
 Grundlage: [Reisechronologie](#avenor-travel), Manuskript v041 und der bestehende Karthan-Entwurf. Kareth bleibt Ursprung (0/0); Ost und Nord positiv, Einheit Kilometer. Vorgeschlagener Darstellungsbereich: −600 bis +300 km Ost, −250 bis +250 km Nord. Der zusätzliche westliche Raum ist ein Kartenausschnitt, keine Flächen- oder Grenzfestlegung Avenors.
 
 | Kennung | Schauplatz | Ost (km) | Nord (km) | Status |

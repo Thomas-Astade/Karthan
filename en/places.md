@@ -394,6 +394,8 @@ These ranges can be used to check the plausibility of a later draft, not as meas
 
 ## Avenor – coordinate draft 01
 
+[View the combined working map of Avenor and Karthan](map.md#avenor)
+
 Basis: [travel chronology](#avenor-travel), manuscript v041 and the existing Karthan draft. Kareth remains the origin (0/0); east and north positive, kilometres. Proposed display extent: −600 to +300 km east, −250 to +250 km north. The additional western area is a map window, not a definition of Avenor's area or external boundaries.
 
 | Code | Setting | East (km) | North (km) | Status |

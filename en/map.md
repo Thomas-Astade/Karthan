@@ -1,6 +1,6 @@
 # Geographic working map of Karthan
 
-[← World overview](world.md) · [Gazetteer](places.md) · [Settlement coordinates](places.md#settlements)
+[← World overview](world.md) · [Gazetteer](places.md) · [Settlement coordinates](places.md#settlements) · [Combined Avenor/Karthan map](#avenor)
 
 The first scaled working map contains Kareth as the coordinate origin and the 15 approved settlement positions. Each grid interval represents 50 km. Coordinates are rounded positions, not exact survey measurements.
 
@@ -161,9 +161,23 @@ The proposed crossings G1 (−287.5 / +10 km) and G2 (−255 / −60 km) lie on 
 
 The border routes are of the same order as the earlier non-binding modelling assumption of about 300–450 km. The overland connection from S06 to Kareth allows the return without a ship, as envisaged in the decisions for Chapter 40. The S05–S03 discrepancy remains unresolved; no specific route is invented for it. Road quality, travel times, remaining towns, district centres and the actual paths of masterless communities remain undefined. Neither the Avenorian border town nor the administrative town in Volume I is equated with a new provincial seat.
 
-## Extension towards Avenor – preparation
+<a name="avenor"></a>
 
-The [Avenorian border-region gazetteer](places.md#avenor-register) covers key settings from Volume I including Elian’s home village, Thomas’s clearing, the meadow of the raid and the town of Liora’s abduction. The next draft will extend the map westward without changing the scale or existing coordinates of Karthan. The [travel chronology and spatial relationships](places.md#avenor-travel) have been reviewed, with the Chapter 23 discrepancy resolved in manuscript v041 and remaining uncertainties documented. A [coordinate draft 01](places.md#avenor-coordinates) is available. The next step is the graphical extension; no new boundaries or names have been established.
+## Avenor and Karthan – combined working map, draft 01
+
+<a href="../images/karthan-avenor-working-draft-en.svg"><img src="../images/karthan-avenor-working-draft-en.svg" alt="Avenor and Karthan: scaled geographic working map with Volume I settings" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size geographic map (SVG)](../images/karthan-avenor-working-draft-en.svg)
+
+The map window expands from 600 to 900 km east–west (−600 to +300 km relative to Kareth). The 50 km grid, coordinate origin, all existing landscape geometry and 15 approved settlement positions are unchanged. The extension adds 14 point positions including G1/G2 and the local river segment AV07. Purple markers identify newly proposed story-setting positions; the crossings remain existing drafts. Elian’s home village and the abduction town are labelled directly. The key identifies the remaining codes.
+
+<a href="../images/karthan-avenor-transport-draft-en.svg"><img src="../images/karthan-avenor-transport-draft-en.svg" alt="Avenor and Karthan: transport and province map with Volume I settings" style="display:block;width:100%;height:auto"></a>
+
+[Open full-size transport and province map (SVG)](../images/karthan-avenor-transport-draft-en.svg)
+
+The second map retains existing provincial areas, seats, roads and rivers in Karthan unchanged. Approved province names remain visible. New Avenorian settings are positioned identically in both views. No new roads, abduction route, external borders or principalities of Avenor are established. Travel-time checks and approval of the new coordinates remain pending.
+
+Sources: [Gazetteer](places.md#avenor-register) · [Travel chronology](places.md#avenor-travel) · [Coordinate draft 01](places.md#avenor-coordinates).
 
 ## What is intentionally omitted
 
