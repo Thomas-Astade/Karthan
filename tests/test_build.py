@@ -1,5 +1,6 @@
 """Run after installing requirements: python3 -m unittest discover -s tests."""
 import json
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -193,8 +194,15 @@ class BuildTests(unittest.TestCase):
                 glossary = BeautifulSoup((out/lang/'glossary.html').read_text(), 'html.parser')
                 terms = glossary.select('main h3[id]')
                 self.assertGreaterEqual(len(terms), 24)
-                glossaries.append({term['id'] for term in terms})
-                self.assertEqual(len(glossaries[-1]), len(terms))
+                # Compare explicit term anchors, not language-local search IDs.
+                source = (ROOT/lang/'glossary.md').read_text(encoding='utf-8')
+                term_ids = re.findall(r'<a name="([^"]+)"></a>\s*\n\s*### ', source)
+                self.assertGreaterEqual(len(term_ids), 24)
+                self.assertEqual(len(term_ids), len(set(term_ids)))
+                self.assertEqual(len(terms), len(term_ids))
+                for term_id in term_ids:
+                    self.assertEqual(len(glossary.select(f'[id="{term_id}"], a[name="{term_id}"]')), 1, term_id)
+                glossaries.append(set(term_ids))
                 overview = BeautifulSoup((out/lang/'world.html').read_text(), 'html.parser')
                 self.assertIsNotNone(overview.select_one('main a[href="glossary.html"]'))
                 self.assertIn(build.BASE+lang+'/glossary.html',urls)
