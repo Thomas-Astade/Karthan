@@ -280,31 +280,31 @@ Der Aelorn entspringt im Arvendal und nimmt Vaelis, Tharel und Neravil auf. Alle
 | AV-P08 | [Aelorin](places.md#principality-av-p08) | 29.284 | – |
 | AV-P09 | [Rovenal](places.md#principality-av-p09) | 25.544 | Rovelane, Sarneth |
 
-Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die neun Fürstentumsnamen sind seit 11.12.2026 freigegeben. Die inneren Grenzen sind ebenfalls freigegeben. Fürstensitze und Einwohnerzahlen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
+Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die neun Fürstentumsnamen sind seit 11.12.2026 freigegeben. Die inneren Grenzen sind ebenfalls freigegeben. Die Fürstensitze sind freigegeben; Einwohnerzahlen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
 
 <a name="avenor-seats"></a>
 
-## Avenor – Fürstensitze, Entwurf 02
+## Avenor – Fürstensitze (freigegeben)
 
-<a href="../images/avenor-seats-draft-de.svg"><img src="../images/avenor-seats-draft-de.svg" alt="Avenor – Fürstensitze, Entwurf 02" style="display:block;width:100%;height:auto"></a>
+<a href="../images/avenor-seats-draft-de.svg"><img src="../images/avenor-seats-draft-de.svg" alt="Avenor – Fürstensitze (freigegeben)" style="display:block;width:100%;height:auto"></a>
 
 [Fürstensitzkarte in voller Größe öffnen (SVG)](../images/avenor-seats-draft-de.svg)
 
-Neun neue Stadtvorschläge, je einer pro Fürstentum. Die roten Rauten unterscheiden sie von den bisherigen Schauplätzen. Alle Namen und Lagen sind noch nicht freigegeben.
+Neun Fürstensitze, je einer pro Fürstentum. Die roten Rauten unterscheiden sie von den bisherigen Schauplätzen. Namen und Lagen sind seit 12.12.2026 freigegeben.
 
 | Fürstentum | Fürstensitz | Ost (km) | Nord (km) | Lagebegründung |
 | --- | --- | ---: | ---: | --- |
-| Arvelon | Tarenis | -727 | 120 | Talstandort am Tharel; geschützte Lage zwischen Gebirgshängen. |
-| Lunareth | Ilarven | -560 | 153 | Nördlicher Rand der Lumeran-Ebene, nahe dem Neravil; möglicher Agrar- und Handelsplatz. |
-| Caelvor | Orvessa | -374 | 150 | Oberes Vaelis-Tal; möglicher Übergang und regionaler Handelsplatz. |
-| Thalorin | Thalven | -634 | 10 | Westlich des Aelorn; möglicher Flussübergang und Marktort. |
-| Meralen | Meralis | -594 | 12 | Zentrale Agrarregion nahe dem Neravil; möglicher Sammelmarkt für landwirtschaftliche Erzeugnisse. |
-| Varelune | Evaren | -349 | 48 | Östlich des Vaelis, nördlich von Vaelisar; möglicher Handelsplatz im östlichen Fürstentum. |
-| Sylvaren | Sylmora | -680 | -174 | Im Sylvarin-Hügelland; möglicher befestigter Herrschaftssitz mit Wald- und Weidewirtschaft. |
-| Aelorin | Aelvar | -591 | -185 | Östlich des unteren Aelorn; möglicher Markt- und Umschlagplatz, sofern der Fluss schiffbar ist. |
-| Rovenal | Roventh | -333 | -123 | Im südöstlichen Landesinneren; möglicher regionaler Verwaltungssitz mit Zugang zum Grenzhandel. |
+| Arvelon | [Tarenis](places.md#seat-av-h01) | -727 | 120 | Talstandort am Tharel; geschützte Lage zwischen Gebirgshängen. |
+| Lunareth | [Ilarven](places.md#seat-av-h02) | -560 | 153 | Nördlicher Rand der Lumeran-Ebene, nahe dem Neravil; möglicher Agrar- und Handelsplatz. |
+| Caelvor | [Orvessa](places.md#seat-av-h03) | -374 | 150 | Oberes Vaelis-Tal; möglicher Übergang und regionaler Handelsplatz. |
+| Thalorin | [Thalven](places.md#seat-av-h04) | -634 | 10 | Westlich des Aelorn; möglicher Flussübergang und Marktort. |
+| Meralen | [Meralis](places.md#seat-av-h05) | -594 | 12 | Zentrale Agrarregion nahe dem Neravil; möglicher Sammelmarkt für landwirtschaftliche Erzeugnisse. |
+| Varelune | [Evaren](places.md#seat-av-h06) | -349 | 48 | Östlich des Vaelis, nördlich von Vaelisar; möglicher Handelsplatz im östlichen Fürstentum. |
+| Sylvaren | [Sylmora](places.md#seat-av-h07) | -680 | -174 | Im Sylvarin-Hügelland; möglicher befestigter Herrschaftssitz mit Wald- und Weidewirtschaft. |
+| Aelorin | [Aelvar](places.md#seat-av-h08) | -591 | -185 | Östlich des unteren Aelorn; möglicher Markt- und Umschlagplatz, sofern der Fluss schiffbar ist. |
+| Rovenal | [Roventh](places.md#seat-av-h09) | -333 | -123 | Im südöstlichen Landesinneren; möglicher regionaler Verwaltungssitz mit Zugang zum Grenzhandel. |
 
-Alle neun Punkte liegen eindeutig innerhalb des jeweiligen Grenzentwurfs. Die wirtschaftlichen und strategischen Vorteile sind plausible Annahmen, keine belegten Eigenschaften. Straßen, tatsächliche Brücken, Höhenlagen, Einwohnerzahlen und Schiffbarkeit bleiben offen.
+Alle neun Punkte liegen eindeutig innerhalb des jeweiligen freigegebenen Fürstentums. Die wirtschaftlichen und strategischen Vorteile sind plausible Annahmen, keine belegten Eigenschaften. Straßen, tatsächliche Brücken, Höhenlagen, Einwohnerzahlen und Schiffbarkeit bleiben offen.
 
 <a name="avenor"></a>
 

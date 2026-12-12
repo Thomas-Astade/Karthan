@@ -26,7 +26,7 @@ Basis: established worldbuilding decisions of 2 December 2026; national history 
 
 ## Avenor and Karthan
 
-Avenor lies to the west of Karthan and consists of independent principalities. It is the homeland of Elian and Liora. Travelling performers move from place to place in wagons. The first novel describes Elian’s home village, its school, the clearing with Thomas’s wagon and the performers’ travels. The aggregate area, population and number of principalities were established by the author's approval on 11 December 2026. Avenor has no common capital. The [names](../places.md#avenor-principality-names) and [boundaries](../map.md#avenor-principalities) of its nine principalities are approved; seats remain open. Karthan, by contrast, is a single kingdom with a shared system of government and ownership.
+Avenor lies to the west of Karthan and consists of independent principalities. It is the homeland of Elian and Liora. Travelling performers move from place to place in wagons. The first novel describes Elian’s home village, its school, the clearing with Thomas’s wagon and the performers’ travels. The aggregate area, population and number of principalities were established by the author's approval on 11 December 2026. Avenor has no common capital. The [names](../places.md#avenor-principality-names) and [boundaries](../map.md#avenor-principalities) of its nine principalities are approved; The [princely seats](../places.md#avenor-seat-names) are also approved. Karthan, by contrast, is a single kingdom with a shared system of government and ownership.
 
 <a name="avenor-zahlen"></a>
 

@@ -115,7 +115,7 @@
       ],
       "area_km2": 27364.462,
       "name": "Arvelon",
-      "seat": null,
+      "seat": "AV-H01",
       "population": null,
       "locations": [],
       "neighbors": [
@@ -126,7 +126,9 @@
       "name_status": "approved",
       "name_approval_date": "2026-12-11",
       "boundary_status": "approved",
-      "boundary_approval_date": "2026-12-11"
+      "boundary_approval_date": "2026-12-11",
+      "seat_name": "Tarenis",
+      "seat_status": "approved"
     },
     {
       "id": "AV-P02",
@@ -310,7 +312,7 @@
       ],
       "area_km2": 32133.934,
       "name": "Lunareth",
-      "seat": null,
+      "seat": "AV-H02",
       "population": null,
       "locations": [
         {
@@ -341,7 +343,9 @@
       "name_status": "approved",
       "name_approval_date": "2026-12-11",
       "boundary_status": "approved",
-      "boundary_approval_date": "2026-12-11"
+      "boundary_approval_date": "2026-12-11",
+      "seat_name": "Ilarven",
+      "seat_status": "approved"
     },
     {
       "id": "AV-P03",
@@ -473,7 +477,7 @@
       ],
       "area_km2": 24435.999,
       "name": "Caelvor",
-      "seat": null,
+      "seat": "AV-H03",
       "population": null,
       "locations": [],
       "neighbors": [
@@ -483,7 +487,9 @@
       "name_status": "approved",
       "name_approval_date": "2026-12-11",
       "boundary_status": "approved",
-      "boundary_approval_date": "2026-12-11"
+      "boundary_approval_date": "2026-12-11",
+      "seat_name": "Orvessa",
+      "seat_status": "approved"
     },
     {
       "id": "AV-P04",
@@ -587,7 +593,7 @@
       ],
       "area_km2": 29695.145,
       "name": "Thalorin",
-      "seat": null,
+      "seat": "AV-H04",
       "population": null,
       "locations": [],
       "neighbors": [
@@ -598,7 +604,9 @@
       "name_status": "approved",
       "name_approval_date": "2026-12-11",
       "boundary_status": "approved",
-      "boundary_approval_date": "2026-12-11"
+      "boundary_approval_date": "2026-12-11",
+      "seat_name": "Thalven",
+      "seat_status": "approved"
     },
     {
       "id": "AV-P05",
@@ -798,7 +806,7 @@
       ],
       "area_km2": 29039.73,
       "name": "Meralen",
-      "seat": null,
+      "seat": "AV-H05",
       "population": null,
       "locations": [
         {
@@ -819,7 +827,9 @@
       "name_status": "approved",
       "name_approval_date": "2026-12-11",
       "boundary_status": "approved",
-      "boundary_approval_date": "2026-12-11"
+      "boundary_approval_date": "2026-12-11",
+      "seat_name": "Meralis",
+      "seat_status": "approved"
     },
     {
       "id": "AV-P06",
@@ -967,7 +977,7 @@
       ],
       "area_km2": 25778.099,
       "name": "Varelune",
-      "seat": null,
+      "seat": "AV-H06",
       "population": null,
       "locations": [
         {
@@ -1011,7 +1021,9 @@
       "name_status": "approved",
       "name_approval_date": "2026-12-11",
       "boundary_status": "approved",
-      "boundary_approval_date": "2026-12-11"
+      "boundary_approval_date": "2026-12-11",
+      "seat_name": "Evaren",
+      "seat_status": "approved"
     },
     {
       "id": "AV-P07",
@@ -1159,7 +1171,7 @@
       ],
       "area_km2": 26449.304,
       "name": "Sylvaren",
-      "seat": null,
+      "seat": "AV-H07",
       "population": null,
       "locations": [],
       "neighbors": [
@@ -1170,7 +1182,9 @@
       "name_status": "approved",
       "name_approval_date": "2026-12-11",
       "boundary_status": "approved",
-      "boundary_approval_date": "2026-12-11"
+      "boundary_approval_date": "2026-12-11",
+      "seat_name": "Sylmora",
+      "seat_status": "approved"
     },
     {
       "id": "AV-P08",
@@ -1346,7 +1360,7 @@
       ],
       "area_km2": 29284.217,
       "name": "Aelorin",
-      "seat": null,
+      "seat": "AV-H08",
       "population": null,
       "locations": [],
       "neighbors": [
@@ -1358,7 +1372,9 @@
       "name_status": "approved",
       "name_approval_date": "2026-12-11",
       "boundary_status": "approved",
-      "boundary_approval_date": "2026-12-11"
+      "boundary_approval_date": "2026-12-11",
+      "seat_name": "Aelvar",
+      "seat_status": "approved"
     },
     {
       "id": "AV-P09",
@@ -1454,7 +1470,7 @@
       ],
       "area_km2": 25544.11,
       "name": "Rovenal",
-      "seat": null,
+      "seat": "AV-H09",
       "population": null,
       "locations": [
         {
@@ -1477,7 +1493,9 @@
       "name_status": "approved",
       "name_approval_date": "2026-12-11",
       "boundary_status": "approved",
-      "boundary_approval_date": "2026-12-11"
+      "boundary_approval_date": "2026-12-11",
+      "seat_name": "Roventh",
+      "seat_status": "approved"
     }
   ],
   "checks": {
@@ -1498,7 +1516,7 @@
     "history": null,
     "terrain_based_boundaries": null
   },
-  "note": "Boundary revision 3 approved on 2026-12-11; all nine names and boundary geometries are established. Curves do not establish additional rivers or historical treaties. Seats, populations, history and provisional story location coordinates remain open.",
+  "note": "Boundary revision 3 approved on 2026-12-11; all nine names and boundary geometries are established. Curves do not establish additional rivers or historical treaties. Seats approved on 2026-12-12; populations, history and provisional story location coordinates remain open.",
   "natural_boundary_changes": [
     {
       "pair": [

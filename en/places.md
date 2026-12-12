@@ -26,7 +26,7 @@ I, ch. 27: about half a day’s ride southeast of the place where directions wer
 **Documented:** West of Karthan; independent principalities, homeland of Elian and Liora.  
 **Approved (11 December 2026):** Approximately 250,000 km², 6 million inhabitants, calculated average density of 24 inhabitants/km², nine independent principalities, no common capital.  
 **Approved:** [Names of the nine principalities](#avenor-principality-names).  
-**Approved:** [Boundaries and areas of the nine principalities, revision 03](map.md#avenor-principalities). The [territorial outline](map.md#avenor-outline) is approved. Seats and population distribution remain open.
+**Approved:** [Boundaries and areas of the nine principalities, revision 03](map.md#avenor-principalities). The [territorial outline](map.md#avenor-outline) is approved. The [princely seats](#avenor-seat-names) are approved; population distribution remains open.
 
 [Source and context](welt/geografie.md#laender)
 
@@ -618,59 +618,119 @@ Northern tributary. Modelled length 235 km. Tributary of the Aelorn.
 
 ## Principalities of Avenor
 
-All nine names were approved on 11 December 2026. Individual areas, boundaries and allocation of story locations remain proposals. Seats and populations are open.
+Names, boundaries and areas of all nine principalities are approved; their seats were approved on 12 December 2026. Other story location coordinates and population distribution remain open.
 
 <a name="principality-av-p01"></a>
 
 ### Arvelon
 
-Independent principality of Avenor. Working code AV-P01. Area according to approved boundary revision 03: 27,364 km². Name and boundaries approved; seat and population still open.
+Independent principality of Avenor. Working code AV-P01. Area according to approved boundary revision 03: 27,364 km². Name and boundaries approved. Seat: [Tarenis](#seat-av-h01). Population remains open.
 
 <a name="principality-av-p02"></a>
 
 ### Lunareth
 
-Independent principality of Avenor. Working code AV-P02. Area according to approved boundary revision 03: 32,134 km². Provisionally assigned settings: Lunavel, Sorelin, Tavelle. Name and boundaries approved; seat and population still open.
+Independent principality of Avenor. Working code AV-P02. Area according to approved boundary revision 03: 32,134 km². Provisionally assigned settings: Lunavel, Sorelin, Tavelle. Name and boundaries approved. Seat: [Ilarven](#seat-av-h02). Population remains open.
 
 <a name="principality-av-p03"></a>
 
 ### Caelvor
 
-Independent principality of Avenor. Working code AV-P03. Area according to approved boundary revision 03: 24,436 km². Name and boundaries approved; seat and population still open.
+Independent principality of Avenor. Working code AV-P03. Area according to approved boundary revision 03: 24,436 km². Name and boundaries approved. Seat: [Orvessa](#seat-av-h03). Population remains open.
 
 <a name="principality-av-p04"></a>
 
 ### Thalorin
 
-Independent principality of Avenor. Working code AV-P04. Area according to approved boundary revision 03: 29,695 km². Name and boundaries approved; seat and population still open.
+Independent principality of Avenor. Working code AV-P04. Area according to approved boundary revision 03: 29,695 km². Name and boundaries approved. Seat: [Thalven](#seat-av-h04). Population remains open.
 
 <a name="principality-av-p05"></a>
 
 ### Meralen
 
-Independent principality of Avenor. Working code AV-P05. Area according to approved boundary revision 03: 29,040 km². Provisionally assigned settings: Beloran. Name and boundaries approved; seat and population still open.
+Independent principality of Avenor. Working code AV-P05. Area according to approved boundary revision 03: 29,040 km². Provisionally assigned settings: Beloran. Name and boundaries approved. Seat: [Meralis](#seat-av-h05). Population remains open.
 
 <a name="principality-av-p06"></a>
 
 ### Varelune
 
-Independent principality of Avenor. Working code AV-P06. Area according to approved boundary revision 03: 25,778 km². Provisionally assigned settings: Ceralune, Lysaven, Mireval, Vaelisar, Drevan. Name and boundaries approved; seat and population still open.
+Independent principality of Avenor. Working code AV-P06. Area according to approved boundary revision 03: 25,778 km². Provisionally assigned settings: Ceralune, Lysaven, Mireval, Vaelisar, Drevan. Name and boundaries approved. Seat: [Evaren](#seat-av-h06). Population remains open.
 
 <a name="principality-av-p07"></a>
 
 ### Sylvaren
 
-Independent principality of Avenor. Working code AV-P07. Area according to approved boundary revision 03: 26,449 km². Name and boundaries approved; seat and population still open.
+Independent principality of Avenor. Working code AV-P07. Area according to approved boundary revision 03: 26,449 km². Name and boundaries approved. Seat: [Sylmora](#seat-av-h07). Population remains open.
 
 <a name="principality-av-p08"></a>
 
 ### Aelorin
 
-Independent principality of Avenor. Working code AV-P08. Area according to approved boundary revision 03: 29,284 km². Name and boundaries approved; seat and population still open.
+Independent principality of Avenor. Working code AV-P08. Area according to approved boundary revision 03: 29,284 km². Name and boundaries approved. Seat: [Aelvar](#seat-av-h08). Population remains open.
 
 <a name="principality-av-p09"></a>
 
 ### Rovenal
 
-Independent principality of Avenor. Working code AV-P09. Area according to approved boundary revision 03: 25,544 km². Provisionally assigned settings: Rovelane, Sarneth. Name and boundaries approved; seat and population still open.
+Independent principality of Avenor. Working code AV-P09. Area according to approved boundary revision 03: 25,544 km². Provisionally assigned settings: Rovelane, Sarneth. Name and boundaries approved. Seat: [Roventh](#seat-av-h09). Population remains open.
+
+<a name="avenor-seat-names"></a>
+
+## Princely seats of Avenor
+
+Names and locations approved on 12 December 2026.
+
+<a name="seat-av-h01"></a>
+
+### Tarenis
+
+Princely seat: [Arvelon](#principality-av-p01). Approved position relative to Kareth: -727, 120 km (E/N). Site rationale (model hypothesis): Valley site near the Tharel; sheltered between mountain slopes. Population open.
+
+<a name="seat-av-h02"></a>
+
+### Ilarven
+
+Princely seat: [Lunareth](#principality-av-p02). Approved position relative to Kareth: -560, 153 km (E/N). Site rationale (model hypothesis): Northern edge of the Lumeran plain, near the Neravil; potential agricultural and trading centre. Population open.
+
+<a name="seat-av-h03"></a>
+
+### Orvessa
+
+Princely seat: [Caelvor](#principality-av-p03). Approved position relative to Kareth: -374, 150 km (E/N). Site rationale (model hypothesis): Upper Vaelis valley; potential crossing and regional trading centre. Population open.
+
+<a name="seat-av-h04"></a>
+
+### Thalven
+
+Princely seat: [Thalorin](#principality-av-p04). Approved position relative to Kareth: -634, 10 km (E/N). Site rationale (model hypothesis): West of the Aelorn; potential river crossing and market town. Population open.
+
+<a name="seat-av-h05"></a>
+
+### Meralis
+
+Princely seat: [Meralen](#principality-av-p05). Approved position relative to Kareth: -594, 12 km (E/N). Site rationale (model hypothesis): Central agricultural region near the Neravil; potential collecting market for produce. Population open.
+
+<a name="seat-av-h06"></a>
+
+### Evaren
+
+Princely seat: [Varelune](#principality-av-p06). Approved position relative to Kareth: -349, 48 km (E/N). Site rationale (model hypothesis): East of the Vaelis, north of Vaelisar; potential trading centre in the eastern principality. Population open.
+
+<a name="seat-av-h07"></a>
+
+### Sylmora
+
+Princely seat: [Sylvaren](#principality-av-p07). Approved position relative to Kareth: -680, -174 km (E/N). Site rationale (model hypothesis): In the Sylvarin uplands; potential fortified seat with woodland and pasture economy. Population open.
+
+<a name="seat-av-h08"></a>
+
+### Aelvar
+
+Princely seat: [Aelorin](#principality-av-p08). Approved position relative to Kareth: -591, -185 km (E/N). Site rationale (model hypothesis): East of the lower Aelorn; potential market and transshipment centre if the river is navigable. Population open.
+
+<a name="seat-av-h09"></a>
+
+### Roventh
+
+Princely seat: [Rovenal](#principality-av-p09). Approved position relative to Kareth: -333, -123 km (E/N). Site rationale (model hypothesis): In the southeastern interior; potential regional administrative seat with access to frontier trade. Population open.
 

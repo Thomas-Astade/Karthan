@@ -1,5 +1,5 @@
 {
-  "status": "draft-not-approved",
+  "status": "approved",
   "revision": 2,
   "source": {
     "principalities": "data/avenor-principalities-draft.json",
@@ -26,14 +26,16 @@
         -727,
         120
       ],
-      "status": "draft-not-approved",
-      "name_status": "draft-not-approved",
+      "status": "approved",
+      "name_status": "approved",
       "reason_de": "Talstandort am Tharel; geschützte Lage zwischen Gebirgshängen.",
       "reason_en": "Valley site near the Tharel; sheltered between mountain slopes.",
       "nearest_referenced_river": "Tharel",
       "river_distance_km": 5.7,
-      "distance_to_proposed_boundary_km": 32.6,
-      "nearest_existing_story_location_km": 199.3
+      "nearest_existing_story_location_km": 199.3,
+      "approval_date": "2026-12-12",
+      "name_approval_date": "2026-12-12",
+      "distance_to_boundary_km": 32.6
     },
     {
       "id": "AV-H02",
@@ -44,14 +46,16 @@
         -560,
         153
       ],
-      "status": "draft-not-approved",
-      "name_status": "draft-not-approved",
+      "status": "approved",
+      "name_status": "approved",
       "reason_de": "Nördlicher Rand der Lumeran-Ebene, nahe dem Neravil; möglicher Agrar- und Handelsplatz.",
       "reason_en": "Northern edge of the Lumeran plain, near the Neravil; potential agricultural and trading centre.",
       "nearest_referenced_river": "Neravil",
       "river_distance_km": 4.8,
-      "distance_to_proposed_boundary_km": 40.2,
-      "nearest_existing_story_location_km": 69.8
+      "nearest_existing_story_location_km": 69.8,
+      "approval_date": "2026-12-12",
+      "name_approval_date": "2026-12-12",
+      "distance_to_boundary_km": 40.2
     },
     {
       "id": "AV-H03",
@@ -62,14 +66,16 @@
         -374,
         150
       ],
-      "status": "draft-not-approved",
-      "name_status": "draft-not-approved",
+      "status": "approved",
+      "name_status": "approved",
       "reason_de": "Oberes Vaelis-Tal; möglicher Übergang und regionaler Handelsplatz.",
       "reason_en": "Upper Vaelis valley; potential crossing and regional trading centre.",
       "nearest_referenced_river": "Vaelis",
       "river_distance_km": 7.2,
-      "distance_to_proposed_boundary_km": 43.2,
-      "nearest_existing_story_location_km": 126.4
+      "nearest_existing_story_location_km": 126.4,
+      "approval_date": "2026-12-12",
+      "name_approval_date": "2026-12-12",
+      "distance_to_boundary_km": 43.2
     },
     {
       "id": "AV-H04",
@@ -80,14 +86,16 @@
         -634,
         10
       ],
-      "status": "draft-not-approved",
-      "name_status": "draft-not-approved",
+      "status": "approved",
+      "name_status": "approved",
       "reason_de": "Westlich des Aelorn; möglicher Flussübergang und Marktort.",
       "reason_en": "West of the Aelorn; potential river crossing and market town.",
       "nearest_referenced_river": "Aelorn",
       "river_distance_km": 7,
-      "distance_to_proposed_boundary_km": 7,
-      "nearest_existing_story_location_km": 131.2
+      "nearest_existing_story_location_km": 131.2,
+      "approval_date": "2026-12-12",
+      "name_approval_date": "2026-12-12",
+      "distance_to_boundary_km": 7
     },
     {
       "id": "AV-H05",
@@ -98,14 +106,16 @@
         -594,
         12
       ],
-      "status": "draft-not-approved",
-      "name_status": "draft-not-approved",
+      "status": "approved",
+      "name_status": "approved",
       "reason_de": "Zentrale Agrarregion nahe dem Neravil; möglicher Sammelmarkt für landwirtschaftliche Erzeugnisse.",
       "reason_en": "Central agricultural region near the Neravil; potential collecting market for produce.",
       "nearest_referenced_river": "Neravil",
       "river_distance_km": 7.5,
-      "distance_to_proposed_boundary_km": 31.1,
-      "nearest_existing_story_location_km": 100.9
+      "nearest_existing_story_location_km": 100.9,
+      "approval_date": "2026-12-12",
+      "name_approval_date": "2026-12-12",
+      "distance_to_boundary_km": 31.1
     },
     {
       "id": "AV-H06",
@@ -116,14 +126,16 @@
         -349,
         48
       ],
-      "status": "draft-not-approved",
-      "name_status": "draft-not-approved",
+      "status": "approved",
+      "name_status": "approved",
       "reason_de": "Östlich des Vaelis, nördlich von Vaelisar; möglicher Handelsplatz im östlichen Fürstentum.",
       "reason_en": "East of the Vaelis, north of Vaelisar; potential trading centre in the eastern principality.",
       "nearest_referenced_river": "Vaelis",
       "river_distance_km": 8.7,
-      "distance_to_proposed_boundary_km": 40.6,
-      "nearest_existing_story_location_km": 23.8
+      "nearest_existing_story_location_km": 23.8,
+      "approval_date": "2026-12-12",
+      "name_approval_date": "2026-12-12",
+      "distance_to_boundary_km": 40.6
     },
     {
       "id": "AV-H07",
@@ -134,14 +146,16 @@
         -680,
         -174
       ],
-      "status": "draft-not-approved",
-      "name_status": "draft-not-approved",
+      "status": "approved",
+      "name_status": "approved",
       "reason_de": "Im Sylvarin-Hügelland; möglicher befestigter Herrschaftssitz mit Wald- und Weidewirtschaft.",
       "reason_en": "In the Sylvarin uplands; potential fortified seat with woodland and pasture economy.",
       "nearest_referenced_river": null,
       "river_distance_km": null,
-      "distance_to_proposed_boundary_km": 70.9,
-      "nearest_existing_story_location_km": 224.2
+      "nearest_existing_story_location_km": 224.2,
+      "approval_date": "2026-12-12",
+      "name_approval_date": "2026-12-12",
+      "distance_to_boundary_km": 70.9
     },
     {
       "id": "AV-H08",
@@ -152,14 +166,16 @@
         -591,
         -185
       ],
-      "status": "draft-not-approved",
-      "name_status": "draft-not-approved",
+      "status": "approved",
+      "name_status": "approved",
       "reason_de": "Östlich des unteren Aelorn; möglicher Markt- und Umschlagplatz, sofern der Fluss schiffbar ist.",
       "reason_en": "East of the lower Aelorn; potential market and transshipment centre if the river is navigable.",
       "nearest_referenced_river": "Aelorn",
       "river_distance_km": 16.4,
-      "distance_to_proposed_boundary_km": 10.8,
-      "nearest_existing_story_location_km": 164.6
+      "nearest_existing_story_location_km": 164.6,
+      "approval_date": "2026-12-12",
+      "name_approval_date": "2026-12-12",
+      "distance_to_boundary_km": 10.8
     },
     {
       "id": "AV-H09",
@@ -170,21 +186,24 @@
         -333,
         -123
       ],
-      "status": "draft-not-approved",
-      "name_status": "draft-not-approved",
+      "status": "approved",
+      "name_status": "approved",
       "reason_de": "Im südöstlichen Landesinneren; möglicher regionaler Verwaltungssitz mit Zugang zum Grenzhandel.",
       "reason_en": "In the southeastern interior; potential regional administrative seat with access to frontier trade.",
       "nearest_referenced_river": null,
       "river_distance_km": null,
-      "distance_to_proposed_boundary_km": 57.4,
-      "nearest_existing_story_location_km": 89.4
+      "nearest_existing_story_location_km": 89.4,
+      "approval_date": "2026-12-12",
+      "name_approval_date": "2026-12-12",
+      "distance_to_boundary_km": 57.4
     }
   ],
   "checks": {
     "one_per_principality": true,
-    "inside_unique_draft_principality": true,
     "distinct_from_existing_story_locations": true,
-    "exact_name_scan_german_gazetteer": true
+    "exact_name_scan_german_gazetteer": true,
+    "inside_unique_approved_principality": true
   },
-  "note": "All nine are new proposed towns, not identified with existing story settings. Defensive locations, markets and crossing opportunities are hypotheses; no new roads, crossings, navigability or town populations approved; principality boundaries approved separately in revision 3. Full manuscript name collision check pending."
+  "note": "Names and coordinates approved on 2026-12-12. Defensive locations, markets and crossing opportunities remain hypotheses; roads, bridges, navigability and urban populations are open. Full manuscript name collision check pending.",
+  "approval_date": "2026-12-12"
 }

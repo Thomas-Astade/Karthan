@@ -280,31 +280,31 @@ The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. Al
 | AV-P08 | [Aelorin](places.md#principality-av-p08) | 29,284 | – |
 | AV-P09 | [Rovenal](places.md#principality-av-p09) | 25,544 | Rovelane, Sarneth |
 
-Total area: 249,725 km² (sum of unrounded areas). The nine principality names were approved on 11 December 2026. Internal borders are also approved. Seats and populations remain open. The allocation of story locations depends on their still-provisional coordinates.
+Total area: 249,725 km² (sum of unrounded areas). The nine principality names were approved on 11 December 2026. Internal borders are also approved. The princely seats are approved; populations remain open. The allocation of story locations depends on their still-provisional coordinates.
 
 <a name="avenor-seats"></a>
 
-## Avenor – princely seats, draft 01
+## Avenor – princely seats (approved)
 
-<a href="../images/avenor-seats-draft-en.svg"><img src="../images/avenor-seats-draft-en.svg" alt="Avenor – princely seats, draft 01" style="display:block;width:100%;height:auto"></a>
+<a href="../images/avenor-seats-draft-en.svg"><img src="../images/avenor-seats-draft-en.svg" alt="Avenor – princely seats (approved)" style="display:block;width:100%;height:auto"></a>
 
 [Open full-size seat map (SVG)](../images/avenor-seats-draft-en.svg)
 
-Nine new proposed towns, one in each principality. Red diamonds distinguish them from existing story locations. All names and positions await approval.
+Nine princely seats, one in each principality. Red diamonds distinguish them from existing story locations. Names and positions were approved on 12 December 2026.
 
 | Principality | Seat | East (km) | North (km) | Site rationale |
 | --- | --- | ---: | ---: | --- |
-| Arvelon | Tarenis | -727 | 120 | Valley site near the Tharel; sheltered between mountain slopes. |
-| Lunareth | Ilarven | -560 | 153 | Northern edge of the Lumeran plain, near the Neravil; potential agricultural and trading centre. |
-| Caelvor | Orvessa | -374 | 150 | Upper Vaelis valley; potential crossing and regional trading centre. |
-| Thalorin | Thalven | -634 | 10 | West of the Aelorn; potential river crossing and market town. |
-| Meralen | Meralis | -594 | 12 | Central agricultural region near the Neravil; potential collecting market for produce. |
-| Varelune | Evaren | -349 | 48 | East of the Vaelis, north of Vaelisar; potential trading centre in the eastern principality. |
-| Sylvaren | Sylmora | -680 | -174 | In the Sylvarin uplands; potential fortified seat with woodland and pasture economy. |
-| Aelorin | Aelvar | -591 | -185 | East of the lower Aelorn; potential market and transshipment centre if the river is navigable. |
-| Rovenal | Roventh | -333 | -123 | In the southeastern interior; potential regional administrative seat with access to frontier trade. |
+| Arvelon | [Tarenis](places.md#seat-av-h01) | -727 | 120 | Valley site near the Tharel; sheltered between mountain slopes. |
+| Lunareth | [Ilarven](places.md#seat-av-h02) | -560 | 153 | Northern edge of the Lumeran plain, near the Neravil; potential agricultural and trading centre. |
+| Caelvor | [Orvessa](places.md#seat-av-h03) | -374 | 150 | Upper Vaelis valley; potential crossing and regional trading centre. |
+| Thalorin | [Thalven](places.md#seat-av-h04) | -634 | 10 | West of the Aelorn; potential river crossing and market town. |
+| Meralen | [Meralis](places.md#seat-av-h05) | -594 | 12 | Central agricultural region near the Neravil; potential collecting market for produce. |
+| Varelune | [Evaren](places.md#seat-av-h06) | -349 | 48 | East of the Vaelis, north of Vaelisar; potential trading centre in the eastern principality. |
+| Sylvaren | [Sylmora](places.md#seat-av-h07) | -680 | -174 | In the Sylvarin uplands; potential fortified seat with woodland and pasture economy. |
+| Aelorin | [Aelvar](places.md#seat-av-h08) | -591 | -185 | East of the lower Aelorn; potential market and transshipment centre if the river is navigable. |
+| Rovenal | [Roventh](places.md#seat-av-h09) | -333 | -123 | In the southeastern interior; potential regional administrative seat with access to frontier trade. |
 
-All nine points lie unambiguously within their respective draft territory. Economic and strategic advantages are plausible assumptions, not established characteristics. Roads, actual bridges, elevations, populations and navigability remain open.
+All nine points lie unambiguously within their respective approved principality. Economic and strategic advantages are plausible assumptions, not established characteristics. Roads, actual bridges, elevations, populations and navigability remain open.
 
 <a name="avenor"></a>
 

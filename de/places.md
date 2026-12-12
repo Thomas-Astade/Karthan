@@ -30,7 +30,7 @@ Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografis
 **Belegt:** Westlich von Karthan; unabhängige Fürstentümer, Heimat Elians und Lioras.  
 **Freigegeben (11.12.2026):** Rund 250.000 km², 6 Millionen Einwohner, rechnerisch 24 Einwohner/km², neun unabhängige Fürstentümer, keine gemeinsame Hauptstadt.  
 **Freigegeben:** [Namen der neun Fürstentümer](#avenor-principality-names).  
-**Freigegeben:** [Grenzen und Flächen der neun Fürstentümer, Fassung 03](map.md#avenor-principalities). Der [Landesumriss](map.md#avenor-outline) ist freigegeben. Hauptorte und Bevölkerungsverteilung bleiben offen.
+**Freigegeben:** [Grenzen und Flächen der neun Fürstentümer, Fassung 03](map.md#avenor-principalities). Der [Landesumriss](map.md#avenor-outline) ist freigegeben. Die [Fürstensitze](#avenor-seat-names) sind freigegeben; die Bevölkerungsverteilung bleibt offen.
 
 [Quelle und Zusammenhang](welt/geografie.md#laender)
 
@@ -614,59 +614,119 @@ Nördlicher Nebenfluss. Modelllänge 235 km. Nebenfluss des Aelorn.
 
 ## Fürstentümer Avenors
 
-Alle neun Namen sind am 11.12.2026 freigegeben worden. Die jeweiligen Flächen, Grenzen und Zuordnungen von Schauplätzen sind weiterhin Vorschläge. Fürstensitze und Einwohnerzahlen sind offen.
+Namen, Grenzen und Flächen der neun Fürstentümer sind freigegeben; seit 12.12.2026 auch die Fürstensitze. Die übrigen Schauplatzkoordinaten und die Bevölkerungsverteilung bleiben offen.
 
 <a name="principality-av-p01"></a>
 
 ### Arvelon
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P01. Fläche gemäß freigegebener Grenzfassung 03: 27.364 km². Name und Grenzen freigegeben; Fürstensitz und Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P01. Fläche gemäß freigegebener Grenzfassung 03: 27.364 km². Name und Grenzen freigegeben. Fürstensitz: [Tarenis](#seat-av-h01). Einwohnerzahl noch offen.
 
 <a name="principality-av-p02"></a>
 
 ### Lunareth
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P02. Fläche gemäß freigegebener Grenzfassung 03: 32.134 km². Vorläufig zugeordnete Schauplätze: Lunavel, Sorelin, Tavelle. Name und Grenzen freigegeben; Fürstensitz und Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P02. Fläche gemäß freigegebener Grenzfassung 03: 32.134 km². Vorläufig zugeordnete Schauplätze: Lunavel, Sorelin, Tavelle. Name und Grenzen freigegeben. Fürstensitz: [Ilarven](#seat-av-h02). Einwohnerzahl noch offen.
 
 <a name="principality-av-p03"></a>
 
 ### Caelvor
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P03. Fläche gemäß freigegebener Grenzfassung 03: 24.436 km². Name und Grenzen freigegeben; Fürstensitz und Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P03. Fläche gemäß freigegebener Grenzfassung 03: 24.436 km². Name und Grenzen freigegeben. Fürstensitz: [Orvessa](#seat-av-h03). Einwohnerzahl noch offen.
 
 <a name="principality-av-p04"></a>
 
 ### Thalorin
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P04. Fläche gemäß freigegebener Grenzfassung 03: 29.695 km². Name und Grenzen freigegeben; Fürstensitz und Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P04. Fläche gemäß freigegebener Grenzfassung 03: 29.695 km². Name und Grenzen freigegeben. Fürstensitz: [Thalven](#seat-av-h04). Einwohnerzahl noch offen.
 
 <a name="principality-av-p05"></a>
 
 ### Meralen
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P05. Fläche gemäß freigegebener Grenzfassung 03: 29.040 km². Vorläufig zugeordnete Schauplätze: Beloran. Name und Grenzen freigegeben; Fürstensitz und Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P05. Fläche gemäß freigegebener Grenzfassung 03: 29.040 km². Vorläufig zugeordnete Schauplätze: Beloran. Name und Grenzen freigegeben. Fürstensitz: [Meralis](#seat-av-h05). Einwohnerzahl noch offen.
 
 <a name="principality-av-p06"></a>
 
 ### Varelune
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P06. Fläche gemäß freigegebener Grenzfassung 03: 25.778 km². Vorläufig zugeordnete Schauplätze: Ceralune, Lysaven, Mireval, Vaelisar, Drevan. Name und Grenzen freigegeben; Fürstensitz und Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P06. Fläche gemäß freigegebener Grenzfassung 03: 25.778 km². Vorläufig zugeordnete Schauplätze: Ceralune, Lysaven, Mireval, Vaelisar, Drevan. Name und Grenzen freigegeben. Fürstensitz: [Evaren](#seat-av-h06). Einwohnerzahl noch offen.
 
 <a name="principality-av-p07"></a>
 
 ### Sylvaren
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P07. Fläche gemäß freigegebener Grenzfassung 03: 26.449 km². Name und Grenzen freigegeben; Fürstensitz und Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P07. Fläche gemäß freigegebener Grenzfassung 03: 26.449 km². Name und Grenzen freigegeben. Fürstensitz: [Sylmora](#seat-av-h07). Einwohnerzahl noch offen.
 
 <a name="principality-av-p08"></a>
 
 ### Aelorin
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P08. Fläche gemäß freigegebener Grenzfassung 03: 29.284 km². Name und Grenzen freigegeben; Fürstensitz und Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P08. Fläche gemäß freigegebener Grenzfassung 03: 29.284 km². Name und Grenzen freigegeben. Fürstensitz: [Aelvar](#seat-av-h08). Einwohnerzahl noch offen.
 
 <a name="principality-av-p09"></a>
 
 ### Rovenal
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P09. Fläche gemäß freigegebener Grenzfassung 03: 25.544 km². Vorläufig zugeordnete Schauplätze: Rovelane, Sarneth. Name und Grenzen freigegeben; Fürstensitz und Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P09. Fläche gemäß freigegebener Grenzfassung 03: 25.544 km². Vorläufig zugeordnete Schauplätze: Rovelane, Sarneth. Name und Grenzen freigegeben. Fürstensitz: [Roventh](#seat-av-h09). Einwohnerzahl noch offen.
+
+<a name="avenor-seat-names"></a>
+
+## Fürstensitze Avenors
+
+Namen und Lagen freigegeben am 12.12.2026.
+
+<a name="seat-av-h01"></a>
+
+### Tarenis
+
+Fürstensitz: [Arvelon](#principality-av-p01). Freigegebene Lage relativ zu Kareth: -727, 120 km (E/N). Lagebegründung (Modellannahme): Talstandort am Tharel; geschützte Lage zwischen Gebirgshängen. Einwohnerzahl offen.
+
+<a name="seat-av-h02"></a>
+
+### Ilarven
+
+Fürstensitz: [Lunareth](#principality-av-p02). Freigegebene Lage relativ zu Kareth: -560, 153 km (E/N). Lagebegründung (Modellannahme): Nördlicher Rand der Lumeran-Ebene, nahe dem Neravil; möglicher Agrar- und Handelsplatz. Einwohnerzahl offen.
+
+<a name="seat-av-h03"></a>
+
+### Orvessa
+
+Fürstensitz: [Caelvor](#principality-av-p03). Freigegebene Lage relativ zu Kareth: -374, 150 km (E/N). Lagebegründung (Modellannahme): Oberes Vaelis-Tal; möglicher Übergang und regionaler Handelsplatz. Einwohnerzahl offen.
+
+<a name="seat-av-h04"></a>
+
+### Thalven
+
+Fürstensitz: [Thalorin](#principality-av-p04). Freigegebene Lage relativ zu Kareth: -634, 10 km (E/N). Lagebegründung (Modellannahme): Westlich des Aelorn; möglicher Flussübergang und Marktort. Einwohnerzahl offen.
+
+<a name="seat-av-h05"></a>
+
+### Meralis
+
+Fürstensitz: [Meralen](#principality-av-p05). Freigegebene Lage relativ zu Kareth: -594, 12 km (E/N). Lagebegründung (Modellannahme): Zentrale Agrarregion nahe dem Neravil; möglicher Sammelmarkt für landwirtschaftliche Erzeugnisse. Einwohnerzahl offen.
+
+<a name="seat-av-h06"></a>
+
+### Evaren
+
+Fürstensitz: [Varelune](#principality-av-p06). Freigegebene Lage relativ zu Kareth: -349, 48 km (E/N). Lagebegründung (Modellannahme): Östlich des Vaelis, nördlich von Vaelisar; möglicher Handelsplatz im östlichen Fürstentum. Einwohnerzahl offen.
+
+<a name="seat-av-h07"></a>
+
+### Sylmora
+
+Fürstensitz: [Sylvaren](#principality-av-p07). Freigegebene Lage relativ zu Kareth: -680, -174 km (E/N). Lagebegründung (Modellannahme): Im Sylvarin-Hügelland; möglicher befestigter Herrschaftssitz mit Wald- und Weidewirtschaft. Einwohnerzahl offen.
+
+<a name="seat-av-h08"></a>
+
+### Aelvar
+
+Fürstensitz: [Aelorin](#principality-av-p08). Freigegebene Lage relativ zu Kareth: -591, -185 km (E/N). Lagebegründung (Modellannahme): Östlich des unteren Aelorn; möglicher Markt- und Umschlagplatz, sofern der Fluss schiffbar ist. Einwohnerzahl offen.
+
+<a name="seat-av-h09"></a>
+
+### Roventh
+
+Fürstensitz: [Rovenal](#principality-av-p09). Freigegebene Lage relativ zu Kareth: -333, -123 km (E/N). Lagebegründung (Modellannahme): Im südöstlichen Landesinneren; möglicher regionaler Verwaltungssitz mit Zugang zum Grenzhandel. Einwohnerzahl offen.
 
