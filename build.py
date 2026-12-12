@@ -65,6 +65,15 @@ def content(text):
     text = re.sub(r'(?m)^(karthan|hat Karthan)\b', lambda m: 'Karthan' if m[0]=='karthan' else 'Karthan hat', text)
     return text
 
+# Explicit editorial metadata is not part of the fictional world.
+EDITORIAL_DATE = r'(?:\d{1,2}\.\d{1,2}\.20\d{2}|\d{1,2}\.?\s+(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember|January|February|March|April|May|June|July|August|September|October|November|December)\s+20\d{2})'
+EDITORIAL_APPROVAL = re.compile(r'(?:freigegeben\s+(?:am|seit)|approved\s+on|Freigabe\s+vom|author.s approval on|redaktioneller Hinweis\s*\(|editorial note\s*\()\s*'+EDITORIAL_DATE, re.I)
+
+def editorial_violations(pages):
+    return [(dest, m.group()) for dest, page in pages.items()
+            if dest.split('/')[0] in LANGS
+            for m in EDITORIAL_APPROVAL.finditer(page.get_text(' ', strip=True))]
+
 def append_html(node, html):
     for child in list(html.contents):
         node.append(child)
