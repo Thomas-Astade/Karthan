@@ -2,7 +2,7 @@
 
 # Phase 1 – Nivara
 
-**Editorial note (9 December 2026):** The original deliberations are preserved verbatim (in English translation here). Following the continuity correction in volume 2, chapters 22 and 24, Liora visited five former fellow captives, including Amara, who is Karthanian. Of the four women brought from Avenor against their will, one wished to return and three wished to stay. Amara is not part of this sample. Order 003 remains unchanged.
+**Note on the novel:** The original deliberations are preserved verbatim (in English translation here). Following the continuity correction in volume 2, chapters 22 and 24, Liora visited five former fellow captives, including Amara, who is Karthanian. Of the four women brought from Avenor against their will, one wished to return and three wished to stay. Amara is not part of this sample. Order 003 remains unchanged.
 
 Independent report, not a final vote. The original German text is available in full apart from internal administrative notes.
 
