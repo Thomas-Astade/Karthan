@@ -74,6 +74,64 @@ def editorial_violations(pages):
             if dest.split('/')[0] in LANGS
             for m in EDITORIAL_APPROVAL.finditer(page.get_text(' ', strip=True))]
 
+def public_map_label(value):
+    replacements = {
+        'Politische Arbeitskarte · Entwurf 03 · keine verbindlichen Grenzen': 'Politische Karte · ungefähre Grenzen',
+        'Political working map · draft 03 · boundaries not approved': 'Political map · approximate boundaries',
+        'Provinznamen freigegeben, Grenzen Entwurf.': 'Grenzverläufe ungefähr.',
+        'province names approved, borders provisional.': 'approximate borders.',
+        'Avenors Umriss freigegeben, Ortslagen teilweise vorläufig': 'Ortslagen teilweise ungefähr',
+        'Avenor’s outline approved, some locations provisional': 'some locations approximate',
+        'Alle eingezeichneten Orte unverändert · Avenors Landesumriss freigegeben am 11.12.2026.': 'Ortslagen teilweise ungefähr.',
+        'All plotted places unchanged · Avenor’s outline approved 11 December 2026.': 'Some locations approximate.',
+        'Namen freigegeben; Hauptortlagen und Straßen Entwurf.': 'Hauptortlagen und Straßen ungefähr.',
+        'Names approved; seat positions and roads provisional.': 'Seat positions and roads approximate.',
+        'Innere Grenzen freigegeben · ': '',
+        'Internal borders approved · ': '',
+        'Grenzen freigegeben · rote Rauten: Fürstensitze freigegeben': 'Rote Rauten: Fürstensitze',
+        'Borders approved · red diamonds: approved seats': 'Red diamonds: princely seats',
+        '15 freigegebene Siedlungslagen · Geografie und Landschaft als Entwurf': '15 Siedlungen · Landschaften schematisch',
+        '15 approved settlement positions · proposed geography and landscape': '15 settlements · schematic landscapes',
+        'Verkehrskarte · Entwurf 01 · Ortslagen und Wege noch nicht freigegeben': 'Verkehrskarte · ungefähre Ortslagen und Wege',
+        'Transport map · draft 01 · positions and routes not approved': 'Transport map · approximate locations and routes',
+        'Westliche Erweiterung · Entwurf 01 · 50-km-Raster, bisherige Geometrie unverändert': 'Westlicher Kartenausschnitt · 50-km-Raster',
+        'Westliche Erweiterung · Entwurf 01 · 50-km-Raster, Provinzgrenzen Entwurf 03': 'Westlicher Kartenausschnitt · 50-km-Raster',
+        'Western extension · draft 01 · 50 km grid, existing geometry unchanged': 'Western map area · 50 km grid',
+        'Landschaftsentwurf 01': 'Landschaften',
+        'landscape draft 01': 'landscapes',
+        'Landesumriss 01 (freigegeben)': 'Landesumriss',
+        'territorial outline 01 (approved)': 'territorial outline',
+        ', Freigegebene Fassung 03': '',
+        ', approved revision 03': '',
+        ', Entwurf 02': '',
+        ', draft 02': '',
+        ' (Gebirgszone: Entwurf)': ' (Gebirgszone ungefähr)',
+        ' (mountain zone: draft)': ' (approximate mountain zone)',
+        ' (Entwurf)': ' (ungefähr)',
+        ' (draft)': ' (approximate)',
+        ' (freigegeben)': '',
+        ' (approved)': '',
+        ' · Entwurf': '',
+        ' · draft': '',
+        'Entwurf: ': 'Ungefähre Fläche: ',
+        'Draft: ': 'Approximate area: ',
+        'Avenor-Grenze (Vorschlag)': 'ungefähre Grenze Avenors',
+        'proposed Avenor border': 'approximate Avenor border',
+    }
+    for old, new in replacements.items():
+        value = value.replace(old, new)
+    return value
+
+def clean_public_maps(out):
+    # Only text nodes in SVG images; preserve geometry, IDs and styling.
+    for path in (out / 'images').rglob('*.svg'):
+        raw = path.read_text(encoding='utf-8')
+        cleaned = re.sub(r'(<(?:text|tspan|title|desc)\b[^>]*>)([^<]*)(</(?:text|tspan|title|desc)>)',
+                         lambda m: m[1] + public_map_label(m[2]) + m[3], raw)
+        if cleaned != raw:
+            ET.fromstring(cleaned)
+            path.write_text(cleaned, encoding='utf-8')
+
 def append_html(node, html):
     for child in list(html.contents):
         node.append(child)
@@ -511,6 +569,7 @@ def build(out):
         for p in (ROOT/'assets'/category).iterdir():shutil.copyfile(p,out/p.name)
     shutil.copyfile(ROOT/'assets/server/.htaccess',out/'.htaccess')
     shutil.copytree(ROOT/'assets/images',out/'images')
+    clean_public_maps(out)
     (out/'data').mkdir()
     shutil.copyfile(ROOT/'data/chronicle.json',out/'data/chronicle.json')
     events=json.loads((out/'data/chronicle.json').read_text(encoding='utf-8'))
