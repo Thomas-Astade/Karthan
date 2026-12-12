@@ -1,6 +1,6 @@
 # Hilfsprogramme
 
-Die sechs Programme werden unter `~/bin/` installiert. Der Quellcode wird in Git versioniert; die Downloads werden vom gemeinsamen Generator bereitgestellt.
+Die sieben Programme werden unter `~/bin/` installiert. Der Quellcode wird in Git versioniert; die Downloads werden vom gemeinsamen Generator bereitgestellt.
 
 <table class="program-table" role="table" aria-label="Hilfsprogramme">
 <colgroup><col><col><col></colgroup>
@@ -12,6 +12,7 @@ Die sechs Programme werden unter `~/bin/` installiert. Der Quellcode wird in Git
 <tr role="row"><td role="cell"><code>karthan-site.sh</code></td><td role="cell">Aktualisiert Git und erzeugt die Website. Keine Veröffentlichung.</td><td role="cell"><a class="btn" download href="downloads/karthan-site.sh">Download</a></td></tr>
 <tr role="row"><td role="cell"><code>karthan-publish.sh</code></td><td role="cell">Prüft und überträgt dist; ohne Parameter bzw. mit --dry-run nur Testlauf, mit --publish tatsächlicher Upload.</td><td role="cell"><a class="btn" download href="downloads/karthan-publish.sh">Download</a></td></tr>
 <tr role="row"><td role="cell"><code>karthan-update.sh</code></td><td role="cell">Prüft main, führt Generierung und Upload nacheinander aus und vermerkt erfolgreiche Veröffentlichungen.</td><td role="cell"><a class="btn" download href="downloads/karthan-update.sh">Download</a></td></tr>
+<tr role="row"><td role="cell"><code>karthan-website-nachweis.sh</code></td><td role="cell">Erstellt einen aktuellen Website-Nachweis im privaten Drive-Nachweisordner; kein Backup.</td><td role="cell"><a class="btn" download href="downloads/karthan-website-nachweis.sh">Download</a></td></tr>
 </tbody>
 </table>
 
@@ -21,7 +22,7 @@ Die Dateien herunterladen und mit `install -m 700 DATEI ~/bin/` installieren. Di
 
 ## Voraussetzungen
 
-Bash, Git, Python 3 mit venv, PlantUML, flock, rsync, SSH, curl, rclone, unzip und die GNU-Basiswerkzeuge. SSH und rclone müssen lokal bereits eingerichtet sein. Die Skripte wurden syntaktisch geprüft; der Funktionstest auf dem Zielrechner steht aus.
+Bash, Git, Python 3 mit venv, PlantUML, flock, rsync, SSH, curl, rclone, zip, unzip und die GNU-Basiswerkzeuge. SSH und rclone müssen lokal bereits eingerichtet sein. Die neue Nachweisfunktion muss noch auf dem Zielrechner geprüft werden.
 
 ## Backup-Bereinigung
 
