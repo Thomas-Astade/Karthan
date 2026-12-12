@@ -16,7 +16,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 from markdown_it import MarkdownIt
 
 ROOT = Path(__file__).resolve().parent
-VERSION = '0.11.3'
+VERSION = '0.11.4'
 BASE = 'https://astade.de/romane/'
 MD = MarkdownIt('commonmark', {'html': True}).enable('table')
 LANGS = ('de', 'en')
@@ -636,6 +636,16 @@ def build(out):
                 anchors+=1
                 if unquote(u.fragment) not in targets[target]:failures.append((dest,target+'#'+u.fragment))
     if failures:raise ValueError('Broken local links: '+str(failures[:20]))
+    # Report residual editorial metadata without blocking publication.
+    for dest, phrase in editorial_violations(pages):
+        print(f'Editorial warning: {dest}: {phrase}', file=sys.stderr)
+    map_marker = re.compile(r'\b(?:Entwurf|draft)\s+\d{2}\b|\b(?:freigegeben|approved)\s+(?:am|on)\b', re.I)
+    for path in sorted((out / 'images').rglob('*.svg')):
+        for node in ET.parse(path).getroot().iter():
+            if node.tag.rsplit('}', 1)[-1] in ('text', 'title', 'desc'):
+                label = ''.join(node.itertext())
+                if map_marker.search(label):
+                    print(f'Editorial warning: {path.relative_to(out)}: {label}', file=sys.stderr)
     sitemap(out, pages)
     legacy=validate_legacy_paths(out)
     (out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://astade.de/romane/sitemap.xml\n',encoding='utf-8')
