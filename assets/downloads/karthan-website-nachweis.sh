@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Karthan Website-Nachweis v001
+# Karthan Website-Nachweis v002
 set -euo pipefail
 umask 077
 export PATH="$HOME/.local/bin:/usr/local/bin:/usr/bin:/bin"
@@ -25,6 +25,7 @@ unzip -tq "$tmp/$name"
 opts=(--drive-root-folder-id "$folder")
 # Refresh the locally configured OAuth token before reading it through a pipe.
 rclone lsf "$remote" "${opts[@]}" >/dev/null
+check_remote_privacy() {
 rclone config dump | python3 -c '
 import json, sys, urllib.request, urllib.parse
 remote, folder, owner, name = sys.argv[1:]
@@ -55,8 +56,12 @@ try:
 except Exception:
     sys.exit("Drive identity/privacy check failed; upload blocked.")
 ' "$remote" "$folder" "$owner" "$name"
+}
+check_remote_privacy
 rclone copyto "$tmp/$name" "$remote$name" "${opts[@]}" --checksum --log-level ERROR
 local_hash=$(sha256sum "$tmp/$name" | cut -d ' ' -f1)
 remote_hash=$(rclone cat "$remote$name" "${opts[@]}" | sha256sum | cut -d ' ' -f1)
 [[ "$local_hash" == "$remote_hash" ]]
+# A newly created Drive file must be private too.
+check_remote_privacy
 echo "$(date -Is) Website-Nachweis hochgeladen; SHA256: $local_hash"
