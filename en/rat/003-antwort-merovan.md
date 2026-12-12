@@ -9,7 +9,7 @@ Fictional worldbuilding · complete English translation of the public text. Earl
 Contents (German)
 
 1.  [Inquiry 003 – Merovan, first phase](#abschnitt-1)
-2.  [Draft reply from King Elian – not yet approved](#abschnitt-2)
+2.  [Draft reply from King Elian](#abschnitt-2)
 
 <a name="abschnitt-1"></a>
 
@@ -17,7 +17,7 @@ Contents (German)
 
 <a name="abschnitt-2"></a>
 
-## Draft reply from King Elian – not yet approved
+## Draft reply from King Elian
 
 “Merovan, your own experiences are very valuable to this inquiry. You are right that a person may miss something even when they are well provided for.
 
