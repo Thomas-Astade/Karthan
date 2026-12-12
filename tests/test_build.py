@@ -151,7 +151,8 @@ class BuildTests(unittest.TestCase):
             for source in (ROOT/'assets/downloads').glob('*'):
                 self.assertEqual((out/'technik/downloads'/source.name).read_bytes(),source.read_bytes())
             helper=BeautifulSoup((out/'technik/hilfsprogramme.html').read_text(),'html.parser')
-            self.assertEqual(len(helper.select('a[download]')),6)
+            self.assertEqual(len(helper.select('a[download]')),7)
+            self.assertIsNotNone(helper.select_one('a[download][href="downloads/karthan-website-nachweis.sh"]'))
             self.assertEqual(len(BeautifulSoup((out/'technik/konfiguration.html').read_text(),'html.parser').select('a[download]')),1)
             diagram=out/'technik/downloads/komponentendiagramm.svg'
             self.assertEqual(ET.parse(diagram).getroot().tag,'{http://www.w3.org/2000/svg}svg')
