@@ -2,7 +2,7 @@
 
 # Phase 1 – Mervan
 
-**Redaktioneller Hinweis (9. Dezember 2026):** Die ursprünglichen Beratungen bleiben im Wortlaut erhalten. Nach der Kontinuitätskorrektur in Band 2, Kapitel 22 und 24, gilt: Liora besuchte fünf ehemalige Mitgefangene, darunter die Karthanerin Amara. Von den vier unfreiwillig aus Avenor eingereisten Frauen wollte eine zurückkehren, drei wollten bleiben. Amara gehört nicht zu dieser Stichprobe. Die Anordnung 003 bleibt unverändert.
+**Hinweis zum Roman:** Die ursprünglichen Beratungen bleiben im Wortlaut erhalten. Nach der Kontinuitätskorrektur in Band 2, Kapitel 22 und 24, gilt: Liora besuchte fünf ehemalige Mitgefangene, darunter die Karthanerin Amara. Von den vier unfreiwillig aus Avenor eingereisten Frauen wollte eine zurückkehren, drei wollten bleiben. Amara gehört nicht zu dieser Stichprobe. Die Anordnung 003 bleibt unverändert.
 
 Unabhängige Stellungnahme; noch kein abschließendes Votum.
 
