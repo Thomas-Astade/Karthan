@@ -2,7 +2,7 @@
 
 # Decisions 1–64
 
-**Editorial note (9 December 2026):** The original deliberations are preserved verbatim (in English translation here). Following the continuity correction in volume 2, chapters 22 and 24, Liora visited five former fellow captives, including Amara, who is Karthanian. Of the four women brought from Avenor against their will, one wished to return and three wished to stay. Amara is not part of this sample. Order 003 remains unchanged.
+**Note on the novel:** The original deliberations are preserved verbatim (in English translation here). Following the continuity correction in volume 2, chapters 22 and 24, Liora visited five former fellow captives, including Amara, who is Karthanian. Of the four women brought from Avenor against their will, one wished to return and three wished to stay. Amara is not part of this sample. Order 003 remains unchanged.
 
 Documented answers and decisions at this stage; later decisions supersede earlier ones.
 
