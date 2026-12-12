@@ -9,7 +9,7 @@ Fictional worldbuilding · complete English translation of the public text. Earl
 Contents (German)
 
 1.  [Inquiry 003 – Sendar, first phase](#abschnitt-1)
-2.  [Draft reply from King Elian – not yet approved](#abschnitt-2)
+2.  [Draft reply from King Elian](#abschnitt-2)
 
 <a name="abschnitt-1"></a>
 
@@ -17,7 +17,7 @@ Contents (German)
 
 <a name="abschnitt-2"></a>
 
-## Draft reply from King Elian – not yet approved
+## Draft reply from King Elian
 
 “Sendar, I wish you to continue speaking to the people yourself. In doing so, you shall remain a priest. The leadership of the priesthood shall assist you in your inquiry.
 
