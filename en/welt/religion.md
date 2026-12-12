@@ -37,7 +37,7 @@ Alongside the economic organisation, the military and the entertainers, the prie
 
 ## Size of the priesthood
 
-The approximate figure approved on 2 December 2026 is 12,000 male members of the priesthood, or about 0.27% of the population. Their distribution among communities and hierarchical levels is not established here. See [the sizes of Karthan’s organisations](staat.md#strukturen).
+The approximate figure is 12,000 male members of the priesthood, or about 0.27% of the population. Their distribution among communities and hierarchical levels is not established here. See [the sizes of Karthan’s organisations](staat.md#strukturen).
 
 <a name="moral"></a>
 
