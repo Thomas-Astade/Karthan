@@ -211,7 +211,7 @@ The border routes are of the same order as the earlier non-binding modelling ass
 | Maximum north–south extent | 545 km |
 | Shared border (unchanged) | 321.2 km |
 
-**Approved on 11 December 2026.** The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. Internal boundaries were approved separately later; coasts, neighbouring countries and travel-time checks remain open. The historical atlas now shows both countries in full.
+The outline is a simple polygon with no interior overlap with Karthan. All nine proposed settings within Avenor and the existing Vaelis segment lie inside; Drevan and Sarneth are on the unchanged shared border. The three new Karthanian settings lie outside Avenor. The proposal extends only the external boundary. Internal boundaries were approved separately later; coasts, neighbouring countries and travel-time checks remain open. The historical atlas now shows both countries in full.
 
 <a name="avenor-landscape"></a>
 
@@ -231,7 +231,7 @@ Five landscape mosaics build on the settings and travel observations in Volume I
 | AV-L04 | Woodland and stream landscape east of Lysaven | 20, 23 | During the search for Liora the first overnight stop is a clearing by a stream. The location of the clearing and exact route are unknown; the landscape is proposed. |
 | AV-L05 | Rolling hills and fields near the Vaelis | 25 | Around the river crossing the woodland becomes thinner; gentle hills and fields characterise the landscape. Extension towards the border town is an assumption. |
 
-All zones lie within Avenor’s approved outline. Western terrain, mountains, climate, river sources and mouths, roads and precise land use remain open. The nine principality boundaries are unchanged here. The landscape mosaics were approved on 11 December 2026 and are included in the historical atlas.
+All zones lie within Avenor’s approved outline. Western terrain, mountains, climate, river sources and mouths, roads and precise land use remain open. The nine principality boundaries are unchanged here. The landscape mosaics are included in the historical atlas.
 
 <a name="avenor-regional-geography"></a>
 
@@ -241,7 +241,7 @@ All zones lie within Avenor’s approved outline. Western terrain, mountains, cl
 
 [Open full-size landscape and river map (SVG)](../images/avenor-regional-geography-draft-en.svg)
 
-Approved large-scale model (11 December 2026), not directly derived from the novel. The five local landscape mosaics remain unchanged and supplement the larger regions. Elevation ranges and river heights are hypothetical modelling values, not surveyed or a continuous elevation model.
+Approved large-scale model, not directly derived from the novel. The five local landscape mosaics remain unchanged and supplement the larger regions. Elevation ranges and river heights are hypothetical modelling values, not surveyed or a continuous elevation model.
 
 | Code | Region | Approx. elevation range | Character |
 | --- | --- | --- | --- |
@@ -256,7 +256,7 @@ Approved large-scale model (11 December 2026), not directly derived from the nov
 | AV-R03 | [Tharel](places.md#tharel) – Western tributary | 117 | 960 → 350 m |
 | AV-R04 | [Neravil](places.md#neravil) – Northern tributary | 235 | 520 → 190 m |
 
-The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. All rivers descend in the model's flow direction; confluence elevations match. The existing Vaelis segment and Vaelisar bridge remain unchanged. The main river leaves Avenor at its southern border; its continuation and actual mouth remain open. Navigability, discharge and climate are not yet established. The landscape and river model was approved on 11 December 2026 and is included in the historical atlas.
+The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. All rivers descend in the model's flow direction; confluence elevations match. The existing Vaelis segment and Vaelisar bridge remain unchanged. The main river leaves Avenor at its southern border; its continuation and actual mouth remain open. Navigability, discharge and climate are not yet established. The landscape and river model is included in the historical atlas.
 
 <a name="avenor-principalities"></a>
 
@@ -266,7 +266,7 @@ The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. Al
 
 [Open full-size principality map (SVG)](../images/avenor-principalities-draft-en.svg)
 
-**Approved on 11 December 2026.** Revision 03 preserves the three existing terrain-related sections (southern mountain margin, Aelorn and Vaelis) and refines the remaining shared borders with irregular, scaled lines. The external outline and border junctions are unchanged. Existing settings and proposed seats remain in their respective principalities. The approved boundaries do not establish new rivers or historical treaties.
+Revision 03 preserves the three existing terrain-related sections (southern mountain margin, Aelorn and Vaelis) and refines the remaining shared borders with irregular, scaled lines. The external outline and border junctions are unchanged. Existing settings and proposed seats remain in their respective principalities. The approved boundaries do not establish new rivers or historical treaties.
 
 | Code | Principality | Area (km²) | Existing settings and crossings |
 | --- | --- | ---: | --- |
@@ -280,7 +280,7 @@ The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. Al
 | AV-P08 | [Aelorin](places.md#principality-av-p08) | 29,284 | – |
 | AV-P09 | [Rovenal](places.md#principality-av-p09) | 25,544 | Rovelane, Sarneth |
 
-Total area: 249,725 km² (sum of unrounded areas). The nine principality names were approved on 11 December 2026. Internal borders are also approved. The princely seats are approved; populations remain open. The allocation of story locations depends on their still-provisional coordinates.
+Total area: 249,725 km² (sum of unrounded areas). Internal borders are also approved. The princely seats are approved; populations remain open. The allocation of story locations depends on their still-provisional coordinates.
 
 <a name="avenor-population"></a>
 
@@ -311,7 +311,7 @@ Only the aggregate estimate is approved. The distribution and city populations r
 
 [Open full-size seat map (SVG)](../images/avenor-seats-draft-en.svg)
 
-Nine princely seats, one in each principality. Red diamonds distinguish them from existing story locations. Names and positions were approved on 12 December 2026.
+Nine princely seats, one in each principality. Red diamonds distinguish them from existing story locations. 
 
 | Principality | Seat | East (km) | North (km) | Site rationale |
 | --- | --- | ---: | ---: | --- |
