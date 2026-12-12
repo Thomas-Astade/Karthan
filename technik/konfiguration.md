@@ -9,6 +9,7 @@ Die einzige persönliche Konfigurationsdatei lautet `~/.config/karthan.conf`. Si
 | `BACKUP_REMOTE` | Lokal eingerichtetes rclone-Remote einschließlich Doppelpunkt |
 | `BACKUP_FOLDER_ID` | Drive-Ordner für Sicherungen |
 | `REPORT_FOLDER_ID` | Separater Drive-Ordner für Sicherungsnachweis |
+| `REPORT_OWNER_EMAIL` | Erwartete E-Mail-Adresse des privaten Drive-Eigentümers |
 | `WEBSITE_SERVER` | SSH-Ziel im Format Benutzer@Host |
 | `KARTHAN_REMOTE_PATH` | Absoluter Zielpfad für die Autorenwebsite |
 | `WEBSITE_REMOTE_PATH` | Quellpfad für die Website-Sicherung |
