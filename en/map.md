@@ -282,6 +282,27 @@ The Aelorn rises in the Arvendal and receives the Vaelis, Tharel and Neravil. Al
 
 Total area: 249,725 km² (sum of unrounded areas). The nine principality names were approved on 11 December 2026. Internal borders are also approved. The princely seats are approved; populations remain open. The allocation of story locations depends on their still-provisional coordinates.
 
+<a name="avenor-population"></a>
+
+## Avenor – population distribution, draft 01
+
+The approved approximate population of six million is allocated here as a model total across the nine principalities. Favourable agricultural landscapes receive higher densities than mountains and wooded regions. Potential trade advantages are assumptions; unknown terrain and trade volumes remain open. Populations are proposals rounded to 10,000, not a census.
+
+| Principality | Seat | Area (km²) | Proposed population | Inhabitants/km² | Rationale |
+| --- | --- | ---: | ---: | ---: | --- |
+| Arvelon | Tarenis | 27,364 | 360,000 | 13.2 | Mountains limit the area available for farming. |
+| Lunareth | Ilarven | 32,134 | 930,000 | 28.9 | Substantial fertile plain alongside extensive other land. |
+| Caelvor | Orvessa | 24,436 | 480,000 | 19.6 | Upper Vaelis valley; other terrain not yet specified, conservative estimate. |
+| Thalorin | Thalven | 29,695 | 650,000 | 21.9 | Western Aelorn region with access to the fertile plain. |
+| Meralen | Meralis | 29,040 | 1,000,000 | 34.4 | Almost entirely within the fertile Lumeran plain; highest assumed density. |
+| Varelune | Evaren | 25,778 | 880,000 | 34.1 | Vaelis valley, fertile areas and potential trade relations with Karthan. |
+| Sylvaren | Sylmora | 26,449 | 390,000 | 14.7 | Substantial wooded uplands; lower assumed farming density. |
+| Aelorin | Aelvar | 29,284 | 690,000 | 23.6 | Lower Aelorn valley and southern parts of the fertile plain. |
+| Rovenal | Roventh | 25,544 | 620,000 | 24.3 | Southeastern borderland with potential trade; other terrain still open. |
+| **Total** | – | **249,725** | **6,000,000** | **24** | |
+
+Only the aggregate estimate is approved. The distribution and city populations remain open until separately decided.
+
 <a name="avenor-seats"></a>
 
 ## Avenor – princely seats (approved)

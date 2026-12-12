@@ -282,6 +282,27 @@ Der Aelorn entspringt im Arvendal und nimmt Vaelis, Tharel und Neravil auf. Alle
 
 Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die neun Fürstentumsnamen sind seit 11.12.2026 freigegeben. Die inneren Grenzen sind ebenfalls freigegeben. Die Fürstensitze sind freigegeben; Einwohnerzahlen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
 
+<a name="avenor-population"></a>
+
+## Avenor – Bevölkerungsverteilung, Entwurf 01
+
+Die freigegebene Größenordnung von sechs Millionen Einwohnern wird hier als Modellwert auf die neun Fürstentümer verteilt. Landwirtschaftlich günstige Landschaften erhalten höhere Dichten als Gebirgs- und Waldregionen. Mögliche Handelsvorteile sind Annahmen; noch unbekannte Landschaften und Handelsmengen bleiben offen. Die Einwohnerzahlen sind auf 10.000 gerundete Vorschläge, keine Volkszählung.
+
+| Fürstentum | Fürstensitz | Fläche (km²) | Einwohner (Vorschlag) | Einwohner/km² | Begründung |
+| --- | --- | ---: | ---: | ---: | --- |
+| Arvelon | Tarenis | 27.364 | 360.000 | 13,2 | Gebirge begrenzt die landwirtschaftlich nutzbare Fläche. |
+| Lunareth | Ilarven | 32.134 | 930.000 | 28,9 | Großer Anteil fruchtbarer Ebene, zusätzlich ausgedehnte übrige Flächen. |
+| Caelvor | Orvessa | 24.436 | 480.000 | 19,6 | Oberes Vaelis-Tal; übrige Landschaft noch nicht näher bestimmt, vorsichtiger Ansatz. |
+| Thalorin | Thalven | 29.695 | 650.000 | 21,9 | Westliches Aelorn-Gebiet mit Zugang zur fruchtbaren Ebene. |
+| Meralen | Meralis | 29.040 | 1.000.000 | 34,4 | Fast vollständig in der fruchtbaren Lumeran-Ebene; höchste angenommene Dichte. |
+| Varelune | Evaren | 25.778 | 880.000 | 34,1 | Vaelis-Tal, fruchtbare Teilflächen und mögliche Handelsbeziehungen zu Karthan. |
+| Sylvaren | Sylmora | 26.449 | 390.000 | 14,7 | Großer Anteil bewaldeten Hügellands; geringere angenommene Agrardichte. |
+| Aelorin | Aelvar | 29.284 | 690.000 | 23,6 | Unteres Aelorn-Tal und südliche Teile der fruchtbaren Ebene. |
+| Rovenal | Roventh | 25.544 | 620.000 | 24,3 | Südöstliches Grenzland mit möglichem Handel; übrige Landschaft noch offen. |
+| **Gesamt** | – | **249.725** | **6.000.000** | **24** | |
+
+Nur die Gesamtgrößenordnung ist freigegeben. Die Verteilung und die Einwohnerzahlen der einzelnen Städte bleiben bis zu gesonderten Entscheidungen offen.
+
 <a name="avenor-seats"></a>
 
 ## Avenor – Fürstensitze (freigegeben)
