@@ -1,6 +1,6 @@
 # Crontab
 
-Die Automatisierung wird über die Benutzer-Crontab unter Ubuntu gesteuert. Die installierte Crontab wurde vom Betreiber am 10. Dezember 2026 mitgeteilt; die Zeitpläne sind übernommen. Drei Sicherungsaufträge verwenden derzeit noch die alten Programmnamen.
+Die Automatisierung wird über die Benutzer-Crontab unter Ubuntu gesteuert. Die installierte Crontab wurde vom Betreiber am 10. Dezember 2026 mitgeteilt; die Zeitpläne sind übernommen. Alle vier projektbezogenen Aufträge verwenden die neuen Programmnamen.
 
 ## Aufgaben und Protokolle
 
@@ -40,19 +40,11 @@ mkdir -p ~/.local/state/karthan/log
 chmod 700 ~/.local/state/karthan/log
 ```
 
-Die Protokolle werden fortlaufend ergänzt. Aufgrund des geringen Datenaufkommens ist keine automatische Logrotation vorgesehen. Bei Bedarf werden die Logs manuell bereinigt. Die bisherigen Logdateien im Home-Verzeichnis bleiben als historische Protokolle erhalten. Die Umstellung der lokalen Crontab ist noch nicht bestätigt.
+Die Protokolle werden fortlaufend ergänzt. Aufgrund des geringen Datenaufkommens ist keine automatische Logrotation vorgesehen. Bei Bedarf werden die Logs manuell bereinigt. Die bisherigen Logdateien im Home-Verzeichnis bleiben als historische Protokolle erhalten. Die lokale Crontab wurde abgeglichen.
 
 ## Tatsächlich eingerichtete Aufträge
 
-Zum Zeitpunkt des Abgleichs werden für die ersten drei Aufgaben noch folgende Namen verwendet:
-
-| Bisher | Vorgesehen |
-| --- | --- |
-| ChatGPT-Sicherungsnachweis.sh | karthan-backup-report.sh |
-| website-backup.sh | karthan-website-backup.sh |
-| ChatGPT-Drive-spiegel.sh | karthan-backup-sync.sh |
-
-Der Aktualisierungsauftrag verwendet bereits den neuen Namen. Laut Betreiber funktioniert die Crontab. Die Umstellung der übrigen drei Aufrufe ist noch nicht bestätigt.
+Alle vier projektbezogenen Aufträge sind wie oben eingerichtet.
 
 ## Back In Time
 
@@ -65,7 +57,7 @@ Der von der grafischen Oberfläche von Back In Time verwaltete Eintrag bleibt un
 
 ## Zusammenspiel
 
-Die Aktualisierung prüft den aktuellen Commit auf main. Nur wenn er vom zuletzt erfolgreich veröffentlichten Commit abweicht, werden `karthan-site.sh` und anschließend `karthan-publish.sh --publish` ausgeführt. Bei Fehlern wird der Commit nicht als veröffentlicht vermerkt. Parallele Steuerläufe werden durch flock verhindert.
+Die Aktualisierung prüft den aktuellen Commit auf main und verwaltet Veröffentlichung und Website-Nachweis unabhängig. Nach der Generierung wird der Nachweis im separaten privaten Drive-Ordner aktualisiert; anschließend erfolgt bei Bedarf die Veröffentlichung. Fehlgeschlagene Übertragungen werden beim nächsten Lauf erneut versucht. Parallele Steuerläufe werden durch flock verhindert.
 
 Die Sicherungsspiegelung und der Sicherungsnachweis verwenden eine gemeinsame Sperre. Back In Time übernimmt die historische lokale Sicherung. Die Website-Sicherung ist ein unabhängiger Auftrag; sie ist zeitlich nicht an einen erfolgreichen Upload gekoppelt.
 
