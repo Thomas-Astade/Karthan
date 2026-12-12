@@ -2,7 +2,7 @@
 
 # Inquiry 003 – Admission of foreign women
 
-**Editorial note (9 December 2026):** The original deliberations are preserved verbatim (in English translation here). Following the continuity correction in volume 2, chapters 22 and 24, Liora visited five former fellow captives, including Amara, who is Karthanian. Of the four women brought from Avenor against their will, one wished to return and three wished to stay. Amara is not part of this sample. Order 003 remains unchanged.
+**Note on the novel:** The original deliberations are preserved verbatim (in English translation here). Following the continuity correction in volume 2, chapters 22 and 24, Liora visited five former fellow captives, including Amara, who is Karthanian. Of the four women brought from Avenor against their will, one wished to return and three wished to stay. Amara is not part of this sample. Order 003 remains unchanged.
 
 The royal council examines how to prevent the involuntary admission of foreign women without denying women the opportunity to enter voluntarily. The seven members examine the proposal independently, deliberate together and draft an order for the responsible provincial lord.
 
