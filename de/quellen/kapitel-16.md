@@ -10,7 +10,7 @@ Der Roman ist noch unveröffentlicht; das Quellenverzeichnis wird laufend geprü
 
 Elian besucht eine seit Generationen bestehende Siedlung der Herrenlosen. In den Begegnungen mit Borin, Fenna, Jorek und Merovan lernt er eine Gemeinschaft kennen, die sich selbst verwaltet, Privateigentum kennt, aber keine Menschen als Eigentum betrachtet. Fenna möchte ihre Freiheit nicht gegen ein Leben in einer Stadt eintauschen, wenn sie dafür einem Herrn gehören müsste. Jorek, ein alter Schreiner, kann nicht mehr arbeiten. Sein Schicksal verdeutlicht die Frage der Versorgung in einer Gemeinschaft ohne garantierte soziale Absicherung.
 
-Der Kapitelbezug folgt der freigegebenen Kapitelbesprechung vom 5. Dezember 2026; der vollständige Manuskripttext wurde nicht erneut abgeglichen. Die historische Parallele zu den Maroons wurde bereits bei der Entwicklung der Romanwelt erörtert. Sie wird hier wieder aufgegriffen; siehe auch [Kapitel 4](kapitel-04.md).
+Die historische Parallele zu den Maroons ist auch für dieses Kapitel relevant; siehe auch [Kapitel 4](kapitel-04.md).
 
 ## Eigenständige Gemeinschaften auf Jamaika
 
