@@ -28,7 +28,7 @@ Quellengebundener Arbeitsstand für die Weltkarte, abgeglichen mit den geografis
 
 **Art:** Landesverbund  
 **Belegt:** Westlich von Karthan; unabhängige Fürstentümer, Heimat Elians und Lioras.  
-**Freigegeben (11.12.2026):** Rund 250.000 km², 6 Millionen Einwohner, rechnerisch 24 Einwohner/km², neun unabhängige Fürstentümer, keine gemeinsame Hauptstadt.  
+**Eckdaten:** Rund 250.000 km², 6 Millionen Einwohner, rechnerisch 24 Einwohner/km², neun unabhängige Fürstentümer, keine gemeinsame Hauptstadt.  
 **Freigegeben:** [Namen der neun Fürstentümer](#avenor-principality-names).  
 **Freigegeben:** [Grenzen und Flächen der neun Fürstentümer, Fassung 03](map.md#avenor-principalities). Der [Landesumriss](map.md#avenor-outline) ist freigegeben. Die [Fürstensitze](#avenor-seat-names) sind freigegeben; die Bevölkerungsverteilung bleibt offen.
 
@@ -378,7 +378,7 @@ Quelle: Band I, Archiv v040, Kapiteldateien 001, 002, 013, 016, 020, 021, 023, 0
 
 ### Behobener Textbefund und offene Datierung
 
-Der zeitliche Widerspruch in Kapitel 23 wurde mit Autorenfreigabe in Manuskript v041 (11. Dezember 2026) behoben: Leomars Gespräch mit Brenan findet unmittelbar nach Elians Abreise statt. Das Zusammentreffen am ersten Abend bleibt unverändert. Die Brücke am mutmaßlichen dritten Reisetag ist weiterhin eine aus dem Ablauf erschlossene Zuordnung; der fünfte Reisetag an der Grenze ist ausdrücklich genannt.
+Der zeitliche Widerspruch in Kapitel 23 wurde mit Autorenfreigabe in Manuskript v041 behoben: Leomars Gespräch mit Brenan findet unmittelbar nach Elians Abreise statt. Das Zusammentreffen am ersten Abend bleibt unverändert. Die Brücke am mutmaßlichen dritten Reisetag ist weiterhin eine aus dem Ablauf erschlossene Zuordnung; der fünfte Reisetag an der Grenze ist ausdrücklich genannt.
 
 ### Frühere Entfernungsannahmen (nicht freigegeben)
 
@@ -674,7 +674,7 @@ Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P09. Fläche gemäß freige
 
 ## Fürstensitze Avenors
 
-Namen und Lagen freigegeben am 12.12.2026.
+
 
 <a name="seat-av-h01"></a>
 
