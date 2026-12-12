@@ -10,7 +10,7 @@ The novel is not yet published; the source list is being reviewed and expanded.
 
 Elian visits a settlement of masterless people that has existed for generations. Through his encounters with Borin, Fenna, Jorek and Merovan, he learns about a self-governing community that recognises private property but does not regard people as property. Fenna does not wish to exchange her freedom for life in a town if that means belonging to a master. Jorek, an elderly carpenter, can no longer work. His situation illustrates the question of support in a community without guaranteed social provision.
 
-The connection to the novel follows the approved chapter discussion of 5 December 2026; the full manuscript was not rechecked. The historical parallel with the Maroons was previously discussed during the development of the fictional world. It is revisited here; see also [Chapter 4](kapitel-04.md).
+The historical parallel with the Maroons is also relevant to this chapter; see also [Chapter 4](kapitel-04.md).
 
 ## Independent communities in Jamaica
 
