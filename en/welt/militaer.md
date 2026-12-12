@@ -28,7 +28,7 @@ Originally, the economic organisation was also responsible for national defence.
 
 ## Size of the military
 
-The approximate figure approved on 2 December 2026 is 60,000 male military personnel, including administration and support out of a population of around 4.5 million, or about 1.33%. This describes the size of the organisation, not the number of combat troops available for deployment at any one time. The allocation by duty, service branch and province is not established here. See [the sizes of Karthan’s organisations](staat.md#strukturen).
+The approximate figure is 60,000 male military personnel, including administration and support out of a population of around 4.5 million, or about 1.33%. This describes the size of the organisation, not the number of combat troops available for deployment at any one time. The allocation by duty, service branch and province is not established here. See [the sizes of Karthan’s organisations](staat.md#strukturen).
 
 <a name="aufgaben"></a>
 
