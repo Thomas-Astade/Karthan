@@ -26,7 +26,7 @@ Basis: established worldbuilding decisions of 2 December 2026; national history 
 
 ## Avenor and Karthan
 
-Avenor lies to the west of Karthan and consists of independent principalities. It is the homeland of Elian and Liora. Travelling performers move from place to place in wagons. The first novel describes Elian’s home village, its school, the clearing with Thomas’s wagon and the performers’ travels. The aggregate area, population and number of principalities were established by the author's approval on 11 December 2026. Avenor has no common capital. The [names](../places.md#avenor-principality-names) and [boundaries](../map.md#avenor-principalities) of its nine principalities are approved; The [princely seats](../places.md#avenor-seat-names) are also approved. Karthan, by contrast, is a single kingdom with a shared system of government and ownership.
+Avenor lies to the west of Karthan and consists of independent principalities. It is the homeland of Elian and Liora. Travelling performers move from place to place in wagons. The first novel describes Elian’s home village, its school, the clearing with Thomas’s wagon and the performers’ travels. The aggregate area, population and number of principalities are established as approximate figures. Avenor has no common capital. The [names](../places.md#avenor-principality-names) and [boundaries](../map.md#avenor-principalities) of its nine principalities are approved; The [princely seats](../places.md#avenor-seat-names) are also approved. Karthan, by contrast, is a single kingdom with a shared system of government and ownership.
 
 <a name="avenor-zahlen"></a>
 
@@ -138,6 +138,6 @@ The approved names of the main river and northern mountain range are Eldrun and 
 
 The remaining geographical names, including provincial seats, settlements, tributaries, woodlands and Avenorian settings, are listed in the [name register](../places.md#geographic-names). Map positions and border geometry remain separate from name approval.
 
-The [territorial outline of Avenor](../map.md#avenor-outline) was approved on 11 December 2026: 249,725 km² geometric area, maximum extent 605 × 545 km. The shared border with Karthan is 321.2 km long. Coasts, other neighbours and internal boundaries remain open.
+The [territorial outline of Avenor](../map.md#avenor-outline) covers: 249,725 km² geometric area, maximum extent 605 × 545 km. The shared border with Karthan is 321.2 km long. Coasts, other neighbours and internal boundaries remain open.
 
-Since 11 December 2026 Avenor’s [landscape and river model](../map.md#avenor-regional-geography) and five local landscape mosaics have been approved. The Arvendal rises to around 2,200 m, the central plain of Lumeran is agricultural, and the southwestern uplands of Sylvarin are wooded. The Vaelis, Tharel and Neravil join the Aelorn, which leaves Avenor to the south. Its eventual mouth and navigability remain open.
+Avenor’s [landscape and river model](../map.md#avenor-regional-geography) and five local landscape mosaics are described. The Arvendal rises to around 2,200 m, the central plain of Lumeran is agricultural, and the southwestern uplands of Sylvarin are wooded. The Vaelis, Tharel and Neravil join the Aelorn, which leaves Avenor to the south. Its eventual mouth and navigability remain open.
