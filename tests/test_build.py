@@ -15,6 +15,28 @@ sys.path.insert(0,str(ROOT))
 import build
 
 class BuildTests(unittest.TestCase):
+    def test_editorial_approval_detector(self):
+        pages = {
+            'de/map.html': build.soup('<p><strong>Freigegeben am 11.12.2026.</strong></p>'),
+            'en/map.html': build.soup('<p>Approved on 11 December 2026.</p>'),
+            'de/history.html': build.soup('<p>Quelle vom 11. Dezember 2026. Der König genehmigte die Anordnung.</p>'),
+            'technik/index.html': build.soup('<p>Freigegeben am 11.12.2026.</p>'),
+        }
+        self.assertEqual([p for p, _ in build.editorial_violations(pages)], ['de/map.html', 'en/map.html'])
+
+    def test_public_map_labels(self):
+        with tempfile.TemporaryDirectory() as t:
+            out = Path(t)
+            (out / 'images').mkdir()
+            path = out / 'images' / 'map.svg'
+            path.write_text('<svg xmlns="http://www.w3.org/2000/svg"><path id="border" d="M 1 2 L 3 4"/><text x="10">Landesumriss 01 (freigegeben)</text></svg>')
+            build.clean_public_maps(out)
+            root = ET.parse(path).getroot()
+            ns = {'s': 'http://www.w3.org/2000/svg'}
+            self.assertEqual(root.find('s:path', ns).get('d'), 'M 1 2 L 3 4')
+            self.assertEqual(root.find('s:text', ns).text, 'Landesumriss')
+            self.assertEqual(root.find('s:text', ns).get('x'), '10')
+
     def test_version(self):
         proc=subprocess.run([sys.executable,str(ROOT/'build.py'),'--version'],capture_output=True,text=True)
         self.assertEqual(proc.returncode,0)
