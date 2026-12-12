@@ -280,7 +280,7 @@ Fassung 03 erhält die drei bereits landschaftsbezogenen Grenzabschnitte (Gebirg
 | AV-P08 | [Aelorin](places.md#principality-av-p08) | 29.284 | – |
 | AV-P09 | [Rovenal](places.md#principality-av-p09) | 25.544 | Rovelane, Sarneth |
 
-Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die inneren Grenzen sind ebenfalls freigegeben. Die Fürstensitze sind freigegeben; Einwohnerzahlen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
+Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die inneren Grenzen sind ebenfalls freigegeben. Die Fürstensitze sind freigegeben; Einwohnerzahlen bleiben offen. Lunavels Zugehörigkeit zu Lunareth ist seit 12.12.2026 freigegeben; die übrigen Schauplatzzuordnungen sind vorläufig. Die genauen Schauplatzkoordinaten bleiben offen.
 
 <a name="avenor-population"></a>
 

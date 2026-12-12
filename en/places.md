@@ -135,7 +135,8 @@ Detour to a village with a wheelwright, almost opposite Elian’s desired eastwa
 
 **Type:** Village   
 **Documented:** In Avenor; scene of his childhood and schooling (Volume I, Chapter 1).  
-**Open:** principality and position; place of birth is not explicitly identified in the chapter. The clearing is reached on the evening of the same walking day.
+**Approved (12 December 2026):** Belongs to [Lunareth](#principality-av-p02); Elian’s original destination is its capital [Ilarven](#seat-av-h02) (Volume I, Chapter 1, v048).  
+**Open:** Exact position; place of birth is not explicitly identified in the chapter. The clearing is reached on the evening of the same walking day.
 
 [Source and context](welt/geografie.md#laender)
 
@@ -630,7 +631,7 @@ Independent principality of Avenor. Working code AV-P01. Area according to appro
 
 ### Lunareth
 
-Independent principality of Avenor. Working code AV-P02. Area according to approved boundary revision 03: 32,134 km². Provisionally assigned settings: Lunavel, Sorelin, Tavelle. Name and boundaries approved. Seat: [Ilarven](#seat-av-h02). Population remains open.
+Independent principality of Avenor. Working code AV-P02. Area according to approved boundary revision 03: 32,134 km². Approved affiliation: Lunavel. Provisionally assigned settings: Sorelin, Tavelle. Name and boundaries approved. Seat: [Ilarven](#seat-av-h02). Population remains open.
 
 <a name="principality-av-p03"></a>
 
@@ -690,7 +691,7 @@ Princely seat: [Arvelon](#principality-av-p01). Approved position relative to Ka
 
 ### Ilarven
 
-Princely seat: [Lunareth](#principality-av-p02). Approved position relative to Kareth: -560, 153 km (E/N). Site rationale (model hypothesis): Northern edge of the Lumeran plain, near the Neravil; potential agricultural and trading centre. Population open.
+Princely seat: [Lunareth](#principality-av-p02). Approved position relative to Kareth: -560, 153 km (E/N). Site rationale (model hypothesis): Northern edge of the Lumeran plain, near the Neravil; potential agricultural and trading centre. Population open. Elian’s original destination in Volume I, Chapter 1 (v048).
 
 <a name="seat-av-h03"></a>
 

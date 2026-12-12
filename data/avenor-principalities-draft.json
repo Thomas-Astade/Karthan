@@ -319,7 +319,10 @@
           "id": "AV01",
           "name": "Lunavel",
           "position_status": "draft-not-approved",
-          "border_crossing": false
+          "border_crossing": false,
+          "affiliation_status": "approved",
+          "affiliation_approval_date": "2026-12-12",
+          "affiliation_source": "Volume I chapter 1, author-approved revision v048"
         },
         {
           "id": "AV02",

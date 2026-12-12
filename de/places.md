@@ -88,7 +88,8 @@ In Avenor; nach der Grenzüberquerung setzt Dorena ihre Reise mit einem Fuhrwerk
 
 **Art:** Dorf   
 **Belegt:** In Avenor; Ort seiner Kindheit und Schulbildung (Band I, Kapitel 1).  
-**Offen:** Fürstentum und Lage; der Geburtsort ist im Kapitel nicht ausdrücklich genannt. Die Lichtung wird am Abend desselben Fußreisetages erreicht.
+**Freigegeben (12.12.2026):** Zugehörigkeit zu [Lunareth](#principality-av-p02); Elians ursprüngliches Reiseziel ist dessen Hauptstadt [Ilarven](#seat-av-h02) (Band I, Kapitel 1, v048).  
+**Offen:** Genaue Lage; der Geburtsort ist im Kapitel nicht ausdrücklich genannt. Die Lichtung wird am Abend desselben Fußreisetages erreicht.
 
 [Quelle und Zusammenhang](welt/geografie.md#laender)
 
@@ -626,7 +627,7 @@ Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P01. Fläche gemäß freige
 
 ### Lunareth
 
-Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P02. Fläche gemäß freigegebener Grenzfassung 03: 32.134 km². Vorläufig zugeordnete Schauplätze: Lunavel, Sorelin, Tavelle. Name und Grenzen freigegeben. Fürstensitz: [Ilarven](#seat-av-h02). Einwohnerzahl noch offen.
+Unabhängiges Fürstentum Avenors. Arbeitskennung AV-P02. Fläche gemäß freigegebener Grenzfassung 03: 32.134 km². Freigegebene Zugehörigkeit: Lunavel. Vorläufig zugeordnete Schauplätze: Sorelin, Tavelle. Name und Grenzen freigegeben. Fürstensitz: [Ilarven](#seat-av-h02). Einwohnerzahl noch offen.
 
 <a name="principality-av-p03"></a>
 
@@ -686,7 +687,7 @@ Fürstensitz: [Arvelon](#principality-av-p01). Freigegebene Lage relativ zu Kare
 
 ### Ilarven
 
-Fürstensitz: [Lunareth](#principality-av-p02). Freigegebene Lage relativ zu Kareth: -560, 153 km (E/N). Lagebegründung (Modellannahme): Nördlicher Rand der Lumeran-Ebene, nahe dem Neravil; möglicher Agrar- und Handelsplatz. Einwohnerzahl offen.
+Fürstensitz: [Lunareth](#principality-av-p02). Freigegebene Lage relativ zu Kareth: -560, 153 km (E/N). Lagebegründung (Modellannahme): Nördlicher Rand der Lumeran-Ebene, nahe dem Neravil; möglicher Agrar- und Handelsplatz. Einwohnerzahl offen. Elians ursprüngliches Reiseziel in Band I, Kapitel 1 (v048).
 
 <a name="seat-av-h03"></a>
 

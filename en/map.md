@@ -280,7 +280,7 @@ Revision 03 preserves the three existing terrain-related sections (southern moun
 | AV-P08 | [Aelorin](places.md#principality-av-p08) | 29,284 | – |
 | AV-P09 | [Rovenal](places.md#principality-av-p09) | 25,544 | Rovelane, Sarneth |
 
-Total area: 249,725 km² (sum of unrounded areas). Internal borders are also approved. The princely seats are approved; populations remain open. The allocation of story locations depends on their still-provisional coordinates.
+Total area: 249,725 km² (sum of unrounded areas). Internal borders are also approved. The princely seats are approved; populations remain open. Lunavel's affiliation with Lunareth was approved on 12 December 2026; other story-location assignments remain provisional. Exact story-location coordinates remain open.
 
 <a name="avenor-population"></a>
 

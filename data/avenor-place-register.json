@@ -19,7 +19,13 @@
       "coordinates": null,
       "existing_crossing_proposal": null,
       "name": "Lunavel",
-      "name_status": "approved"
+      "name_status": "approved",
+      "principality": "AV-P02",
+      "principality_status": "approved",
+      "principality_approval_date": "2026-12-12",
+      "original_destination": "AV-H02",
+      "original_destination_status": "approved",
+      "affiliation_source": "Was_ein_Gott_nicht_kann_Archiv_v048_2026-12-12.zip, chapter 1"
     },
     {
       "id": "AV02",
