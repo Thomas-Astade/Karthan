@@ -17,6 +17,7 @@ cloud "GitHub" {
 cloud "Google Drive" {
   database "Private\nProjektarchive" as drive
   artifact "Separater\nSicherungsnachweis" as cloudreport
+  artifact "Aktueller Website-Nachweis\nZIP (kein Backup)" as snapshot
 }
 node "Ubuntu-Rechner" {
   component "Cron" as cron
@@ -24,6 +25,8 @@ node "Ubuntu-Rechner" {
     component "karthan-update.sh" as update
     component "karthan-site.sh" as site
     component "build.py" as build
+    component "karthan-website-nachweis.sh" as proof
+    artifact "Zuletzt nachgewiesener Commit" as proofmarker
     component "karthan-publish.sh" as publish
     artifact "Lokales Git-Repository\n~/Karthan" as localrepo
     artifact "dist/\nHTML, CSS, JS, Bilder,\nSitemap, Technik, Downloads" as dist
@@ -54,7 +57,12 @@ cron ..> webbackup : stündlich, Min. 50
 cron ..> bit : stündlich, Min. 0
 update ..> gitrepo : prüft main
 update ..> site : 1. generieren
-update ..> publish : 2. bei Erfolg veröffentlichen
+update ..> proof : 2. Nachweis versuchen
+update ..> publish : 3. unabhängig veröffentlichen
+update --> proofmarker : nach Nachweiserfolg
+dist --> proof : Ausgabe
+proof --> snapshot : geprüftes ZIP
+proof ..> config : liest
 update --> marker : erst nach Erfolg
 gitrepo --> localrepo : git pull
 site ..> build : startet
