@@ -211,7 +211,7 @@ Die Grenzstrecken liegen in der Größenordnung der unverbindlichen früheren Mo
 | Maximale Ausdehnung Nord–Süd | 545 km |
 | Gemeinsame Grenze (unverändert) | 321,2 km |
 
-**Freigegeben am 11.12.2026.** Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die inneren Grenzen wurden später separat freigegeben; Küsten, Nachbarländer und die Reisezeitprüfung bleiben offen. Die historische Atlaskarte zeigt jetzt beide Länder vollständig.
+Der Umriss ist ein einfacher Polygonentwurf ohne Flächenüberschneidung mit Karthan. Alle neun innerhalb Avenors liegenden vorgeschlagenen Schauplätze und der vorhandene Vaelis-Abschnitt liegen innerhalb; Drevan und Sarneth liegen auf der unveränderten gemeinsamen Grenze. Die drei neuen karthanischen Schauplätze liegen außerhalb Avenors. Der Entwurf erweitert nur die äußere Grenze. Die inneren Grenzen wurden später separat freigegeben; Küsten, Nachbarländer und die Reisezeitprüfung bleiben offen. Die historische Atlaskarte zeigt jetzt beide Länder vollständig.
 
 <a name="avenor-landscape"></a>
 
@@ -231,7 +231,7 @@ Fünf Landschaftsmosaike knüpfen an die im ersten Roman beschriebenen Schauplä
 | AV-L04 | Wald- und Bachlandschaft östlich von Lysaven | 20, 23 | Auf der Suche nach Liora erste Übernachtung auf einer Lichtung an einem Bach. Die Lage der Lichtung und der genaue Reiseweg sind unbekannt; das Umfeld ist ein Vorschlag. |
 | AV-L05 | Hügelland und Felder am Vaelis | 25 | Bei der Flussüberquerung werden die Wälder lichter; sanfte Hügel und Felder prägen die Landschaft. Die Fortsetzung zur Grenzstadt ist eine Annahme. |
 
-Alle Zonen liegen innerhalb des freigegebenen Avenor-Umrisses. Der westliche Landesteil, Gebirge, Klima, Quellen und Mündungen, Straßen und genaue Landnutzung bleiben offen. Die Grenzen der neun Fürstentümer werden hier nicht verändert. Die Landschaftsmosaike sind seit 11.12.2026 freigegeben und in der historischen Atlaskarte enthalten.
+Alle Zonen liegen innerhalb des freigegebenen Avenor-Umrisses. Der westliche Landesteil, Gebirge, Klima, Quellen und Mündungen, Straßen und genaue Landnutzung bleiben offen. Die Grenzen der neun Fürstentümer werden hier nicht verändert. Die Landschaftsmosaike sind in der historischen Atlaskarte enthalten.
 
 <a name="avenor-regional-geography"></a>
 
@@ -241,7 +241,7 @@ Alle Zonen liegen innerhalb des freigegebenen Avenor-Umrisses. Der westliche Lan
 
 [Landschafts- und Gewässerkarte in voller Größe öffnen (SVG)](../images/avenor-regional-geography-draft-de.svg)
 
-Freigegebenes großräumiges Modell (11.12.2026), nicht unmittelbar aus dem Roman abgeleitet. Die fünf lokalen Landschaftsmosaike bleiben unverändert und ergänzen die größeren Regionen. Die Höhenbereiche und Flusshöhen sind hypothetische Modellwerte, keine Vermessung oder durchgängiges Höhenmodell.
+Freigegebenes großräumiges Modell, nicht unmittelbar aus dem Roman abgeleitet. Die fünf lokalen Landschaftsmosaike bleiben unverändert und ergänzen die größeren Regionen. Die Höhenbereiche und Flusshöhen sind hypothetische Modellwerte, keine Vermessung oder durchgängiges Höhenmodell.
 
 | Kennung | Region | Höhenbereich ca. | Charakter |
 | --- | --- | --- | --- |
@@ -256,7 +256,7 @@ Freigegebenes großräumiges Modell (11.12.2026), nicht unmittelbar aus dem Roma
 | AV-R03 | [Tharel](places.md#tharel) – Westlicher Nebenfluss | 117 | 960 → 350 m |
 | AV-R04 | [Neravil](places.md#neravil) – Nördlicher Nebenfluss | 235 | 520 → 190 m |
 
-Der Aelorn entspringt im Arvendal und nimmt Vaelis, Tharel und Neravil auf. Alle Flüsse fallen im Modell in Fließrichtung ab; die Höhen an den Zusammenflüssen stimmen überein. Der bisherige Vaelis-Abschnitt und die Brücke Vaelisar bleiben unverändert. Der Hauptfluss verlässt Avenor an der Südgrenze; sein weiterer Verlauf und seine tatsächliche Mündung bleiben offen. Schiffbarkeit, Wasserführung, Klima und innere Grenzen werden noch nicht festgelegt. Das Landschafts- und Gewässermodell ist seit 11.12.2026 freigegeben und in die historische Atlaskarte übernommen.
+Der Aelorn entspringt im Arvendal und nimmt Vaelis, Tharel und Neravil auf. Alle Flüsse fallen im Modell in Fließrichtung ab; die Höhen an den Zusammenflüssen stimmen überein. Der bisherige Vaelis-Abschnitt und die Brücke Vaelisar bleiben unverändert. Der Hauptfluss verlässt Avenor an der Südgrenze; sein weiterer Verlauf und seine tatsächliche Mündung bleiben offen. Schiffbarkeit, Wasserführung, Klima und innere Grenzen werden noch nicht festgelegt. Das Landschafts- und Gewässermodell umfasst und in die historische Atlaskarte übernommen.
 
 <a name="avenor-principalities"></a>
 
@@ -266,7 +266,7 @@ Der Aelorn entspringt im Arvendal und nimmt Vaelis, Tharel und Neravil auf. Alle
 
 [Fürstentumskarte in voller Größe öffnen (SVG)](../images/avenor-principalities-draft-de.svg)
 
-**Freigegeben am 11.12.2026.** Fassung 03 erhält die drei bereits landschaftsbezogenen Grenzabschnitte (Gebirgssüdrand, Aelorn und Vaelis) und verfeinert die übrigen gemeinsamen Grenzen durch unregelmäßige, maßstäbliche Verläufe. Der äußere Umriss und die Grenzknoten bleiben unverändert. Alle bisherigen Schauplätze und vorgeschlagenen Fürstensitze verbleiben in ihren jeweiligen Fürstentümern. Die freigegebenen Grenzverläufe legen keine zusätzlichen Gewässer oder historischen Grenzverträge fest.
+Fassung 03 erhält die drei bereits landschaftsbezogenen Grenzabschnitte (Gebirgssüdrand, Aelorn und Vaelis) und verfeinert die übrigen gemeinsamen Grenzen durch unregelmäßige, maßstäbliche Verläufe. Der äußere Umriss und die Grenzknoten bleiben unverändert. Alle bisherigen Schauplätze und vorgeschlagenen Fürstensitze verbleiben in ihren jeweiligen Fürstentümern. Die freigegebenen Grenzverläufe legen keine zusätzlichen Gewässer oder historischen Grenzverträge fest.
 
 | Kennung | Fürstentum | Fläche (km²) | Bisherige Schauplätze und Grenzübergänge |
 | --- | --- | ---: | --- |
@@ -280,7 +280,7 @@ Der Aelorn entspringt im Arvendal und nimmt Vaelis, Tharel und Neravil auf. Alle
 | AV-P08 | [Aelorin](places.md#principality-av-p08) | 29.284 | – |
 | AV-P09 | [Rovenal](places.md#principality-av-p09) | 25.544 | Rovelane, Sarneth |
 
-Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die neun Fürstentumsnamen sind seit 11.12.2026 freigegeben. Die inneren Grenzen sind ebenfalls freigegeben. Die Fürstensitze sind freigegeben; Einwohnerzahlen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
+Gesamtfläche: 249.725 km² (Summe der ungerundeten Flächen). Die inneren Grenzen sind ebenfalls freigegeben. Die Fürstensitze sind freigegeben; Einwohnerzahlen bleiben offen. Die Zuordnung der Schauplätze ist von ihren weiterhin vorläufigen Koordinaten abhängig.
 
 <a name="avenor-population"></a>
 
@@ -311,7 +311,7 @@ Nur die Gesamtgrößenordnung ist freigegeben. Die Verteilung und die Einwohnerz
 
 [Fürstensitzkarte in voller Größe öffnen (SVG)](../images/avenor-seats-draft-de.svg)
 
-Neun Fürstensitze, je einer pro Fürstentum. Die roten Rauten unterscheiden sie von den bisherigen Schauplätzen. Namen und Lagen sind seit 12.12.2026 freigegeben.
+Neun Fürstensitze, je einer pro Fürstentum. Die roten Rauten unterscheiden sie von den bisherigen Schauplätzen. 
 
 | Fürstentum | Fürstensitz | Ost (km) | Nord (km) | Lagebegründung |
 | --- | --- | ---: | ---: | --- |
