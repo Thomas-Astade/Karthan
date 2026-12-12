@@ -24,7 +24,7 @@ I, ch. 27: about half a day’s ride southeast of the place where directions wer
 
 **Type:** Confederation of principalities  
 **Documented:** West of Karthan; independent principalities, homeland of Elian and Liora.  
-**Approved (11 December 2026):** Approximately 250,000 km², 6 million inhabitants, calculated average density of 24 inhabitants/km², nine independent principalities, no common capital.  
+**Approved:** Approximately 250,000 km², 6 million inhabitants, calculated average density of 24 inhabitants/km², nine independent principalities, no common capital.  
 **Approved:** [Names of the nine principalities](#avenor-principality-names).  
 **Approved:** [Boundaries and areas of the nine principalities, revision 03](map.md#avenor-principalities). The [territorial outline](map.md#avenor-outline) is approved. The [princely seats](#avenor-seat-names) are approved; population distribution remains open.
 
@@ -376,7 +376,7 @@ Source: Volume I, archive v040, chapter files 001, 002, 013, 016, 020, 021, 023,
 
 ### Resolved textual issue and remaining dating uncertainty
 
-The timing discrepancy in Chapter 23 was corrected with author approval in manuscript v041 (11 December 2026): Leomar speaks with Brenan immediately after Elian’s departure. Their reunion on the first evening is unchanged. The bridge on probable travel day three remains inferred from the sequence; the fifth travel day at the border is explicit.
+The timing discrepancy in Chapter 23 was corrected with author approval in manuscript v041: Leomar speaks with Brenan immediately after Elian’s departure. Their reunion on the first evening is unchanged. The bridge on probable travel day three remains inferred from the sequence; the fifth travel day at the border is explicit.
 
 ### Earlier distance assumptions (not approved)
 
@@ -564,7 +564,7 @@ The accepted extent of approx. 600 × 450 km (v004) takes precedence over the no
 
 ## Landscapes and rivers of Avenor
 
-The following names were approved on 11 December 2026. Their etymology remains open.
+Their etymology remains open.
 
 <a name="arvendal"></a>
 
@@ -618,7 +618,7 @@ Northern tributary. Modelled length 235 km. Tributary of the Aelorn.
 
 ## Principalities of Avenor
 
-Names, boundaries and areas of all nine principalities are approved; their seats were approved on 12 December 2026. Other story location coordinates and population distribution remain open.
+Names, boundaries and areas of all nine principalities are approved; their seats are established. Other story location coordinates and population distribution remain open.
 
 <a name="principality-av-p01"></a>
 
@@ -678,7 +678,7 @@ Independent principality of Avenor. Working code AV-P09. Area according to appro
 
 ## Princely seats of Avenor
 
-Names and locations approved on 12 December 2026.
+
 
 <a name="seat-av-h01"></a>
 
