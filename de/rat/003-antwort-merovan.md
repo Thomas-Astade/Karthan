@@ -9,7 +9,7 @@ Fiktionale Weltentwicklung · historischer Arbeitsstand; keine tatsächliche Unt
 Inhaltsverzeichnis
 
 1.  [Untersuchungsauftrag 003 – Merovan, erste Phase](#abschnitt-1)
-2.  [Antwortentwurf König Elians – noch nicht freigegeben](#abschnitt-2)
+2.  [Antwortentwurf König Elians](#abschnitt-2)
 
 <a name="abschnitt-1"></a>
 
@@ -17,7 +17,7 @@ Inhaltsverzeichnis
 
 <a name="abschnitt-2"></a>
 
-## Antwortentwurf König Elians – noch nicht freigegeben
+## Antwortentwurf König Elians
 
 „Merovan, Eure eigenen Erfahrungen sind für diese Untersuchung sehr wertvoll. Ihr habt recht, dass ein Mensch auch dann etwas vermissen kann, wenn er gut versorgt wird.
 
