@@ -26,7 +26,7 @@ Grundlage: verbindliche Weltfestlegungen vom 2. Dezember 2026; Landesgeschichte 
 
 ## Avenor und Karthan
 
-Avenor liegt westlich von Karthan und besteht aus unabhängigen Fürstentümern. Es ist Elians und Lioras Heimat. In Avenor ziehen Schaustellergruppen mit ihren Wagen von Ort zu Ort. Der erste Roman beschreibt unter anderem Elians Heimatdorf, die Schule, die Lichtung mit Thomas’ Wagen und die Reise der Schausteller. Seit der Freigabe vom 11. Dezember 2026 sind die Gesamtfläche, Einwohnerzahl und Anzahl der Fürstentümer verbindlich als Größenordnungen festgelegt. Avenor hat keine gemeinsame Hauptstadt. Die [Namen der neun Fürstentümer](../places.md#avenor-principality-names) und die [Grenzen](../map.md#avenor-principalities) sind freigegeben; Die [Fürstensitze](../places.md#avenor-seat-names) sind ebenfalls freigegeben. Karthan ist dagegen ein einheitliches Königreich mit einer gemeinsamen Herrschafts- und Eigentumsordnung.
+Avenor liegt westlich von Karthan und besteht aus unabhängigen Fürstentümern. Es ist Elians und Lioras Heimat. In Avenor ziehen Schaustellergruppen mit ihren Wagen von Ort zu Ort. Der erste Roman beschreibt unter anderem Elians Heimatdorf, die Schule, die Lichtung mit Thomas’ Wagen und die Reise der Schausteller. Die Gesamtfläche, Einwohnerzahl und Anzahl der Fürstentümer sind als Größenordnungen festgelegt. Avenor hat keine gemeinsame Hauptstadt. Die [Namen der neun Fürstentümer](../places.md#avenor-principality-names) und die [Grenzen](../map.md#avenor-principalities) sind freigegeben; Die [Fürstensitze](../places.md#avenor-seat-names) sind ebenfalls freigegeben. Karthan ist dagegen ein einheitliches Königreich mit einer gemeinsamen Herrschafts- und Eigentumsordnung.
 
 <a name="avenor-zahlen"></a>
 
@@ -138,6 +138,6 @@ Die freigegebenen Namen des Hauptflusses und des nördlichen Gebirges lauten Eld
 
 Die weiteren geografischen Namen einschließlich der Provinzhauptorte, Siedlungen, Nebenflüsse, Waldlandschaften und Schauplätze Avenors stehen im [Namensregister](../places.md#geographic-names). Kartenlagen und Grenzgeometrien bleiben von der Namensfreigabe getrennt.
 
-Der [Landesumriss Avenors](../map.md#avenor-outline) ist seit 11.12.2026 freigegeben: 249.725 km² geometrische Fläche, 605 × 545 km maximale Ausdehnung. Die gemeinsame Grenze mit Karthan ist 321,2 km lang. Küsten, weitere Nachbarländer und innere Grenzen bleiben offen.
+Der [Landesumriss Avenors](../map.md#avenor-outline) umfasst 249.725 km² geometrische Fläche, 605 × 545 km maximale Ausdehnung. Die gemeinsame Grenze mit Karthan ist 321,2 km lang. Küsten, weitere Nachbarländer und innere Grenzen bleiben offen.
 
-Seit 11.12.2026 sind Avenors [Landschafts- und Gewässermodell](../map.md#avenor-regional-geography) sowie fünf lokale Landschaftsmosaike freigegeben. Das Arvendal erreicht etwa 2.200 m, die zentrale Ebene Lumeran ist landwirtschaftlich geprägt, das südwestliche Hügelland Sylvarin waldreich. Vaelis, Tharel und Neravil münden in den Aelorn, der Avenor nach Süden verlässt. Die weitere Mündung, Schiffbarkeit und die inneren Grenzen bleiben offen.
+Avenors [Landschafts- und Gewässermodell](../map.md#avenor-regional-geography) sowie fünf lokale Landschaftsmosaike sind beschrieben. Das Arvendal erreicht etwa 2.200 m, die zentrale Ebene Lumeran ist landwirtschaftlich geprägt, das südwestliche Hügelland Sylvarin waldreich. Vaelis, Tharel und Neravil münden in den Aelorn, der Avenor nach Süden verlässt. Die weitere Mündung, Schiffbarkeit und die inneren Grenzen bleiben offen.
