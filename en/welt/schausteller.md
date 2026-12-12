@@ -29,7 +29,7 @@ Only a few decades ago, a predecessor of the present king separated the previous
 
 ## Size of the entertainers’ organisation
 
-The approximate figure approved on 2 December 2026 is 6,000 members of the entertainment organisation, or about 0.13% of the population. An illustrative allocation in the population model envisages 200 mobile groups of 25 members each and 1,000 people in permanent facilities, training and administration. This allocation is a numerical example, not an established headcount. The exact number of performers remains open. See [the sizes of Karthan’s organisations](staat.md#strukturen).
+The approximate figure is 6,000 members of the entertainment organisation, or about 0.13% of the population. An illustrative allocation in the population model envisages 200 mobile groups of 25 members each and 1,000 people in permanent facilities, training and administration. This allocation is a numerical example, not an established headcount. The exact number of performers remains open. See [the sizes of Karthan’s organisations](staat.md#strukturen).
 
 <a name="feste"></a>
 
