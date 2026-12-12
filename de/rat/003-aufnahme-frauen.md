@@ -2,7 +2,7 @@
 
 # Untersuchungsauftrag 003 – Aufnahme ausländischer Frauen
 
-**Redaktioneller Hinweis (9. Dezember 2026):** Die ursprünglichen Beratungen bleiben im Wortlaut erhalten. Nach der Kontinuitätskorrektur in Band 2, Kapitel 22 und 24, gilt: Liora besuchte fünf ehemalige Mitgefangene, darunter die Karthanerin Amara. Von den vier unfreiwillig aus Avenor eingereisten Frauen wollte eine zurückkehren, drei wollten bleiben. Amara gehört nicht zu dieser Stichprobe. Die Anordnung 003 bleibt unverändert.
+**Hinweis zum Roman:** Die ursprünglichen Beratungen bleiben im Wortlaut erhalten. Nach der Kontinuitätskorrektur in Band 2, Kapitel 22 und 24, gilt: Liora besuchte fünf ehemalige Mitgefangene, darunter die Karthanerin Amara. Von den vier unfreiwillig aus Avenor eingereisten Frauen wollte eine zurückkehren, drei wollten bleiben. Amara gehört nicht zu dieser Stichprobe. Die Anordnung 003 bleibt unverändert.
 
 Der königliche Rat untersucht, wie die unfreiwillige Aufnahme ausländischer Frauen verhindert werden kann, ohne Frauen die freiwillige Aufnahme zu verwehren. Die sieben Mitglieder prüfen den Vorschlag unabhängig, beraten gemeinsam und formulieren eine Anordnung für den zuständigen Provinzherrn.
 
