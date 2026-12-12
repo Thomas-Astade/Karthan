@@ -9,7 +9,7 @@ Fictional worldbuilding · complete English translation of the public text. Earl
 Contents (German)
 
 1.  [Inquiry 003 – Leomar, first phase](#abschnitt-1)
-2.  [Draft reply from King Elian – not yet approved](#abschnitt-2)
+2.  [Draft reply from King Elian](#abschnitt-2)
 
 <a name="abschnitt-1"></a>
 
@@ -17,7 +17,7 @@ Contents (German)
 
 <a name="abschnitt-2"></a>
 
-## Draft reply from King Elian – not yet approved
+## Draft reply from King Elian
 
 “Leomar, you are right. Asking a woman what she wants without giving her the opportunity to decide against her companion cannot be sufficient for us.
 
