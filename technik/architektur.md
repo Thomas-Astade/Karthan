@@ -9,11 +9,15 @@ Das UML-Komponentendiagramm zeigt die technische Infrastruktur der Autorenwebsit
 ## Verantwortlichkeiten
 
 - GitHub verwaltet die öffentlichen Quellen und technischen Programme.
-- Der Ubuntu-Rechner prüft über Cron das Repository. Das Steuerprogramm ruft Generierung und Veröffentlichung nacheinander auf und vermerkt nur erfolgreiche Veröffentlichungen.
+- Der Ubuntu-Rechner prüft über Cron das Repository. Das Steuerprogramm ruft Generierung, Website-Nachweis und Veröffentlichung auf. Es vermerkt erfolgreiche Nachweise und Veröffentlichungen unabhängig.
 - Der Generator erzeugt die gesamte Website im Verzeichnis dist/. Der Upload ist Aufgabe des separaten Veröffentlichungsprogramms.
 - Google Drive wird ausschließlich in Richtung Ubuntu gespiegelt. Der Sicherungsnachweis wird in einen separaten Drive-Ordner hochgeladen. Die Auswahl entbehrlicher Archive erfolgt ausschließlich manuell nach den [Regeln zur Backup-Bereinigung](backup-bereinigung.md).
 - Die Website-Sicherung kopiert den Webserverbestand stündlich auf den Ubuntu-Rechner. Back In Time übernimmt die historische lokale Sicherung gemäß seiner lokalen Konfiguration.
-- Die vier Programme mit privaten Einstellungen verwenden dieselbe lokale Konfigurationsdatei. Die Cron-Protokolle werden zentral abgelegt.
+- Die fünf Programme mit privaten Einstellungen verwenden dieselbe lokale Konfigurationsdatei. Die Cron-Protokolle werden zentral abgelegt.
+
+## Website-Nachweis
+
+Das aktuelle ZIP der generierten Website wird im privaten Nachweisordner abgelegt, nicht im Backup-Ordner. Es wird unter festem Namen ersetzt und nicht lokal gespiegelt. Konto, Eigentümer, Freigaben und Prüfsumme werden geprüft. Der Nachweis ist keine Bestätigung der tatsächlichen Veröffentlichung.
 
 ## Diagrammerzeugung
 
@@ -25,7 +29,7 @@ Einmalige Voraussetzung auf Ubuntu:
 sudo apt install plantuml
 ```
 
-Die bestehende Crontab sowie die Hilfsprogramme bleiben unverändert. Änderungen am Diagramm werden zusammen mit den Architekturänderungen in Git versioniert.
+Die bestehende Crontab bleibt unverändert. Änderungen am Diagramm werden zusammen mit den Architekturänderungen in Git versioniert.
 
 ## HTTP-Cache
 
