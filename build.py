@@ -132,6 +132,25 @@ def clean_public_maps(out):
             ET.fromstring(cleaned)
             path.write_text(cleaned, encoding='utf-8')
 
+def clean_reader_metadata(pages):
+    """Remove explicit editorial provenance before building the search index."""
+    for dest, page in pages.items():
+        if dest.split('/')[0] not in LANGS:
+            continue
+        for p in page.select('main p'):
+            # Remove only complete, recognisable editorial sentences.
+            for node in list(p.find_all(string=True)):
+                if node.parent.name in ('script', 'style', 'code'):
+                    continue
+                value = str(node)
+                value = re.sub(r'(?:Der Kapitelbezug (?:wurde mit|folgt der)|Der Romanbezug folgt der|The (?:chapter connection|connection to the novel|chapter reference) (?:was checked against|has been checked against|follows))[^.!?]*?(?:20\d{2}|abgeglichen|v\d{3}[^.!?]*)(?:[.;]|$)\s*', '', value, flags=re.I)
+                value = re.sub(r'(?:Der vollständige Manuskripttext wurde nicht erneut abgeglichen|The full manuscript was not rechecked)\.\s*', '', value, flags=re.I)
+                value = re.sub(r'\b(?:Romanarchiv|Manuskriptstand|Leseausgabe|novel archive|reading edition|manuscript version|archive)\s+v\d{3}\b', '', value, flags=re.I)
+                if value != str(node):
+                    node.replace_with(value)
+            if not p.get_text(strip=True) and not p.select('img, a, [id]') and not p.get('id'):
+                p.decompose()
+
 def append_html(node, html):
     for child in list(html.contents):
         node.append(child)
@@ -558,6 +577,7 @@ def build(out):
         for p in (ROOT/'templates'/lang/'static').glob('*.html'):pages[f'{lang}/{p.name}']=soup(p.read_text(encoding='utf-8'))
     for area, lang in DOCUMENTATION_AREAS.items():
         pages.update(documentation_pages(area, lang))
+    clean_reader_metadata(pages)
     search_pages(pages, out)
     pages['index.html']=template('index.html')
     for dest,s in pages.items():
